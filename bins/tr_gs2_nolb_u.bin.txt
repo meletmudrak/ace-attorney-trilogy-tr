@@ -1,0 +1,244 @@
+@@ 0
+Maggey Byrde (Yaşı: 22)
+@@ 1
+Winston Payne (Yaşı: 53)
+@@ 2
+Dick Gumshoe (Yaşı: 31)
+@@ 3
+Dustin Prince (Yaşı: 30)
+@@ 4
+Maya (Yaşı: ??)
+@@ 5
+Avukatlık Rozeti
+@@ 6
+Cep Telefonu
+@@ 7
+Dustin'in Otopsi Raporu
+@@ 8
+Suç Fotoğrafı 1
+@@ 9
+Gözlük
+@@ 10
+Suç Fotoğrafı 2
+@@ 11
+Beyzbol Eldiveni
+@@ 12
+İsim Listesi
+@@ 13
+Phoenix'in Kartviziti
+@@ 14
+Yargıç'ın Kartviziti
+@@ 15
+Maya'nın Cep Telefonu
+@@ 16
+Richard Wellington (Yaşı: 22)
+@@ 17
+Dr.Turner Grey (Yaşı: 35)
+@@ 18
+Pearl Fey (Yaşı: 8)
+@@ 19
+Maya Fey (Yaşı: 18)
+@@ 20
+Mia Fey (Merhum)
+@@ 21
+Lotta Hart (Yaşı: 23)
+@@ 22
+Morgan Fey (Yaşı: ??)
+@@ 23
+Mimi Miney (Merhum)
+@@ 24
+Ini Miney (Yaşı: 21)
+@@ 25
+Franziska von Karma (Yaşı: 18)
+@@ 26
+Ami Fey
+@@ 27
+Müdür Hotti (sözde)
+@@ 28
+Rehber Harita (Fey Köşkü)
+@@ 29
+Kat Planları (Olay Yeri)
+@@ 30
+Dr. Grey'in Otopsi Raporu
+@@ 31
+Gazete Kupürü 1
+@@ 32
+Gazete Kupürü 2
+@@ 33
+Maya'nın Magatama'sı
+@@ 34
+Katlanır Paravan
+@@ 35
+Siyah Anahtar
+@@ 36
+Tabanca
+@@ 37
+Bıçak
+@@ 38
+Maya'nın Kostümü
+@@ 39
+Lotta'nın Fotoğrafı
+@@ 40
+Lotta'nın Fotoğrafı 1
+@@ 41
+Lotta'nın Fotoğrafı 2
+@@ 42
+Kutsal Urna
+@@ 43
+Kumaş Parçası
+@@ 44
+Pearl'ün Topu
+@@ 45
+Kıyafet Sandığı
+@@ 46
+Ehliyet Fotoğrafı
+@@ 47
+Lotta Hart'tan alındı.
+@@ 48
+Max (Yaşı: 21)
+@@ 49
+Russell Berry (Yaşı: 52)
+@@ 50
+Regina Berry (Yaşı: 16)
+@@ 51
+Ben (Yaşı: 31)
+@@ 52
+Moe (Yaşı: 46)
+@@ 53
+Acro (Yaşı: 26)
+@@ 54
+Bat (Yaşı: 22)
+@@ 55
+Suç Fotoğrafı
+@@ 56
+Silindir Şapka
+@@ 57
+Sirk Haritası
+@@ 58
+Sirk Müdürü'nün Evrakları
+@@ 59
+Max G. Tanıtım Afişi
+@@ 60
+Kırık Şişe
+@@ 61
+Trilo Quist
+@@ 62
+Maymun Money
+@@ 63
+Russell'ın Otopsi Raporu
+@@ 64
+Tahta Kutu
+@@ 65
+Küçük Baharat Şişesi
+@@ 66
+Yüzük
+@@ 67
+Büyük Ödül Fotoğrafı
+@@ 68
+Max G. Büstü
+@@ 69
+Not
+@@ 70
+Leon
+@@ 71
+Sahne Kostümü
+@@ 72
+Atkı
+@@ 73
+Kaplan
+@@ 74
+Yırtılmamış Not
+@@ 75
+Süt
+@@ 76
+İskambil Kağıdı
+@@ 77
+İskambil Kağıtları
+@@ 78
+Üzüm
+@@ 79
+Will Powers (Yaşı: 24)
+@@ 80
+Güvenlikçi Kadın (Yaşı: ??)
+@@ 81
+Juan Corrida (Yaşı: 21)
+@@ 82
+Matt Engarde (Yaşı: 21)
+@@ 83
+Adrian Andrews (Yaşı: 23)
+@@ 84
+Celeste Inpax (Merhum)
+@@ 85
+Shelly de Killer
+@@ 86
+John Doe (Yaşı: ??)
+@@ 87
+Miles Edgeworth (Yaşı: 25)
+@@ 88
+Basın Toplantısı Bileti
+@@ 89
+Telsiz
+@@ 90
+Lotta'nın Kamerası
+@@ 91
+Otel Rehber Haritası
+@@ 92
+Gitar Kılıfı
+@@ 93
+Şarap Kadehi
+@@ 94
+Coşturan Ninja'nın Düğmesi
+@@ 95
+İntihar Raporu
+@@ 96
+İntihar Girişimi Raporu
+@@ 97
+İmza
+@@ 98
+Dergi Kupürü
+@@ 99
+Juan'ın Otopsi Raporu
+@@ 100
+Resimli Kart
+@@ 101
+Matt'in Notu
+@@ 102
+Casus Kamera
+@@ 103
+Verici
+@@ 104
+Oyuncak Ayı
+@@ 105
+Kredi Kartı Fişi
+@@ 106
+Biblo
+@@ 107
+Celeste'in Fotoğrafı
+@@ 108
+Celeste'in İntihar Notu
+@@ 109
+Buruşuk Not
+@@ 110
+Mühürlü Mektup
+@@ 111
+Tavsiye Mektubu
+@@ 112
+Saat
+@@ 113
+Dedektör
+@@ 114
+Kedi
+@@ 115
+Komi Üniforması
+@@ 116
+Video Kaseti
+@@ 117
+Kırbaç
+@@ 118
+Alıcı
+@@ 119
+Gumshoe'nun Paltosu
+@@ 120
+Üniforma Düğmesi
+@@ 121
+Nikel Samuray

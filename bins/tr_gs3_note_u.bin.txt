@@ -1,0 +1,380 @@
+@@ 0
+Üstüm ve Grossberg Hukuk|Bürosu'nun başı.|
+@@ 1
+Bu davanın savcısı.|Kendine biraz fazla güvenen|kıdemli bir hukukçu.
+@@ 2
+Müvekkilim. Ivy Üniversitesi|3. sınıf güzel sanatlar|öğrencisi. Şu an nezle.
+@@ 3
+Kurban. Ivy Üniversitesi|4. sınıf eczacılık|öğrencisiydi.
+@@ 4
+Phoenix Wright'ın kız|arkadaşı. 8 ay öncesine dek|kurban Doug ile çıkıyordu.
+@@ 5
+Mesleğimin kanıtı.|İlk ve son kez bir yıl önce|takmıştım.
+@@ 6
+Ölüm tarihi ve saati: 9/4|15:00. Ölüm sebebi |ölümcül elektrik çarpması.
+@@ 7
+Olay bir Ivy Ü binasının|arkasında gerçekleşti.|
+@@ 8
+Kurbanın saati ölüm anında|durmuş.|
+@@ 9
+Kurbanın avucunda sıkılı|bulundu. Üstü Wright'ın|parmak izleriyle kaplı.
+@@ 10
+Kurbana ait. Olay yerinde bir|elektrik direğinin yanında|kırık halde bulundu.
+@@ 11
+Kurban şemsiyesinin üstüne|düştü. O sırada yüksek bir|ses çıktı.
+@@ 12
+Tanıştıkları gün Wright'a|verilen küçük şişe kolye.|Herkese gösteriyor.
+@@ 13
+28/8 tarihli bir haber,|neredeyse 8 ay önce.|
+@@ 14
+Eski elektrik kablosu bir|darbeyle 9/4 günü 14:55'te|koptu.
+@@ 15
+Sekiz ay önceki olayla|ilgili bir rapor.|
+@@ 16
+Gizemlere bürünmüş bir savcı.|Beni bir yerden tanıyor|gibi.
+@@ 17
+Ben. Daha ne diyeyim?|Bu, genç (ama yetenekli!) bir|avukat olarak 3. yılım.
+@@ 18
+Maya'nın ablası; hayatta ve|hukukta ebedi akıl hocam.|2 yıl önce vefat etti.
+@@ 19
+Asistanım ve Kurain ruh|çağırma geleneğinin bir |çömezi. 
+@@ 20
+Maya'nın kuzeni ve ruh|çağırma dehası. İnanılmaz|güçlü ruhsal yetenekleri var.
+@@ 21
+Bölge karakolunda cinayet|dedektifi. İlk soruşturmanın|başında.
+@@ 22
+Değerli sanat eserleri çalan|gösterişli bir hırsız. Soygun|öncesi kartvizit yollar.
+@@ 23
+Bir As Dedektif. Müthiş|çıkarım gücü var ama nadiren|anlamlı konuşur.
+@@ 24
+Bir As Dedektif. Aslında|Mask☆DeMasque olduğunu|kabul etti.
+@@ 25
+Mask☆DeMasque olarak teslim|olan genç bir adam.|Biraz zavallı biri.
+@@ 26
+Mask☆DeMasque olduğunu|söylüyor. Eskiden KB Güvenlik|görevlisiydi.
+@@ 27
+Ron DeLite'ın eşi.|Çok cana yakın ve dışa dönük|bir hanım gibi.
+@@ 28
+Ron DeLite'ın eşi.|Suçlulardan ve korkaklardan|her şeyden çok nefret eder.
+@@ 29
+Arkadaşım. Bu bela|mıknatısını ilkokuldan beri|tanırım.
+@@ 30
+Arkadaşım. Suç gecesi iş|başındayken Ron DeLite'ın|cüzdanını buldu.
+@@ 31
+KB Güvenlik'in CEO'su.|Cesedi kasasının içinde|bulundu.
+@@ 32
+Çok önemli rozetim.|Savunma avukatı olduğumu|gösterir.
+@@ 33
+Maya'dan hediye.|Kalbinde sır saklayanlara|tepki verir.
+@@ 34
+Kurain Hazineleri sergisinin|afişi.|
+@@ 35
+Kurain Ruh Çağırma Tekniği|kurucusunun heykeli.|Shichishito tutuyor.
+@@ 36
+Kurain Ruh Çağırma Tekniği|kurucusunun heykeli.|Suç gecesi yeri değişmiş.
+@@ 37
+Suç günü bodrum deposuna|taşındı. O gece yeri yine|değiştirildi.
+@@ 38
+Kurain Köyü'nün hazinesi.|Güya paha biçilmez ama sıradan|eski bir çömleğe benziyor.
+@@ 39
+Kurain Köyü'nün hazinesi.|Güya paha biçilmez ama parasal|değeri yok.
+@@ 40
+Luke Atmey'nin ofisinde|bulundu. Her yeri pembe|lekelerle kaplı.
+@@ 41
+Atmey'nin ofisinde bulundu.|Pembe lekelerle kaplı ama|hakiki eser.
+@@ 42
+2 hafta önce kırılıp Adrian|tarafından onarıldı, kutusuna|konup gözden saklandı.
+@@ 43
+Soygundan önce gönderilir,|amblemi çok gizlidir.|
+@@ 44
+Ami Fey heykelinin elindeki|tören kılıcı. Suçtan önce|eğri değildi.
+@@ 45
+DeMasque soygun sırasında|Atmey'nin başının arkasına|vurup onu bayılttı.
+@@ 46
+Depo kamerası suç gecesi saat|1:00 civarı bir kez|çekim yaptı.
+@@ 47
+Kocası Ron DeLite'a|yazılmış. Belli ki önemli bir|şey içeriyor.
+@@ 48
+Suç gecesi kameranın çektiği|depo girişi fotoğrafı.|
+@@ 49
+Dolma kalemle yazılmış.|Ron'un odasında bulundu.|
+@@ 50
+Ron DeLite'ın odasında|bulundu. Bullard yazmış.|
+@@ 51
+Larry, güvenlik görevlisi|olarak çalıştığı binada buldu|(suç gecesi).
+@@ 52
+Suç gecesi saat 1:00 civarı|KB Güvenlik binasında|bulundu.
+@@ 53
+Ron'un cüzdanında bulundu.|Yarı zamanlı işindeki bina|için kullanılıyor.
+@@ 54
+Ron'un cüzdanında bulundu.|KB CEO'sunun odasını açar.|Kullanılınca kayıt bırakır.
+@@ 55
+Ron'un cüzdanında bulundu.|Suç gecesi, 12 Ekim'de saat|1:00'de kullanılmış.
+@@ 56
+Mask☆DeMasque'ın poz verirken|çekilmiş fotoğrafı.|
+@@ 57
+Ami Fey heykelinin gölgesinde|bulundu. Bir giysiden kopmuş|gibi.
+@@ 58
+Bodrumdaki Güvenlik Görevlisi|Odası'na bağlı. Üzerinde|parmak izi yok.
+@@ 59
+Olay yerindeki bir masada|bulundu.|
+@@ 60
+Ölüm saati: 12/10, 1:00|Sebep: Başa künt darbe sonucu|beyin kanaması.
+@@ 61
+Mask☆DeMasque'ın ilk|soygunuyla ilgili haber.|
+@@ 62
+İlk soygun hakkında.|Fotoğraftaki görevli Ron.|
+@@ 63
+CEO'nun odasındaki zil 12|Ekim'de saat 1:02'de bir kez|çaldı.
+@@ 64
+DeMasque 2. soygundan beri|şantaj mektuplarındaki|emirlerle çalıyordu.
+@@ 65
+Tamamen kuru. Kutsal Urna'nın|kutusu boşluğa tam|oturuyor.
+@@ 66
+Adrian 2 hafta önce urnanın|kutusunu düşürünce boya da|devirmiş.
+@@ 67
+İçinde Kutsal Urna duran|ahşap kutu. Üstünde pembe|boya lekeleri var.
+@@ 68
+Kurain Hazineleri Sergisi'nin|planlama, tanıtım ve güvenlik|sorumlusu.
+@@ 74
+Tres Bien'de garson. Sahte|ben sayesinde cinayetten|suçlu bulundu.
+@@ 75
+Kurban. Programcıydı.|Maggey onu daha önce hiç|görmemiş.
+@@ 76
+Kurban. Programcıydı.|Olaydan bir gün önce sol|kulak zarı yırtılmış.
+@@ 77
+Kurban. Programcıydı. Sol|gözünde göz ekranı vardı.|Sol kulak zarı yırtıktı.
+@@ 78
+Olay sırasında Tres Bien'de|imiş. Garson kızlara|düşkün.
+@@ 79
+Olay sırasında Tres Bien'de|imiş. Polisi ankesörlü|telefondan aramış.
+@@ 80
+Tres Bien'in sahibi ve aşçısı.|Aromaterapiye de meraklı|bir tanık.
+@@ 81
+Tres Bien'in sahibi ve aşçısı.|Büyük borcu ve hırsızlık|sabıkası var.
+@@ 82
+Blue Screens, Inc.'in CEO'su|ve Glen Elg'in patronu.|Kesinlikle robot değil.
+@@ 83
+Tender Lender çalışanı|olabilir mi? Baştan aşağı|huysuz biri.
+@@ 84
+Suç patronu Bruto|Cadaverini'nin torunu. Baştan|aşağı huysuz biri.
+@@ 85
+Cadaverini Ailesi suç|örgütünün başı. Torunu için|yaşıyor gibi.
+@@ 86
+Tender Lender tefeci|şirketinin başı. "Kaplan"|diye de bilinir.
+@@ 87
+Maya'dan ödünç.|Tres Bien'in mutfağında|bulundu.
+@@ 88
+5 Aralık tarihli bir haber.|Hezimete uğradığımı ve|müvekkilin suçlandığını yazar.
+@@ 89
+Olay günü olan 3 Aralık|tarihli. Tres Bien'de|bulundu.
+@@ 90
+3 Aralık'ta bir müşteri Tres|Bien'de bırakmış.|
+@@ 91
+Kurbandan kalma. Karalama|kurbanın el yazısıyla.|
+@@ 92
+Vitamin Meydanı'nda bir|banktan alındı. Yaşlı adam|atmıştı.
+@@ 93
+Tres Bien öğle menüsü.|İnanılmaz kötü tadına rağmen|20 dolar.
+@@ 94
+Mutfakta bulundu. Şekli diğer|şişelerden farklı. İçindeki|bilinmiyor.
+@@ 95
+Kurbanın kulak ilacı. Mutfakta|kimliği belirsiz parmak|izleriyle kaplı bulundu.
+@@ 96
+Kurbanın kulak ilacı.|Üstü Furio Tigre'nin|parmak izleriyle kaplı.
+@@ 97
+Jean'in borcu yarım milyon|dolar. Alacaklı ise Tender|Lender.
+@@ 98
+Sahte benim bindiği araç.|Çamurluğu paramparça|olmuş.
+@@ 99
+"Sabıkalı biri, kötü|bir adam ya da kadın, yine suç|             -- Victor Kudo"
+@@ 100
+Potasyum siyanür zehirlenmesi.|Ölüm saati 13:30 ile|14:30 arası.
+@@ 101
+Olay yerinin mutfak|tarafından çekilmiş fotoğrafı.|
+@@ 102
+Kahvede potasyum siyanür var.|Üstü kurbanın ve Maggey'nin|parmak izleriyle kaplı.
+@@ 103
+Yarım milyon dolarlık|ikramiyeli bilet. Maggey'nin|üstü aranırken bulundu.
+@@ 104
+Olay yerinin planı.| X = kurbanın yeri.|
+@@ 105
+Kurban bunu Tres Bien'e|gitmeden önce doktordan aldı.|Poşet boş.
+@@ 106
+Olay sırasında Maggey'nin|üstündeydi. Küçük bir cebi ama|büyük lekeleri var.
+@@ 107
+Ölümcül toz halinde zehir.|Maggey'nin parmak izleri var.|Önlük cebinde bulundu.
+@@ 108
+"Olay yaşandığında|yerimdeki vazoyu kırdım.|Özür dilerim."
+@@ 109
+Her pazartesi saat 13:30'da|hayatınızın en heyecanlı on|dakikasını yaşayın!
+@@ 110
+Şefkatle yapılmış sefer tası.|Mideyi sevgiyle ve bol bol|sosisle doldurur.
+@@ 111
+Şefkatle yapılmış sefer tası.|Mideyi sevgiyle ve bol bol|sosisle doldurur.
+@@ 112
+Olay günü olan 3 Aralık'ta|"Kaplan ile buluşma" diye bir|not var.
+@@ 113
+Tender Lender'da bulundu.|Kartondan yapılmış, gerçek|gibi görünsün diye boyanmış.
+@@ 114
+Tender Lender'da bulundu.|Üstüne keçeli kalemle adı|yazılmış örnek bir disk.
+@@ 115
+Tender Lender'da bulundu.|İçinde bir bilgisayar virüsü|programı var.
+@@ 116
+Glen Elg'in yaptığı bir|bilgisayar virüsü. Milyonlarca|dolar edebilir.
+@@ 117
+15.000 dolarlık araba tamir|faturası. Tigre, Cadaverini|Ailesi'ne ödemiş.
+@@ 118
+1 milyon dolarlık beyin |ameliyatı faturası.|Vadesi geçen yıl dolmuş.
+@@ 119
+Reklam amaçlı kibritler.|Tender Lender'da yerde|bulundu.
+@@ 120
+At yarışı biletleri.|Glen Elg'in masasında|bulundu. 500'den fazlalar!
+@@ 126
+Gözde bir avukat. Bürodaki|kıdemlim ve rakibim.|Biraz kendini beğenmiş.
+@@ 127
+Savcılığa başlar başlamaz|dahi ilan edildi. Bugün ilk|duruşması.
+@@ 128
+Müvekkilim. 5 yıl önce idama|mahkum edildi. 2 gün önce|gözetimden kaçtı.
+@@ 129
+Üniversite öğrencisi. Dusky|Köprüsü'ndeki olaya tanık|olup fotoğrafını çekti.
+@@ 130
+Polis memuru ve kurban.|5 yıl önceki Fawles davasının|kilit tanığı.
+@@ 131
+İlk soruşturmayı yürüten|cinayet dedektifi.|Görevinde henüz yeni.
+@@ 132
+Valerie'nin kız kardeşi.|5 yıl önce Dusky Köprüsü'ndeki|kaçırma/cinayetin kurbanı.
+@@ 133
+Valerie'nin kız kardeşi.|Kaçırma/cinayet kurbanı.|Köprüden düştü, cesedi yok.
+@@ 134
+Mesleğimin kanıtı.|Yepyeni, ışıkta|parıl parıl parlıyor.
+@@ 135
+Sırtından bıçaklanmış. 16:00|ile 17:00 arası kan kaybından|ölmüş.
+@@ 136
+Eagle Nehri'nin 12 metre|üstündeki köprü.|
+@@ 137
+Kurbanın yazdığı gizli polis|belgeleri.|
+@@ 138
+Fawles'un arabasının bagajının|fotoğrafı.|
+@@ 139
+Olay sırasında kurbanın|üstündeydi. Dusky Köprüsü'nde|bulundu.
+@@ 140
+Tanık tarafından çekilmişe|benziyor.|
+@@ 141
+Tanık çekmiş. Köprü 5 yıldır|değişmemiş.|
+@@ 142
+Melissa Foster, Tanığın|Fotoğrafı'nı bununla çekti.|Küçük ama güçlü bir model.
+@@ 143
+Melissa Foster, Tanığın|Fotoğrafı'nı bununla çekti.|Zamanlayıcısı var.
+@@ 144
+2 milyon dolarlık mücevher.|Dahlia için fidyeydi. 5 yıl|önce Eagle Nehri'nde kayboldu.
+@@ 145
+Bu davanın savcısı.|Görünüşe göre Wright'a bir|tür kin besliyor.
+@@ 146
+Ruhani eğitim için İç|Tapınak'a gitti ve şimdi orada|mahsur.
+@@ 147
+Olay gecesi İç Tapınak'a|gitti ve şimdi kayıp.|
+@@ 148
+Maya'nın kuzeni. Suç anında|kurbanla birlikte olduğu|sanılıyor. Şu an kayıp.
+@@ 149
+Maya'nın kuzeni ve ruh|çağırma dehası. İç Tapınak'ta|bulundu.
+@@ 150
+Dağların içindeki ruh çağırma|dojosu Hazakura'nın candan,|anaç başrahibesi.
+@@ 151
+Bir ruh çağırma dojosu olan|Hazakura'nın başrahibesi.|Cinayeti o keşfetti.
+@@ 152
+Hazakura Tapınağı'nın baş-|rahibesi. Cinayeti keşfetti.|Belinden çok şikayetçi.
+@@ 153
+Sevecen bakışlı resimli kitap|yazarı ve çizeri. Pearls|büyük bir hayranı.
+@@ 154
+Bu olayın kurbanı. Yaşı|bilinmeyen resimli kitap|yazarı. Larry'nin hocası.
+@@ 155
+Gerçek adı: Misty Fey. Maya'nın|annesi ve Kurain Ruh Çağırma|Tekniği'nin Ustası.
+@@ 156
+Hazakura Tapınağı'nda bir|rahibe. Bana "onu" öyle çok|hatırlatıyor ki...
+@@ 157
+Sanık. Hazakura Tapınağı'ndan|bir rahibe. Onu daha önce bir|yerde gördüğüme eminim.
+@@ 158
+Larry Butz olarak bilinir.|Şu sıralar Elise Deauxnim'in|öğrencisi.
+@@ 159
+İlkokuldan beri arkadaşım.|Gerçi nasıl arkadaş olduk,|hatırlamıyorum.
+@@ 160
+Nam-ı diğer Larry Butz. Suç|gecesi Cennet Köşkü'nde|inanılmaz bir şey gördü.
+@@ 161
+İlkokuldan beri arkadaşım.|Dusky Köprüsü'nden düştü,|şu an hastanede.
+@@ 162
+Akıl hocam Manfred von Karma'|nın kızı. Almanya'da doğup|büyüdü. 13'ünde savcı oldu.
+@@ 163
+Efsane savcı Manfred von|Karma'nın kızı. 13 yaşında|Almanya'da savcı oldu.
+@@ 164
+Eski bir dost. Savcılığın bir|numarası diyorlar. Şimdi yurt|dışı hukukunu inceliyor.
+@@ 165
+Misty Fey'in ablası, Pearl ile|Iris'in annesi.|Tek kişilik hücrede.
+@@ 166
+Morgan Fey'in kızı ve Iris'in|ikiz kardeşi. Babası güya|mücevher işindeymiş.
+@@ 167
+Morgan Fey'in kızı ve Iris'in|ikiz kardeşi. Geçen ay idam|edildi.
+@@ 168
+Wright'tan alındı.|Bunu verirken ciddi değildi...|değil mi?
+@@ 169
+Wright'tan alındı. İnsanların|kalbini okumakla ilgili bir|şey... Ne büyük saçmalık.
+@@ 170
+Hazakura Tapınağı'nı anlatan|bir okültizm dergisi.|
+@@ 171
+Hazakura Tapınağı ve çevresini|gösteriyor.|
+@@ 172
+Kurain Tekniği Ustası Misty|Fey'i gösteriyor.|
+@@ 173
+Misty Fey'in görüntüsü sosla|kapanmış.|
+@@ 174
+Tek öğrencisi Laurice|Deauxnim tarafından çekilmiş.|
+@@ 175
+Suç gecesi yatma çanından önce|alındı. Kötü ruhlardan korur.|
+@@ 176
+Ana Bina'da bulundu.|Belki o düşürdü?|
+@@ 177
+Suç gecesine ait bölgesel|hava durumu raporu.|
+@@ 178
+Görünürdeki cinayet silahı.|Kurbanın kanı ve şüphelinin|parmak izleri var.
+@@ 179
+Kurbanın kanı ve şüphelinin|parmak izleri var ama cinayet|silahı değil.
+@@ 180
+Elise Deauxnim hayattayken|taşırdı. Üstünde parmak|izleri var.
+@@ 181
+İçinde gizli bir kılıç var.|Bunu ben ve Dedektif Gumshoe|dışında kimse bilmiyor.
+@@ 182
+İçinde gizli bir kılıç var.|Kurbanı öldüren asıl|silah.
+@@ 183
+Saat: 22-23. Sebep: Sırttan|bıçaklanma, kan kaybı. Ceset|ölümden sonra 3 m düştü.
+@@ 184
+Saat 22:00'de yatma çanını|çaldı, cinayet bulunana dek|odasındaydı.
+@@ 185
+O gece çekilmiş. Ana Kapı'dan|Dusky Köprüsü'ne.|
+@@ 186
+Elise Deauxnim'in öldürüldüğü|avlu.|
+@@ 187
+Suç gecesi gördüklerinin|berbat eskizi.|
+@@ 188
+Suç gecesi Dusky Köprüsü|yanında yarı karla örtülü|bulundu. Üstünde kan var.
+@@ 189
+Dusky Köprüsü yanındaki bir|çıkıntıda bulundu. Kanlı.|Kurbanın asasından kopmuş.
+@@ 190
+Elise Deauxnim takıyordu.|İç Tapınak'ın bahçesinde|bulundu.
+@@ 191
+Gumshoe, İç Tapınak'ın yakma|fırınında buldu.|
+@@ 194
+Maya'nın ablası; hayatta ve|hukukta ebedi akıl hocam.|2 yıl önce vefat etti.
+@@ 197
+İç Tapınak bahçesinde ağaç|arkasında bulundu. Kan şu an|inceleniyor.
+@@ 198
+İç Tapınak bahçesinden bir|fener. Suç gecesi|yakılmamıştı.
+@@ 199
+Suçun ertesi sabahı|çekilmiş.|
+@@ 206
+Kötü ruhlardan koruduğu|söylenen büyülü bir|başlık.
+@@ 208
+Morgan Fey'in emirleri.|Daha önce bir kez açılmış.|
+@@ 209
+Sanık. Hazakura Tapınağı'ndan|bir rahibe. Ruhsal gücü yok|gibi.
+@@ 210
+İç Tapınak bahçesinde bir çam|ağacına takılı bulundu. Kan|kurbanınkiyle uyuşmuyor.

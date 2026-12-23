@@ -1,0 +1,256 @@
+@@ 0
+Kutsal Urna
+@@ 1
+Ne yapmalı
+@@ 2
+Geçen yılki olay
+@@ 3
+Pearl
+@@ 4
+Maya
+@@ 5
+Kurain Köyü geleneği
+@@ 6
+Maya'nın annesi
+@@ 7
+Mask☆DeMasque
+@@ 8
+Kaybettin mi?
+@@ 9
+Dessie
+@@ 10
+Neler oldu
+@@ 11
+Mask☆DeMasque
+@@ 12
+As Dedektif
+@@ 13
+Kartvizit
+@@ 14
+DeMasque'ın kartviziti
+@@ 15
+Güvenlik
+@@ 16
+Adrian Andrews
+@@ 17
+Lordly Tailor
+@@ 18
+Cinayet gecesi
+@@ 19
+DeMasque'ın yöntemi
+@@ 20
+Psiko-Kilit
+@@ 21
+DeMasque'ın sebebi
+@@ 22
+Yarınki duruşma
+@@ 23
+DeMasque'ın kimliği
+@@ 24
+Godot
+@@ 25
+Ron DeLite
+@@ 26
+Desiree DeLite
+@@ 27
+Kuruntular
+@@ 28
+Larry Butz
+@@ 29
+Neden buradasın?
+@@ 30
+Cüzdan
+@@ 31
+KB Güvenlik
+@@ 32
+Kurain Köyü
+@@ 33
+Neden kovuldun
+@@ 34
+Şantaj mektubu
+@@ 35
+Soygun planları
+@@ 36
+DeMasque'ın kimliği
+@@ 37
+Ami Fey heykeli
+@@ 38
+Dedektif Atmey
+@@ 39
+İlk görüşte aşk mı?
+@@ 40
+Neler oldu
+@@ 41
+Savcı Godot
+@@ 42
+Kurban
+@@ 43
+Sağlam bilgi
+@@ 44
+Güvenlik görevlisi
+@@ 45
+Acil durum zili
+@@ 46
+Fikrin var mı
+@@ 47
+Maggey Byrde
+@@ 48
+Suçlu kararı
+@@ 49
+Diğer adam
+@@ 50
+Kurban
+@@ 51
+Soruşturma
+@@ 52
+Çelişkiler
+@@ 53
+Sevimli aşçı
+@@ 54
+Armstrong'un sırrı
+@@ 55
+Tres Bien
+@@ 56
+Yaşlı adam
+@@ 57
+Maggey'nin güdüsü
+@@ 58
+Garson kız
+@@ 59
+Öğle menüsü
+@@ 60
+Mutfak
+@@ 61
+İkramiyeli bilet
+@@ 62
+Gördüklerin
+@@ 63
+Tres Bien müdavimi
+@@ 64
+Armstrong'un sicili
+@@ 65
+Çelişkiler
+@@ 66
+Olaydan sonra
+@@ 67
+Victor'un ifadesi
+@@ 68
+Bilgisayar virüsleri
+@@ 69
+Tender Lender
+@@ 70
+Virüs nedir?
+@@ 71
+MC Bomber
+@@ 72
+Cadaverini ailesi
+@@ 73
+Bugünkü duruşma
+@@ 74
+Radyo
+@@ 75
+Az önceki kadın
+@@ 76
+Nakışçı
+@@ 77
+"Ayak işi"
+@@ 78
+Hayatını mı kurtardı?
+@@ 79
+Baş bandajı
+@@ 80
+Tazminat
+@@ 81
+Blue Screens, Inc.
+@@ 82
+Glen'in dertleri
+@@ 83
+Riskli ek iş
+@@ 84
+Ruh çağırma dojosu
+@@ 85
+Diğer rahibe
+@@ 86
+Elise Deauxnim
+@@ 87
+Neden buraya geldin?
+@@ 88
+Iris
+@@ 89
+Hazakura Tapınağı
+@@ 90
+Laurice Deauxnim
+@@ 91
+Resimli kitaplar
+@@ 92
+Bir fikrin var mı?
+@@ 93
+Korktun mu?
+@@ 94
+Kurban
+@@ 95
+Şimşek
+@@ 96
+Cennet Köşkü
+@@ 97
+İnanılmaz bir şey
+@@ 98
+Dusky Köprüsü
+@@ 99
+İç Tapınak
+@@ 100
+Neden geri döndün?
+@@ 101
+Çömez
+@@ 102
+Franziska von Karma
+@@ 103
+Neden gelmedin?
+@@ 104
+Geri alınamaz mı?
+@@ 105
+Hileli kilit
+@@ 106
+Mia Fey
+@@ 107
+Soruşturma
+@@ 108
+Kanlı yazı
+@@ 109
+Gerçek olay yeri
+@@ 110
+Kurain ruh çağırma
+@@ 111
+Aile kavgası
+@@ 112
+DL-6 Olayı
+@@ 113
+Morgan ve Iris
+@@ 114
+Soruşturma
+@@ 115
+Mektup
+@@ 116
+Cinayet silahı
+@@ 117
+Gizli silah
+@@ 118
+Kaçış
+@@ 119
+Dünkü duruşma
+@@ 120
+İhanet
+@@ 121
+İntikam
+@@ 122
+Depremler
+@@ 123
+Dahlia Hawthorne
+@@ 124
+Dahlia'nın ölümü
+@@ 125
+Laurice'in eskizi
+@@ 126
+Kaybolan güçler
+@@ 127
+Morgan'ın mektubu

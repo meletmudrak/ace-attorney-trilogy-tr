@@ -1,0 +1,296 @@
+@@ 0
+⟦1⟧
+⟦2⟧10 Şubat, 09:39
+Bölge Mahkemesi
+1 Numaralı Sanık Bekleme Odası⟦3⟧Günaydın!⟦4⟧⟦5⟧
+...Aa?⟦6⟧ Yalnız mısınız?⟦7⟧Ah...⟦8⟧ Günaydın,⟦9⟧ Pearls.⟦10⟧B-Bay Nick!⟦11⟧ Lütfen söyleyin!⟦12⟧ Usta Maya'ya ne olacak?⟦13⟧⟦14⟧⟦15⟧Kusura bakma...⟦16⟧⟦17⟧
+Daha bilmiyoruz.⟦18⟧Araştırma hâlâ sürüyor,⟦19⟧ beni İç Tapınak'a almadılar.⟦20⟧Ya,⟦21⟧ anlıyorum...⟦22⟧Peki Rahibe Iris hâlâ Eğitim Salonu'ndaki hileli kilitleri mi açmaya çalışıyor?⟦23⟧⟦24⟧Hayır...⟦25⟧ Bu davanın sanığı o,⟦26⟧ İç Tapınak'ta olamaz.⟦27⟧Burada, mahkemede olması lazım.⟦28⟧Şey...⟦29⟧ O zaman...⟦30⟧⟦31⟧
+Niye burada, sanık bekleme odasında değil?⟦32⟧(Doğrusu biraz tuhaf...)⟦33⟧...Iris'i arıyorsan savcı bekleme odasında.⟦34⟧⟦35⟧...Ed⟦36⟧-Edgeworth.⟦37⟧Iris'in orada ne işi var?
+⟦38⟧Şu an savcıyla bugünkü ifadesini gözden geçiriyor.⟦39⟧Bugünkü ifadesi mi...?⟦40⟧Duydun işte...⟦41⟧Iris bugün⟦42⟧ iddia makamının⟦43⟧
+tanığı olarak ifade
+verecek.⟦44⟧Dur,⟦45⟧ ne!?⟦46⟧Savcı ondan⟦47⟧ itiraf⟦48⟧ almaya çalışıyor.⟦49⟧⟦50⟧
+...Öyle duydum en azından.⟦51⟧(Franziska von Karma...⟦52⟧
+Neyin peşindesin...?)⟦53⟧Ne düşündüğünü biliyorum ama bugün savcı Franziska değil.⟦54⟧⟦55⟧Ne...!?⟦56⟧⟦57⟧
+Kim o zaman?⟦58⟧Godot'dan başka kim olacak?⟦59⟧⟦60⟧⟦61⟧G⟦62⟧-Godot...⟦63⟧...Franziska'nın Kutsal Mağara'da önemli bir işi var.⟦64⟧Kutsal Mağara mı...?⟦65⟧⟦66⟧
+Yoksa o...⟦67⟧Aynen öyle.⟦68⟧Bütün gece oradaydı,⟦69⟧
+o hileli kilitleri açmaya
+uğraşıyor.⟦70⟧Başrahibenin yardımıyla tabii.⟦71⟧⟦72⟧Son kilit de üç saate kadar açılır diye tahmin ediyoruz.⟦73⟧Umarım her şey yolunda gider, yakında iyi bir haber alırız.⟦74⟧Evet...⟦75⟧ Sağ ol,⟦76⟧ Edgeworth.⟦77⟧Savcı Godot bugün bu davayı bitirmeye kararlı.⟦78⟧Yarın yokmuş gibi
+savaşmaya hazır ol!⟦79⟧...Bunu bana söylemene
+gerek yok.⟦80⟧Haklısın.⟦81⟧⟦82⟧
+Gözlerinden belli.⟦83⟧Dünkü o ateşler içinde kıvranan deli değilsin artık.⟦84⟧⟦85⟧Tuhaf...⟦86⟧ Buraya gelirken,⟦87⟧ her şey bugün bitecek dedim.⟦88⟧Bunu der demez de kendimi daha güçlü hissetmeye başladım.⟦89⟧⟦90⟧İlginç...⟦91⟧Belki de soğuk algınlığını başkasına bulaştırmışsındır,⟦92⟧ gerçekten.⟦93⟧Ve böylece...⟦94⟧Gerisi sende...⟦95⟧ ortak.⟦96⟧Sağ ol...⟦97⟧(...Bu davadaki bilmecelerin çoğuna hâlâ cevabım yok.)⟦98⟧(Bayan Elise Deauxnim'in,⟦99⟧ yok,⟦100⟧ Bayan Misty Fey'in nasıl öldürüldüğü...)⟦101⟧(Larry'nin gördüm dediği o imkansız uçuş...)⟦102⟧(Bir de...⟦103⟧ O kadının asıl derdinin ne olduğu...)⟦104⟧Hepsini çözüp bu faciaya son vereceğim!⟦105⟧
+@@ 1
+⟦1⟧
+⟦2⟧10 Şubat, 10:00
+Bölge Mahkemesi
+7 Numaralı Salon⟦3⟧Hazakura Tapınağı'ndan Iris'in davasının duruşması başlamıştır.⟦4⟧...⟦5⟧...⟦6⟧Şey...⟦7⟧ Sayın Yargıç...?⟦8⟧⟦9⟧
+S-Siz niye...?⟦10⟧⟦11⟧Kim?⟦12⟧ Ben mi?⟦13⟧Küçük kardeşim bu sabah odama uğramıştı.⟦14⟧⟦15⟧Göz açıp kapayana kadar ateşi fırladı,⟦16⟧ bayıldı!⟦17⟧⟦18⟧O yüzden yerine ben bakacağım.⟦19⟧⟦20⟧A-Anladım,⟦21⟧ Sayın Yargıç...⟦22⟧⟦23⟧⟦24⟧
+(Demek kardeşler!⟦25⟧
+Şimdi her şey anlaşıldı...)⟦26⟧Zavallı kardeşim.⟦27⟧ Beti benzi atmıştı,⟦28⟧ gelemediği için de üzgündü.⟦29⟧Geleceğin hangimize ne getireceği bilinmez.⟦30⟧İnsanlar işte tam da bu yüzden geçmişi yargılamak ister.⟦31⟧O yargıyı vermek gibi ağır bir görev de biz mahkemedekilere düşer.⟦32⟧...Güzel söylediniz,⟦33⟧ Bay Godot.⟦34⟧Dediklerinizi aynen anladım... yani,⟦35⟧ en azından sonuna kadarki kısmı.⟦36⟧⟦37⟧Pekala,⟦38⟧ Bay Godot.⟦39⟧
+Buyurun, açılış konuşmanızı yapın.⟦40⟧...İnsan kırılgan,⟦41⟧ dönek bir yaratık.⟦42⟧ Kalbi gelgitle birlikte değişir.⟦43⟧Bu çılgın dünyada değişmeyen tek bir şey var...⟦44⟧Bu fincanın dibindeki acı karanlık.⟦45⟧Yani demek istiyorsunuz ki...?⟦46⟧⟦47⟧
+Şey...⟦48⟧ Boş verin.⟦49⟧
+Ne demek istiyorsunuz?⟦50⟧Dünkü duruşmada sanık suçtaki payını kabul etmedi.⟦51⟧⟦52⟧⟦53⟧Ama bugün fikrini değiştirdi...⟦54⟧⟦55⟧Hazakura Tapınağı'ndan Rahibe Iris'in bir⟦56⟧⟦57⟧⟦58⟧ itirafı⟦59⟧ var.⟦60⟧İ-İtiraf mı...!⟦61⟧ S-Sanığın mı...?⟦62⟧⟦63⟧⟦64⟧⟦65⟧(Iris...)⟦66⟧(Bunu niye önce bana söylemedi...?)⟦67⟧Pekala.⟦68⟧Mahkeme şimdi sanığın itirafını dinleyecek!⟦69⟧⟦70⟧...Güzel bir hanımla tanışınca önce adını,⟦71⟧ mesleğini soracaksın.⟦72⟧Kurallarımdan biridir.⟦73⟧...Şey,⟦74⟧ adım Iris.⟦75⟧Hazakura Tapınağı'nda
+eğitim gören sıradan bir
+rahibeyim.⟦76⟧Tanık,⟦77⟧ itiraf etmek
+istediğiniz bir şey mi var?⟦78⟧...Evet.⟦79⟧ Ama önce Bay Wright'tan özür dilemek istiyorum...⟦80⟧⟦81⟧Ben...⟦82⟧ Artık herkese yalan söyleyemem.⟦83⟧S-Sorun değil...⟦84⟧ Ne oldu...?⟦85⟧⟦86⟧⟦87⟧Bay Wright,⟦88⟧ itiraf etmem lazım...⟦89⟧ Bu korkunç olayda benim de payım var.⟦90⟧Siz...⟦91⟧⟦92⟧
+Siz gerçekten⟦93⟧ itiraf⟦94⟧ mı ediyorsunuz!?⟦95⟧Bayan Elise Deauxnim'i siz mi öldürdünüz diyorsunuz?⟦96⟧...Hayır,⟦97⟧ Sayın Yargıç.⟦98⟧⟦99⟧Ama cinayetten sonra⟦100⟧ üstünü örten⟦101⟧ bendim.⟦102⟧⟦103⟧Ruhu gittikten sonra Usta Elise'in cansız bedenini aldım...⟦104⟧⟦105⟧...Hazakura Tapınağı'nın avlusuna taşıdım, orada ona saygısızlık ettim.⟦106⟧N...⟦107⟧⟦108⟧
+Neeee!?⟦109⟧⟦110⟧⟦111⟧S-Sessizlik!⟦112⟧ Salonda sessizlik!⟦113⟧⟦114⟧T⟦115⟧-Tanık...!⟦116⟧
+⟦117⟧Siz...⟦118⟧Siz cinayete suç ortağı⟦119⟧⟦120⟧⟦121⟧⟦122⟧ oldunuz⟦123⟧ mu diyorsunuz!?⟦124⟧...⟦125⟧
+⟦126⟧Evet.⟦127⟧ Doğru.⟦128⟧...Ne⟦129⟧eeee⟦130⟧e!?⟦131⟧(Duruşma başlayalı üç dakika oldu, şimdiden soğuk ter döküyorum...)⟦132⟧Ha...!⟦133⟧⟦134⟧
+Şu dünyada herkes bir şeyin suç ortağıdır.⟦135⟧Bu seferki cinayetmiş,⟦136⟧ o kadar.⟦137⟧Öyle değil mi...⟦138⟧
+Bay Trite?⟦139⟧(Ihh,⟦140⟧ şu Godot...)⟦141⟧(Demek konuştukları⟦142⟧ itiraf⟦143⟧
+buymuş!)⟦144⟧(Söylemek acı ama...)
+⟦145⟧(...Iris'in ifadesi baştan sona yalanmış galiba.)⟦146⟧Iris'in İfadesi buruşturulup
+cebe tıkıldı.⟦147⟧Pekala,⟦148⟧ küçük hanım.⟦149⟧⟦150⟧
+Sakıncası yoksa sana bir sorum var.⟦151⟧⟦152⟧Bunları yaparken kimin suçunu örtmeye çalışıyordun?⟦153⟧(Iris birini mi⟦154⟧ koruyordu⟦155⟧...?)⟦156⟧(Ihh...⟦157⟧ Şimdi hapı yuttum...⟦158⟧
+üstüne içecek su da yok.)⟦159⟧...Küçüklüğümden beri
+Hazakura Tapınağı'ndayım.⟦160⟧Tapınağı Kurain geleneğinin yan kollarından biri yönetir.⟦161⟧Görevlerimizden biri de
+ana aileyi korumaktır.⟦162⟧Affedersiniz,⟦163⟧ "ana aile" mi...?⟦164⟧Evet.⟦165⟧ O yüzden onu korumak için gerekirse ellerimi kirletirim...⟦166⟧⟦167⟧Kurain Ruh Çağırma Tekniği'nin Ustası'nın kızı,⟦168⟧ Usta Maya Fey'i!⟦169⟧⟦170⟧Ha...?⟦171⟧Uyan da kahveyi kokla,⟦172⟧ Trite.⟦173⟧A-Adını verdiği kişi...⟦174⟧ MAYAAAAAAAAA!?⟦175⟧⟦176⟧⟦177⟧⟦178⟧⟦179⟧Sessizlik!⟦180⟧ Salonda sessizlik!⟦181⟧Demek hem cinayete tanık oldunuz...⟦182⟧ hem de katilin adını biliyorsunuz!⟦183⟧Çok özür dilerim...⟦184⟧
+⟦185⟧Ama doğru.⟦186⟧Suçu işlediğini kendi
+gözlerimle gördüm...⟦187⟧Sonra da onu korumak için
+ortalığı temizledim.⟦188⟧B-Bu çok saçma!⟦189⟧ Maya asla böyle bir--⟦190⟧⟦191⟧⟦192⟧Savunma sırası gelene kadar yorum yapmasın.⟦193⟧Pekala,⟦194⟧ tanık.⟦195⟧
+İfadenizi dinleyelim.⟦196⟧Olay gecesi tam olarak ne oldu?⟦197⟧...⟦198⟧...Peki,⟦199⟧ Sayın Yargıç.⟦200⟧(Her türlü sürprize hazırım sanıyordum...)⟦201⟧(Ama davanın buraya geleceği hiç aklıma gelmezdi...)⟦202⟧
+⟦203⟧-- Gerçek Katil --⟦204⟧O gece İç Tapınak'a gittim, bahçede olan her şeyi gördüm.⟦205⟧Usta Elise asasıyla Usta Maya'ya vurdu!⟦206⟧Usta Maya daha sendelerken Usta Elise öldürücü darbeyi vurmak için üstüne atıldı!⟦207⟧⟦208⟧Usta Maya kendini korumak için çırpındı, silahı elinden aldı...!⟦209⟧Sadece kendini savundu!⟦210⟧
+Bunun için onu suçlayamazsınız!⟦211⟧Yani⟦212⟧ meşru müdafaaydı⟦213⟧, öyle mi?⟦214⟧Evet.⟦215⟧ Önce Usta Elise saldırdı!⟦216⟧Hmm...⟦217⟧O yüzden Usta Maya'yı korumak için elimden geleni yaptım!⟦218⟧Maya'dan şüphelenmesinler diye cesedi tapınağa taşıdın...⟦219⟧Değil mi?⟦220⟧⟦221⟧
+Fena değil...⟦222⟧ Sende gerçek suçlu içgüdüsü var.⟦223⟧(Bir şeyler tam oturmuyor.⟦224⟧
+Dün belli olmuştu, eminim...)⟦225⟧(...Iris⟦226⟧ o gece İç Tapınak'a⟦227⟧ hiç gitmedi.)⟦228⟧(Giden kişi de...⟦229⟧ o kadındı⟦230⟧...)⟦231⟧(...Iris bile kabul etmişti.)
+⟦232⟧Pekala,⟦233⟧ Bay Wright.⟦234⟧
+Buyurun, çapraz sorgunuz.⟦235⟧
+⟦236⟧-- Gerçek Katil --⟦237⟧
+@@ 2
+⟦1⟧O gece İç Tapınak'a gittim, bahçede olan her şeyi gördüm.⟦2⟧
+@@ 3
+⟦1⟧Usta Elise asasıyla Usta Maya'ya vurdu!⟦2⟧
+@@ 4
+⟦1⟧Usta Maya daha sendelerken Usta Elise öldürücü darbeyi vurmak için üstüne atıldı!⟦2⟧
+@@ 7
+⟦1⟧Usta Maya kendini korumak için çırpındı, silahı elinden aldı...!⟦2⟧
+@@ 8
+⟦1⟧Sadece kendini savundu!
+Bunun için onu suçlayamazsınız!⟦2⟧
+@@ 9
+⟦1⟧(Şu⟦2⟧ ruh çağırma⟦3⟧ işine mümkünse hiç girmeyeyim...)⟦4⟧(Kanıt sayılmaz bir kere...)⟦5⟧(...üstelik Yargıç'ın gözünde bize zarar bile verebilir.)⟦6⟧(Önce ifadesini didik didik edip⟦7⟧ kulağa tuhaf gelen yerleri⟦8⟧ ortaya çıkarmam lazım...)⟦9⟧(Iris niye böyle bir hikaye anlatıyor, bilmiyorum...)⟦10⟧(...ama⟦11⟧ iki şey⟦12⟧⟦13⟧ fark ettim, hiç oturmuyor!)⟦14⟧
+@@ 11
+⟦1⟧Asasını fırlatıp attı, cübbesinin içinden bir hançer çekti!⟦2⟧
+@@ 13
+⟦1⟧Rahibe Iris!⟦2⟧ İfadeniz dünden beri epey değişti.⟦3⟧Dün,⟦4⟧ cinayet gecesi İç Tapınak'a gitmedim demiştiniz.⟦5⟧⟦6⟧Öyle mi demiş?⟦7⟧ Vah sana,⟦8⟧ dün dediğinin bugün pek bir değeri yok.⟦9⟧Bu arada,⟦10⟧ gitmedim derken neredeydiniz?⟦11⟧Şey,⟦12⟧ ben...⟦13⟧ İç Tapınak'ın Eğitim Salonu'ndaydık...⟦14⟧İkinizin arasında geçen özel bir konuşma ifade sayılmaz.⟦15⟧Ona olsa olsa kulaktan dolma bilgi denir.⟦16⟧Hmm...⟦17⟧⟦18⟧
+Ne diyorsunuz,⟦19⟧ tanık?⟦20⟧O-O sırada ona gerçeği söyleyemezdim.⟦21⟧⟦22⟧Usta Maya...⟦23⟧
+⟦24⟧Sizin sevgiliniz,⟦25⟧
+değil mi?⟦26⟧...!⟦27⟧Ben...⟦28⟧ Onu cinayet işlerken gördüm diye size söyleyen ben olmak istemedim...⟦29⟧Tamam,⟦30⟧ tamam...⟦31⟧⟦32⟧
+Sizin için ne kadar zor, hepimiz anlıyoruz.⟦33⟧Pekala,⟦34⟧ ifadeye devam edelim.⟦35⟧Tapınağın bahçesinde ne gördünüz...?⟦36⟧Şey,⟦37⟧ Sayın Yargıç...⟦38⟧
+@@ 14
+⟦1⟧Yani kurban Maya'ya...⟦2⟧⟦3⟧
+Yani Bayan Fey'e mi saldırdı diyorsunuz?⟦4⟧E-Evet...⟦5⟧ Çok korkunçtu.⟦6⟧⟦7⟧Usta Maya başına sert bir darbe aldı, yere yığılacak gibi oldu.⟦8⟧Siz o sırada ne yapıyordunuz?⟦9⟧Şey...⟦10⟧Niye onları ayırmadınız!?⟦11⟧Ç-Çok özür dilerim,⟦12⟧ Bay Wright...⟦13⟧⟦14⟧Ben...⟦15⟧ Korktum...⟦16⟧
+Kıpırdayamadım...⟦17⟧O kadar şaşkındım ki konuşamadım bile...⟦18⟧⟦19⟧Hmm...⟦20⟧⟦21⟧
+Gayet anlaşılır,⟦22⟧ kızım.⟦23⟧(Burada bir terslik var...)⟦24⟧(Bu ifadeye bir an bile inanmadım!)⟦25⟧...Sonra ne oldu?
+⟦26⟧
+@@ 15
+⟦1⟧Öldürücü darbeyi vurmak için üstüne mi atıldı?⟦2⟧...Evet,⟦3⟧ eminim.⟦4⟧Asasını yere attı, elini cübbesinin içine sokup bir silah aradı...⟦5⟧Bir dakika!⟦6⟧
+⟦7⟧Bu⟦8⟧ silah⟦9⟧ neydi...?⟦10⟧Şe-Şeydi...⟦11⟧ bir çeşit⟦12⟧⟦13⟧⟦14⟧ hançer⟦15⟧.⟦16⟧(Bir⟦17⟧ hançer⟦18⟧,⟦19⟧ ha...?)⟦20⟧Elise Deauxnim de onu bu silahla mı bıçaklamaya çalıştı?⟦21⟧...Bayan Fey'i öldürmek için?⟦22⟧Evet...⟦23⟧ Aynen öyle.⟦24⟧...⟦25⟧Ha...!⟦26⟧Yanlışlıkla Worcestershire sosu yudumladığım zamanki halime benziyorsun.⟦27⟧...!⟦28⟧Kendi müvekkilinin ifadesiyle bir derdin mi var,⟦29⟧ Avukat Çocuk?⟦30⟧(Hmm...⟦31⟧ Iris'in ifadesiyle bir derdim var mı...?)⟦32⟧
+⟦33⟧
+@@ 16
+⟦1⟧(Iris benim müvekkilim...)
+⟦2⟧(Üstüne fazla gitmesem iyi olur...)⟦3⟧Savunmanın Rahibe Iris'in ifadesine itirazı yok.⟦4⟧⟦5⟧Ha...!⟦6⟧Bir kere de güzel,⟦7⟧ tatlı bir cafe con leche dene,⟦8⟧ Trite...⟦9⟧Pekala,⟦10⟧ ifadenize devam
+edelim.⟦11⟧Kurban saldırınca Bayan Fey'e ne oldu?⟦12⟧
+@@ 17
+⟦1⟧...Sayın Yargıç.⟦2⟧Tanığın ifadesiyle ilgili ufak bir sorunum var.⟦3⟧⟦4⟧Ö-Öyle mi?⟦5⟧⟦6⟧Ama bu tanık sizin müvekkiliniz!⟦7⟧Evet,⟦8⟧ şey...⟦9⟧
+Y-Yine de...⟦10⟧⟦11⟧...Peki.⟦12⟧Tanık,⟦13⟧ son söylediğinizi ifadenize ekleyelim.⟦14⟧P-Peki,⟦15⟧ efendim.⟦16⟧⟦17⟧H-Hey!⟦18⟧ Bir dakika!⟦19⟧ Onu söylemek benim işim...⟦20⟧⟦21⟧⟦22⟧...Bak,⟦23⟧ dede.⟦24⟧
+Bir daha söylemem.⟦25⟧Son kararı ben veririm!⟦26⟧⟦27⟧⟦28⟧Nnn⟦29⟧ggh⟦30⟧...!⟦31⟧...Peki,⟦32⟧ tamam.⟦33⟧
+Devam edelim.⟦34⟧
+@@ 18
+⟦1⟧...Sonra?⟦2⟧Usta Maya durumu tersine çevirdi,⟦3⟧ sonra da...⟦4⟧...elinden aldığı silahla ileri atılıp vurdu!⟦5⟧T-Tanık!⟦6⟧ Kesin emin misiniz!?⟦7⟧⟦8⟧Evet...⟦9⟧
+⟦10⟧A-Ama inanın,⟦11⟧ başka
+çaresi yoktu!⟦12⟧Usta Maya bir şey
+yapmasaydı...⟦13⟧...bu otopsi raporunda Maya Fey'in adı yazıyor olacaktı.⟦14⟧⟦15⟧Hmm...⟦16⟧⟦17⟧
+Evet,⟦18⟧ anladım...⟦19⟧(Durum kötü...)⟦20⟧(Parçaları hâlâ birleştiremiyorum...)⟦21⟧(İfadesinde bir çelişki bulamazsam suç Maya'nın üstüne kalacak.)⟦22⟧⟦23⟧Benim...⟦24⟧
+⟦25⟧Söyleyeceğim tek şey bu...⟦26⟧
+@@ 19
+⟦1⟧...Yani Bayan Elise Deauxnim'i Maya Fey bıçakladı diyorsunuz.⟦2⟧Rahibe Iris!⟦3⟧ Sahiden bunu mu gördünüz?⟦4⟧Evet...⟦5⟧Cık,⟦6⟧ cık,⟦7⟧ cık,⟦8⟧ Trite.⟦9⟧Fincanın kapkara, acı şüphelerle doluysa...⟦10⟧Kurtulmanın tek yolu bir dikişte içmektir...⟦11⟧...İşte⟦12⟧ böyle!⟦13⟧Şey...⟦14⟧⟦15⟧
+Bu bir benzetme,⟦16⟧ biliyorum ama anlamadım.⟦17⟧"Anlaman" gereken tek
+bir şey var,⟦18⟧ Trite.⟦19⟧
+⟦20⟧Adı da kanıt...⟦21⟧Hadi, çabuk ol...⟦22⟧⟦23⟧
+Sıradaki fincanım soğumadan!⟦24⟧⟦25⟧⟦26⟧(Bu ne demek şimdi...?)⟦27⟧(Godot çelişkileri göstermemi
+mi bekliyor?)
+⟦28⟧...⟦29⟧
+@@ 20
+⟦1⟧Asasını mı fırlatıp attı?⟦2⟧Usta Elise, Usta Maya'yı
+öldürmeye çalışıyordu.⟦3⟧O yüzden daha öldürücü bir silah istedi galiba.⟦4⟧Doğru...⟦5⟧⟦6⟧
+Asayla öldürücü bir darbe vurmak kolay değildir.⟦7⟧Rahibe Iris,⟦8⟧ doğru mu anladım, bir bakayım.⟦9⟧Kurban asasını kendi isteğiyle mi attı?⟦10⟧E-Evet.⟦11⟧ Ben öyle gördüm...⟦12⟧⟦13⟧Bunda bir tuhaflık mı var,⟦14⟧ Bay Wright?⟦15⟧...⟦16⟧⟦17⟧
+(Var,⟦18⟧ hem de nasıl var.)⟦19⟧Usta Elise, Usta Maya'ya hançerle saldırdı.⟦20⟧ Eminim.⟦21⟧
+@@ 21
+⟦1⟧Rahibe Iris...⟦2⟧Anlattıklarınızda tuhaf bir şey var.⟦3⟧Ha...?⟦4⟧Bayan Deauxnim'in asasını atması bana hiç mantıklı gelmiyor.⟦5⟧⟦6⟧A-Ama asayla ancak vurulur...⟦7⟧⟦8⟧⟦9⟧Tabii siz bunu bilemezsiniz,⟦10⟧
+Rahibe Iris,⟦11⟧ ama...⟦12⟧...kurbanın asasının bir özelliği vardı.⟦13⟧⟦14⟧⟦15⟧Gördüğünüz gibi,⟦16⟧
+⟦17⟧bu bir⟦18⟧ kılıç⟦19⟧.⟦20⟧Ah...!⟦21⟧Elise Deauxnim sahiden Maya Fey'i öldürmek isteseydi...⟦22⟧...ayrı bir hançere ihtiyacı olmazdı!⟦23⟧Hele elinde böyle güzel bir kılıç varken!⟦24⟧⟦25⟧⟦26⟧⟦27⟧⟦28⟧
+@@ 22
+⟦1⟧...Evet,⟦2⟧ Rahibe Iris?⟦3⟧⟦4⟧
+Ne diyorsunuz?⟦5⟧Ee,⟦6⟧ şey,⟦7⟧ ben...⟦8⟧...Araştırmanı beğendim,⟦9⟧ Trite.⟦10⟧O asanın içinde kılıç saklı olduğu hiç aklıma gelmezdi.⟦11⟧Ama yine de...⟦12⟧
+⟦13⟧Nasıl desem?⟦14⟧...!⟦15⟧Uzun kılıç hantaldır,⟦16⟧ yakın dövüşte pek işe yaramaz.⟦17⟧Belki de o yüzden kılıcı değil hançeri seçti.⟦18⟧Şey,⟦19⟧ yani...⟦20⟧Zaten hangi silahı seçtiği önemli değil.⟦21⟧⟦22⟧Önemli olan Maya Fey'i⟦23⟧ öldürmeye çalışması⟦24⟧.⟦25⟧Bunda bir tuhaflık yoksa ifadesinde de bir sorun yok.⟦26⟧⟦27⟧(Ama bu ifadenin tamamında bir⟦28⟧ tuhaflık⟦29⟧ var!)⟦30⟧Evet,⟦31⟧ Bay Wright?⟦32⟧
+İddia makamı haklı.⟦33⟧
+@@ 23
+⟦1⟧...Pekala,⟦2⟧ Sayın Yargıç.⟦3⟧⟦4⟧
+Savunma şimdi iddiasının kanıtını gösterecek.⟦5⟧B-Bay Wright...!⟦6⟧⟦7⟧Bu ifadeye güvenilemeyeceğini gösteren bir kanıt daha var elimde.⟦8⟧Çünkü Bayan Elise Deauxnim, Maya Fey'in canına asla kastetmezdi!⟦9⟧
+@@ 24
+⟦1⟧Hmm...⟦2⟧⟦3⟧
+Evet,⟦4⟧ Bay Godot?⟦5⟧Bana sorarsan...⟦6⟧...bana tuhaf gelen tek şey Bay Trite'ın işaret parmağının açısı.⟦7⟧Ee...⟦8⟧Trite,⟦9⟧ parmağını prize soksan daha güvenli olur.⟦10⟧Yoksa bir dahaki sefere yanlış yere uzatırsan ısırıp koparırlar!⟦11⟧⟦12⟧⟦13⟧⟦14⟧⟦15⟧Arrrrgh...!⟦16⟧(Bayan Deauxnim, Maya'ya asla saldırmaz bence, hâlâ öyle düşünüyorum...)⟦17⟧(Aralarındaki bağı düşününce bu gün gibi ortada!)⟦18⟧⟦19⟧...Bir kez daha düşünseniz iyi olur.⟦20⟧
+@@ 25
+⟦1⟧...Elise Deauxnim, Maya
+Fey'e asla saldırmazdı.⟦2⟧N-Nasıl bu kadar emin olabiliyorsunuz...?⟦3⟧⟦4⟧Çünkü kurbanın gerçek adı "Elise Deauxnim" değildi.⟦5⟧Gerçek adı...⟦6⟧
+⟦7⟧"Misty Fey"di.⟦8⟧..."Fey" mi?⟦9⟧Aaah!⟦10⟧ H-Hayır...!⟦11⟧ U-Usta Misty Fey mi!⟦12⟧⟦13⟧⟦14⟧⟦15⟧B-Bu Misty Fey de kim?⟦16⟧ Yoksa akrabası mı...?⟦17⟧⟦18⟧⟦19⟧Misty Fey, Kurain Ruh Çağırma Tekniği'nin Ustası. Aynı zamanda da...⟦20⟧...Maya Fey'in annesi!⟦21⟧⟦22⟧C-Ciddi misiniz!?⟦23⟧⟦24⟧⟦25⟧Bu...⟦26⟧ sahiden doğru mu?⟦27⟧⟦28⟧
+Bay Wright...!?⟦29⟧Elise Deauxnim aslında büyük Usta Misty miydi!?⟦30⟧⟦31⟧⟦32⟧Hiç şüphe yok.⟦33⟧(Iris'in haberi yokmuş galiba...)⟦34⟧İnanamıyorum...⟦35⟧Tek kızını, 17 yıldır görmediği kızını öldürmeye kalkacak,⟦36⟧ öyle mi...⟦37⟧İddia makamı belki bize bunu niye yapacağını açıklar!⟦38⟧⟦39⟧⟦40⟧⟦41⟧⟦42⟧⟦43⟧...Ah...!⟦44⟧
+@@ 26
+⟦1⟧Salonda sessizlik!!⟦2⟧Hiç şüphe yok.⟦3⟧
+Bu gerçekten tuhaf.⟦4⟧Bir annenin kendi kızını öldürmeye çalışacağına inanmam zor!⟦5⟧Ha...!⟦6⟧Yanılıyorsam...⟦7⟧İşimi bırakıp kahvehane açacağım.⟦8⟧Hmm...⟦9⟧Böyle aile içi şiddet olayları hiç yaşanmıyor diye inanmak isterdim ama...⟦10⟧⟦11⟧...maalesef çok yaşanıyor.⟦12⟧ İnsanlar acı kahveyi bu yüzden içer.⟦13⟧⟦14⟧⟦15⟧Çok ilginç bir şeyi ortaya çıkardınız,⟦16⟧⟦17⟧ Bay Wright...⟦18⟧Ama iddia makamına katılıyorum, aile içi şiddet hiç de az görülen bir şey değil.⟦19⟧Y-Yani...!?⟦20⟧⟦21⟧Anne kız olmaları tanığın dediklerini tek başına çürütmez.⟦22⟧En iyisi biz ifadeye dönelim.⟦23⟧T-Tamam,⟦24⟧ Sayın Yargıç.⟦25⟧⟦26⟧(Bir şekilde...)⟦27⟧(İfadesinde başka bir çelişki bulmam lazım galiba.)⟦28⟧(Bundan daha⟦29⟧ kesin⟦30⟧
+bir şey!)⟦31⟧
+@@ 27
+⟦1⟧Sessizlik!⟦2⟧ Salonda sessizlik!⟦3⟧Tanığın ifadesini ilk duyduğumda bana gayet doğal gelmişti.⟦4⟧⟦5⟧...Lakin.⟦6⟧Az önce ortaya çıkanlara bakınca...⟦7⟧...⟦8⟧Bir:⟦9⟧ Kurban kavganın ortasında kılıcını fırlatıp atmış...⟦10⟧...iki:⟦11⟧ Ölümüne dövüşen bu iki kişi anne kızmış...⟦12⟧Bunlara tek tek bakınca inanılıyor...⟦13⟧...ama hepsi bir araya gelince hikayeye inanmak zorlaşıyor.⟦14⟧⟦15⟧...Dinle. Bu dünyada
+imkansız diye bir şey yoktur.⟦16⟧Ufacık bir şey hariç.⟦17⟧Öyle mi?⟦18⟧ Nedir o ufacık şey...?⟦19⟧Ha...!⟦20⟧⟦21⟧
+Hâlâ anlamadın.⟦22⟧Çekirdeklerim az kavrulmuş sanıyorsun belki ama hiçbir şey bilmiyorsun,⟦23⟧ dede.⟦24⟧Şey...⟦25⟧⟦26⟧
+Sadede gelir misiniz?⟦27⟧Bu tanığın itirafını bu
+sabah duydum...⟦28⟧...tam da sabahın sekizinci kahvesinden ilk yudumu alırken.⟦29⟧...⟦30⟧ Sağlığını bozacaksın,⟦31⟧ dostum.⟦32⟧Neyse,⟦33⟧ bu kadının itirafını
+duyunca...⟦34⟧Olay yerine araştırmaya bayılan bir dedektif yolladım.⟦35⟧⟦36⟧O da...⟦37⟧ bu küçük güzeli buldu.⟦38⟧Bu, tanığın gördüm dediği⟦39⟧ hançer⟦40⟧ mi...?⟦41⟧⟦42⟧Belli değil mi,⟦43⟧ Sayın Yargıç...⟦44⟧⟦45⟧
+Ama başka bir şey görmüyor musun?⟦46⟧...⟦47⟧ Sen deyince,⟦48⟧⟦49⟧ yakından bakınca üstünde⟦50⟧⟦51⟧ kan⟦52⟧ var sanırım!⟦53⟧N-Nereden buldunuz onu?⟦54⟧⟦55⟧Olay yerini araştırırken bunu görmedim!⟦56⟧...Olay yerindeki çam ağacına baktın mı?⟦57⟧Ha?⟦58⟧ Çam ağacına mı...?⟦59⟧Bu hançer ağacın arka tarafına saplanmıştı.⟦60⟧Son darbe vurulup iki kadının kavgası bitince...⟦61⟧⟦62⟧...bu küçük bebek çam ağacının arkasına doğru fırlatılmış.⟦63⟧⟦64⟧Yani...⟦65⟧ bu hançerdeki kan⟦66⟧ kurbanın⟦67⟧,⟦68⟧ doğru mu!?⟦69⟧Ha...!⟦70⟧⟦71⟧
+Sen beni hiç dinledin mi,⟦72⟧ ihtiyar?⟦73⟧Ben bu itirafı ilk defa bu sabah duydum.⟦74⟧Tam da sabahın 13. kahvesinden ilk yudumu alırken.⟦75⟧(Birkaç dakika önce 8. demiyor muydun!?)⟦76⟧Bu kadar kısa sürede kanı analiz ettiremedim.⟦77⟧Her neyse,⟦78⟧ mahkeme hançeri kanıt olarak kabul ediyor.⟦79⟧Ayrıca üstündeki kanın hemen test edilmesini istiyorum!⟦80⟧⟦81⟧O benim sevgilim.⟦82⟧⟦83⟧
+Ona iyi davranın.⟦84⟧...Mübaşir!⟦85⟧ Bu kanıtı test için hemen laboratuvara götürün!⟦86⟧Hançer Mahkeme Kaydı'na
+eklendi.⟦87⟧Pekala...⟦88⟧Az önceki ifadenin inanması zor pek çok yanı vardı.⟦89⟧Ama!⟦90⟧ Tanığın bahsettiği hançer bulunduğuna göre...⟦91⟧...ifadesini inandırıcı sayabiliriz bence.⟦92⟧Güzel kızlar yalan söylemez.⟦93⟧ Asla.⟦94⟧Her neyse,⟦95⟧ tanık...⟦96⟧
+Mahkemeye bir ifade daha verir misiniz?⟦97⟧Şey...⟦98⟧
+Neyle ilgili,⟦99⟧ Sayın Yargıç?⟦100⟧Gördüğünüz olayla ilgili...⟦101⟧⟦102⟧
+İki kadının kavgası!⟦103⟧...Peki,⟦104⟧ Sayın Yargıç.⟦105⟧
+⟦106⟧-- Kavga --⟦107⟧Usta Maya başına asayla
+vurulunca bir an
+sendeledi...⟦108⟧Ama Usta Elise bir daha saldırınca yana kaçtı, silahını elinden aldı!⟦109⟧Bir anda Usta Elise zor durumda kaldı,⟦110⟧ sırtı taş fenere dayanmıştı.⟦111⟧Usta Maya,⟦112⟧ Usta Elise'i işte o sırada bıçakladı!⟦113⟧⟦114⟧Usta Elise bıçağı fırlatıp atabildi ama sonra...⟦115⟧ Sonra...⟦116⟧
+yere yığıldı.⟦117⟧⟦118⟧...Yürek parçalayan bir hikayeydi.⟦119⟧Aralarında bir kırgınlık var mıydı,⟦120⟧ bilmiyorum ama...⟦121⟧Usta Misty kaybolalı 17 yıl olmuştu.⟦122⟧...Belki birbirlerini tanıyamadılar bile...⟦123⟧Hmm...⟦124⟧⟦125⟧
+Mantıklı geliyor.⟦126⟧Pekala,⟦127⟧ Bay Wright.⟦128⟧
+Çapraz sorgunuza başlayın.⟦129⟧
+⟦130⟧-- Kavga --⟦131⟧
+@@ 28
+⟦1⟧Usta Maya başına asayla
+vurulunca bir an
+sendeledi...⟦2⟧
+@@ 29
+⟦1⟧Ama Usta Elise bir daha saldırınca yana kaçtı, silahını elinden aldı!⟦2⟧
+@@ 30
+⟦1⟧Bir anda Usta Elise zor durumda kaldı, sırtı taş fenere dayanmıştı.⟦2⟧
+@@ 31
+⟦1⟧Usta Maya, Usta Elise'i işte o sırada bıçakladı!⟦2⟧
+@@ 32
+⟦1⟧Usta Elise bıçağı fırlatıp atabildi ama sonra... Sonra... yere yığıldı.⟦2⟧
+@@ 33
+⟦1⟧(İlk bakışta mantıklı bir hikaye...)⟦2⟧(Ama...⟦3⟧ hiç olmayacak bir şey var.)⟦4⟧(Maya birini bıçaklayacak, öyle mi...?)⟦5⟧(Bu bile tek başına imkansız!⟦6⟧⟦7⟧
+Yani...)⟦8⟧(...bu çürük ifadenin bir yerinde bir⟦9⟧ çelişki⟦10⟧ daha olmalı.)⟦11⟧
+@@ 34
+⟦1⟧Iris,⟦2⟧ bütün bunları görürken nerede duruyordunuz?⟦3⟧Iii...⟦4⟧ Nasıl yani?⟦5⟧Yani,⟦6⟧ ikisinden biri sizi
+fark etseydi...⟦7⟧...kavgaya devam etmezlerdi belki.⟦8⟧Bilmem...⟦9⟧
+Öyle mi olurdu...⟦10⟧İkisi de...⟦11⟧
+Bahçedeki taş fenerin yanındaydı.⟦12⟧Ben...⟦13⟧ Her şeyi arkadan izledim.⟦14⟧Oldukları yer karanlıktı,⟦15⟧ o yüzden...⟦16⟧Beni o yüzden görmediler galiba.⟦17⟧Hmm...⟦18⟧
+⟦19⟧Demek cinayet işlenirken
+bahçe karanlıktı...⟦20⟧Söyleyin,⟦21⟧ Bayan Maya Fey darbeyi yedikten sonra ne yaptı?⟦22⟧
+@@ 35
+⟦1⟧O sırada kurbanın asasına ne oldu?⟦2⟧B⟦3⟧-Bilmiyorum.⟦4⟧Orası çok karanlıktı...⟦5⟧
+Göremedim.⟦6⟧⟦7⟧⟦8⟧Kavga kızışınca bir yere savruldu galiba.⟦9⟧Bu mantıklı...⟦10⟧Hançer çekmesini açıklıyor.⟦11⟧Usta Elise vurmak için
+hançeri kaldırdı.⟦12⟧Ama Usta Maya son anda kaçtı.⟦13⟧Hançer fenere çarpıp yere düştü.⟦14⟧⟦15⟧⟦16⟧⟦17⟧Sonra Usta Maya onu yerden aldı...!⟦18⟧⟦19⟧⟦20⟧(Şimdilik tuhaf bir şey duymadım...)⟦21⟧Silahı elinden alınınca kurban ne yaptı?⟦22⟧
+@@ 36
+⟦1⟧Yani Maya Fey durumu tersine mi çevirdi diyorsunuz?⟦2⟧E⟦3⟧-Evet...⟦4⟧...Ama Usta Maya o sırada
+kendinde değildi.⟦5⟧Sonuçta...⟦6⟧
+Canı tehlikedeydi...⟦7⟧(Hâlâ inanamıyorum...)⟦8⟧(Maya elinde bıçakla birini köşeye sıkıştıracak!⟦9⟧⟦10⟧
+Çok saçma!)⟦11⟧Ne derler, bilirsin...⟦12⟧
+"Köşeye sıkışan tilki çakaldan tehlikelidir."⟦13⟧Bence köşeye sıkışan tilki korkudan donakalır, o kadar.⟦14⟧...⟦15⟧Bu hayvan benzetmelerinden bıktım artık!⟦16⟧(Başlatan sendin!)⟦17⟧Neyse...⟦18⟧Peki,⟦19⟧ Maya Fey kurbanı taş fenere dayadıktan sonra ne oldu?⟦20⟧⟦21⟧
+@@ 37
+⟦1⟧Bunu gördüğünüzden kesin emin misiniz!?⟦2⟧...⟦3⟧Evet,⟦4⟧ neredeyse eminim.⟦5⟧"Neredeyse" mi...?⟦6⟧Bahçe karanlıktı...
+⟦7⟧Kim kimdi,⟦8⟧ pek⟦9⟧ seçemedim.⟦10⟧(Az önce ne dedi o!?)⟦11⟧Y-Yani bambaşka biri de olabilirdi...!⟦12⟧⟦13⟧⟦14⟧Maya Fey'in o gece İç
+Tapınak'ta olduğunu
+biliyoruz.⟦15⟧Öldürülen kadının Elise Deauxnim olduğunu da.⟦16⟧Kimin kime saldırdığı belli değil mi?⟦17⟧⟦18⟧Ihh...⟦19⟧⟦20⟧
+(Buna verecek bir cevabım yok daha...)⟦21⟧...Pekala,⟦22⟧ tanık.⟦23⟧
+İfadenize devam edin.⟦24⟧...Peki,⟦25⟧ Sayın Yargıç.⟦26⟧İkisi bir an karşı karşıya kaldı...⟦27⟧Sonra Usta Maya dosdoğru Usta Elise'in üstüne atıldı!⟦28⟧⟦29⟧⟦30⟧Usta Elise de iki büklüm olup yere yığıldı.⟦31⟧Hmm...⟦32⟧
+⟦33⟧Demek karnından
+bıçaklandı,⟦34⟧ ha?⟦35⟧Evet...⟦36⟧
+@@ 38
+⟦1⟧O hançer nereye gitti?⟦2⟧...Bilmiyorum.⟦3⟧
+Karanlıktı, göremedim.⟦4⟧Hançeri bulan dedektife
+göre...⟦5⟧...bahçedeki çam ağacına
+saplanmış.⟦6⟧Boğuşmadan sonra ağaca doğru fırlatılmıştır herhalde.⟦7⟧Evet,⟦8⟧ en mantıklı açıklama bu.⟦9⟧Kurban karnından bıçaklanınca hemen yere mi yığıldı?⟦10⟧⟦11⟧...⟦12⟧Şimdi düşününce...⟦13⟧...bir süre Usta Maya'ya baktı kaldı.⟦14⟧⟦15⟧Usta Maya da orada öylece duruyordu,⟦16⟧ kılını kıpırdatmadan...⟦17⟧Bir an sanki zaman durdu.⟦18⟧Hmm...⟦19⟧Sonra birden,⟦20⟧ sanki büyü bozulmuş gibi,⟦21⟧ Usta Elise yere devrildi...⟦22⟧⟦23⟧⟦24⟧
+@@ 39
+⟦1⟧...Bugün sizde bir tuhaflık var,⟦2⟧ Iris!⟦3⟧Ha...?⟦4⟧Böyle dikkatsizce bir hata yapacak biri olduğunuzu hiç düşünmezdim.⟦5⟧⟦6⟧Ama!⟦7⟧ Az önceki ifadeniz çelişki dolu.⟦8⟧N-Nasıl yani?⟦9⟧ İfademin nesi yanlış?⟦10⟧⟦11⟧⟦12⟧Size göre...
+⟦13⟧...Maya Fey kurbanı sırtı taş fenere dayalıyken bıçakladı...⟦14⟧ Doğru mu?⟦15⟧E⟦16⟧-Evet...⟦17⟧ Doğru.⟦18⟧Ama o zaman kurban⟦19⟧⟦20⟧ karnından⟦21⟧ bıçaklanmış olurdu,⟦22⟧ değil mi?⟦23⟧E-Evet,⟦24⟧ öyledir herhalde...⟦25⟧⟦26⟧Ama!⟦27⟧ Otopsi raporuna
+göre...⟦28⟧...ölüm sebebi,⟦29⟧ sırtındaki⟦30⟧ bıçak yarasından⟦31⟧ kan kaybı.⟦32⟧Ah...!⟦33⟧Yani kurban önden değil,⟦34⟧ arkadan⟦35⟧ bıçaklandı!⟦36⟧⟦37⟧Rahibe Iris!⟦38⟧İfadenizden bir şüphe tohumu daha filizlendi galiba!⟦39⟧Aaa⟦40⟧aaa⟦41⟧aah!⟦42⟧Ne...!?⟦43⟧ Bu ne demek,⟦44⟧ Bay Wright!?⟦45⟧Ha...!⟦46⟧
+⟦47⟧Çok basit.⟦48⟧İnsanlar kitap gibidir.⟦49⟧ Hepimizin bir önü,⟦50⟧ bir de arkası vardır. Anladın mı?⟦51⟧...⟦52⟧Ee,⟦53⟧ söyleyeceğin bu kadar mı?⟦54⟧Şunu da diyebilirim:⟦55⟧
+Karanlık, insan aklıyla oynamayı sever.⟦56⟧Bu bayat atasözlerini, saçma benzetmeleri keser misiniz artık!?⟦57⟧Demek istediğim şu:⟦58⟧ Bu ifadenin çoğu mantıksız!⟦59⟧Koca bir silahı atması,⟦60⟧ dövüşenlerin anne kız olması...⟦61⟧Şimdi de kurban karnından bıçaklandı diye uyduruyor!⟦62⟧⟦63⟧Hmm...⟦64⟧⟦65⟧
+Tutmayan yerler var, orası kesin.⟦66⟧Eee,⟦67⟧ Iris...⟦68⟧⟦69⟧
+Ne diyorsunuz!?⟦70⟧...⟦71⟧⟦72⟧
+Ş-Şey,⟦73⟧ yani...⟦74⟧⟦75⟧Bana sorarsan bu konuda fazla safsın.⟦76⟧⟦77⟧⟦78⟧Nasıl yani...?⟦79⟧Kahvede tam 253 çeşit acılık vardır...⟦80⟧Ama hepsini ayırt etmek için bütün dikkatini, bütün duyularını vermen gerekir.⟦81⟧Sen bu tanığın ne dediğine sahiden dikkat ettin mi?⟦82⟧Savcı Godot!⟦83⟧
+Açıklayın!⟦84⟧Tanık neyi görüp neyi göremediğini gayet açık söyledi...⟦85⟧...bahçe karanlıktı,⟦86⟧⟦87⟧ net göremiyordu⟦88⟧.⟦89⟧...!⟦90⟧İnsanın net görmek için tek
+bir şeye ihtiyacı vardır.⟦91⟧O da...⟦92⟧ ışık.⟦93⟧Işık...⟦94⟧Bu arada,⟦95⟧ biliyor muydun?⟦96⟧Hazakura'da bir kural varmış: İç Tapınak'ta eğitim gören biri varsa o gece...⟦97⟧...bahçedeki⟦98⟧ taş fener⟦99⟧ hep yanık durur.⟦100⟧(Hmm...⟦101⟧ O taş fener ne işe yarıyor diye merak etmiştim...)⟦102⟧Madem bu doğru...⟦103⟧...tanığın cinayeti daha net görmesi gerekmez miydi?⟦104⟧...Normalde evet,⟦105⟧ Sayın Yargıç.⟦106⟧⟦107⟧
+Ama Rahibe Bikini'nin dediğine göre...⟦108⟧⟦109⟧...cinayet gecesi o feneri yakmak imkansızmış.⟦110⟧⟦111⟧İmkansız⟦112⟧ mı...?⟦113⟧Uzun zamandır kullanılmamış, fitili de işe yaramıyormuş.⟦114⟧Yani...⟦115⟧ O gece bahçe neredeyse⟦116⟧ zifiri karanlıktı⟦117⟧.⟦118⟧Eğitim Salonu'ndan hafif bir ışık gelmiştir belki,⟦119⟧ o kadar.⟦120⟧Çok aydınlatıcı...⟦121⟧Evet,⟦122⟧ bu ışık saçan gerçek
+bütün çelişkileri kovup
+götürdü!⟦123⟧...Asa yere düştüyse görmesi zor olurdu.⟦124⟧⟦125⟧⟦126⟧Birbirlerini niye tanımadıklarını da açıklıyor.⟦127⟧Gecenin içinde pusuya yatan iblisleri göremeyiz...⟦128⟧⟦129⟧
+İnsan bu yüzden zayıftır.⟦130⟧Öyle değil mi,⟦131⟧ Trite?⟦132⟧H--⟦133⟧Hayııııııııııııır!⟦134⟧⟦135⟧⟦136⟧⟦137⟧⟦138⟧Sessizlik!⟦139⟧ Sessizlik!⟦140⟧ Sessizlik!⟦141⟧Al bakalım,⟦142⟧ Sayın Yargıç.⟦143⟧
+⟦144⟧Taş feneri kanıt olarak
+sunayım.⟦145⟧Belki kafandaki gerçeğin alevini tutuşturur.⟦146⟧Taş Fener Mahkeme Kaydı'na
+eklendi.⟦147⟧...⟦148⟧...⟦149⟧...⟦150⟧...⟦151⟧(Yargıç niye yüzünde o ifadeyle öyle oturuyor...?)⟦152⟧...Ne oldu,⟦153⟧ Sayın Yargıç?⟦154⟧
+Alev fazla mı sıcak geldi?⟦155⟧B-Bu fener...⟦156⟧ Üstünde bir şey yazıyor!⟦157⟧⟦158⟧⟦159⟧...?⟦160⟧N-Nasıl...⟦161⟧ Bu⟦162⟧⟦163⟧⟦164⟧ kanla⟦165⟧⟦166⟧ yazılmış!⟦167⟧(Eyvaaah⟦168⟧ eyvah...!)⟦169⟧(Demek Yargıç'ın daha haberi yokmuş...)⟦170⟧Kanla...⟦171⟧ mı yazılmış?⟦172⟧...⟦173⟧Burada...⟦174⟧ Burada diyor ki...!⟦175⟧Baş aşağı "⟦176⟧⟦177⟧Maya⟦178⟧" yazıyor!
+⟦179⟧N⟦180⟧-Ne oluyor...!?⟦181⟧Ah, evet...⟦182⟧ Doğru ya...⟦183⟧Usta Maya onu köşeye sıkıştırıp bıçaklayınca...⟦184⟧Usta Elise hemen yere
+yığılmadı.⟦185⟧Bunu arkasındaki taş fenere o sırada yazmıştır...⟦186⟧⟦187⟧...yarasından süzülen⟦188⟧ kanla⟦189⟧!⟦190⟧⟦191⟧⟦192⟧Hmm...⟦193⟧⟦194⟧
+Evet, öyle görünüyor...⟦195⟧Bir dakika...⟦196⟧
+Bir dakika durun!⟦197⟧Siz neden bahsediyorsunuz
+böyle!?⟦198⟧Ne demek "Neden bahsediyorsunuz?"⟦199⟧⟦200⟧⟦201⟧⟦202⟧Kanla yazılmış mesajdan⟦203⟧ bahsediyoruz...⟦204⟧Hıh...⟦205⟧ Saçmalık!⟦206⟧Bu fener...⟦207⟧⟦208⟧
+Tertemiz,⟦209⟧ pırıl pırıl!⟦210⟧⟦211⟧(Y⟦212⟧-Yoksa...?)⟦213⟧(Kanlı⟦214⟧ yazıyı⟦215⟧ hiç mi göremiyor...!?)⟦216⟧⟦217⟧(Düşününce,⟦218⟧ dün bana bir şey söylemişti...)⟦219⟧⟦220⟧⟦221⟧Gözlerim epey berbat.⟦222⟧Kafamda bu koca gözlük varken bile her şeyi göremiyorum.⟦223⟧⟦224⟧(Demek bunu kastediyormuş...)⟦225⟧⟦226⟧...Her neyse,⟦227⟧ bunun önemli bir ipucu olduğu kesin.⟦228⟧Artık olay yerinin karanlık
+olduğunu biliyoruz...⟦229⟧...kurbanın bu mesajı taş fenere yazdığını da!⟦230⟧⟦231⟧⟦232⟧⟦233⟧Evet,⟦234⟧ Bay Godot?⟦235⟧
+Ekleyeceğiniz bir şey var mı?⟦236⟧...⟦237⟧B⟦238⟧-Bay Godot?⟦239⟧...!⟦240⟧
+⟦241⟧Iıı,⟦242⟧ şey...⟦243⟧Peki o zaman...⟦244⟧
+⟦245⟧Devam edelim.⟦246⟧(Godot resmen titriyor.⟦247⟧
+Bu sefer kafein yüzünden değil galiba.)⟦248⟧⟦249⟧...Artık kesinleşmiştir sanırım...⟦250⟧⟦251⟧...Bayan Deauxnim'i Maya Fey öldürdü.⟦252⟧(B-Bu...⟦253⟧ düpedüz yanlış!)⟦254⟧⟦255⟧...Şimdi biraz da size bakalım.⟦256⟧⟦257⟧...Peki,⟦258⟧ efendim.⟦259⟧Kurban öldükten sonra siz bir şey yaptınız,⟦260⟧ değil mi?⟦261⟧⟦262⟧Anlatın bakalım.⟦263⟧⟦264⟧
+...Dinliyoruz.⟦265⟧
+⟦266⟧-- Rahibe Iris'in Örtbası --⟦267⟧Usta Elise öldükten sonra...⟦268⟧
+Usta Maya'ya seslendim.⟦269⟧Kurain geleneğinin bir sonraki Ustası'nı korumak benim görevim dedim.⟦270⟧O yüzden cesedi İç Tapınak'tan tek başıma çıkardım...⟦271⟧Arkamdan sürükleye sürükleye Dusky Köprüsü'nden geçirdim.⟦272⟧Sonra kar motosikletiyle Hazakura Tapınağı'na götürdüm...⟦273⟧...yara başka türlü görünsün diye Shichishito'yu sapladım.⟦274⟧...Demek cesedi siz taşıdınız.⟦275⟧Evet...⟦276⟧ Ben Hazakura
+Tapınağı'nda büyüdüm...⟦277⟧Fey ailesine çok şey borçluyum.⟦278⟧Ama yine de...⟦279⟧
+Hiç aklıma gelmezdi...⟦280⟧...Elise Deauxnim'in aslında
+Misty Fey olduğu!⟦281⟧Ben...⟦282⟧
+⟦283⟧Korkunç bir günah işledim!⟦284⟧Hmm...⟦285⟧
+⟦286⟧Kaderin korkunç bir hilesi.⟦287⟧("Kaderin cilvesi" demek istediniz herhalde,⟦288⟧ Sayın Yargıç.)⟦289⟧Cesedi hallettikten sonra İç Tapınak'a dönecektim...⟦290⟧Ama...⟦291⟧Ama başrahibe sizi gördü,⟦292⟧ değil mi?⟦293⟧Evet...⟦294⟧ O yüzden dönemedim.⟦295⟧...Anlattıklarınız mantıklı,⟦296⟧ sanırım.⟦297⟧⟦298⟧Bay Wright,⟦299⟧ çapraz sorgunuza başlayın.⟦300⟧...Peki,⟦301⟧ Sayın Yargıç.⟦302⟧
+⟦303⟧-- Rahibe Iris'in Örtbası --⟦304⟧
+@@ 40
+⟦1⟧Usta Elise öldükten sonra...
+Usta Maya'ya seslendim.⟦2⟧
+@@ 41
+⟦1⟧Kurain geleneğinin bir sonraki Ustası'nı korumak benim görevim dedim.⟦2⟧
+@@ 42
+⟦1⟧O yüzden cesedi İç Tapınak'tan tek başıma çıkardım...⟦2⟧
+@@ 43
+⟦1⟧Arkamdan sürükleye sürükleye Dusky Köprüsü'nden geçirdim.⟦2⟧
+@@ 44
+⟦1⟧Sonra kar motosikletiyle Hazakura Tapınağı'na götürdüm...⟦2⟧
+@@ 45
+⟦1⟧...yara başka türlü görünsün diye Shichishito'yu sapladım.⟦2⟧
+@@ 47
+⟦1⟧(İnanmak istemiyorum ama mantığım beni yanıltmıyor galiba...)⟦2⟧⟦3⟧⟦4⟧(...Iris cinayeti⟦5⟧ Maya'nın üstüne⟦6⟧ yıkmaya çalışıyor!)⟦7⟧(Ama niye böyle bir şey yapsın...?)⟦8⟧(Aklıma tek bir sebep geliyor...)⟦9⟧
+@@ 49
+⟦1⟧Cinayet işlendiğinde kar çoktan dinmişti.⟦2⟧
+@@ 51
+⟦1⟧Yani her şey bitene kadar bekleyip öyle mi ortaya çıktınız?⟦2⟧H-Hayır,⟦3⟧ öyle değil...⟦4⟧⟦5⟧Kadının gözünün önünde biri öldürülmüş...⟦6⟧Biraz ürkmesinde şaşılacak bir şey yok...⟦7⟧...Evet,⟦8⟧ doğru, sanırım.⟦9⟧
+⟦10⟧Bazen avukatlar karşılıklı atışırken...⟦11⟧...o kadar çaresiz kalıyorum ki oturup bir karara varmalarını bekliyorum.⟦12⟧(...Tartışmayı yönetmek yargıç olarak sizin işiniz değil mi!?)⟦13⟧Usta Maya beni görene
+kadar...⟦14⟧...ne yaptığının farkında bile değildi.⟦15⟧
+@@ 52
+⟦1⟧Yani...⟦2⟧ Biliyor muydunuz...?
+⟦3⟧"Maya Fey"in kim olduğunu biliyor muydunuz...?⟦4⟧E-Evet...⟦5⟧ Tabii ki biliyordum.⟦6⟧⟦7⟧⟦8⟧(Tuhaf...)⟦9⟧(Ama Rahibe Bikini Maya'nın adını bile bilmiyordu,⟦10⟧ kim olduğunu hiç...)⟦11⟧⟦12⟧Her neyse...⟦13⟧⟦14⟧
+Çok özel biriydi demek.⟦15⟧
+@@ 53
+⟦1⟧Bunu niye yaptınız?⟦2⟧Çünkü kimse Usta Maya'dan şüphelensin istemedim.⟦3⟧En iyisi cesedi olay yerinden uzaklaştırmak dedim...⟦4⟧Cesedi tek başınıza mı taşıdınız...?⟦5⟧...Evet.⟦6⟧ Tek başıma.⟦7⟧Kar olmasaydı imkansız
+olurdu...⟦8⟧(Kar,⟦9⟧ ha...?)⟦10⟧
+@@ 54
+⟦1⟧Karşıya geçebilmeniz bile mucize...⟦2⟧
+O köprü dökülüyor.⟦3⟧Göründüğü kadar kötü değildir.⟦4⟧
+Yaşına göre epey sağlam.⟦5⟧Hani derler ya,⟦6⟧⟦7⟧ "Aptallar nezle bile olamaz."⟦8⟧...Ama kafama takılan bir şey daha var.⟦9⟧Cesedi niye⟦10⟧ Eagle Nehri'ne⟦11⟧ atmadınız?⟦12⟧...⟦13⟧Hazakura Tapınağı'na kadar sürüklemekten çok daha kolay olurdu.⟦14⟧O zaman da Usta Maya'dan şüphelenirler diye düşündüm...⟦15⟧O yüzden cesedi olabildiğince uzağa götürmek istedim...⟦16⟧Ha...!⟦17⟧
+⟦18⟧Bana gayet mantıklı geldi!
+⟦19⟧...Şimdilik.⟦20⟧Her neyse...⟦21⟧ Köprüyü geçtikten
+sonra ne yaptınız?⟦22⟧
+@@ 55
+⟦1⟧Kar motosikleti mi?⟦2⟧⟦3⟧
+(Er geç ortaya çıkacağını biliyordum...)⟦4⟧...Evet,⟦5⟧ anahtar bendeydi.
+⟦6⟧Hazakura Tapınağı'ndan Dusky Köprüsü'ne kar motosikletiyle gittim.⟦7⟧(Geçen gün tartıştığımız kısım buydu.)⟦8⟧(Ayrıntı sorsam mı acaba...?)⟦9⟧
+⟦10⟧
+@@ 56
+⟦1⟧(...Boş ver,⟦2⟧ bu ifadede üstüne gidilecek daha çok şey var.)⟦3⟧(Kar motosikletinin anahtarı
+Iris'teydi.)⟦4⟧(Bunda tuhaf bir
+şey yok...)⟦5⟧
+@@ 57
+⟦1⟧Pekala,⟦2⟧ ifadeye devam edelim.⟦3⟧Yani cesedi kar motosikletiyle
+taşıdınız...⟦4⟧...ta Hazakura Tapınağı'nın avlusuna kadar mı?⟦5⟧Evet.⟦6⟧ Böylece kimse Usta Maya'dan şüphelenmez dedim.⟦7⟧⟦8⟧Yani ben öyle sandım.⟦9⟧
+Sonra da...⟦10⟧⟦11⟧⟦12⟧

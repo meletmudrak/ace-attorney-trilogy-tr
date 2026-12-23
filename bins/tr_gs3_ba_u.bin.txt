@@ -1,0 +1,46 @@
+@@ 0
+Wright & Co. Hukuk Bürosu
+@@ 1
+Tutukevi
+@@ 2
+Atmey Dedektiflik Bürosu
+@@ 3
+Bodrum Deposu
+@@ 4
+Ana Sergi Salonu
+@@ 5
+CEO'nun Odası
+@@ 6
+Güvenlik Görevlisi Odası
+@@ 7
+DeMasque'ın İni
+@@ 8
+Tres Bien
+@@ 9
+Mutfak
+@@ 10
+Blue Screens, Inc.
+@@ 11
+Tender Lender
+@@ 12
+Vitamin Meydanı
+@@ 13
+Cinayet Masası
+@@ 14
+Ana Kapı
+@@ 15
+Avlu
+@@ 16
+Ana Bina
+@@ 17
+Asma Köprü
+@@ 18
+İç Tapınak Kapısı
+@@ 19
+Eğitim Salonu
+@@ 20
+Bahçe
+@@ 21
+Cennet Köşkü
+@@ 22
+Dusky Köprüsü

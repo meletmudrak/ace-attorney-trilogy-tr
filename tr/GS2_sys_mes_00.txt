@@ -1,0 +1,161 @@
+@@ 0
+⟦1⟧
+Buraya kadar bitirilen bölümler kaydedilsin mi?⟦2⟧
+@@ 1
+⟦1⟧
+Oyun kaydedilip
+askıya alınsın mı?⟦2⟧
+@@ 2
+⟦1⟧
+
+Bir bölüm seçin.⟦2⟧
+@@ 3
+⟦1⟧
+
+Kaydetme başarısız.⟦2⟧
+@@ 4
+⟦1⟧
+Veriler silinip varsayılan
+ayarlara dönülsün mü?⟦2⟧
+@@ 5
+⟦1⟧
+Yepyeni bir bölüm eklendi.⟦2⟧
+@@ 6
+⟦1⟧
+
+Oyun askıya alınıyor.⟦2⟧
+@@ 7
+⟦1⟧
+
+Yükleme başarısız.⟦2⟧
+@@ 8
+⟦1⟧
+⟦2⟧Kaydediliyor...⟦3⟧
+Sistemi kapatmayın⟦4⟧
+@@ 9
+⟦1⟧
+Kayıp Dava
+Kısım 1-1: Duruşma
+⟦2⟧
+@@ 10
+⟦1⟧
+Kayıp Dava
+Kısım 1-2: Duruşma
+⟦2⟧
+@@ 11
+⟦1⟧
+Yeniden Buluşma ve Dava
+Kısım 1: Soruşturma
+⟦2⟧
+@@ 12
+⟦1⟧
+Yeniden Buluşma ve Dava
+Kısım 2-1: Duruşma
+⟦2⟧
+@@ 13
+⟦1⟧
+Yeniden Buluşma ve Dava
+Kısım 2-2: Duruşma
+⟦2⟧
+@@ 14
+⟦1⟧
+Yeniden Buluşma ve Dava
+Kısım 3: Soruşturma
+⟦2⟧
+@@ 15
+⟦1⟧
+Yeniden Buluşma ve Dava
+Kısım 4-1: Duruşma
+⟦2⟧
+@@ 16
+⟦1⟧
+Yeniden Buluşma ve Dava
+Kısım 4-2: Duruşma
+⟦2⟧
+@@ 17
+⟦1⟧
+Sirk Çadırı Davası
+Kısım 1: Soruşturma
+⟦2⟧
+@@ 18
+⟦1⟧
+Sirk Çadırı Davası
+Kısım 2-1: Duruşma
+⟦2⟧
+@@ 19
+⟦1⟧
+Sirk Çadırı Davası
+Kısım 2-2: Duruşma
+⟦2⟧
+@@ 20
+⟦1⟧
+Sirk Çadırı Davası
+Kısım 3: Soruşturma
+⟦2⟧
+@@ 21
+⟦1⟧
+Sirk Çadırı Davası
+Kısım 4-1: Duruşma
+⟦2⟧
+@@ 22
+⟦1⟧
+Sirk Çadırı Davası
+Kısım 4-2: Duruşma
+⟦2⟧
+@@ 23
+⟦1⟧
+Elveda Davam
+Kısım 1-1: Soruşturma
+⟦2⟧
+@@ 24
+⟦1⟧
+Elveda Davam
+Kısım 1-2: Soruşturma
+⟦2⟧
+@@ 25
+⟦1⟧
+Elveda Davam
+Kısım 2-1: Duruşma
+⟦2⟧
+@@ 26
+⟦1⟧
+Elveda Davam
+Kısım 2-2: Duruşma
+⟦2⟧
+@@ 27
+⟦1⟧
+Elveda Davam
+Kısım 3-1: Soruşturma
+⟦2⟧
+@@ 28
+⟦1⟧
+Elveda Davam
+Kısım 3-2: Soruşturma
+⟦2⟧
+@@ 29
+⟦1⟧
+Elveda Davam
+Kısım 4-1: Duruşma
+⟦2⟧
+@@ 30
+⟦1⟧
+Elveda Davam
+Kısım 4-2: Duruşma
+⟦2⟧
+@@ 31
+⟦1⟧Burada ipucu yok.⟦2⟧
+@@ 32
+⟦1⟧ artık dayanamıyor...⟦2⟧
+@@ 33
+⟦1⟧Sayın Yargıç!⟦2⟧ Bu ifade
+bu kanıtla çelişiyor!⟦3⟧...?⟦4⟧Öyle mi?⟦5⟧ Ben çelişen bir şey göremiyorum...⟦6⟧Ha?⟦7⟧ Sahi mi?⟦8⟧İtiraz reddedildi.⟦9⟧Suçlamadan önce biraz düşünün,⟦10⟧ Bay Wright!
+⟦11⟧(Eyvah!⟦12⟧
+Bu pek iyi gitmedi.)⟦13⟧
+@@ 34
+⟦1⟧Tanığın ifadesi açıkça yanlış,⟦2⟧ Sayın Yargıç!⟦3⟧...⟦4⟧Kusura bakmayın ama ben yanlış bir şey göremiyorum.⟦5⟧⟦6⟧Ne yazık ki size ceza vermek zorundayım,⟦7⟧ Bay Wright.⟦8⟧⟦9⟧(Of,⟦10⟧ yanlış izdeyim galiba...?)⟦11⟧
+@@ 35
+⟦1⟧Bu kanıt o ifadedeki çelişkiyi açıkça gösteriyor,⟦2⟧ Sayın Yargıç!⟦3⟧Bu kanıtla az önceki ifadenin ne ilgisi var?⟦4⟧Yok,⟦5⟧ değil mi...⟦6⟧Hiç de bile.⟦7⟧Bay Wright,⟦8⟧ lütfen suçlamadan önce gerçekleri bir gözden geçirin.⟦9⟧(Bu bana Yargıç'ın gözünde pek puan kazandırmadı galiba...)⟦10⟧
+@@ 36
+⟦1⟧Sayın Yargıç!⟦2⟧ Tanığın ifadesi
+hakkında ne düşünüyorsunuz?⟦3⟧Şey...⟦4⟧ Ne demek istediğinizi pek anlamadım.⟦5⟧Bu açıkça,⟦6⟧ şey,⟦7⟧ çelişiyor şeyle...⟦8⟧ yani...⟦9⟧⟦10⟧ Sanmıştım ki...⟦11⟧Pek emin görünmüyorsunuz,⟦12⟧
+Bay Wright.⟦13⟧İtiraz reddedildi.⟦14⟧(Bu bana Yargıç'ın gözünde pek puan kazandırmadı galiba...)⟦15⟧

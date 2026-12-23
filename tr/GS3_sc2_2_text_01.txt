@@ -1,0 +1,45 @@
+@@ 83
+⟦1⟧Ee?⟦2⟧
+Ne diyorsunuz!?⟦3⟧Emin değilim.⟦4⟧
+Programcılardan birine
+soralım...⟦5⟧Affedersiniz.⟦6⟧ Bu beyin sorgusuna yanıt verir misiniz,⟦7⟧ lütfen?⟦8⟧Sorun giderme için sistem
+görevlerini yöneten veri
+kuyruğu⟦9⟧, yerel değişkenlerin⟦10⟧çoklu görev benzetiminin
+uyku moduna alınmasını⟦11⟧
+gerektiriyor; böylece etkin⟦12⟧düğümlerdeki veri iletimi
+kaynak koda göre⟦13⟧ doğru
+paketlenebiliyor.⟦14⟧...Elbette.⟦15⟧Durum maalesef böyle.⟦16⟧
+Siz iyi insanlar hepsini anladınız mı?⟦17⟧⟦18⟧Zerre kadar anlamadım!⟦19⟧
+Neydi o abuk sabuk laflar?⟦20⟧Aynen programcımın açıkladığı gibi.⟦21⟧(Yanlış kanıtı seçtim galiba.)⟦22⟧Glen'in çok arkadaşı vardı,⟦23⟧
+Bay Wright.⟦24⟧
+@@ 84
+⟦1⟧Furio Tigre,⟦2⟧ nam-ı diğer "Kaplan",⟦3⟧ "Tender Lender" diye bir tefeci bürosunun patronu.⟦4⟧Bay Elg öldürüldüğü gün
+bu adamla
+buluşmuş.⟦5⟧Bir tefeci onunla borcundan başka ne konuşur!⟦6⟧⟦7⟧⟦8⟧Hayııır⟦9⟧ııır!⟦10⟧Glen'in kumar yüzünden epey borcu vardı, doğru.⟦11⟧Yaklaşık 100.000 dolar,⟦12⟧ galiba.⟦13⟧(⟦14⟧100.000 dolar mı⟦15⟧?⟦16⟧ Ah!)⟦17⟧Ama piyangoyu kazanmış diye duydum,⟦18⟧ borcunu ödemiştir herhalde.⟦19⟧(Keşke o şansın birazı Maggey'ye de uğrasaydı.)⟦20⟧Tamam...⟦21⟧...Demek adamın şansı döndü, piyango ona çıktı.⟦22⟧Ya kazanmasaydı?⟦23⟧Peki kazanmasaydı ne yapacaktı?
+⟦24⟧Şey...⟦25⟧
+Bunu söylemek kolay değil ama...⟦26⟧⟦27⟧Borcunu yetenekleriyle ödeyeceğini söyledi.⟦28⟧"⟦29⟧Yeteneklerini⟦30⟧" mi?⟦31⟧Herhalde⟦32⟧ programlamayı⟦33⟧ kastediyordu.⟦34⟧H-Hangi bilgisayar programı 100.000 dolar eder ki!?⟦35⟧⟦36⟧...⟦37⟧Siz iyi insanlar artık gitseniz de ben işime dönsem.⟦38⟧
+@@ 85
+⟦1⟧(Çözülmesine ramak kaldı!)⟦2⟧O dediğiniz program...⟦3⟧⟦4⟧
+Yoksa...⟦5⟧ bu mu!?⟦6⟧
+@@ 86
+⟦1⟧Bu çok hassas
+bir konu.⟦2⟧Gerekli⟦3⟧ veri olmadan⟦4⟧ bilgiye erişemem.⟦5⟧⟦6⟧(Bay Elg'in bir program yazdığını biliyorum!)⟦7⟧(Ona⟦8⟧⟦9⟧ programın kendisini⟦10⟧ gösterirsem inkar edemez!)⟦11⟧
+@@ 87
+⟦1⟧Ee?⟦2⟧
+Bu o,⟦3⟧ değil mi?⟦4⟧Şu anda bütün dünyada bilgisayarlara bulaşan virüs bu...⟦5⟧"MC Bomber"!⟦6⟧Hayııır⟦7⟧ııır!⟦8⟧
+@@ 88
+⟦1⟧(Elimdeki kanıtlar henüz yetmez galiba...)⟦2⟧(Tekrar denemeden önce biraz daha araştırıp ipucu toplayayım...)⟦3⟧
+@@ 89
+⟦1⟧
+⟦2⟧...Bay Nick...⟦3⟧...Kendinizi daha fazla zorlarsanız ruhunuz parçalanır...⟦4⟧⟦5⟧...Lütfen sakinleş,⟦6⟧ kafanı topla ve tekrar dene...⟦7⟧⟦8⟧(Nnrgh!⟦9⟧ Çok fazla hata
+yaptım!)⟦10⟧
+@@ 90
+⟦1⟧Hey,⟦2⟧ bak Nick!⟦3⟧
+Süper bilgisayar!⟦4⟧Çok zeki, çok bilge duruyor,⟦5⟧ değil mi?⟦6⟧Bilgisayar ancak onu kullanan insan kadar zekidir,⟦7⟧ Maya.⟦8⟧Büromuzda niye bilgisayar yok, şimdi anladım!⟦9⟧Sen de orada çalışıyorsun,⟦10⟧ Maya.
+⟦11⟧Evet ama ben hiç değilse...⟦12⟧⟦13⟧Lütfen.⟦14⟧ Böyle önemsiz bir şey için tartışmayın.⟦15⟧Yoksa bilgisayar
+size güler.⟦16⟧Bize güleceğini söyledi,⟦17⟧
+Nick.⟦18⟧(O insan, Maya,⟦19⟧ bilgisayar değil!)⟦20⟧⟦21⟧
+@@ 91
+⟦1⟧Klavyeyi ne hızlı dövüyor,⟦2⟧ değil mi?⟦3⟧Vay!⟦4⟧ "Programcı"daki "pro" da buradan geliyor herhalde,⟦5⟧ ha?⟦6⟧Eski başarılarımla yetinmeyeyim artık.⟦7⟧ Kendime yeni beceriler katmam lazım.⟦8⟧Evet,⟦9⟧ iyi fikir.⟦10⟧Yemci Dede'nin çırağı mı olsam?⟦11⟧(Şey...⟦12⟧ Medyumluk eğitimin ne olacak peki?)⟦13⟧
+@@ 92
+⟦1⟧O sütunlar kıpırdıyormuş gibi duruyor.⟦2⟧ İnsanın içi bir tuhaf oluyor.⟦3⟧Yok,⟦4⟧ biraz bükülmüş, çarpılmış, ne deniyorsa artık...⟦5⟧Bu ofisi geleceği düşünerek tasarladık.⟦6⟧Fütüristik mi?⟦7⟧Evet.⟦8⟧ Tasarlarken gelecekte her şey nasıl görünür diye hayal ettik.⟦9⟧Ruhu dinlendirip sakinleştiriyor.⟦10⟧...⟦11⟧Düşündüm de haklısın,⟦12⟧ Nick.⟦13⟧ Burası sahiden insanın içini bir tuhaf ediyor.⟦14⟧⟦15⟧

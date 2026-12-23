@@ -1,0 +1,282 @@
+@@ 0
+Ruh çağırma
+@@ 1
+Ne oldu
+@@ 2
+"Rüya"
+@@ 3
+Suçsuz
+@@ 4
+Kanıt?
+@@ 5
+Gerçek katil?
+@@ 6
+Bugünkü ruh çağırma
+@@ 7
+Kurain Köyü
+@@ 8
+Az önceki kız
+@@ 9
+Gördükleriniz
+@@ 10
+Dr. Grey
+@@ 11
+Bir fikrin var mı
+@@ 12
+Maya
+@@ 13
+Maya'nın suçu
+@@ 14
+Kurban
+@@ 15
+Yarınki duruşma
+@@ 16
+Halef
+@@ 17
+Ruh Çağırma Odası
+@@ 18
+Ölüm sebebi
+@@ 19
+Ne oldu
+@@ 20
+Pearl
+@@ 21
+Ini Miney
+@@ 22
+Elindeki şey
+@@ 23
+Bugünkü duruşma
+@@ 24
+Pearl'ün mazereti
+@@ 25
+Top
+@@ 26
+Yarınki duruşma
+@@ 27
+Kurain ruh çağırma
+@@ 28
+Katil
+@@ 29
+Ini Miney
+@@ 30
+Morgan
+@@ 31
+Eğitim
+@@ 32
+Usta
+@@ 33
+Kutsal Urna
+@@ 34
+Trafik kazası
+@@ 35
+Hotti Kliniği
+@@ 36
+Ameliyat
+@@ 37
+Kaza
+@@ 38
+Savcılar
+@@ 39
+Ne yapmalı
+@@ 40
+Bir fikrin var mı
+@@ 41
+Max Galactica
+@@ 42
+Berry Big Sirki
+@@ 43
+Ne oldu
+@@ 44
+Russell ile görüşme
+@@ 45
+"Onu susturmak"
+@@ 46
+Vantrilokluk
+@@ 47
+Regina
+@@ 48
+"Aklında ne var?"
+@@ 49
+Maymun Money
+@@ 50
+Ben ve Trilo
+@@ 51
+Evlenme teklifi
+@@ 52
+Uçan Sahtekar
+@@ 53
+Evlilik
+@@ 54
+Yarınki duruşma
+@@ 55
+Sıra dışı bir şey
+@@ 56
+Görgü tanığı
+@@ 57
+Russell Berry
+@@ 58
+Gördükleriniz
+@@ 59
+Cinayet gecesi
+@@ 60
+Bugünkü duruşma
+@@ 61
+Büyük Ödül
+@@ 62
+Evlilik
+@@ 63
+Leon
+@@ 64
+Max'in büstü
+@@ 65
+Değişen şey
+@@ 66
+"Atlatmak" mı?
+@@ 67
+Acro'nun kardeşi
+@@ 68
+"İntikam"
+@@ 69
+Miles Edgeworth
+@@ 70
+Edgeworth'un ölümü
+@@ 71
+Tekerlekli sandalye
+@@ 72
+Regina ve Bat
+@@ 73
+Ne yapmalı
+@@ 74
+Maya'nın durumu
+@@ 75
+Matt Engarde
+@@ 76
+Ne oldu
+@@ 77
+Kurban
+@@ 78
+Cinayet suçlaması
+@@ 79
+Will Powers
+@@ 80
+Nikel Samuray
+@@ 81
+Coşturan Ninja
+@@ 82
+Wendy Oldbag
+@@ 83
+Ne oldu?
+@@ 84
+Matt ve Juan
+@@ 85
+Basın toplantısı
+@@ 86
+Lotta Hart
+@@ 87
+Tutuklandı mı?
+@@ 88
+Bir fikrin var mı
+@@ 89
+Adam kaçıran
+@@ 90
+Adrian dedikodusu
+@@ 91
+Gördükleriniz
+@@ 92
+Engarde'ın geçmişi
+@@ 93
+Kamera
+@@ 94
+Bomba haber
+@@ 95
+Cinayet gecesi
+@@ 96
+Engarde ile ilişkisi
+@@ 97
+Cinayet sebebi
+@@ 98
+Ölüm sebebi
+@@ 99
+Tutuklanma sebebi
+@@ 100
+Su sızdırmaz kanıt
+@@ 101
+Su sızdırmaz ifade
+@@ 102
+Celeste Inpax
+@@ 103
+"Von Karma kanının kanıtı"
+@@ 104
+Yarınki duruşma
+@@ 105
+Neden mahkemeye çıkmak?
+@@ 106
+Kayıp intihar notu
+@@ 107
+"Bağımlı yapı"
+@@ 108
+Gelecek
+@@ 109
+Edgeworth
+@@ 110
+Franziska
+@@ 111
+Cinayet gecesi
+@@ 112
+Bugünkü duruşma
+@@ 113
+Skandal
+@@ 114
+Corrida ile anılar
+@@ 115
+Hediyeler
+@@ 116
+Verici
+@@ 117
+Oyuncak ayı
+@@ 118
+Matt Engarde
+@@ 119
+John Doe
+@@ 120
+Shoe
+@@ 121
+Silahlı saldırı
+@@ 122
+Anlaşma
+@@ 123
+Adrian'ın kartı
+@@ 124
+Suikastçı
+@@ 125
+Casus kamera
+@@ 126
+Matt'in sırrı
+@@ 127
+Juan ve Adrian
+@@ 128
+Neden tuzak kurdu?
+@@ 129
+İntikam
+@@ 130
+Böcek dedektörü
+@@ 131
+Celeste'in intiharı
+@@ 132
+Gerçek katil
+@@ 133
+Suikastçının müşterisi
+@@ 134
+Matt miydi?
+@@ 135
+İlginç bir şey
+@@ 136
+Yarınki ifade
+@@ 137
+Dedikodu
+@@ 138
+Neden savaşmak?
+@@ 139
+Elektromanyetik parazit
+@@ 140
+Usta

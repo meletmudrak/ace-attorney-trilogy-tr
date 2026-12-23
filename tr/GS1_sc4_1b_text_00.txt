@@ -1,0 +1,716 @@
+@@ 1
+⟦1⟧Bayan Starr!⟦2⟧ Bir açıklama bekliyorum...⟦3⟧Tanığın dedektiflik için
+uygun olmadığı belli.⟦4⟧N-⟦5⟧ne!?⟦6⟧Sanık... ⟦7⟧kurbanı bıçaklarken
+atkı ya da boyunluk gibi
+bir şey takmıyordu.⟦8⟧Üstelik bunu kendiniz
+kanıtladınız!⟦9⟧
+⟦10⟧Hem de ⟦11⟧bu fotoğrafla!⟦12⟧Ha?⟦13⟧ A-Ama bu...⟦14⟧ Bu asla olamaz!⟦15⟧⟦16⟧⟦17⟧⟦18⟧⟦19⟧Ancak profesyonel bir
+yemekçi kadın bu kadar
+bilgisiz olabilir.⟦20⟧Tebrikler. Belki sonunda
+hayattaki gerçek
+görevinizi buldunuz.⟦21⟧Hmm!⟦22⟧
+⟦23⟧Sert sözler!⟦24⟧ Ama güzel!⟦25⟧Sonunda ⟦26⟧Bay Edgeworth⟦27⟧
+kazanıyor!⟦28⟧(Benim itirazım ne,
+havaya mı gitti!?)⟦29⟧A-Ama oradaydı,⟦30⟧ bir atkı,⟦31⟧ hayır,⟦32⟧ o değil,⟦33⟧⟦34⟧ ama bir şey kırmızı!⟦35⟧ Vallahi!⟦36⟧⟦37⟧⟦38⟧⟦39⟧Peki, nerede kalmıştık?⟦40⟧Tanık bize eğlenceli bir ara
+yaşattı ama işe dönelim.⟦41⟧N-⟦42⟧ne!?⟦43⟧Pekala tanık, ifadenize
+devam edin.⟦44⟧Suçu gördünüz ve sanığı
+yakaladınız...⟦45⟧Bize bunu anlatın.⟦46⟧.⟦47⟧..⟦48⟧..⟦49⟧.⟦50⟧
+⟦51⟧Pekala.⟦52⟧En azından bazı şeyleri
+doğru hatırlıyorum.⟦53⟧(Sonuçta ifadesinin en
+önemli kısmını
+sarsamadık.)⟦54⟧En önemli kısım mı...?⟦55⟧Kardeşinizin kurbanı
+bıçakladığı kısım!⟦56⟧(Sıradaki ifade belki de
+hakikat anı olacak!)⟦57⟧
+⟦58⟧
+-- Sanığın Yakalanması --⟦59⟧Cinayetten sonra, ⟦60⟧sanık
+yanındaki bir bölmenin
+arkasına kaçmaya çalıştı.⟦61⟧Onu hemen yakaladım,
+haklarını anlattım ve
+olay yerinde tutukladım.⟦62⟧Ah, evet. ⟦63⟧Onu tutuklarken
+atkıdan söz etti!⟦64⟧İlk ifademde kafamı
+karıştıran buydu!⟦65⟧Başsavcı kaçmaya kalktı ama
+Angel Starr'a karşı
+direnmek boşuna!⟦66⟧Bu atkıya da pek taktınız, değil mi?⟦67⟧Ben ⟦68⟧yılan gibi saldırır
+⟦69⟧ve ⟦70⟧kobra gibi ısırırım!⟦71⟧İşte bu benim.⟦72⟧ Angel Starr.⟦73⟧Pek iyi bir benzetme
+değildi.⟦74⟧ Önce, kobra
+bir yılan türüdür.⟦75⟧Beni ⟦76⟧rahatsız etme ⟦77⟧ayrıntılarla⟦78⟧,
+⟦79⟧yoksa ⟦80⟧ısırılmak ⟦81⟧istersin!⟦82⟧Y-Yok,⟦83⟧ sağ olun!⟦84⟧Kendime not:⟦85⟧ Bay Wright zehirli
+yılan ısırıklarına karşı
+zayıf.⟦86⟧Başsavcı direnmeye çalıştı
+ama çabaları boşunaydı.⟦87⟧Ellerimi itti,
+bir petrol varilini
+devirdi...⟦88⟧B-Bir petrol varili mi?⟦89⟧⟦90⟧⟦91⟧
+(Hayal etmesi zor...)⟦92⟧Ah, güzel ama
+ölümcül!⟦93⟧ Tam bir avcı!⟦94⟧
+Bir leopar kadın!⟦95⟧ Grrr!⟦96⟧Pekala, Bay Wright.⟦97⟧
+Çapraz sorgunuza
+başlayabilirsiniz.⟦98⟧
+⟦99⟧
+-- Sanığın Yakalanması --⟦100⟧
+@@ 2
+⟦1⟧Cinayetten sonra sanık
+yanındaki bir bölmenin
+arkasına kaçmaya çalıştı.⟦2⟧
+@@ 3
+⟦1⟧Onu hemen yakaladım,
+haklarını anlattım ve
+olay yerinde tutukladım.⟦2⟧
+@@ 4
+⟦1⟧Ah, evet. Onu tutuklarken
+atkıdan söz etti!⟦2⟧
+@@ 7
+⟦1⟧İlk ifademde kafamı
+karıştıran buydu!⟦2⟧
+@@ 10
+⟦1⟧Başsavcı kaçmaya kalktı ama
+Angel Starr'a karşı
+direnmek boşuna!⟦2⟧
+@@ 11
+⟦1⟧(Demek Bayan Skye kaçmaya
+mı çalışmış?)⟦2⟧Kardeşimin bu kadar şüpheli
+olması için üzgünüm, Bay Wright...⟦3⟧Benim kadar değil.⟦4⟧Ama o yapmadı!⟦5⟧
+Bana inanmalısınız!⟦6⟧
+@@ 13
+⟦1⟧Hepsini gördüm -- duvardaki
+telefonu denedi, olmayınca
+cep telefonunu kullandı.⟦2⟧
+@@ 15
+⟦1⟧Bu "bölme" krokide nerede?⟦2⟧Arabanın yanındaki⟦3⟧ duvarı⟦4⟧ diyor sanırım.⟦5⟧(Doğru...)⟦6⟧(Orada bir duvar vardı...⟦7⟧
+yaklaşık 2 metre yüksekliğinde.)⟦8⟧Belli ki kendini saklamaya
+çalışıyordu.⟦9⟧Bir suçlu için gayet doğal!⟦10⟧Peki sonra ne yaptınız?⟦11⟧
+@@ 16
+⟦1⟧"Hemen" diyorsunuz...⟦2⟧ sanığa
+yakın mıydınız?⟦3⟧Az önce söyledim!⟦4⟧Boyunca ondan sadece 9 metre
+uzaktaydım.⟦5⟧(Hmm...⟦6⟧ belki daha fazla ayrıntı
+sormalıyım?)⟦7⟧
+⟦8⟧
+@@ 17
+⟦1⟧(Cinayeti gördüğünde ne kadar
+uzaktaydı?)⟦2⟧(Bunu öğrenmek için fotoğrafa bakabilirim.)⟦3⟧Pekala, ifadenize⟦4⟧
+devam edebilirsiniz.⟦5⟧
+@@ 18
+⟦1⟧Emin olmak için bunu krokide
+görmek istiyorum.⟦2⟧Lunchland arabası...⟦3⟧O bir "⟦4⟧ziyaretçi⟦5⟧" olduğu için,
+⟦6⟧B Bloğu⟦7⟧'na park etmiş.⟦8⟧Yani,⟦9⟧ cinayeti şuradan
+görmüşsünüz...⟦10⟧ ⟦11⟧buradan mı?⟦12⟧Bu arabadan yaklaşık
+9 metre eder, evet.⟦13⟧Doğru mu, Bayan Starr?⟦14⟧E-Evet,⟦15⟧ doğru.⟦16⟧Ama önünüzde tel örgülü bir çit vardı...?⟦17⟧⟦18⟧Tabii ki üstünden aştım.⟦19⟧Harika!⟦20⟧ Kusturma Kraliçesi, yemekçi kadın atlet,⟦21⟧ gerçekten.⟦22⟧Çite tırmanması ona
+biraz zaman kaldırmıştır.⟦23⟧Yani ablama o kadar hızlı
+ulaşamazdı...⟦24⟧(Evet, o çit yaklaşık
+üç metre yüksekti de.)⟦25⟧(Peki Bayan Skye niye kaçamadı?)⟦26⟧⟦27⟧
+@@ 19
+⟦1⟧Atkıdan mı söz etti?⟦2⟧
+⟦3⟧Tam olarak ne dedi?⟦4⟧Tam olarak hatırlasaydım
+ifademde söylerdim!⟦5⟧(Ne cüret!)⟦6⟧Neyse, tek duyduğum
+"atkı" kelimesiydi.⟦7⟧Sadece o tek kelime mi?⟦8⟧Yani...⟦9⟧ duyduğunuz, sanığın size
+değil, başka birine
+söylediği bir şeydi?⟦10⟧Evet. ⟦11⟧Başsavcı
+⟦12⟧telefonda⟦13⟧ konuşuyordu!⟦14⟧(⟦15⟧Telefonda ⟦16⟧mı?⟦17⟧ Yoksa...)⟦18⟧
+⟦19⟧
+@@ 20
+⟦1⟧(Bayan Skye'ın cep telefonu...)⟦2⟧(Aradığı son numara kız
+kardeşi Ema'ydı!)⟦3⟧(Hmm...⟦4⟧ ⟦5⟧bunu fazla zorlarsam
+yılanın kimi ısıracağı
+belli olmaz...?)⟦6⟧Tanık ifadesine
+devam edebilir.⟦7⟧
+@@ 21
+⟦1⟧Telefon derken...⟦2⟧ olay yerinde bulunan ⟦3⟧
+⟦4⟧şu cep telefonunu mu
+kastediyorsunuz?⟦5⟧Evet, ⟦6⟧sonuçta.⟦7⟧Sonuçta mı?⟦8⟧Hafızam...⟦9⟧
+⟦10⟧tıpkı akıntıya karşı yüzen
+bir somon gibi, anlarsınız.⟦11⟧H-Hayır,⟦12⟧ mahkeme anlamıyor, Bayan Starr.⟦13⟧Başsavcı önce ⟦14⟧duvardaki
+telefonu kullanmaya çalıştı.⟦15⟧Duvarda mı?⟦16⟧(Doğru!⟦17⟧ Arabanın yanında...⟦18⟧
+orada ⟦19⟧duvarda bir acil durum
+telefonu vardı!)⟦20⟧Anlaşılan arızalıymış.⟦21⟧Yani cep telefonunu mu
+kullandı?⟦22⟧Evet,⟦23⟧ acil durum telefonu o gün arızalıydı.⟦24⟧Hmm. ⟦25⟧Güzel tanıklık, tanık!⟦26⟧(Güzel tanıklık mı?⟦27⟧ Peki ya
+güzel ifade vermek neydi?)⟦28⟧Bunu tabii ki ifadenize
+eklemelisiniz.⟦29⟧Bu çaylak savunma avukatını
+memnun etmek için neler
+yapıyorum.⟦30⟧Lana'nın Cep Telefonu
+Mahkeme Kaydı'nda güncellendi.⟦31⟧
+@@ 22
+⟦1⟧Yani bu atkıyı hiç
+görmediniz mi?⟦2⟧...!⟦3⟧Tanık?⟦4⟧Fotoğrafın kanıtladığı gibi,⟦5⟧ onu göremezdi.⟦6⟧...⟦7⟧
+⟦8⟧Doğru.⟦9⟧Bayan Starr...⟦10⟧
+⟦11⟧tuhaf davranıyor.⟦12⟧Önce atkıyı kan sıçramasıyla
+karıştırdı...⟦13⟧Şimdi de hiç atkı görmediğini
+söylüyor!⟦14⟧(Üstelik dikkatsiz hata yapacak
+bir tanığa da benzemiyor...)⟦15⟧(Bayan Starr o otoparkta
+GERÇEKTEN ne gördü?)⟦16⟧
+@@ 23
+⟦1⟧"Kaçmaya yeltendi"...⟦2⟧
+⟦3⟧Biraz daha açık olabilir misiniz?⟦4⟧Elimi itip koştu!⟦5⟧Görmesi korkunç bir⟦6⟧
+manzaraydı, kaz ciğeri
+ezmesine yağ damlası gibi!⟦7⟧(Ha?)⟦8⟧Hatta bana doğru bir
+petrol varili devirdi!⟦9⟧B-Bir petrol varili mi!?⟦10⟧⟦11⟧Olay yerinde yan yatmış
+bir petrol varili vardı.⟦12⟧Ama tuhaf...⟦13⟧Hmm?⟦14⟧ O da ne?⟦15⟧Kaçmak istiyorsa...⟦16⟧⟦17⟧
+neden diğer yöne koşmadı?⟦18⟧Diğer...⟦19⟧ ah!⟦20⟧
+⟦21⟧Otopark girişi!⟦22⟧D-⟦23⟧doğru!⟦24⟧Bölmenin arkasından petrol
+varillerine koşması
+hiç mantıklı değil!⟦25⟧...⟦26⟧Harika!⟦27⟧ Daha çok gizem!⟦28⟧Ama yenilerini bulmadan
+önce birkaçını çözebilsek...⟦29⟧
+@@ 24
+⟦1⟧Şey...⟦2⟧ ifadenizi mahkeme için
+tekrar edebilir misiniz? ⟦3⟧Aha!⟦4⟧ Ben de tam aynısını
+soracaktım!⟦5⟧Bunu sadece bir kez söyleyeceğim,
+iyi dinleyin, çaylaklar.⟦6⟧Başsavcı kurbanı bıçakladı
+ve bölmenin arkasına koştu.⟦7⟧Sonra duvardaki acil durum
+telefonunu kaldırdı ama
+arızalıydı.⟦8⟧Bunun üzerine cebinden
+kendi cep telefonunu çıkardı.⟦9⟧Siz de o sırada tel örgülü
+çiti aşıyordunuz...⟦10⟧Sonra ben cesurca koluna
+yapıştığımda...⟦11⟧Başsavcı ⟦12⟧telefonu
+kapattı!⟦13⟧Ve siz ⟦14⟧onun bunu yaptığını
+mı gördünüz?⟦15⟧
+⟦16⟧...?⟦17⟧
+⟦18⟧Ne oldu, Bay Wright?⟦19⟧
+@@ 25
+⟦1⟧Bayan Starr! Lana Skye'a kin besliyorsunuz, bu gün gibi ortada.⟦2⟧Tanık eski bir dedektif.⟦3⟧İfadesi kişisel önyargıdan
+uzaktır.⟦4⟧Peki, benim parlak zırhlı
+şövalyem olacağınızı kim
+düşünürdü, savcı?⟦5⟧Siz ki,⟦6⟧
+başsavcıyla birlikte,⟦7⟧ iki yıl önce beni kovdunuz!⟦8⟧...⟦9⟧Peki, Bayan Starr...⟦10⟧Bu ifadenizle ölümcül bir
+çelişki oluşturuyor...⟦11⟧
+⟦12⟧Bunu nasıl açıklıyorsunuz?⟦13⟧H⟦14⟧ıh!⟦15⟧
+⟦16⟧Ne dediğinizi anlamıyorum.⟦17⟧Benimle uğraşırsanız...⟦18⟧
+⟦19⟧ve⟦20⟧ sizi ⟦21⟧öyle bir ⟦22⟧kusturacağım ki⟦23⟧ içinizde ne varsa dökülecek!⟦24⟧Ehem.⟦25⟧
+Krokiye bakalım.⟦26⟧Cinayeti bu noktadan
+gördüğünüzü söylediniz.⟦27⟧Ancak bu doğruysa...⟦28⟧Bayan Skye'ı o telefonla konuşurken görmüş olamazsınız!⟦29⟧⟦30⟧⟦31⟧⟦32⟧⟦33⟧⟦34⟧...!⟦35⟧Ne demek istediğimi anladığınızı
+sanıyorum.⟦36⟧O acil durum telefonu bu
+bölmenin arka tarafındaydı.⟦37⟧Sahiden B Bloğu'ndaysanız...⟦38⟧⟦39⟧
+Siz onu kesinlikle göremezdiniz!⟦40⟧⟦41⟧⟦42⟧⟦43⟧⟦44⟧Ne...⟦45⟧Aaa⟦46⟧aaa⟦47⟧aaa⟦48⟧aaa⟦49⟧rrrgh!⟦50⟧Sessizlik!⟦51⟧ Sessizlik!⟦52⟧
+⟦53⟧Bu da ne demek oluyor?⟦54⟧Çok basit, Sayın Yargıç.⟦55⟧Öğle yemeği kusmuyor...⟦56⟧
+⟦57⟧o ⟦58⟧yalan kusuyor!!!⟦59⟧Grrr!⟦60⟧Bu epey iddialı bir söz,⟦61⟧ Bay Wright...⟦62⟧ Bir soru sormama izin verir misiniz?⟦63⟧
+@@ 26
+⟦1⟧Tam olarak ⟦2⟧hangi ⟦3⟧yalanı söylediğini
+bu tanığın mahkemeye
+bildirin!⟦4⟧(Karşı saldırı burada başlıyor!
+⟦5⟧Burada yanlış yapmayı
+göze alamam!)⟦6⟧Tanık şu konuda yalan söyledi...⟦7⟧
+
+⟦8⟧
+@@ 27
+⟦1⟧Gördükleri yalan!⟦2⟧ Yani, ⟦3⟧Bayan Skye'ın o acil durum
+telefonunu kullandığını
+görmedi!⟦4⟧Bunu nasıl görmüş olabileceğini
+hayal etmek zor!⟦5⟧
+⟦6⟧Çok mantıklı!⟦7⟧...⟦8⟧...⟦9⟧(Ne oldu, Starr?⟦10⟧
+⟦11⟧Dilini yemek kutusuyla mı yuttun?) (İng. "Cat got your tongue": dilini mi yuttun)⟦12⟧Şey, Bay Wright...⟦13⟧ Zaferinizi
+kutlarken rahatsız etmek
+istemem ama...⟦14⟧Ama Bayan Starr niye böyle bir yalan söylesin?⟦15⟧⟦16⟧Ha?⟦17⟧Ablamın telefonu kullanmaya çalışıp başaramadığını niye söylesin?⟦18⟧Hiç mantıklı değil!⟦19⟧
+Bu kadar önemsiz bir şey için niye yalan söylesin?⟦20⟧Ah...⟦21⟧
+⟦22⟧(Tüh, haklı!)⟦23⟧Yani belki sahiden onun acil durum telefonunu kullanmaya çalıştığını görmüştür.⟦24⟧Burada şüphe edecek yer
+görmüyorum.⟦25⟧Pilav Üstü Tüh sipariş
+etmiştiniz, değil mi?⟦26⟧Bay ⟦27⟧Wright!⟦28⟧
+⟦29⟧Bir şeyi yakaladığınızı
+sanmıştım!⟦30⟧
+@@ 28
+⟦1⟧Off.⟦2⟧
+⟦3⟧(Bir...⟦4⟧ ⟦5⟧bir deneme daha!)⟦6⟧Hıh.⟦7⟧ ⟦8⟧Gözlerinde görüyorum.⟦9⟧
+Dersini hala almamışsın,
+değil mi?⟦10⟧
+@@ 29
+⟦1⟧Olayların sırasını değiştirip yalan söyledi!⟦2⟧Bayan Skye o acil durum
+telefonunu cinayetten
+ÖNCE kullandı!⟦3⟧G-Görüyorum!⟦4⟧ Bunu hiç düşünmemiştim!⟦5⟧⟦6⟧⟦7⟧...⟦8⟧...⟦9⟧(Yelkenlerinin⟦10⟧
+rüzgarını aldık!)⟦11⟧Şey, Bay Wright...⟦12⟧ Zaferinizi
+kutlarken rahatsız etmek
+istemem ama...⟦13⟧Ama... ⟦14⟧cinayetten önce kim acil
+durum telefonunu kullanır ki?⟦15⟧Ha?⟦16⟧Daha da aşağı düşemez derken
+bizi yine şaşırtıyor.⟦17⟧
+Sizi alkışlıyorum, Bay Wright.⟦18⟧Portakal Kabuklu Yemek Kutusu
+sipariş etmiştiniz, değil mi?⟦19⟧Demek kanıttan ÖNCE
+heyecanlanmamayı öğrendim!⟦20⟧
+@@ 30
+⟦1⟧Bayan Skye acil durum
+telefonunu kullanmaya çalıştı...⟦2⟧ ama arızalıydı.⟦3⟧Bu olgunun önemi ne?⟦4⟧Hiç.⟦5⟧ Dolayısıyla Bayan Starr'ın
+bu konuda yalan söylemesi
+anlamsız olurdu!⟦6⟧Yalan söylemek anlamsız...⟦7⟧ Anlıyorum!⟦8⟧Ama diyelim tanık sahiden Bayan Skye'ın acil durum telefonunu kullandığını gördü.⟦9⟧Bu şu demek olur...⟦10⟧Bayan Starr cinayeti ⟦11⟧başka bir yerden⟦12⟧ gördü!⟦13⟧Başka bir yerden mi!?⟦14⟧İşte ⟦15⟧bu, duyduğum en anlamsız
+yalan!⟦16⟧Yalanıma anlamsız demeden önce...⟦17⟧
+⟦18⟧en ⟦19⟧azından anlatmama izin verin!⟦20⟧Zeki söz ustamız Bay Wright'a
+bir soru sorayım.⟦21⟧Tanık tam olarak neredeydi⟦22⟧
+⟦23⟧suçu gördüğünde!?⟦24⟧
+@@ 31
+⟦1⟧(Şimdiye kadar duyduğumuz tüm
+ifadeler tek bir yönü gösteriyor...)⟦2⟧Bayan Starr'ın bu suçu
+gördüğü yer...⟦3⟧ burası!⟦4⟧
+@@ 32
+⟦1⟧Galiba!⟦2⟧
+⟦3⟧Yani, bü⟦4⟧yük ihtimalle tanık
+orada olmalı.⟦5⟧"Galiba" mı?⟦6⟧"Büyük ihtimalle" mi?⟦7⟧Bu rahat tavrınız, zayıf
+argümanınızla tam bir tezat
+oluşturuyor, Bay Wright.⟦8⟧Orada olması hiçbir şeyi
+değiştirmezdi!⟦9⟧Lütfen Bay Wright,
+konuşmadan önce düşünün.⟦10⟧
+@@ 33
+⟦1⟧Ah...⟦2⟧ ee, evet, ⟦3⟧Sayın Yargıç.⟦4⟧
+@@ 34
+⟦1⟧Burada olsaydı, ⟦2⟧acil durum telefonunu
+görebilirdi!⟦3⟧D-Doğru,⟦4⟧ bu doğru!⟦5⟧⟦6⟧Gizem çözüldü!⟦7⟧Bu, acil durum telefonunu
+görmesini sağlar, evet...⟦8⟧Ama orada olsaydı...⟦9⟧Cep telefonunu çevirmeden çok
+önce onu tutuklayabilirdi!⟦10⟧Ah...⟦11⟧Hızımdan mı şüphe ediyorsunuz?⟦12⟧
+⟦13⟧45 metreyi⟦14⟧ yaklaşık
+dokuz⟦15⟧ saniyede koşarım,⟦16⟧ bilirsiniz!⟦17⟧(Sahiden o kadar hızlı mı?)⟦18⟧Hazır cevaplarınız kadar
+hızlı değil!⟦19⟧
+@@ 35
+⟦1⟧Orada bulunabileceği tek yer⟦2⟧
+⟦3⟧burası.⟦4⟧Güvenlik odası mı?⟦5⟧Yeraltı otoparkındaki güvenlik odası iyi bir konumda...⟦6⟧İkinci katta inşa edilmiş, yani
+tüm otoparkı görebilirsiniz.⟦7⟧Hmm...⟦8⟧ Oradan acil durum
+telefonunu görebilirdi.⟦9⟧Ama neden orası?⟦10⟧ Telefonu görebileceği başka birçok yer var.⟦11⟧Bu durumda değil, Sayın Yargıç.⟦12⟧Tanık Savcılık çalışanı olmadığı
+için A Bloğu'na park edemezdi.⟦13⟧Suçu ⟦14⟧ve ⟦15⟧bölmenin
+arkasını⟦16⟧ birlikte⟦17⟧ görebileceği
+⟦18⟧tek yer⟦19⟧ ⟦20⟧işte ⟦21⟧burası.⟦22⟧İfadenizde şöyle demiştiniz,
+hatırlıyorum...⟦23⟧"Erkek arkadaşınıza" güvenlik
+odasına yemek getirmiştiniz,
+değil mi?⟦24⟧Pe⟦25⟧ki, Bayan ⟦26⟧Starr?⟦27⟧...⟦28⟧Kaç yıldır erkeklerin üstesinden
+geliyorum...?⟦29⟧Durumun tersine dönebileceğini
+düşünmemiştim...⟦30⟧Bugün bir erkek Angel Starr'ı
+yendi!⟦31⟧Sessizlik!⟦32⟧ Sessizlik!⟦33⟧
+⟦34⟧Tanık!⟦35⟧Ne yaptınız siz!?⟦36⟧
+Siz bir zamanlar dedektiftiniz!⟦37⟧
+Bunu en iyi sizin bilmeniz gerekir!⟦38⟧Geri dönmeyeceğim.⟦39⟧Suçlular cezalandırılacak.⟦40⟧Adaletin yerini bulması için
+gerekeni yapacağım.⟦41⟧(Suçlular...⟦42⟧ Bayan Skye'dan mı
+bahsediyor...?)⟦43⟧Şey, Bay Wright?⟦44⟧ Bu size tuhaf
+gelmiyor mu?⟦45⟧Bayan Starr niye yalan söyledi?⟦46⟧⟦47⟧
+Hiç mantıklı değil!⟦48⟧Ha?⟦49⟧Suçu güvenlik odasından
+gördüğünü söyleyebilirdi.⟦50⟧Hiçbir şeyi değiştirmezdi!⟦51⟧Aynen öyle!⟦52⟧Bu fotoğraf her şeyi anlatıyor!⟦53⟧
+⟦54⟧Kurbanı bıçaklayan sanıktı!⟦55⟧Bu ⟦56⟧gerçek hala ⟦57⟧geçerli!⟦58⟧"Hala geçerli" mi?⟦59⟧
+⟦60⟧Katılmıyorum, Bay Edgeworth.⟦61⟧N-⟦62⟧ne!?⟦63⟧Bir tanığın yalan söylediği
+ortaya çıkarsa, ⟦64⟧yalan yere
+yemin suçunu işlemiş olur.⟦65⟧ Bunu biliyor.⟦66⟧Haklı bir sebep olmadan bu
+riski almazdı! ⟦67⟧O halde sebebinin ne olduğunu
+söyleyin, Bay Wright!⟦68⟧...⟦69⟧⟦70⟧
+Ha?⟦71⟧ B-Ben mi?⟦72⟧⟦73⟧Başka kim!?⟦74⟧
+@@ 36
+⟦1⟧Bay ⟦2⟧Wright!⟦3⟧
+Bildiklerimizi gözden geçirelim!⟦4⟧(Bayan Starr cinayeti ⟦5⟧güvenlik
+odasından⟦6⟧ görmüş...)⟦7⟧(Ama yalan söyleyip cinayeti
+⟦8⟧B Bloğu'ndan⟦9⟧ gördüğünü söylemiş...)⟦10⟧(Çok ⟦11⟧önemli bir
+fark⟦12⟧ olmalı...⟦13⟧ ama ne?⟦14⟧
+Ne değişirdi...?)⟦15⟧
+
+⟦16⟧
+@@ 37
+⟦1⟧Tabii ya, suçu gördüğü açı
+değişirdi!⟦2⟧Açı mı...?⟦3⟧
+⟦4⟧Ne demek istiyorsunuz!?⟦5⟧Şey, ee, yani...⟦6⟧Güvenlik odası ikinci katta...⟦7⟧
+ve şey...⟦8⟧Suçu bir nevi daha 3 boyutlu
+görürdü.⟦9⟧
+@@ 38
+⟦1⟧Ve bu neden önemli...⟦2⟧ acaba?⟦3⟧Şey...⟦4⟧...⟦5⟧...⟦6⟧Belki yeniden düşünmek
+istersiniz, Bay Wright?⟦7⟧
+@@ 39
+⟦1⟧Aydınlatma farkı var!⟦2⟧Aydınlatma mı...?⟦3⟧
+⟦4⟧Bu ne demek!?⟦5⟧Şey,⟦6⟧ yani, ee...⟦7⟧Bakın, güvenlik odası ikinci
+katta...⟦8⟧Yani, ee, suçu daha iyi
+aydınlatma koşullarında
+görmüş olurdu.⟦9⟧
+@@ 40
+⟦1⟧Onunla olay yeri arasındaki
+mesafeyi değiştirir!⟦2⟧Başınız sağ olsun, Bay Wright...⟦3⟧
+⟦4⟧Ama krokiye bir bakış yeter,
+çok açık.⟦5⟧Olay yeri ile güvenlik odası
+arasındaki mesafe 9 metre.⟦6⟧Bunun neyi görmesini
+değiştireceğini anlamıyorum.⟦7⟧Burada sorgulanan şey
+ne gördüğü değil.⟦8⟧Önemli olan, olay yerine
+ulaşmasının ne kadar sürdüğü!⟦9⟧...!⟦10⟧Bayan Starr!⟦11⟧ Cinayeti güvenlik
+odasından gördünüz!⟦12⟧Şimdi, oradan...⟦13⟧Bayan Skye'ı tutukladığınız
+olay yerine gitmeniz ne
+kadar sürdü!?⟦14⟧...⟦15⟧Peki,⟦16⟧ tanık?⟦17⟧Siz...⟦18⟧E-⟦19⟧evet...?⟦20⟧Mürekkep Balığı Halkaları
+sipariş etmiştiniz, değil mi?⟦21⟧(Öğle yemeklerimin kalitesi
+düşükten yenmez hale geldi.)⟦22⟧Erkek arkadaşıma taze böğürtlen
+reçelli fıstık ezmeli
+sandviç götürüyordum.⟦23⟧Hmm...⟦24⟧
+⟦25⟧Erkek arkadaşa böğürtlen!⟦26⟧Odada değildi, ben de bekledim.⟦27⟧Cinayeti camdan duvarlı
+odadan gördüm...⟦28⟧ve ne yaptığımı anlamadan
+kendimi olay yerine doğru
+koşarken buldum.⟦29⟧Ama...⟦30⟧ kapı kilitliydi.⟦31⟧
+Açamadım.⟦32⟧Bu yüzden ziyaretçi otoparkından,⟦33⟧ B Bloğu⟦34⟧'ndan geçtim.⟦35⟧Epey bir dolambaç.⟦36⟧Olay yerine varmam herhalde
+en az ⟦37⟧beş dakika⟦38⟧ sürdü.⟦39⟧B-B-B-Beş dakika mı!?⟦40⟧⟦41⟧⟦42⟧⟦43⟧Hmm...⟦44⟧ ⟦45⟧Bu işleri epey değiştiriyor!⟦46⟧Ama şuradaki kadın sanık sandalyesindeki onu bıçakladı!⟦47⟧⟦48⟧⟦49⟧⟦50⟧⟦51⟧⟦52⟧⟦53⟧Bunu⟦54⟧ biliyorum! Fotoğraflı kanıtım var!⟦55⟧Yemin ederim...⟦56⟧
+⟦57⟧En iyi plas⟦58⟧tik çatal-⟦59⟧kaşığıma yemin ederim!⟦60⟧Haklısınız.⟦61⟧
+⟦62⟧Ve çatal-kaşık harika bir icat.⟦63⟧Bir Havyarlı Yemek daha
+ister misiniz...?⟦64⟧Kesinlikle!⟦65⟧(Aman Tanrım...)⟦66⟧Bay Wright!⟦67⟧
+⟦68⟧Bir şey yapmalısınız!⟦69⟧(Bunu durduracak bir kanıtım
+var mı...?)⟦70⟧
+⟦71⟧
+@@ 41
+⟦1⟧(Bu işe çatal-kaşığımı sokmadan
+önce daha fazla kanıt lazım
+galiba...)⟦2⟧Vay! Havyar!⟦3⟧
+⟦4⟧Ah...⟦5⟧ ⟦6⟧nasıl ⟦7⟧da ⟦8⟧gözlerimi
+karıncalandırıyor!⟦9⟧Bay ⟦10⟧Wright!⟦11⟧Havyarın ham gücüne karşı
+hiçbir kanıt kazanamaz!
+⟦12⟧Bu bilimsel bir gerçek!⟦13⟧Geriye kalan tek şey...⟦14⟧
+⟦15⟧Sizin güçlü varlığınız ve
+ustaca çıkarım gücünüz!⟦16⟧...!⟦17⟧O fahiş fiyatlı balık yumurtalarının
+⟦18⟧kapağını geri kapatalım!⟦19⟧
+@@ 42
+⟦1⟧Cinayetin görülmesi ile
+tutuklama arasında beş dakika! ⟦2⟧Bir düşünün!⟦3⟧Bu sürede mak⟦4⟧arna pi⟦5⟧şirebilirsiniz!⟦6⟧
+⟦7⟧İsterseniz al dente!⟦8⟧Benim yemek kutularım makarnayı
+bile düğümler, çaylak!⟦9⟧Beş dakikalık bir "boşluk"...⟦10⟧
+⟦11⟧Bu tuhaf değil mi!?⟦12⟧Tuhaf mı...?⟦13⟧Eğer bir suçlu olsaydınız...⟦14⟧
+⟦15⟧Beş dakikayla ne yapardınız,
+Sayın Yargıç?⟦16⟧Şey, ee...⟦17⟧⟦18⟧
+Olay yerinden kaçardım galiba.⟦19⟧ Hey!⟦20⟧Y-Yanlış anlamayın!⟦21⟧ Ben kimseyi öldürmedim...⟦22⟧⟦23⟧⟦24⟧⟦25⟧Ama bir katilin içgüdülerine
+sahipsiniz!⟦26⟧ Kaçardınız!⟦27⟧
+⟦28⟧Ama bu sefer farklıydı!⟦29⟧Bayan Skye olay yerinde
+oyalandı...⟦30⟧ hatta
+fotoğrafını bile çektirdi!⟦31⟧Hiçbir ⟦32⟧gerçek suç⟦33⟧lu bu şekilde⟦34⟧ davranmaz!⟦35⟧ ⟦36⟧Akıl al⟦37⟧maz!⟦38⟧A-⟦39⟧aaa⟦40⟧aaa⟦41⟧a⟦42⟧rg⟦43⟧h!⟦44⟧Peki o zaman.⟦45⟧⟦46⟧
+Anlaşılan bu ifadenin sonuna geldik.⟦47⟧Tanığın sanığa karşı bir kini
+ve ifadesinde bir boşluk var.⟦48⟧.⟦49⟧..!⟦50⟧Bay Edgeworth, sıradaki tanık
+hazır mı?⟦51⟧Maalesef...⟦52⟧Bu tanığı mesleki geçmişi
+yüzünden fazla yüksek
+tutmuşum...⟦53⟧Başardık!⟦54⟧ ⟦55⟧
+O kutunun kapağını kapattık,
+Bay Wright!⟦56⟧(Ç-Çok kıl payı kurtuldum!)⟦57⟧⟦58⟧⟦59⟧Görünüşe göre ⟦60⟧Kusturma Kraliçesi tahtından indirildi.⟦61⟧Ve bununla, duruşma sona
+erdi!⟦62⟧Bay Edgeworth, ⟦63⟧Mürekkep Balığı Halkaları
+sipariş etmiştiniz, değil mi?⟦64⟧(Bana yutturmaya çalıştığı
+olan o!)⟦65⟧Savunma ekibinin artıklarını
+almamayı tercih ederim.
+⟦66⟧Eklemek istediğiniz bir şey
+var mı?⟦67⟧Ben...⟦68⟧ sizi kurtarabilirim.⟦69⟧Elimde kesin kanıt var.⟦70⟧N-Ne dediniz!?⟦71⟧⟦72⟧(Bu da onun hileli yemek
+kutularından biri mi!?)⟦73⟧Özür dilerim, ⟦74⟧ama size başka
+sorumuz yok, Bayan Starr.⟦75⟧Ah...⟦76⟧Bu sizin dev boy yemek
+kutunuz mu?⟦77⟧Ya⟦78⟧şa⟦79⟧ yaşa⟦80⟧!⟦81⟧
+⟦82⟧Üç ⟦83⟧katlı!⟦84⟧Tanığın kararlılığına saygıdan
+bir ifadeye daha izin vereceğim!⟦85⟧Şu ⟦86⟧kesin kanıtı⟦87⟧ dinleyelim.⟦88⟧Lunchland sloganının dediği gibi,⟦89⟧ ⟦90⟧hayal kırıklığına
+uğramayacaksınız!⟦91⟧(Bu sefer yemek kutusundan
+ne çıkaracak!?)⟦92⟧
+⟦93⟧
+-- Kesin Kanıt --⟦94⟧Olay yerine bakmadığım o beş
+dakikadan söz etmeliydim.⟦95⟧Ve şimdi, ⟦96⟧kurbanın ayakkabısı
+meselesine gelelim...⟦97⟧
+⟦98⟧Bunu söylemedim mi...?⟦99⟧Bu ayakkabıda iki tür kan
+bulundu!⟦100⟧Biri tabii ki kurbana ait.⟦101⟧Diğer kan grubu ise...⟦102⟧
+⟦103⟧şununla eşleşti: ⟦104⟧sanığın,
+Bayan⟦105⟧ Lana Skye'ın kanıyla!⟦106⟧Bu ayakkabı bunu kanıtlıyor!
+⟦107⟧Kusursuz, kesin bir
+kanıt!⟦108⟧N-Ne!?⟦109⟧ O ayakkabıda kan mı bulundu!?⟦110⟧⟦111⟧⟦112⟧Tüm öğle yemeği ve kesin kanıt
+ihtiyaçlarınız için Lunchland'i
+deneyin!⟦113⟧Tanık, bu ne demek oluyor?⟦114⟧Bu kanıttan niye ilk kez haberdar oluyorum?⟦115⟧⟦116⟧⟦117⟧Basit.⟦118⟧ Daha önce de söylediğim
+gibi...⟦119⟧Kanıtlarınıza güvenmiyorum, Bay Edgeworth!⟦120⟧Bu yüzden bunu kendim
+araştırma özgürlüğünü aldım.⟦121⟧Ve...⟦122⟧ ⟦123⟧kan testlerini yaptırdınız mı?⟦124⟧Söylemedim mi?⟦125⟧Adli tıpta üç erkek arkadaşım var.⟦126⟧Her neyse, Sayın Yargıç,⟦127⟧
+⟦128⟧Bunu kanıt olarak⟦129⟧ kabul⟦130⟧ edemem!⟦131⟧Ne...?⟦132⟧Şu iki ⟦133⟧Kanıt Kanunu⟦134⟧ kuralını bilmelisiniz!⟦135⟧Kural 1: Hiçbir kanıt, ⟦136⟧Emniyet Müdürlüğü'nün
+onayı⟦137⟧ olmadan sunulamaz!⟦138⟧Yani, ⟦139⟧bu ayakkabı yasa dışı bir kanıt!⟦140⟧
+⟦141⟧En azından şimdilik!⟦142⟧D-Doğru mu,⟦143⟧ Bay Wright!?⟦144⟧Öyle görünüyor.⟦145⟧
+⟦146⟧Edgeworth epey kutluyor.⟦147⟧O kadar acele etmeyin, Bay Edgeworth.⟦148⟧...!⟦149⟧Unutmayın...⟦150⟧ Ben bir zamanlar dedektiftim!⟦151⟧Daha önce de belirttiğim gibi...⟦152⟧Bu ayakkabıyı adli tıptan biri çoktan inceledi!⟦153⟧Gördüğünüz gibi,⟦154⟧ Emniyet de bugün onayladı.⟦155⟧⟦156⟧Sıradan halk bile resmi kanıt
+sunabilir, Bay Edgeworth.⟦157⟧Hı...⟦158⟧ ⟦159⟧Ugh!⟦160⟧D-Doğru mu,⟦161⟧ Bay Wright!?⟦162⟧Öyle görünüyor.⟦163⟧
+⟦164⟧Edgeworth epey asık suratlı.⟦165⟧İnsan biraz Kanıt Kanunu çalışır!⟦166⟧ Yapmayın!⟦167⟧İddia makamının şikayetlerine
+rağmen...⟦168⟧Anlaşılan bu kanıt, Kanıt Kanunu'nun ilk kuralını karşılıyor.⟦169⟧Ancak...⟦170⟧Anlaşılan aleyhinize bir suçlama daha var, tanık.⟦171⟧Suçluların doğru yargılanması
+için her şeyi yaparım.⟦172⟧Kurbanın Ayakkabısı
+Mahkeme Kaydı'na eklendi.⟦173⟧Pekala, Bay Wright, tanığı
+çapraz sorguya alabilirsiniz!⟦174⟧
+⟦175⟧
+-- Kesin Kanıt --⟦176⟧
+@@ 43
+⟦1⟧Olay yerine bakmadığım o beş
+dakikadan söz etmeliydim.⟦2⟧
+@@ 44
+⟦1⟧Ve şimdi, kurbanın ayakkabısı
+meselesine gelelim...
+Bunu söylemedim mi...?⟦2⟧
+@@ 45
+⟦1⟧Bu ayakkabıda iki tür kan
+bulundu! Biri tabii ki
+kurbana ait.⟦2⟧
+@@ 46
+⟦1⟧Diğer kan grubu ise...
+şununla eşleşti: sanığın,
+Bayan Lana Skye'ın kanıyla!⟦2⟧
+@@ 47
+⟦1⟧Bu ayakkabı bunu kanıtlıyor!
+Kusursuz, kesin bir
+kanıt!⟦2⟧
+@@ 48
+⟦1⟧(Bu ⟦2⟧epey sinsice, kanıtı böyle
+saklamak!)⟦3⟧Bir avukatın yasayı silah olarak
+kullanmasında sinsilik yok!⟦4⟧Her neyse, bilim her zaman
+bizim yanımızda!⟦5⟧Unutmayın! ⟦6⟧Bilimsel inceleme
+geleceğin dalgası!⟦7⟧(Hmm...⟦8⟧ ⟦9⟧belki şu kanıtı
+⟦10⟧biraz daha yakından
+"incelemeliyim"...)⟦11⟧
+@@ 49
+⟦1⟧O beş dakikayı niye sakladınız?⟦2⟧Diyelim ki, insanların sadece
+sonuca bakmasını istedim.⟦3⟧Sonuca... mı?⟦4⟧Kaç kez söylemem gerek?⟦5⟧Başsavcı'nın kurbanı bıçakladığını
+kendi gözlerimle gördüm!⟦6⟧Bununla kıyaslanınca...⟦7⟧
+⟦8⟧Beş dakikalık bir "boşluk"
+hiçbir şey ifade etmez!⟦9⟧O zaman neden gerçeği söylemediniz?⟦10⟧Beni güldürmeyin!⟦11⟧Savcı denen şu aşağılık
+güruhun en güvenilmezleriyle
+uğraşıyoruz!⟦12⟧Sahte kanıtlar, ayarlanmış
+ifadeler, kanıt silme ve
+çarpıtma...⟦13⟧Canavarlarla savaşırken akla
+gelen her numarayı
+kullanmak gerekir!⟦14⟧(Sanık yaptığını kabul ederken
+bunlar mı yani?)⟦15⟧Ama yalan ifade en aşağılık
+suç, Bayan Starr.⟦16⟧Hadi şunu bitirelim.⟦17⟧
+@@ 50
+⟦1⟧Bu ayakkabıyı olay yerinde
+mi buldunuz?⟦2⟧Başsavcı'yı gözaltına aldım ve
+Emniyet Müdürlüğü'ne haber
+verdim...⟦3⟧Polis gelene kadar bir işe
+yaramak istedim.⟦4⟧Yani eğitimsiz bir köpek gibi
+bir ayakkabıyla sıvıştınız!⟦5⟧Biri Başsavcı'nın suçunu
+silmesinden korktum.⟦6⟧Böyle bir şey olursa bu ayakkabı
+gizli silahım olacaktı.⟦7⟧Şu şık sepeti görüyor
+musunuz...?⟦8⟧Bu ⟦9⟧sepet⟦10⟧ sadece yemek
+kut⟦11⟧ularını taşımaz, ⟦12⟧baylar!⟦13⟧(Yemek çantanız adına çok sevindim.)⟦14⟧Her neyse, olay yerinden
+değerli bir kanıtı kaldırdınız.⟦15⟧Şimdi, sonra ne yaptığınızı
+anlatın.⟦16⟧
+@@ 51
+⟦1⟧Yani, adli tıp birimine mi
+götürdünüz?⟦2⟧Mahkemede kanıt olarak sunulacak
+bir şeyin onaylanması gerekir.⟦3⟧Bunun için kanıtı bir adli tıp uzmanı...⟦4⟧ incelemeli.⟦5⟧(Eski dedektif olduğu için
+küçük darbesini yanına
+kar bıraktı...)⟦6⟧Ayakkabıda kan lekeleri var sanırım.⟦7⟧Şey,⟦8⟧ adam bıçaklandı sonuçta.⟦9⟧Ve o kan kurban Dedektif
+Goodman'a mı aitti?⟦10⟧Dediğim gibi, ayakkabıda ⟦11⟧iki
+tür kan⟦12⟧ bulundu.⟦13⟧
+@@ 52
+⟦1⟧Kan testiyle, kanın sanığa
+ait olduğu kesin olarak
+söylenemez!⟦2⟧Kan testinden anlar mısın ki sen, çaylak?⟦3⟧Ha...⟦4⟧H⟦5⟧adi, ⟦6⟧k⟦7⟧onuş ⟦8⟧artık!⟦9⟧Şey, ⟦10⟧yani...⟦11⟧
+⟦12⟧Kan grubu dört çeşittir...⟦13⟧
+⟦14⟧A,⟦15⟧ B,⟦16⟧ O,⟦17⟧ ve AB...⟦18⟧Ancak!⟦19⟧Kan ⟦20⟧testiyle, ⟦21⟧bir cinayetin
+⟦22⟧soğukkanlılıkla⟦23⟧işlenip
+işlenmediği...⟦24⟧ anlaşılmaz!⟦25⟧...⟦26⟧...⟦27⟧...⟦28⟧
+⟦29⟧Bu sadece bir deyim,
+Bay Wright.⟦30⟧Aslında,⟦31⟧ milyonlarca türü
+ayırt edebiliyoruz,⟦32⟧
+eldeki tüm kan testiyle.⟦33⟧Yani her kan örneğini aşağı
+yukarı tek bir kişiye
+daraltabiliriz!⟦34⟧Öyle duydum.⟦35⟧Ç-Çok kesin bir şey bu...⟦36⟧⟦37⟧Biraz daha vaktim olsaydı,
+DNA test sonuçlarını da
+alırdım...⟦38⟧Ama kanın Bayan Lana
+Skye'a ait olmama ihtimali
+çok düşükmüş.⟦39⟧Hmm...⟦40⟧ ⟦41⟧Demek sanığın kanı
+kurbanın ayakkabısında
+bulundu...⟦42⟧Bu, onu Dedektif Goodman'ın
+ölümüne doğrudan bağlıyor!⟦43⟧(Bunu diyeceğinden
+korkuyordum...)⟦44⟧
+@@ 53
+⟦1⟧(Bu kanıtı savaşmadan kabul etmem!)⟦2⟧Baharatlı Balık Bağırsağı
+sipariş etmiştin, değil mi?⟦3⟧...!⟦4⟧Kimi acı sever,
+Bay Wright.⟦5⟧Mesela müvekkiliniz.⟦6⟧
+O kadar başı dertte ki bir
+kazan çorba yapılır.⟦7⟧Bay Wright!⟦8⟧
+⟦9⟧Bu ayakkabıyla ilgili bir
+sorun var mı, yok mu!?⟦10⟧Sorun mu...?⟦11⟧(Bu çok önemli!⟦12⟧
+Kurbanın ayakkabısında
+bir sorun mu var?)⟦13⟧
+⟦14⟧
+@@ 54
+⟦1⟧(Hayır...⟦2⟧ hiçbir şey yok.⟦3⟧
+Üstelik rastgele saldırırsam
+davama zarar veririm.)⟦4⟧Hadi, Bay Wright! Bir şey
+bulacağınızdan eminim!⟦5⟧Ağzınızdan çıkıverecek
+bir çelişki olsun yeter!⟦6⟧Bugün ağzımdan çıkanı
+kulağım duysun diye
+dikkat ediyorum.⟦7⟧
+@@ 55
+⟦1⟧Yanlış görmüyorsam...⟦2⟧Bu kanıtta tek bir önemli
+sorun var diyebilirim...⟦3⟧
+⟦4⟧Apaçık bir çelişki!⟦5⟧Gözlerindeki o parıltı...⟦6⟧
+⟦7⟧Henüz gençsin, çaylak.⟦8⟧Sana şimdi Baharatlı Balık Bağırsağı ısmarlardım ama acısına dayanamazsın zaten!⟦9⟧⟦10⟧Bay Wright'ın ne diyeceğini
+dinleyelim!⟦11⟧Kurbanın ayakkabısında
+çelişkili olan ne?⟦12⟧Bu kanıttaki sorunu
+bize gösterin! ⟦13⟧
+@@ 56
+⟦1⟧Bu kanıttaki
+sorun... ⟦2⟧burada!⟦3⟧Nerede?⟦4⟧Ii...⟦5⟧O parmağı al da kendi
+kafana doğrult, Bay Wright.⟦6⟧(Hmm...⟦7⟧ o değilmiş galiba.)⟦8⟧
+@@ 57
+⟦1⟧Bay Wright, ⟦2⟧bu konuda
+bilimsel olalım!⟦3⟧
+Kanıtı inceleyin!⟦4⟧Tahmin ettiğim gibi,
+zaman kaybı.⟦5⟧Pekala, güzel bir mola oldu.⟦6⟧
+⟦7⟧İfadeye geri dönelim,
+olur mu?⟦8⟧
+@@ 58
+⟦1⟧Fark ettiniz mi bilmem...⟦2⟧
+⟦3⟧bu ayakkabının
+tabanında ⟦4⟧kan⟦5⟧ var!⟦6⟧Benimle uğraşma, çaylak...⟦7⟧Yoksa ⟦8⟧ben⟦9⟧ senin ⟦10⟧kanını
+ayakkabımın ⟦11⟧tabanına⟦12⟧
+bulaştırırım!⟦13⟧Hmm...⟦14⟧ Ayakkabının tabanında epey kan var gerçekten.⟦15⟧⟦16⟧Mantıklı.⟦17⟧ Kurban bıçakla
+öldürüldü!⟦18⟧Ayakkabı tabanındaki kanda
+çelişkili ne olabilir ki!?⟦19⟧
+@@ 59
+⟦1⟧...⟦2⟧Sizin ayakkabınızda da kan vardır...⟦3⟧ ayağınıza kurşunu kendiniz sıktınız!⟦4⟧Ahhh...⟦5⟧Size ⟦6⟧bir ⟦7⟧köfte ezmesi mi,
+yoksa bot⟦8⟧ topuğumla ezilmek
+mi istersiniz,⟦9⟧ Bay Wright!?⟦10⟧(Vay be...⟦11⟧ amma zor kitle.)⟦12⟧
+@@ 60
+⟦1⟧Ne yazık ki size...⟦2⟧
+⟦3⟧bu ayakkabı kusursuz bir
+kanıt olmaktan çok uzak!⟦4⟧Ne!?⟦5⟧Bu ayakkabı, bildiklerimizle çelişiyor!⟦6⟧⟦7⟧
+Bu ayakkabı olaya uymuyor!⟦8⟧Sessizlik!⟦9⟧ Sessizlik!⟦10⟧Bu ayakkabıda bir çelişki mi var diyorsunuz?⟦11⟧Dediğim gibi, ayakkabı olay
+yerine dair bildiklerimizle
+uyuşmuyor.⟦12⟧Pekala, Bay Wright ayakkabıya ne diyecek, dinleyelim!⟦13⟧Bu ayakkabının neresi bildiklerimizle çelişiyor?⟦14⟧Bu kanıttaki sorunu
+bize gösterin! ⟦15⟧
+@@ 61
+⟦1⟧Sorun⟦2⟧
+⟦3⟧tam da... ⟦4⟧ayak izinde⟦5⟧.⟦6⟧Ayak...⟦7⟧ izi mi?⟦8⟧Dikkat edin, kurbanın
+ayakkabısının tabanı kanla
+kaplı.⟦9⟧O zaman...⟦10⟧ garip değil mi?⟦11⟧Niye hiç kanlı ayak izi olay yerinde bulunmadı!?⟦12⟧⟦13⟧⟦14⟧⟦15⟧Aha!⟦16⟧Gördüğünüz gibi...⟦17⟧Olay yerinde böyle ayak
+izlerinden hiçbir iz
+bulunamadı!⟦18⟧Bu ayak⟦19⟧kabı iddia⟦20⟧nızla
+⟦21⟧doğrudan ⟦22⟧çelişiyor!⟦23⟧Fotoğraf zeminin sadece bir
+kısmını gösteriyor, ⟦24⟧yani
+⟦25⟧orada⟦26⟧kanlı ⟦27⟧izler ⟦28⟧olabilir.⟦29⟧O zaman nerede, Bay
+Edgeworth? Çünkü...⟦30⟧Olay yerini inceledik ve ⟦31⟧
+⟦32⟧hiç⟦33⟧ böyle⟦34⟧ bir şey⟦35⟧ bulamadık!⟦36⟧Sessizlik!⟦37⟧ Sessizlik!⟦38⟧ Sessizlik!⟦39⟧
+⟦40⟧Peki, tanık!?⟦41⟧Ne!?⟦42⟧ Ha? ⟦43⟧Ben,⟦44⟧ ee...⟦45⟧Aferin⟦46⟧ size, Bay Wright!⟦47⟧
+⟦48⟧Ama...⟦49⟧Ayak izinin olmayışı
+bir çelişki, bu doğru...⟦50⟧Ama o zaman niye ayak izi olmadığını sormalıyız!⟦51⟧Ah!⟦52⟧Bu doğru!⟦53⟧ Ayak izinin olmamasının
+bir nedeni olmalı!⟦54⟧Düşünün, ⟦55⟧Bay Wright, ⟦56⟧düşünün!⟦57⟧...⟦58⟧Hey, niye orada olmadığını bilmiyorum. ⟦59⟧Ben sadece çelişki bulmakta
+iyiyim.⟦60⟧Ne!?⟦61⟧Anlıyorum...⟦62⟧
+⟦63⟧Şimdi anladım!⟦64⟧(Neyi ⟦65⟧anladı!?)⟦66⟧Tanığımız sandığımdan çok
+daha kurnazmış!⟦67⟧Sonuna kadar kandırıldık!⟦68⟧Ama ayağı kaydı!⟦69⟧ İfadesinde gerçeğe dair
+hayati bir ipucu
+var...⟦70⟧N-Nasıl yani?⟦71⟧⟦72⟧Sanığı nasıl yakaladığını
+anlattığı ana bir geri
+dönün...⟦73⟧Başsavcı direnmeye çalıştı
+ama çabaları boşunaydı.⟦74⟧Ellerimi savurdu, bir yağ
+varilini tekmeleyip devirdi...⟦75⟧Ah, güzel ama
+ölümcül!⟦76⟧ Tam bir avcı bu!⟦77⟧
+Bir leopar kadın!⟦78⟧ Grrr!⟦79⟧Normalde soğukkanlı olan
+başsavcı için bunu tuhaf
+bulmuştum.⟦80⟧(Aynen öyle!)⟦81⟧Şimdi, tanık.⟦82⟧ Çok basit bir soru
+sormama izin verin.⟦83⟧Şu "yağ varili"...⟦84⟧
+⟦85⟧boş muydu?⟦86⟧...⟦87⟧
+⟦88⟧Ha,⟦89⟧ şu mu,⟦90⟧ hmm?⟦91⟧Tavrınızı pek beğendiğimi
+söyleyemem, Bay Edgeworth.⟦92⟧Gerçi anlaşılan yemek kutusu fabrikasının en yavaş bandı değilsiniz.⟦93⟧Tanık!⟦94⟧ P-Peki?⟦95⟧ Yağ varili boş muydu...?⟦96⟧⟦97⟧⟦98⟧Başsavcının devirdiği
+yağ varili...⟦99⟧
+⟦100⟧ağzına kadar suyla
+doluydu.⟦101⟧S-Su?⟦102⟧⟦103⟧⟦104⟧
+(Bu ne demek?)⟦105⟧Daha anlamadınız mı,
+Bay Wright?⟦106⟧Onu devirmesinin gerçek
+nedenini öğrenmek ister misiniz?⟦107⟧
+⟦108⟧Bunun ⟦109⟧GERÇEK ⟦110⟧nedenini?⟦111⟧Aaaa haaaaah!⟦112⟧
+⟦113⟧Yoksa ⟦114⟧onu mu kastediyorsunuz...!⟦115⟧Evet, sanık o yağ varilini
+yalnızca tek bir sebeple
+devirdi!⟦116⟧Onun ⟦117⟧aleyhine ⟦118⟧delil olacak
+kan lekelerini⟦119⟧ ortadan ⟦120⟧
+kaldırmak için!⟦121⟧Ne⟦122⟧eeeeeeeeeh!⟦123⟧Bu her şeyi güzelce
+bağlıyor!⟦124⟧Kurbanın ayakkabısında kalan
+kan lekeleri onu bu cinayete
+çok net biçimde bağlıyor!⟦125⟧Sonra işi bitirince, ele verecek izleri silmek için yağ varilini devirdi!⟦126⟧Vay, bu tam bir savcı
+marifeti... ⟦127⟧kanıt silmek!⟦128⟧(Aklıma geldi...⟦129⟧ ⟦130⟧Bayan Skye'ın
+sağ eli yaralıydı...)⟦131⟧(Onu bıçaklarken kendini
+kestiğini söylememiş miydi...?)⟦132⟧Demek o zaman... ⟦133⟧ablamın
+kanı ayakkabıya bulaştı...?⟦134⟧Neyse...⟦135⟧
+⟦136⟧Bu davayı uzatmak için
+bir neden görmüyorum.⟦137⟧B-Bay Wright!⟦138⟧ Bir şey yapın!⟦139⟧⟦140⟧
+Lütfen!⟦141⟧⟦142⟧N-Ne!?⟦143⟧ Ne yapabilirim ki?⟦144⟧⟦145⟧⟦146⟧Ablanız suçu itiraf etti,⟦147⟧
+üstelik örtbas etmeye
+çalıştı!⟦148⟧A-⟦149⟧ama...⟦150⟧Yeter.⟦151⟧Daha fazla tartışmaya
+gerek yok.⟦152⟧
+⟦153⟧Karar, Sayın Yargıç!⟦154⟧Pekala...⟦155⟧Ama Angel Starr iddia
+makamının tarafında!⟦156⟧Su olayı yalan olabilir!⟦157⟧⟦158⟧⟦159⟧⟦160⟧Bu mahkeme, sanık Bayan
+Lana Skye'ı...⟦161⟧Küçük kız...⟦162⟧
+⟦163⟧Az önce ne dedin?⟦164⟧Ha...?⟦165⟧⟦166⟧
+B-Ben mi?⟦167⟧⟦168⟧Yani ben,⟦169⟧ ⟦170⟧Angel
+Starr... ⟦171⟧iddia makamından
+mıyım diyorsun?⟦172⟧E-Evet,⟦173⟧ öylesiniz!⟦174⟧⟦175⟧Yani ablam kanlı ayak izlerini silip kanıt mı saklamış!⟦176⟧⟦177⟧Eh.⟦178⟧Doydun sanmıştım ama
+gel gör ki ikinci porsiyon
+istiyorsun!⟦179⟧Bir yemek kutusu daha...⟦180⟧
+⟦181⟧Bir ⟦182⟧yemek kutusu, adı ⟦183⟧"kanıt"!⟦184⟧B-Bir dakika...⟦185⟧ Tanık,⟦186⟧ sakın başka bir şeyiniz daha var demeyin?⟦187⟧⟦188⟧Müzakere zamanı geçti.⟦189⟧Bir söz daha ederseniz,
+mahkemeye saygısızlıktan
+cezalandırılırsınız!⟦190⟧Tehditleriniz
+⟦191⟧Kusturma Kraliçesi'ni korkutmaz!⟦192⟧Şu⟦193⟧na ba⟦194⟧kın!!!⟦195⟧Bir fotoğraf...?⟦196⟧Biri cüret edip de şunu
+iddia ederse diye sakladım...⟦197⟧beyaz ayakkabının kurbana
+ait olmadığını!⟦198⟧H⟦199⟧mm...⟦200⟧
+⟦201⟧Bu kanıtta hata payı
+görmüyorum.⟦202⟧B-Bay Wright,⟦203⟧ durun!⟦204⟧⟦205⟧
+Fotoğraftaki asfalta bakın!⟦206⟧Hey!⟦207⟧
+⟦208⟧Bu ⟦209⟧açıkça ⟦210⟧ıslak!⟦211⟧Mahkemenin aklındaki son
+şüphe izini de silerek.⟦212⟧Cinayetten hemen sonra olay
+yeri suyla yıkanmış!⟦213⟧Ü-Üzgünüm,⟦214⟧ Bay Wright.⟦215⟧Ben...⟦216⟧⟦217⟧
+Hiç yardımım dokunmadı galiba.⟦218⟧(Senin suçun değil...⟦219⟧
+Bu davayı kazanamayacağımı
+baştan beri biliyordum.)⟦220⟧(Ayrıca...⟦221⟧ galiba bu zaten
+
+⟦222⟧abla⟦223⟧nın istediğiydi!)⟦224⟧(...)⟦225⟧(Üzgünüm, ⟦226⟧Mia...)⟦227⟧...⟦228⟧...⟦229⟧...⟦230⟧
+⟦231⟧
+⟦232⟧Wright...⟦233⟧ ıslak ya da değil...⟦234⟧     Pes etmek için
+     acele etme...⟦235⟧.⟦236⟧..!⟦237⟧    Asfalttan kalk...⟦238⟧
+bir kere daha iyice bak...⟦239⟧    Pes etme...⟦240⟧
+    Son ana kadar.⟦241⟧(Bu ⟦242⟧son kanıt...)⟦243⟧Pekala!⟦244⟧ Bu kez kararı kesin
+olarak açıklamak
+istiyorum!⟦245⟧Sayın Yargıç, durun!⟦246⟧Size ne oluyor böyle!?⟦247⟧
+Kararlarımı huzur içinde
+veremeyecek miyim artık!?⟦248⟧Her neyse, bekleyemez mi?⟦249⟧H-Hayır,⟦250⟧ bekleyemez.⟦251⟧⟦252⟧
+O zaman çok geç olacak!⟦253⟧Şu fotoğrafa bakın,
+⟦254⟧en son sunulana...⟦255⟧Bu dava bitmedi...⟦256⟧
+⟦257⟧tüm ⟦258⟧kanıtlar ⟦259⟧gereken
+özenle in⟦260⟧cele⟦261⟧nene⟦262⟧ kadar!⟦263⟧Yani, Wright...⟦264⟧Yani bu son kanıtta bir sorun mu var diyorsun?⟦265⟧⟦266⟧Evet!⟦267⟧
+⟦268⟧(Sonra düşünürüm!)⟦269⟧Evet,⟦270⟧ bir sorun var!⟦271⟧
+⟦272⟧(Doğru ya da yanlış, buna
+devam etmeliyim!)⟦273⟧
+@@ 62
+⟦1⟧Buraya kadar geldiğimize göre her iddiayı dinleyelim bari.⟦2⟧Pekala, Bay Wright.⟦3⟧Mahkemeye bu fotoğraftaki
+sorunu gösterin!⟦4⟧
+@@ 63
+⟦1⟧Şey...⟦2⟧ burada herhalde!⟦3⟧
+Sizce de öyle değil mi?⟦4⟧Bay Wright, yaşça büyüğünüz
+olarak size bir öğüt
+vereyim...⟦5⟧Bir şeyi işaret ederken en
+azından gözlerinizi açık
+tutmayı unutmayın, olur mu?⟦6⟧Blöfünüzü kimse yutmadı diyor galiba,⟦7⟧ Bay Wright!⟦8⟧Gözlerinizi açın, Bay Wright!⟦9⟧
+Bilimsel düşünün!
+⟦10⟧
+@@ 64
+⟦1⟧Bu fotoğraftaki
+sorun...⟦2⟧ ⟦3⟧tam ⟦4⟧burada!⟦5⟧Bu da ne...?⟦6⟧Arabanın
+⟦7⟧susturucusundan⟦8⟧!⟦9⟧Bir dakika, Bay Edgeworth!⟦10⟧Sayın⟦11⟧ Yargıç?⟦12⟧Az önce ⟦13⟧"⟦14⟧susturucu⟦15⟧"...⟦16⟧Ama bu fotoğrafta susturucu
+ya da atkı gibi bir şeyin
+izini göremiyorum!⟦17⟧...⟦18⟧Susturucu hem de araba ya da motosiklet parçasıdır, Sayın Yargıç.⟦19⟧Şöyle düşünün...⟦20⟧
+⟦21⟧egzoz sisteminin parçası.⟦22⟧
+Bir boru...⟦23⟧Anlıyorum!⟦24⟧ Ve...⟦25⟧ anlıyorum!⟦26⟧Arabanın susturucusundan
+⟦27⟧sarkan şu şüpheli görünümlü
+bez parçası nedir?⟦28⟧Hıh!⟦29⟧
+⟦30⟧Susturucudan bir şey
+⟦31⟧sarkıyorsa ne olmuş!⟦32⟧Bunun bu davayla ne ilgisi var?⟦33⟧⟦34⟧
+Hiç!⟦35⟧ Ama hiç!⟦36⟧Üzgünüm, Bayan Starr...⟦37⟧
+⟦38⟧Ama o kadar kolay
+olmayacak!⟦39⟧Aslında bunun davada niye önemli olduğunu zaten kendiniz söylediniz...⟦40⟧İfadenizde bunu açıkça
+söylediniz!!!⟦41⟧N-⟦42⟧ne!?⟦43⟧
+@@ 65
+⟦1⟧Bay Wright'ın aklından
+neler geçtiğini dinleyelim!⟦2⟧Susturucudaki bezin davayla neden ilgili olduğunu bize anlatın.⟦3⟧
+@@ 66
+⟦1⟧Peki, Sayın Yargıç?⟦2⟧
+Bu⟦3⟧ konuda ne ⟦4⟧hissediyorsunuz?⟦5⟧Aslında hiç iyi
+hissetmiyorum.⟦6⟧ ⟦7⟧Başım
+zonkluyor...⟦8⟧Hayır,⟦9⟧ hayır,⟦10⟧ demek istediğim,⟦11⟧ bu konuda
+ne düşündüğünüzü...⟦12⟧Başımın ağrısının nedeni sizsiniz, Bay Wright!⟦13⟧Bu bez, arabanın
+"susturucusunda" bulundu,
+değil mi...?⟦14⟧Susturucu...⟦15⟧ susturucu...⟦16⟧
+Bu kelimeyi yakın zamanda
+nerede duydum?⟦17⟧Susturucu⟦18⟧...⟦19⟧
+@@ 67
+⟦1⟧Bayan Starr!⟦2⟧Mahkemeye ifadenizi
+hatırlatın...⟦3⟧Ah, evet.⟦4⟧
+⟦5⟧Onu tutuklarken ⟦6⟧susturucudan⟦7⟧!⟦8⟧Ben de atkı sandım,
+ilk ifademde kafamı
+karıştıran buydu!⟦9⟧Susturucu⟦10⟧! ⟦11⟧Ah!⟦12⟧
+⟦13⟧Yeeaa⟦14⟧aaargh!⟦15⟧Duyduğunuz "susturucu"
+sözü...⟦16⟧aslında ⟦17⟧şu egzoz⟦18⟧
+borusu muydu⟦19⟧!?⟦20⟧Öyleyse!⟦21⟧Bu⟦22⟧ demek ki ⟦23⟧bu bez ⟦24⟧parçası
+⟦25⟧çok ⟦26⟧önemli bir ⟦27⟧kanıt!⟦28⟧Ah...⟦29⟧
+⟦30⟧Vuuu⟦31⟧uuuu⟦32⟧uuuuu⟦33⟧
+uuuuuu⟦34⟧uuuuuu⟦35⟧rrgh!⟦36⟧Hmm...⟦37⟧⟦38⟧ Davayı erteleyeceğiz sanırım.⟦39⟧Ert...⟦40⟧ ⟦41⟧Ertelemek mi!?⟦42⟧Şu bez parçasını merak ediyorum da.⟦43⟧⟦44⟧Burada cevapsız bir soru
+bırakırsak hukuka haksızlık
+ederiz!⟦45⟧Olay yerindeki arabayı derhal
+inceletin ve o bezi bana
+getirin!⟦46⟧Karar, tüm kanıtları
+gördükten sonra
+verilecek.⟦47⟧Anlaştık mı...?⟦48⟧...⟦49⟧
+⟦50⟧Sanırım.⟦51⟧(Oh be...⟦52⟧ ucuz atlattık.)⟦53⟧(Ama...⟦54⟧ başardık...⟦55⟧
+⟦56⟧en azından şimdilik!)⟦57⟧Mahkeme otuz dakika ara
+verecek!⟦58⟧Sonuçta öğle yemeği vakti!⟦59⟧(Yine mi acıktı!?)⟦60⟧
+
+              Devam edecek.⟦61⟧
+@@ 69
+⟦1⟧Yeter!⟦2⟧Duruşmayı daha fazla uzatmaya gerek görmüyorum.⟦3⟧Savunma, mahkemeyi iddia
+makamının savından şüpheye
+düşürecek neden sunamadı!⟦4⟧Bu mahkeme, sanık Bayan
+Lana Skye'ı...⟦5⟧Sanık derhal teslim olacak,⟦6⟧bir ay içinde üst mahkemede yargılanana kadar tutuklu bulunduracaktır.⟦7⟧Bu kadar.⟦8⟧
+Duruşma bitmiştir!⟦9⟧

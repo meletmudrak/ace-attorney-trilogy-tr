@@ -1,0 +1,308 @@
+@@ 0
+Boğulma
+@@ 1
+Elektrik çarpması
+@@ 2
+Hipotermi
+@@ 3
+Tek başıma hallederim.
+@@ 4
+Yardıma ihtiyacım var.
+@@ 5
+Buluşma saati hakkında
+@@ 6
+Eczacılık Bölümü hakkında
+@@ 7
+Boş ver
+@@ 8
+Cinayet yöntemini kanıtla
+@@ 9
+Şu an olmaz
+@@ 10
+Daha fazla ayrıntı iste
+@@ 11
+Boş ver gitsin
+@@ 12
+Elbette önemli!
+@@ 13
+Elbette önemli değil!
+@@ 14
+Çelişkiyi göster
+@@ 15
+Ayrıntı için sıkıştır
+@@ 16
+Hiçbir şey duymamış.
+@@ 17
+Müzik dinliyormuş.
+@@ 18
+Şimşek çakmış.
+@@ 19
+Bekle ve gör
+@@ 20
+Sıkıştırmayı sürdür
+@@ 21
+Biraz daha sıkıştır
+@@ 22
+Geri çekil
+@@ 23
+size sırılsıklam aşık.
+@@ 24
+o kolye yüzünden.
+@@ 25
+sizi susturmak için.
+@@ 26
+Davasını al
+@@ 27
+Davasını reddet
+@@ 28
+derin uykudaydı.
+@@ 29
+tuvaletteydi.
+@@ 30
+baygındı.
+@@ 31
+Daha çok sıkıştır
+@@ 32
+Boş ver
+@@ 33
+Bu kadar yeter
+@@ 34
+Sensör hakkında
+@@ 35
+Bilgisayar hakkında
+@@ 36
+"Gözünüz mü kamaştı?"
+@@ 37
+"Atmey Dövüş Stili mi?"
+@@ 38
+Zaman kaybıydı.
+@@ 39
+Çok önemliydi.
+@@ 40
+Bay Atmey As Dedektif değil!
+@@ 41
+bu Bay Atmey bir sahtekar!
+@@ 42
+Bay Atmey, Mask☆DeMasque!
+@@ 43
+tam burada!
+@@ 44
+henüz bulunamadı!
+@@ 45
+Gereken her şey elimde.
+@@ 46
+Elimde hiçbir şey yok.
+@@ 47
+Gördüklerimi anlatayım
+@@ 48
+Urnadaki izleri göster
+@@ 49
+Henüz kanıtlayamam
+@@ 50
+Başka birinin adını ver
+@@ 51
+Tekrar düşün
+@@ 52
+Hayır, kanıtım yok.
+@@ 53
+Evet, kanıtım var.
+@@ 54
+Kovulduktan sonraki hayat
+@@ 55
+Neden kovulduğu
+@@ 56
+Hiçbir şey söyleme
+@@ 57
+Pek sayılmaz.
+@@ 58
+Evet, yapar.
+@@ 59
+Kanıtlayabilirim elbette.
+@@ 60
+Henüz hazır değilim.
+@@ 61
+İstemeden oldu.
+@@ 62
+Güvenliği çağırmak için.
+@@ 63
+Ne işe yaradığını anlamak.
+@@ 64
+Suç ortağının adını ver
+@@ 65
+Vazgeç
+@@ 66
+Hem de nasıl var.
+@@ 67
+Gördüğüm kadarıyla yok.
+@@ 68
+bir As Dedektif.
+@@ 69
+Mask☆DeMasque.
+@@ 70
+bir şantajcı.
+@@ 71
+kanıtlayabilirim.
+@@ 72
+kanıtlayamam.
+@@ 73
+Kanıtla ispatla
+@@ 74
+Kanıtlayamam
+@@ 75
+İlaç poşetini sor
+@@ 76
+Sağlık sigortasını sor
+@@ 77
+İlaç meselesinin üstüne git
+@@ 78
+Önlük askılarını sor
+@@ 79
+Garsonun sırtını sor
+@@ 80
+Araya gir
+@@ 81
+Sineye çek
+@@ 82
+Bay Kudo bir hata yaptı.
+@@ 83
+Kulak doktoru hata yaptı.
+@@ 84
+Kurban sahteydi.
+@@ 85
+Hiçbir şey sorma.
+@@ 86
+Kaç dakika sonra?
+@@ 87
+Saat kaçtı?
+@@ 88
+Tres Bien'in dışı
+@@ 89
+Tres Bien'in içi
+@@ 90
+Baştan başla
+@@ 91
+Daha fazla kanıt sun
+@@ 92
+Başka bir yer seç
+@@ 93
+Maggey'nin yaptığını sor
+@@ 94
+Yoksa ne olurdu diye sor
+@@ 95
+İfadeyi değiştirt
+@@ 96
+Bay Armstrong'un yağları.
+@@ 97
+kurbanın kulak ilacı.
+@@ 98
+potasyum siyanür.
+@@ 99
+tanığın fotoğrafı.
+@@ 100
+bagajdaki ceset.
+@@ 101
+tanığın ifadesi.
+@@ 102
+Buna inandım.
+@@ 103
+Bu tutmuyor.
+@@ 104
+tesadüfen oradan geçiyordu.
+@@ 105
+cesedi oraya kendi koydu.
+@@ 106
+arabanın sahibi o.
+@@ 107
+Onu daha çok sıkıştır
+@@ 108
+İfadeye eklet
+@@ 109
+Önemli değil
+@@ 110
+Önemli
+@@ 111
+Burada dur
+@@ 112
+Kusursuz.
+@@ 113
+Bir çelişki var.
+@@ 114
+Şimdi olmaz.
+@@ 115
+Niye kimseyi aramadın?
+@@ 116
+Köprüye niye gittin?
+@@ 117
+Eskize bak
+@@ 118
+Evet, yapabilirim.
+@@ 119
+Hayır, bu imkansız.
+@@ 120
+Hazakura Tapınağı'ndaydın.
+@@ 121
+İç Tapınak'taydın.
+@@ 122
+İki kişiydiniz.
+@@ 123
+Adli tıpçılık oyna
+@@ 124
+Sonraya sakla
+@@ 125
+Sorun değil
+@@ 126
+Bir şey var...
+@@ 127
+Boş ver
+@@ 128
+Kar motosikleti hakkında
+@@ 129
+İzler hakkında
+@@ 130
+Çok önemli.
+@@ 131
+Önemli değil.
+@@ 132
+hiçbir şeyin kanıtı değil.
+@@ 133
+tam bir çelişki.
+@@ 134
+tam olarak olanlar.
+@@ 135
+Yeniden düşün
+@@ 136
+Başka bir şeyi göster
+@@ 137
+Başka bir kanıt sun
+@@ 138
+Mümkün değil
+@@ 139
+Bir tane vardı...
+@@ 140
+İç Tapınak'ta.
+@@ 141
+Hazakura Tapınağı'nda.
+@@ 142
+tam bu salonda.
+@@ 143
+Onu rahat bırak
+@@ 144
+Ne diye çığlık attı?
+@@ 145
+"Son umudum"
+@@ 146
+Bekle ve gör
+@@ 147
+Katil yazdı.
+@@ 148
+Suçu Maya'ya yıkmak için.
+@@ 149
+Katil onu fark etmedi.
+@@ 150
+Pearls'ü neşelendirmek
+@@ 151
+Godot'nun soruşturması
+@@ 152
+Bir çelişki var.
+@@ 153
+Kulağa doğru geliyor.

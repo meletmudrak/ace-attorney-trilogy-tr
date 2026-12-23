@@ -1,0 +1,204 @@
+@@ 0
+Phoenix Wright
+@@ 1
+Larry Butz
+@@ 2
+Mia Fey
+@@ 3
+Cinder Block
+@@ 4
+Cindy Stone
+@@ 5
+Zehirlendi
+@@ 6
+Sert bir cisim ile vuruldu
+@@ 9
+Cevap vermesini engelle
+@@ 11
+Evet
+@@ 12
+Daireye girdi
+@@ 14
+Saatin pillerini inceleyin
+@@ 16
+Saatin sesini dinleyin
+@@ 18
+Dedektif Gumshoe
+@@ 19
+Dedektif Suedeshoes
+@@ 20
+Dedektif Gumtree
+@@ 28
+Kabul et
+@@ 29
+Reddet
+@@ 32
+Eve git
+@@ 34
+Seni terk edemem
+@@ 36
+Neden bilmiyorum
+@@ 37
+Katil
+@@ 38
+Bayan May
+@@ 42
+Unuttum
+@@ 44
+Dedektif bir sahtekar!
+@@ 48
+Devam et
+@@ 59
+Bozuktu
+@@ 61
+Onu tuttun
+@@ 66
+May'i sorgulamaya devam edin
+@@ 68
+Pes et
+@@ 71
+Oda servisi
+@@ 72
+Yatak toplama
+@@ 73
+Bayan April May
+@@ 75
+Komi
+@@ 79
+Onu oku
+@@ 82
+Kontrol et
+@@ 85
+Onu zorla
+@@ 86
+Mahkemede beni savun
+@@ 90
+Marvin Grossberg
+@@ 102
+Sana bilgi tedarik ediyor
+@@ 103
+Senin patronun
+@@ 105
+Senin sevgilin
+@@ 106
+Siz sevgilisiniz
+@@ 118
+Daha da zorla
+@@ 125
+Sorun yok
+@@ 128
+Dene
+@@ 129
+ST1-703
+@@ 130
+ST1-307
+@@ 131
+ST1-370
+@@ 132
+Atla gitsin
+@@ 133
+Tekrar dinle
+@@ 139
+Biraz ara verin
+@@ 147
+Bilmiyorum
+@@ 148
+Takas
+@@ 149
+Takas etme
+@@ 151
+Biraz belirsiz
+@@ 158
+Onu izleyemezdi
+@@ 168
+Ortada kurban yoktu
+@@ 169
+Karavan orada
+@@ 178
+Kemiksiz bir biftek yedin
+@@ 181
+Sal Manella'ya tacizde bulunma
+@@ 182
+Bence yapabilirdin!
+@@ 194
+Geri dur
+@@ 203
+Otopsi raporu
+@@ 212
+Bence yoktu
+@@ 221
+Bayan Hart
+@@ 223
+Larry
+@@ 227
+Bu senin mi?
+@@ 233
+Onu bulduk
+@@ 236
+Burada
+@@ 246
+Bu kadar yeter
+@@ 247
+Devam et
+@@ 252
+Katil ve Hammond
+@@ 253
+Edgeworth ve katil
+@@ 254
+Edgeworth ve Hammond
+@@ 255
+Miles Edgeworth
+@@ 256
+Lotta Hart
+@@ 260
+Yanni Yogi
+@@ 261
+Manfred von Karma
+@@ 262
+Gregory Edgeworth
+@@ 263
+Robert Hammond
+@@ 269
+"Kurban Verileri"
+@@ 279
+Katil temkinliydi
+@@ 281
+Daha uygun bir zamana sakla
+@@ 285
+Olay yerine dokunma
+@@ 287
+Sorun yok!
+@@ 290
+Daha fazla sor
+@@ 299
+Bir sorun var
+@@ 308
+Sorun yok
+@@ 309
+Videoyu tekrar oynat
+@@ 316
+Talebi reddet
+@@ 319
+Unut gitsin
+@@ 320
+Kan lekesinin yeri
+@@ 324
+Parmak izi kontrol et
+@@ 325
+Numara gir
+@@ 326
+Dokunma
+@@ 329
+Daha fazla dinle
+@@ 330
+Dur
+@@ 333
+Bir tane daha var
+@@ 334
+Biliyor olabilirim...
+@@ 336
+Konum
+@@ 338
+Katil
+@@ 348
+Elbette

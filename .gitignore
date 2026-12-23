@@ -1,0 +1,13 @@
+# Oyundan cikarilan dosyalar: asla yukleme
+backup/
+src/
+tags/
+tr_ref/
+hazir_paket/
+bins/src_*
+__pycache__/
+*.pyc
+*.mdt
+*.dll
+*.assets
+yedek/

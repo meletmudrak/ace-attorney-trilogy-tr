@@ -1,0 +1,254 @@
+@@ 0
+Marvin Grossberg (Yaşı: 61)
+@@ 1
+Winston Payne (Yaşı: 49)
+@@ 2
+Phoenix Wright (Yaşı: 21)
+@@ 3
+Doug Swallow (Yaşı: 22)
+@@ 4
+Dahlia Hawthorne (Yaşı: 20)
+@@ 5
+Avukatlık Rozeti
+@@ 6
+Doug'ın Otopsi Raporu
+@@ 7
+Suç Fotoğrafı 1
+@@ 8
+Suç Fotoğrafı 2
+@@ 9
+Coldkiller X
+@@ 10
+Şemsiye
+@@ 11
+Phoenix'in İfadesi
+@@ 12
+Dahlia'nın Hediyesi
+@@ 13
+Gazete Kupürü
+@@ 14
+Öğrencilerin İfadesi
+@@ 15
+Polis Raporu
+@@ 16
+Godot (Yaşı: ??)
+@@ 17
+Phoenix Wright (Yaşı: 26)
+@@ 18
+Mia Fey (Merhum)
+@@ 19
+Maya Fey (Yaşı: 19)
+@@ 20
+Pearl Fey (Yaşı: 9)
+@@ 21
+Dick Gumshoe (Yaşı: 32)
+@@ 22
+Mask☆DeMasque (Yaşı: ??)
+@@ 23
+Luke Atmey (Yaşı: 34)
+@@ 24
+Ron DeLite (Yaşı: 23)
+@@ 25
+Desiree DeLite (Yaşı: 23)
+@@ 26
+Larry Butz (Yaşı: 25)
+@@ 27
+Kane Bullard (Yaşı: 48)
+@@ 28
+Magatama
+@@ 29
+Hazine Sergisi Afişi
+@@ 30
+Ami Fey'in Altın Heykeli
+@@ 31
+Kutsal Urna
+@@ 32
+DeMasque'ın Kartviziti
+@@ 33
+Shichishito
+@@ 34
+Kamera Verileri
+@@ 35
+Desiree'nin Mektubu
+@@ 36
+Güvenlik Kamerası Fotoğrafı
+@@ 37
+Şantaj Mektubu
+@@ 38
+Ron'un Cüzdanı
+@@ 39
+Anahtar Kart
+@@ 40
+CEO Odası Anahtar Kartı
+@@ 41
+Tanıtım Fotoğrafı
+@@ 42
+DeMasque'ın Broşu
+@@ 43
+CEO Odası Zili
+@@ 44
+Kane'in Listesi
+@@ 45
+Kane'in Otopsi Raporu
+@@ 46
+Zil Kaydı
+@@ 47
+Ron'un İfadesi
+@@ 48
+Boya İzleri
+@@ 49
+Urna Kutusu
+@@ 50
+Adrian Andrews (Yaşı: 24)
+@@ 56
+Maggey Byrde (Yaşı: 23)
+@@ 57
+Glen Elg (Yaşı: 28)
+@@ 58
+Victor Kudo (Yaşı: 68)
+@@ 59
+Jean Armstrong (Yaşı: 39)
+@@ 60
+Lisa Basil (Yaşı: ??)
+@@ 61
+Violetta (Yaşı: ??)
+@@ 62
+Viola Cadaverini (Yaşı: 25)
+@@ 63
+Bruto Cadaverini (Yaşı: 78)
+@@ 64
+Furio Tigre (Yaşı: 42)
+@@ 65
+Dergi Kupürü
+@@ 66
+Spor Gazetesi
+@@ 67
+İş İlanları
+@@ 68
+Öğle Menüsü
+@@ 69
+Küçük Şişe
+@@ 70
+Jean'in Borç Senedi
+@@ 71
+Scooter
+@@ 72
+Victor'un Notu
+@@ 73
+Glen'in Otopsi Raporu
+@@ 74
+Suç Fotoğrafı
+@@ 75
+Kahve Fincanı
+@@ 76
+Kurbanın Piyango Bileti
+@@ 77
+Tres Bien Krokisi
+@@ 78
+Kurbanın İlaç Poşeti
+@@ 79
+Önlük
+@@ 80
+Potasyum Siyanür
+@@ 81
+Victor'un İfadesi
+@@ 82
+Milyoner Radyo El İlanı
+@@ 83
+Gumshoe'nun Sefer Tası
+@@ 84
+Glen'in Takvimi
+@@ 85
+Kağıt Rozet
+@@ 86
+MC Bomber
+@@ 87
+Tamir Faturası
+@@ 88
+Viola'nın Tıbbi Belgeleri
+@@ 89
+Tres Bien Kibritleri
+@@ 90
+Kaybeden At Yarışı Biletleri
+@@ 96
+Diego Armando (Yaşı: 27)
+@@ 97
+Miles Edgeworth (Yaşı: 20)
+@@ 98
+Terry Fawles (Yaşı: 25)
+@@ 99
+Melissa Foster (Yaşı: 19)
+@@ 100
+Valerie Hawthorne (Yaşı: 23)
+@@ 101
+Dick Gumshoe (Yaşı: 26)
+@@ 102
+Dahlia Hawthorne (Merhum)
+@@ 103
+Valerie'nin Otopsi Raporu
+@@ 104
+Dusky Köprüsü Haritası
+@@ 105
+Kurbanın Notu
+@@ 106
+Atkı
+@@ 107
+Tanığın Fotoğrafı
+@@ 108
+Kamera
+@@ 109
+Elmas
+@@ 110
+Bikini (Yaşı: 48)
+@@ 111
+Elise Deauxnim (Yaşı: ??)
+@@ 112
+Elise Deauxnim (Yaşı: 49)
+@@ 113
+Iris (Yaşı: 25)
+@@ 114
+Laurice Deauxnim (Yaşı: 25)
+@@ 115
+Franziska von Karma (Yaşı: 19)
+@@ 116
+Miles Edgeworth (Yaşı: 26)
+@@ 117
+Morgan Fey (Yaşı: ??)
+@@ 118
+??? (Yaşı: ??)
+@@ 119
+"Oh! Cult!" Yılbaşı Sayısı
+@@ 120
+Hazakura Tapınağı Haritası
+@@ 121
+Asılı Parşömen
+@@ 122
+Elise'in Fotoğrafı
+@@ 123
+Iris'in Başlığı
+@@ 124
+Iris'e Not
+@@ 125
+Hava Durumu Verileri
+@@ 126
+Kurbanın Asası
+@@ 127
+Elise'in Otopsi Raporu
+@@ 128
+Iris'in İfadesi
+@@ 129
+İz Fotoğrafı
+@@ 130
+Larry'nin Eskizi
+@@ 131
+Kristal Küre
+@@ 132
+Kurain Usta Tılsımı
+@@ 133
+Yanmış Mektup
+@@ 138
+Hançer
+@@ 139
+Taş Fener
+@@ 140
+Dusky Köprüsü Fotoğrafı

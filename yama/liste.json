@@ -1,0 +1,1045 @@
+[
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/BG/bg02du.unity3d",
+  "fark": "GS1_BG_bg02du.unity3d.fark",
+  "sifreli": false,
+  "eski": "e8491a83ac1f004d0eb9985f31b140cf14dde2e6979ada3ac8ce8054417b4d03",
+  "yeni": "eac40900b13ab6837bb3402a601bdfb831de78448b3b2bfa638fccfd3c2a5fa7"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/BG/bg02eu.unity3d",
+  "fark": "GS1_BG_bg02eu.unity3d.fark",
+  "sifreli": false,
+  "eski": "7db539bf30d4f96441c3bcf5536bcb8732cd7b4c76b0601967c548ff18684f90",
+  "yeni": "94c465f77ac8e84746ada56deec6220ac9b68d0f6eb69ea6606e95c8620bee18"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/BG/bg030u.unity3d",
+  "fark": "GS1_BG_bg030u.unity3d.fark",
+  "sifreli": false,
+  "eski": "61c2bdf22520e266ec54b6bd4fd38673f482d99f9b581c357f94b4c63609f628",
+  "yeni": "4ce92a6304e9eadf912e513e14df0fc734171997306111073c19e3e286f3e093"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/BG/bg03du.unity3d",
+  "fark": "GS1_BG_bg03du.unity3d.fark",
+  "sifreli": false,
+  "eski": "9f3d5edbc9ffa982f562d8598572eac380901a96df3814ba0e8bbfd65d40d45f",
+  "yeni": "23ce343250f5be233ae72353a73fa44a42beca124aa0941e99c20bfe896ba4f6"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/BG/bg03fu.unity3d",
+  "fark": "GS1_BG_bg03fu.unity3d.fark",
+  "sifreli": false,
+  "eski": "f56c85136b757f1fad59da979d8215238552098db62f6ffa818b48438470be3c",
+  "yeni": "f09e6751563a1796d1694576e033a80e882e60462844769d75548396b6db721a"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/BG/bg0cbu.unity3d",
+  "fark": "GS1_BG_bg0cbu.unity3d.fark",
+  "sifreli": false,
+  "eski": "3dfa542dc398b83c4196974cd5d5ff4986b0cf7e5fd65bf3bfcd45b925aabc42",
+  "yeni": "8cb9b38b412b066aedf02eea01b72bba66c7b51fd6a5816f3946a291e98b37da"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/BG/bg0ccu.unity3d",
+  "fark": "GS1_BG_bg0ccu.unity3d.fark",
+  "sifreli": false,
+  "eski": "cfe233f4849e726f6c5e57c47ba916bb9ae3c0498a90f20522ba3209945b82bd",
+  "yeni": "97cf69cc00267527fe5cd602789bc69faca6ab0e211da6ef5b4fb9c1a19301e1"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/BG/bg0cdu.unity3d",
+  "fark": "GS1_BG_bg0cdu.unity3d.fark",
+  "sifreli": false,
+  "eski": "70c862b4120e4f0091d3251738071c7a2024111ae6c6b96c86213b11ebfc9a5f",
+  "yeni": "3fcc8c28f5e3ea1a1f319775577cde79c3148ef9d3fe116721a7bfd9ad031278"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/TextureAnmRelations/Etcs/animationset_etc002au.unity3d",
+  "fark": "GS1_TextureAnmRelations_Etcs_animationset_etc002au.unity3d.fark",
+  "sifreli": false,
+  "eski": "7b864e5659a69e73d2265eb5d02cbd3e2822915e01f5a7ff38da305fc41366db",
+  "yeni": "c11f6877e0c75f2eb577a6d2e640e192e5fa72aca64ed78775dcaf21c61be081"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/TextureAnmRelations/Etcs/animationset_etc002bu.unity3d",
+  "fark": "GS1_TextureAnmRelations_Etcs_animationset_etc002bu.unity3d.fark",
+  "sifreli": false,
+  "eski": "6209e4245b62178c3ec6882dc15ceb62af3eaed638cab2986e754bfdffabc765",
+  "yeni": "168a69e6d205ff86310608fcd8455762fe730868656aca8734a2c1183ab265a6"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/etc/etc014u.unity3d",
+  "fark": "GS1_etc_etc014u.unity3d.fark",
+  "sifreli": false,
+  "eski": "5337c3cb88d6ae6c967bcc4ebecf2805d94d9bc3c3f2f3c3fd0fda4fea0b2278",
+  "yeni": "89516aa08307ae96cfe8fa8067fcf93f0f7f35e282b1a3b060af7a81b7210891"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/etc/frame02u.unity3d",
+  "fark": "GS1_etc_frame02u.unity3d.fark",
+  "sifreli": false,
+  "eski": "3e2cecdcc96281c17fd5f8b2b9b9c2920ce0361e4234f8a1abfb07dd51db131d",
+  "yeni": "ffc24fe79b545b349511a774e6b6f1b7433480c0ad3e001890a9b6a06143a395"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/actionEditor_u.mdt",
+  "fark": "GS1_scenario_actionEditor_u.mdt.fark",
+  "sifreli": true,
+  "eski": "456d640916c3c36397b9f2400fe6f7466113296ce9dec54f9485db1fce713647",
+  "yeni": "63ce26015067f9cc9acd8fd37266a9c76c3ba3b144305be53399662d3a9621b2"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/ev0_mes_u.mdt",
+  "fark": "GS1_scenario_ev0_mes_u.mdt.fark",
+  "sifreli": true,
+  "eski": "bd01eef0274ed4e33a208147f1c4245ca55657cec6bad099a6d6b339e8d1e13f",
+  "yeni": "edf0a266f3cad67e9fafb4ee2a8832fac7e4cdb7e8a34a47a57a1b9dee41450c"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/gs1_ba_u.bin",
+  "fark": "GS1_scenario_gs1_ba_u.bin.fark",
+  "sifreli": true,
+  "eski": "645cacdff047193083241e64b1acd478ee3685ac636ebc9769e1eb27f48f36ac",
+  "yeni": "9131c5aa5aaea190d1cd7b449ebac052a89d773dcaf53e542c423e7434504ade"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/gs1_nolb_u.bin",
+  "fark": "GS1_scenario_gs1_nolb_u.bin.fark",
+  "sifreli": true,
+  "eski": "2d595c1182ab362cdcf2c51afb712aef999c51ab8077b424a530835ae37d4691",
+  "yeni": "dac98129d2e3a3872858e7c4a6fa79bf84c09bdad4069814fb361c8e94c697f8"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/gs1_note_u.bin",
+  "fark": "GS1_scenario_gs1_note_u.bin.fark",
+  "sifreli": true,
+  "eski": "210e94e6db95aff2b2a28baee685d031c60999f2c062cf6cfb3f3e7176f454e3",
+  "yeni": "66c8949eab36284fea05802ed66820d3347fbbc79f506eafabbb420ea32d20bb"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/gs1_sel_u.bin",
+  "fark": "GS1_scenario_gs1_sel_u.bin.fark",
+  "sifreli": true,
+  "eski": "c48e8e881e04b11e43200f4839bee92d8ee057c2338ab7214732b44e20d90a95",
+  "yeni": "ad905c5493431339bfc1f57ec7df1a9063b66f4d2f1ddc61adeca29f6f45da52"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/gs1_u.cho",
+  "fark": "GS1_scenario_gs1_u.cho.fark",
+  "sifreli": true,
+  "eski": "e19266e00bd04ed2c4777dab1e70844a98d27a84291b3dbe045d0172f6bb55c8",
+  "yeni": "b6dbcc7191455f38f8d17cfa7b12193fa09187a4c8efc0a39544ffb3f42eb717"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc0_text_u.mdt",
+  "fark": "GS1_scenario_sc0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "173b43c13cb2f6c71b21d0f737513b3663a4f4c553eb2cc436b19f1a7e5d7589",
+  "yeni": "756ce1d8b890cb90c0215abdc6be509efab86f8908235f4f652151ca310e8370"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc1_0_text_u.mdt",
+  "fark": "GS1_scenario_sc1_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "f14f9e2cba71c1cbe50d1c52edef424ee09dae631589f4216df9a852cc2f1496",
+  "yeni": "5b3176ddc9fac2f32c66018f1e0d7c863b846dff3aeaa68fa35f15e1b70af81c"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc1_1_text_u.mdt",
+  "fark": "GS1_scenario_sc1_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "c38063a0ac05ce80299cc48c1537bb9ad8aa27733ea686dcda88e9be1dd3b67f",
+  "yeni": "47d020f48bc612db290a3d2d8c7ef43a149f3cde33d550303aeb4f1c76864b79"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc1_2_text_u.mdt",
+  "fark": "GS1_scenario_sc1_2_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "096f6ce3c25e38457019c6cb734b1bfc6273e2fbd9df9c9933e0835eadf6f231",
+  "yeni": "e770870fd440ad3eb018097cb06878eb9947f82040011dc7816ed3c9ec3f74f2"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc1_3_text_u.mdt",
+  "fark": "GS1_scenario_sc1_3_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "5c122cda3a825d586e2ba40c851d8f88f092db6ebd0daf3903ffacb2acaf2a0e",
+  "yeni": "5bd79a599d5a73e5cca47305c958c93ea592ef0382fbf53eb066150e09fc8d24"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc2_0_text_u.mdt",
+  "fark": "GS1_scenario_sc2_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "6d12e156e9754aceccb31b1fc0da3737d7e5b6b8f0089dfe8b0f08b5b8248fe9",
+  "yeni": "b4f7f3cbbb427a4d3203268803b2bc84a1b26b36bb8343a6e80e1fb299fcac36"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc2_1_text_u.mdt",
+  "fark": "GS1_scenario_sc2_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "652e7a38b7579375ac78a189e571d20691ea200276aa8e75dc2ae5664c8c5854",
+  "yeni": "809668c97de0ef6f431ba16608326dcb2270711834d4ff1752805b121a5d1085"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc2_2_text_u.mdt",
+  "fark": "GS1_scenario_sc2_2_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "644e4e2e1df4d306fff997e895a2f0fea511688b0e789bd053ffc23d7dd20637",
+  "yeni": "b44979728f0a84ac33cfb2113678a56a9cbae393eafc8e818facd70a92c3c399"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc2_3_text_u.mdt",
+  "fark": "GS1_scenario_sc2_3_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "96f4ee7ba477e39f07d4d9fdbc3782227343e203c59ada09bdb9f622bc905e96",
+  "yeni": "a0e54e0f9af17bf79522f83f38ab6e04bd33bc3d6e6ad6d02fbc706d62bab5f7"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc2_4_text_u.mdt",
+  "fark": "GS1_scenario_sc2_4_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "3198dc8b1db6840f66ccd52db3909781c44e398bfe22a501b18ebea2ec4b31a9",
+  "yeni": "d0676447535d0562b7eb56f079ab61ec9412f9f1e913d30375c25dfb6a9d0570"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc2_5_text_u.mdt",
+  "fark": "GS1_scenario_sc2_5_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "9d16c80bf6ce65ad3d13d70f4a8bbb520e9594113891ac638b7abfd29afc8cb5",
+  "yeni": "d2747c4ca80463b37d6a7e3ff6dd3aa2473c467f36273fbaba016305b09b694b"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc3_0_text_u.mdt",
+  "fark": "GS1_scenario_sc3_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "792ad808bd15eca09ce2a65d7a5fd55d669e037b89cc671dc66d7c7df89f88ca",
+  "yeni": "86ca26b65540a610b6cd9961a2781de793e890f831929ad6613238c6b5ea757a"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc3_1_text_u.mdt",
+  "fark": "GS1_scenario_sc3_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "564030be9b334860296b01342e8c464fb9f1e9ae8ca7b98b434ac2982942c2e1",
+  "yeni": "4be7e4907c43c02cd83de77a87940e1c0e721342e797c3962d10ccaaed871d42"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc3_2_text_u.mdt",
+  "fark": "GS1_scenario_sc3_2_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "9563a7861f0c186a0652bab2bc2af301c25712793d9da61092c6cb7d907f86b3",
+  "yeni": "7dfef51dd514902a7b4658230bb799d6fb482d36320beb3d29a0f58d93ece9f4"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc3_3_text_u.mdt",
+  "fark": "GS1_scenario_sc3_3_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "7330fb62f7d7240862507e3457267faed37f38663b11652dff4808d1d467bc88",
+  "yeni": "f0dcaf74bd2d50fc777f6790c9b4480111cdefbe5323c627ed1c6e9aaa08e116"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc3_4_text_u.mdt",
+  "fark": "GS1_scenario_sc3_4_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "e5a91047410e2f83f9d363fa45454c101345e0f0481af9e47933c9dd3339333b",
+  "yeni": "bc1d4b668bc6e93cf82b3f0eefff9cdff132805a819b5c0fde13a854e56aaa26"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc3_5_text_u.mdt",
+  "fark": "GS1_scenario_sc3_5_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "da82294d6cb9993a3cf116bdcfb90d9162ec3163f6a7ceeb51ae4af6b2cd6d2b",
+  "yeni": "b54949cda297b17efca40682a41bcb93e35eba4a72b02cc9b7067a0d0df9b2f3"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc4_0a_text_u.mdt",
+  "fark": "GS1_scenario_sc4_0a_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "de5e99f032aa2e078736e9efeb0ad38e3426ce96375d59653f989d23f5e3a95d",
+  "yeni": "ed735745fad27cc6076da9d14adaadf2256961008e01920a0031c214cfec62b6"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc4_0b_text_u.mdt",
+  "fark": "GS1_scenario_sc4_0b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "da6fbce9eb9335b5b845a63c4ec2d0e6b0eeaa9f1af9788a3f6c0a5d255fc628",
+  "yeni": "336197726ebd53f392987f87d25f3e1826b97af3596674b9e4e9711891d66ca5"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc4_1a_text_u.mdt",
+  "fark": "GS1_scenario_sc4_1a_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "a2038e8fca1217d338cf2fe129dddbbf320ee3542a817d6edbe1f72d1d30bedc",
+  "yeni": "e6e5cdca1d670006ffea381402e8456e6c3a38cb319287019f675dfd2396b60f"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc4_1b_text_u.mdt",
+  "fark": "GS1_scenario_sc4_1b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "9c2c3ea8f886d70391308791fc20e5dd6e91a5ec6dc2330330fb33bc64a0d5e1",
+  "yeni": "acc806964920aadab69d61f5f83c73a7c1e2108430863bc63e249dbf7abc5dff"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc4_1c_text_u.mdt",
+  "fark": "GS1_scenario_sc4_1c_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "b6dd129ee278f5edbfd14ca7a35e9c1f792ab0881cd1cb4995c26e81b55cee9e",
+  "yeni": "1450888a4a4168283b968235cd9b135a7a94490e8a66574665672f4a86a7f2e0"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc4_2a_text_u.mdt",
+  "fark": "GS1_scenario_sc4_2a_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "139a3a675a5e1c742b4d111809cc286ca3b97514dcfc628348657fbe3eaaabfb",
+  "yeni": "499cdbb2ae9b0eabd1c1d0ce3cfbd1beb5f50c7107661762615874d8190dc141"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc4_2b_text_u.mdt",
+  "fark": "GS1_scenario_sc4_2b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "90ceccd08170cff8966d9c2b71e32c919ce09a6b71c2120dba3569b11732eb82",
+  "yeni": "2d1103a06db5ef9e710e89db5a4480cc695d5852a192924826218c1f4f7e212f"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc4_2c_text_u.mdt",
+  "fark": "GS1_scenario_sc4_2c_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "e8dc100813807deae361fc9ce2a1067ba1b03c1ef82ed975f694085c48a45956",
+  "yeni": "699543f3553f57ab0599ef8051c0886cb1abf8851f6a1a5ae06ddf386dc68d6f"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc4_3a_text_u.mdt",
+  "fark": "GS1_scenario_sc4_3a_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "34965e68101ac1aefda2baad76d99419aed3a9d928065370a6d7287e0182c35f",
+  "yeni": "2515ad54fa95252e789c34ee37fc9cadf41f6088b579e3fe7eacfaa7e837519a"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc4_3b_text_u.mdt",
+  "fark": "GS1_scenario_sc4_3b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "6da7f6cbf2a7236c968c47ae5c14d48f86d2721371fd9d957c781091d5f409c1",
+  "yeni": "0722d4f1ebbf19f3aa7a1b0371c8894c338bc50f824a4d69d455c2b7676fdb24"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc4_3c_text_u.mdt",
+  "fark": "GS1_scenario_sc4_3c_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "85bccf52081ede461250b1042a3d1bc569140ca85fba253918473a0d91503da2",
+  "yeni": "ac4fec540d6e6b4502c6bab642388b58da7314545b2dd9d8c4e90fe40d9712d0"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc4_4a_text_u.mdt",
+  "fark": "GS1_scenario_sc4_4a_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "6d4b6c3e174e47e2245b7b5a26d6f442b17ee44207402b11b7bbdd9548a2d0c6",
+  "yeni": "9d2a06b44ac6e74e02a2bdf185e41192a0dba1d4b2b7432832940ab916d17b98"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc4_4b_text_u.mdt",
+  "fark": "GS1_scenario_sc4_4b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "8193b64bbafbb4f67647da4e758a10722191aac8c1bbd892d8e88df92f820c8d",
+  "yeni": "2e5366fa934047755d395027c1ed92f5a187c50c28f4724b58a0dbc60d6b29a3"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc4_4c_text_u.mdt",
+  "fark": "GS1_scenario_sc4_4c_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "62d497fc6675c53982b65f554c3b5e14a07f1cef05b4a68298e9f3ebabf2e584",
+  "yeni": "74a9b6c042bc33356a5b734149d734bf7acc3bb60eda7c26424da1dca503997d"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc4_5a_text_u.mdt",
+  "fark": "GS1_scenario_sc4_5a_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "d6ae982a1af586dd6999866287dce453832cf6abe3140c9489a815299616bc4e",
+  "yeni": "e69de9a5a9b04599ab68d724d2891704d86f61f4f84e0c1046b03ecb5750a361"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc4_5b_text_u.mdt",
+  "fark": "GS1_scenario_sc4_5b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "7f8e49eeab3ae7d892c1ae6e66a668de6528e0439f1c3718f2c5bc24dd787539",
+  "yeni": "673915302a12413432afd7d904b0bacf09cf4ca2f48209408b8ecbeb13939e42"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc4_5c_text_u.mdt",
+  "fark": "GS1_scenario_sc4_5c_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "5f67a52203361d3edb19d1daaacfba0147c717dcbc94bcde63f709ec710b6f89",
+  "yeni": "88c00e09be320922db7489bbda9d05625164299c65cd57e9f497a284c8804e98"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sc4_5d_text_u.mdt",
+  "fark": "GS1_scenario_sc4_5d_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "279fc57e3081f233bbeb46659eace8b2a20e26c524a7cce4dc3c7fca581e3d2e",
+  "yeni": "c8d0255f16777f784de511088aa450a409abedddff88b12f2732fd5052258ea7"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS1/scenario/sys_mes_u.mdt",
+  "fark": "GS1_scenario_sys_mes_u.mdt.fark",
+  "sifreli": true,
+  "eski": "7d40f6b5ff437cedca70cdfce989122962d0a45f935122f784fcc7b9473a0fcf",
+  "yeni": "299fa8cd3d00f79372b45634569376f5e04018ecd7132e31af89be5d2fe2b9f2"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/actionEditor_u.mdt",
+  "fark": "GS2_scenario_actionEditor_u.mdt.fark",
+  "sifreli": true,
+  "eski": "a83d67ec3d27d5176a621335353dd31c49f09884899d60531184345f738b5893",
+  "yeni": "f1296792e57b20d731afbbcdcb5c1af8c19d943837b0cc3261781385a4271422"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/gs2_ba_u.bin",
+  "fark": "GS2_scenario_gs2_ba_u.bin.fark",
+  "sifreli": true,
+  "eski": "416db77872f98252fe9c0691fd4d58e976d2c8798574c7ce8e477992053944a3",
+  "yeni": "478c3749ae99fb208941759aa747d633f83a1ae07e6735ad8d51a89b080b500b"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/gs2_nolb_u.bin",
+  "fark": "GS2_scenario_gs2_nolb_u.bin.fark",
+  "sifreli": true,
+  "eski": "39c17b1e9d35ca13a36888870555ecbc5a9944e8e296320dd4512912290229a2",
+  "yeni": "a116b612731dcf8f7a5119a364780f20e3963135ab9e9621893d3bed5e173bf9"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/gs2_note_u.bin",
+  "fark": "GS2_scenario_gs2_note_u.bin.fark",
+  "sifreli": true,
+  "eski": "e022c44a6efbf8886ff3ba01f523d9f7a38afe1664a8fdab0a5a1da1b03954e2",
+  "yeni": "dba9ec32cca9110b85f64b2f76a4ea0d257c5f09e0d3147159950b28136e82c6"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/gs2_sel_u.bin",
+  "fark": "GS2_scenario_gs2_sel_u.bin.fark",
+  "sifreli": true,
+  "eski": "5fdeb25b170a832925aa3b0679c49cd760ff565bc9687356bf4e670bdacd572c",
+  "yeni": "5872a57635a6160c62e239e9bc696f9f3c9405948801beaca44bef15f13d1125"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/gs2_u.cho",
+  "fark": "GS2_scenario_gs2_u.cho.fark",
+  "sifreli": true,
+  "eski": "058f1c648184bf316bff04379b236685813470da885a33ca945d8daad16475b5",
+  "yeni": "aa77fb32fa2e0192b332a8153a0843f36199d5e68e5755653b48dbdcd9bb973e"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc0_0_text_u.mdt",
+  "fark": "GS2_scenario_sc0_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "5df3513294c411a414a644325397a88e74cbb65a8b5d0948c3806d4f893a0a46",
+  "yeni": "ee73aeb438e7fbb20b52b2b2af16b2339e64001cfec2117b37303896d0d52acb"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc0_1_text_u.mdt",
+  "fark": "GS2_scenario_sc0_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "0da259b881d5879ad9f7eb4fb06e3b034263b215dd70aac89eb6ee911eb60564",
+  "yeni": "5cdddef3ecd1bc9d4ab70ab8a908257fa878a51436e67a3664beb54aab87fbe9"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc1_0_text_u.mdt",
+  "fark": "GS2_scenario_sc1_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "6c0df6bfa8637e50a9ede84c230f21e3953e9356ae5b450375e241b1b3bee84f",
+  "yeni": "ec4e395ab1947aa15a97e4a256cc8ac3f171f278c05e99284da4e71b20264f49"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc1_1_0_text_u.mdt",
+  "fark": "GS2_scenario_sc1_1_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "db8b9ef746924661fcad0ea9140c203582229e149000126d9ff86986a6e6cffa",
+  "yeni": "067ba59a3e8b477e7e2464a60d602c27e573d045713c011ed9499b525c746a2b"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc1_1_1_text_u.mdt",
+  "fark": "GS2_scenario_sc1_1_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "e6f604e43e43798c8a14e1308ce4d2b2f3dd5b01ef23ccfa26fdb04dacb40b07",
+  "yeni": "89b3769d753c2d8778b86701a6b75883fb66c58736e0352b310ff6c8115e1b27"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc1_2_text_u.mdt",
+  "fark": "GS2_scenario_sc1_2_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "f26b233906fa5b5cca55144fe67521217fdad4ea9b75ced0e753651eb8d45710",
+  "yeni": "84a5a7e4be28386ef6730d4d7d5eb05cad49df267fcdc6a979e749b560b10d6e"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc1_3_0_text_u.mdt",
+  "fark": "GS2_scenario_sc1_3_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "bc0a60e028c5b9ef416b1428370688090e8a5b2de931ff939731b5e6cbb5ee56",
+  "yeni": "95f6913f65ecddd276b3042859038470101c76e60679249bfaea908dad07545e"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc1_3_1_text_u.mdt",
+  "fark": "GS2_scenario_sc1_3_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "0b5c706f1a71299f02f9bc96e6278e503268d4eee8967aaee8a0a3fa66b2e9dd",
+  "yeni": "62d57443379f1de087b5934293ad2fb5ef8e0db1b938393509ac19c98626e51d"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc2_0_text_u.mdt",
+  "fark": "GS2_scenario_sc2_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "46e9b211ceaf90ddfaa18b9956fe5537699bb06ecf07ee39ab3af5e36c014c1d",
+  "yeni": "1caf5810907ceeb2ef22977cb4eb73bae5a62532fb3408c507a49af61b961536"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc2_1_0_text_u.mdt",
+  "fark": "GS2_scenario_sc2_1_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "ed7a9de3ee887f35ecaa6dc9e7cd724573d00fb9eaa742ac3281905516f8f0ec",
+  "yeni": "f6d439d288bfd99190eb078ce7964488f73a866110757d8f59822cfec64fae31"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc2_1_1_text_u.mdt",
+  "fark": "GS2_scenario_sc2_1_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "4d01ad60f7bded1680f4fd420a2a4970775a77e73bbb670389add73cdd82fb82",
+  "yeni": "40f399a3bd8d1fa2a79711852ae3dd1b2477a2bd188ce6771d5d08eb99928ea6"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc2_2_text_u.mdt",
+  "fark": "GS2_scenario_sc2_2_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "868ebc28ec54494b4800b30190207f27531b720e2ddc537d0eecccede9f8e36a",
+  "yeni": "bd65a4ad9c3164f56c9706323deb9690d38ed1aab7dff7703db72175fea27dc3"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc2_3_0_text_u.mdt",
+  "fark": "GS2_scenario_sc2_3_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "1d11538f9ddb4d076c7f255237f4999babe09bad1fcad1b462a2234c1fd41d7c",
+  "yeni": "f12f48e99db227f6ac42ac5baa9c5ac4f63598b6751420990d6f90310fa6414a"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc2_3_1_text_u.mdt",
+  "fark": "GS2_scenario_sc2_3_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "dd1ce43ddd0e1b0442cd97418eb061aae7bdaaf32b66972bc94cc7308189373b",
+  "yeni": "44f1c081d409ec7519cd8c466ad9e0d2ef0d29eb1ae0034c4b1b976e6497560b"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc3_0_0_text_u.mdt",
+  "fark": "GS2_scenario_sc3_0_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "56fb28574f67a39babed90c67fd96f718301f4b22438be9144e632a667caad96",
+  "yeni": "304367a8245c8a83c6b3b54ceda73bba5d5fd98f8509cbd59111472e23ff4c19"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc3_0_1_text_u.mdt",
+  "fark": "GS2_scenario_sc3_0_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "99141d45529833312b55337d2ceff6250d33a272a512a3d34fd33d3ae6677b0a",
+  "yeni": "7501f76b9d03496271e50d4600251f5c8624327ebb9d50ab69acdc2777334686"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc3_1_0_text_u.mdt",
+  "fark": "GS2_scenario_sc3_1_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "010f062db88297d1d6608a1e5d070dacacbd9256eb7a934499824008a4cdf522",
+  "yeni": "38719ee1a39139c570c65c91bd5639862ce952e3da47b43d643414da5f8fd078"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc3_1_1_text_u.mdt",
+  "fark": "GS2_scenario_sc3_1_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "a728de437dcbb0985b282adb55561ef90a8df809ca8d87f113cd13d828a697c2",
+  "yeni": "7759cf7559a5ef6753f9cb35f8c62eb30787ea0f999a1e23bf306a8c222fe60f"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc3_2_0_text_u.mdt",
+  "fark": "GS2_scenario_sc3_2_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "85433fb343e0eedcdc1e1c52dc7aabf936cb22b21eaf9fb4a8ebdbcabc49e7c9",
+  "yeni": "82a6355ddc7451abaf5c469ccfbdc04e1e8b6d96719b7247811ffda1c2510483"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc3_2_1_text_u.mdt",
+  "fark": "GS2_scenario_sc3_2_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "7d9d912af844f0596a83cbc4016f2af07843c7a97ca98345e57eabcd93ee9ba6",
+  "yeni": "9b95976e807e0028a1c3ce65f69f1987d104a6f862bac3737e534075f873f72c"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc3_3_0_text_u.mdt",
+  "fark": "GS2_scenario_sc3_3_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "7bb00ff9dd38db05967774f2d4946d3ad4388c5c1e1f30e8e684eb74ffe092ee",
+  "yeni": "0e0b11cd4153b1a4308a5ef104ee29cc86ea800fde998fd6673921dcda2eb2d2"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sc3_3_1_text_u.mdt",
+  "fark": "GS2_scenario_sc3_3_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "43b8922ee31c1a5734e987f17fe9c8155b617a9866994bcd6ef0a17106eef2b6",
+  "yeni": "c48e80efdd174a60fcf26b4f762d7934c99171bdd60057bde1c57b7d3bcf7584"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS2/scenario/sys_mes_u.mdt",
+  "fark": "GS2_scenario_sys_mes_u.mdt.fark",
+  "sifreli": true,
+  "eski": "90f01a73a40ffb386d746b9fdadc30c036ab227cce38a37b9dc90766dea0e7b6",
+  "yeni": "2246c994ad788d9b2403b9ab0d48f31ab50c9a821c0808932f3955353a34f3ed"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/actionEditor_u.mdt",
+  "fark": "GS3_scenario_actionEditor_u.mdt.fark",
+  "sifreli": true,
+  "eski": "cb8190713c8f8ab7a110cb4955cf3b506024179ab6fb810663147bef9217cc61",
+  "yeni": "37986361762217ba39d4267ecc9f3cec638695b90f0a52b7a5784144e9956e10"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/gs3_ba_u.bin",
+  "fark": "GS3_scenario_gs3_ba_u.bin.fark",
+  "sifreli": true,
+  "eski": "db3d2601edb187bf0bfaa04d0c06df7286b2d09e5be502e471b2c779b97d808a",
+  "yeni": "0253e42cecfe0343c10df432ec60f277c21ebb36831c4e80c72b24bbfeed3869"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/gs3_nolb_u.bin",
+  "fark": "GS3_scenario_gs3_nolb_u.bin.fark",
+  "sifreli": true,
+  "eski": "7be4fb9f7e64749499ca4f1a129172f5029e2ffbda075b3b2fd1525d7e458018",
+  "yeni": "67610cee548b0a026989157dffe349e3c5f7fa90604d42ede13008a3f862c5f6"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/gs3_note_u.bin",
+  "fark": "GS3_scenario_gs3_note_u.bin.fark",
+  "sifreli": true,
+  "eski": "a1c82ae3848a36dc9d6e839ae8d72cb745f657edc704ee2e46716b6ad46a7b1f",
+  "yeni": "f8900eb5f6f35c6a9133b344ca7aa84ee1d9c6482727b05de79d70f45a367673"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/gs3_sel_u.bin",
+  "fark": "GS3_scenario_gs3_sel_u.bin.fark",
+  "sifreli": true,
+  "eski": "a087f7c556a24a8da4eca92fd87e8659cc42c05cf49d1c499f80eca29add28a3",
+  "yeni": "e2f79bcd698e165fa098d12f3a9c02b67a458958e6334451f40c2cf37e4cc441"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/gs3_u.cho",
+  "fark": "GS3_scenario_gs3_u.cho.fark",
+  "sifreli": true,
+  "eski": "482af449cd96d972ef8ca2682d037857edd6bc1f9b8a9a04b10e8a38d420190a",
+  "yeni": "e1c03a29d0360539326e501a0da232228cd912aa05d9a89c5ecf380d3d076437"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc0_0_text_u.mdt",
+  "fark": "GS3_scenario_sc0_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "32cfe33fb2c3b3b405c57d0927317e6172a4b73fbc2b1498725d5bd538325c4c",
+  "yeni": "a1c9cd5da3f5ab81978f7397d42b18b7e4685e46793c7a962dd8167389d3737e"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc0_1_text_u.mdt",
+  "fark": "GS3_scenario_sc0_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "fe5cdf2155d48648bf0d1ec4279e7cf876cc46c5373112bd9ebeebd2e6979c4f",
+  "yeni": "828b41dd8f2addfc8866aa15734261b71dfbf74b487e71e83271c3bebd013ef9"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc0_1b_text_u.mdt",
+  "fark": "GS3_scenario_sc0_1b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "fe971504b5f1bb790d36b8a5393a2cd42dbf1fb58c89a4172fc369636b94eeb7",
+  "yeni": "e4da1bb609846673f0945c9a5966a13fce3ebb45e4ff939f48e15f9416d90d7d"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc1_0_text_u.mdt",
+  "fark": "GS3_scenario_sc1_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "3cd38f2b69c160e626fa6be76f75adc4f741f59c1e86338b94c6c46ab865115b",
+  "yeni": "dfb485faee0399a0ec94ce59da7b443b8de139f1362088e59d1c69bafb3b0816"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc1_0b_text_u.mdt",
+  "fark": "GS3_scenario_sc1_0b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "436bb6f175d337d78919c9b0d1336a36e044378c9f76ab3d9d2cac3c3fd6e265",
+  "yeni": "bb5001a2771a35b0001a62693a1a1cb77127052a9250bfade79a6b435d605bed"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc1_1_text_u.mdt",
+  "fark": "GS3_scenario_sc1_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "b338053e3b1e4772b108218776e19f626ef57429253aacebd04785b320d00bb2",
+  "yeni": "c2bd5c9082d19b0ac56e7c46d17c9563772343c30ecc7c8e768998dd449f0b29"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc1_1b_text_u.mdt",
+  "fark": "GS3_scenario_sc1_1b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "30d81fa17e0f483498721bcbd6fa43ccbf6242597a41f57b44646d63fe163c75",
+  "yeni": "a3af76bacfaf905bf2618d9fa9587c993f6ae806f01f0a6e6e39c60cb081a4b3"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc1_2_text_u.mdt",
+  "fark": "GS3_scenario_sc1_2_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "fb492776771f6ccd47508d03590abdbbb807554cfa4060c215bcc7d4436b339d",
+  "yeni": "b483fe92e11f4d9c2653c24b469cae2a9f5d77dbf1e1b3588245f012b9e56375"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc1_2b_text_u.mdt",
+  "fark": "GS3_scenario_sc1_2b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "b622fced42902400407bd1b77cbef97157326b2b87a4a90c291583e6a982d310",
+  "yeni": "2721f6238f7b149d430f6824c8d09131b7b03db6568fb5cd9d0a5dcc091886cb"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc1_2c_text_u.mdt",
+  "fark": "GS3_scenario_sc1_2c_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "2294f7498c50f5ae6252d02e78cfacc945064d0f60318973ee3f629d9c802803",
+  "yeni": "bcb003c9fa73808ab2a6fa10272fa43a2692be99273e75d7975f9e681a54a42f"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc1_3_0_text_u.mdt",
+  "fark": "GS3_scenario_sc1_3_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "2ca9338c39adf1ff16d44f22271843de74adda243cb01b2716a997ed739d36a6",
+  "yeni": "9434cd75c76e26de0d2b3e0608e67c7dae7f96c6b14f5d81100f31bca38006c4"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc1_3_1_text_u.mdt",
+  "fark": "GS3_scenario_sc1_3_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "db3d3ba21684398adddc1d99a150ccff9131fd675d483a9195c5be0e3d309cf4",
+  "yeni": "5335fd4a4a46d77314e03f73e3e4c46207c6960fde564ad250c1adea85f62549"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc1_3_1b_text_u.mdt",
+  "fark": "GS3_scenario_sc1_3_1b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "bfd3c097eaf0138d8d02bd7bf5991397889a228099f6aca0b4b33733a962998a",
+  "yeni": "d309431c21866f0e7f6a024d419bc3fc396a8033cc25f9b894887e8e4c3596ee"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc2_0_text_u.mdt",
+  "fark": "GS3_scenario_sc2_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "d9536c4bcf443170c72bce0225eb1d512e8c33cd06c7845d1b00123c78bed251",
+  "yeni": "ae05bfd11f3cc6e74f1dd22b3d5b27b1d74ed4484c64fb67a0bfa35ec51731e4"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc2_0b_text_u.mdt",
+  "fark": "GS3_scenario_sc2_0b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "4ad6946a83c302872a509190d6eb3e69fb39023c7cee83fa8af94c6a32d34342",
+  "yeni": "fdf3f5cd1d1bd6908fdc84dfeb393ecf33517a002e3143454a6df64e6bade6cc"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc2_1_text_u.mdt",
+  "fark": "GS3_scenario_sc2_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "963bbe7b9af52f99fd03e3240e436c281d990b304daab30512358992751afeff",
+  "yeni": "757e14b39c48fe6d128b38b9de8f7ff7c2cefa12d6d45060cf22a1c74e73d1e3"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc2_1b_text_u.mdt",
+  "fark": "GS3_scenario_sc2_1b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "4b6a79beb4faaa6295ab3141889b8537823a2925f08a79f19c7ab27c0946e7da",
+  "yeni": "71853e7f538d96da81d4bafce6339b81a551fe76fae3cfe23f4d2902ef5bc788"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc2_2_text_u.mdt",
+  "fark": "GS3_scenario_sc2_2_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "7881afa7490d3273f51e7022a59e017e4dcdc3e6f5bfb7ba4628ed0eebcc624a",
+  "yeni": "9638eb8aba030d9b98a7b2ad6227e7d8baff3a2063d268b5a237de7d99b4833c"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc2_2b_text_u.mdt",
+  "fark": "GS3_scenario_sc2_2b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "1f6f9cde57bf9b091d12d604ee4538495dd6d82f4cb8caf099d2065da25435d9",
+  "yeni": "a5cc409e1cbd3ee45a18998148ce73020ae7b7c9f22e46088af068b382214f6c"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc2_2c_text_u.mdt",
+  "fark": "GS3_scenario_sc2_2c_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "40f2beae99ceba323f15c9e35600aa2924158c67104a81bb1f06fc4f2e10ba28",
+  "yeni": "a50d9b7177da699056d45b0827b20aadc5f6348b3643be1490bc529b0d4b3986"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc2_3_0_text_u.mdt",
+  "fark": "GS3_scenario_sc2_3_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "e398cd1cc797496512b28c4e0a2a98c970428028e76a25beba68579ffacce8bb",
+  "yeni": "3d79841eae34aa3a89cdc95ad7a191a387d604fd5042826ac2f6d943246ddb37"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc2_3_1_text_u.mdt",
+  "fark": "GS3_scenario_sc2_3_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "b65a4743f3d9c8e6f2e09b90e5fdbf482de260eb04e95a71fc18b48a5b8d45b1",
+  "yeni": "b327e4b20920e03b690ea20b348c66de62147a63bae57f3332af28485ce5bae5"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc2_3_1b_text_u.mdt",
+  "fark": "GS3_scenario_sc2_3_1b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "a5faf4402cc2e2e3e5d933ffea778c2576de5ec62c5228176515febe52a4aa60",
+  "yeni": "587760c1e482bae2736551bede99721c320914638ec461466c6bcb6a17467306"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc3_0_0_text_u.mdt",
+  "fark": "GS3_scenario_sc3_0_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "e83ffbead5dd71b05d56e2cff54559e35f8506499c81d118d34101885b3fbaf6",
+  "yeni": "08e55af654a945368938a00ed09495c842fc0d10d7d36a94466e948f9de61145"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc3_0_0b_text_u.mdt",
+  "fark": "GS3_scenario_sc3_0_0b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "a341c557481a190a6685371003d04cf9880e73366313c29fff296800f5e21db4",
+  "yeni": "d8d2b42c632423e4505524c9f4a4635669a6bc79dab19e16a6948c3984999ac1"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc3_0_1_text_u.mdt",
+  "fark": "GS3_scenario_sc3_0_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "b84490ee33936a7821ad11a69d1f34ec7090d9b5f0e8c86e51b6b85d9eb77fcc",
+  "yeni": "9c2b1261cf3ec710cb1bb26187eeec6bc9715f8fc1433e2c38278ec4ccb76123"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc3_0_1b_text_u.mdt",
+  "fark": "GS3_scenario_sc3_0_1b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "d0685e0496d05c4af5cfaf170525132c9c58a04b505b351c045eb7627da57d0b",
+  "yeni": "4eb6b1463275f0d88401359a762a508595eb5bcaa3d8eff8c0b840bfeacce532"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc4_0_0_text_u.mdt",
+  "fark": "GS3_scenario_sc4_0_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "8f42d3ca4a52a37d645fe75b9693d9397472ebc96fc726b497e034c89ee6e7dd",
+  "yeni": "caa9e45306809aa387d3908178d2b82497cf31aacc16d787a1bf6c322842f805"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc4_0_1_text_u.mdt",
+  "fark": "GS3_scenario_sc4_0_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "85a07cab847fc12a7864b0eff83a26e8af3c78b83b31131816642eb176e8cebd",
+  "yeni": "b197bb1287fed6ee0ebcdba40e21a7dbd5764b9b4263ea51f10b98c84319a4b2"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc4_0_1b_text_u.mdt",
+  "fark": "GS3_scenario_sc4_0_1b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "80dcf361e03336a42ca54b101244263b49df2a55d1ec3c1ebbe121505bdca466",
+  "yeni": "aa5f847afb548401c58bad39984b292c9e6a4f0a768e828bf8ece39c0a73d137"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc4_1_0_text_u.mdt",
+  "fark": "GS3_scenario_sc4_1_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "c57f427eebd8c0802d65ee118257654bf2b5fd45f7af7faa223bfba8b06afa5b",
+  "yeni": "71892f64481cad1aeaa54c84c5a8fc02a461d30a2e644ad7248b83858c2ca201"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc4_1_1_text_u.mdt",
+  "fark": "GS3_scenario_sc4_1_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "34a0756ad0af960ea25db613c60ce7a450c1308584b4000f6d9d6057a1e01221",
+  "yeni": "9f0bbd2e55ad840ee8e768e7328f1852ac18e5e31b270f1ab92d531e1a9c1b7b"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc4_2_0_text_u.mdt",
+  "fark": "GS3_scenario_sc4_2_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "a0fb6e481a0e51d6360e94428333812f1268a7e7a5f7bbbd8e7146c85a8619ea",
+  "yeni": "20b0781ce25ed2291f84627d0cf5471d916e7a2e0ddc10ea9ac93530fd47b31e"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc4_2_0b_text_u.mdt",
+  "fark": "GS3_scenario_sc4_2_0b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "936f41a7c01d44498c42a203423b4ce5fe62b6153e8c207e8e710a96acc4dc82",
+  "yeni": "6b98cb99c44b2a99305f9fc8402a234fb415021da5455d0d7fc19827c2b16edc"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc4_2_1_text_u.mdt",
+  "fark": "GS3_scenario_sc4_2_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "8fd63d6f6b05532d138da9018d287d1450049ae0fa8e635b6e04d0bb17fc1216",
+  "yeni": "6e3afa928d9cf70c0476e20d71ed5e88b834224a9070d2fd717d76b03e4cec7a"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc4_2_1b_text_u.mdt",
+  "fark": "GS3_scenario_sc4_2_1b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "67a878ff1691a8edaa1ab1372ed2eb709138c8e9afda29c41fe0a8432d526d63",
+  "yeni": "e68b4ae51e01d55c136e556b1f0cfd355d18e54485542c848f4dffd0681f0247"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc4_3_0_text_u.mdt",
+  "fark": "GS3_scenario_sc4_3_0_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "52a48400274290bda4f564b6e508b5688a21853613348c6ebd544ec1cb444e9d",
+  "yeni": "2b7b9ee5640cff40da220b72f9081d0c1d18456f47990708aa52e5293a447b51"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc4_3_0b_text_u.mdt",
+  "fark": "GS3_scenario_sc4_3_0b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "6785ebf53993e06411ad0d435ddc4e808e986e289ba35df45d77d41409656f5e",
+  "yeni": "9ed6e583978020c289191306a4265df3bb82fd0aec27a894cb4bb73ef8546952"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc4_3_1_text_u.mdt",
+  "fark": "GS3_scenario_sc4_3_1_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "2626485cd378b83bc32fba48ce5cb7274efe94efef11ec7a53d0fa7daec67890",
+  "yeni": "3d4841a781856975361b098aa6f5ac8831ad995ebb2e9c3bdf156438bcb58160"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc4_3_2_text_u.mdt",
+  "fark": "GS3_scenario_sc4_3_2_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "df5e0c1b7d9462e1d1dc25dc6a2648f4b324a3ba04097d0d6cdaa475090d52d6",
+  "yeni": "583abae12835908553295f4ee90313355281ffa4bdbe0b1c21dfe1f6fff4276a"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc4_3_2b_text_u.mdt",
+  "fark": "GS3_scenario_sc4_3_2b_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "dab46e7c429e42a18013f8ae4844fd51fab8b3bdbcdbea24b1c76f6f38765c43",
+  "yeni": "3f01f632993d37a3c627a8f192fdecdf6981f569b6e5038ec5c586f25f16ed3a"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sc4_3_2c_text_u.mdt",
+  "fark": "GS3_scenario_sc4_3_2c_text_u.mdt.fark",
+  "sifreli": true,
+  "eski": "bcda29555bb39b534cf6664dc584ff83287497b80083727a5b6b44306e9964e0",
+  "yeni": "9f0a7d6f3ab56ffa6f41c42147ebb07b0786ce65a155f8f0854939a620a05b92"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/GS3/scenario/sys_mes_u.mdt",
+  "fark": "GS3_scenario_sys_mes_u.mdt.fark",
+  "sifreli": true,
+  "eski": "8e7c37274a00d02c1cea5a6646f03facd5cda6d64e2236a817f54567be27f506",
+  "yeni": "61b747c5c52d5574b7da65a27afddebf3b8b5c98b7b8b369a625aab541f34d61"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/menu/common/court_record_02_pcu.unity3d",
+  "fark": "menu_common_court_record_02_pcu.unity3d.fark",
+  "sifreli": false,
+  "eski": "e8d59bdf424463fd0707d2a5d18da42082a1faab449b6c69eef5e9e8e552245f",
+  "yeni": "87cbcede3d4c58a6f664991397dd98bed6c3c8e287ad0a3af1aa59ff3a0e3a06"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/menu/common/court_record_03_pcu.unity3d",
+  "fark": "menu_common_court_record_03_pcu.unity3d.fark",
+  "sifreli": false,
+  "eski": "eb0964cb6227f4c5d7519da64f4bd3a2b4567da3d187c707d0a8e3f183324cf7",
+  "yeni": "4efcc9a76fe0449f104b3b589975f84d1ce3c4455911b7e168ae4629f0f45b70"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/menu/common/recordu.unity3d",
+  "fark": "menu_common_recordu.unity3d.fark",
+  "sifreli": false,
+  "eski": "c81c3bbda5b729f55ee6272c757811cca7a12d994a0e6fe3c44dc52aa0453031",
+  "yeni": "eb16b09eafd2fe48d63bd19ae87809be48104ff92ce4c3ba2791be1903c1cc36"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/menu/text/chapter_name_gs1_u.bin",
+  "fark": "menu_text_chapter_name_gs1_u.bin.fark",
+  "sifreli": true,
+  "eski": "b6ccab47cb15ca9831e8b1ccdf6bce2550a3327e81d92214dbab371730dd2da8",
+  "yeni": "7e167a46fb7d77ca5c965957a35c178bb7e8741f16be4323da01d7413a619c68"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/menu/text/chapter_name_gs2_u.bin",
+  "fark": "menu_text_chapter_name_gs2_u.bin.fark",
+  "sifreli": true,
+  "eski": "11c526e2d4081cb9a4ae1a5382008182eed4bbbc6deba4c1b9b2d38a59054555",
+  "yeni": "6d7bab949b75877192ae0d48187685f1ffa636d0203d6713736c1e91fa46a5a8"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/menu/text/chapter_name_gs3_u.bin",
+  "fark": "menu_text_chapter_name_gs3_u.bin.fark",
+  "sifreli": true,
+  "eski": "945fbcda2617f1b685ca008315312c4687d418fe12bfe057ef51bd7029859435",
+  "yeni": "d55a0a4647500c35cb6176d164cbd38171f56e367fc2b0826895b4599e6e7989"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/menu/text/common_text_u.bin",
+  "fark": "menu_text_common_text_u.bin.fark",
+  "sifreli": true,
+  "eski": "c4f358bcdff69f6df14c6c0fc64fa95b0be1c25c20d95e4984937146c403b8a6",
+  "yeni": "40032d4f429957e5bac1f4ab4036c16003117572b33c15e4e748a69b22f3a03c"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/menu/text/credit_text.bin",
+  "fark": "menu_text_credit_text.bin.fark",
+  "sifreli": true,
+  "eski": "fed0ccfeea193b595ed46a341c33c77a88e7e157f0d153aff8a5a99f8e47dcde",
+  "yeni": "7e41a37125937a31c85c76b367b2498513d721b7421b1a9e889545c523322197"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/menu/text/gallery_text_u.bin",
+  "fark": "menu_text_gallery_text_u.bin.fark",
+  "sifreli": true,
+  "eski": "f02dda960d009bb02ca209dbb81b38de5b8b1892a76f4903590d0375bf073e22",
+  "yeni": "ffaf1b336625eb05cb0ff2e074f099c720f0245e2e72f7e2134c9ce11319ac49"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/menu/text/language_any.bin",
+  "fark": "menu_text_language_any.bin.fark",
+  "sifreli": true,
+  "eski": "b2d2c0dc65f9b44c27777c2115735e3d9d18a4fc0bf6ad54e35b09a59c6c49b8",
+  "yeni": "cec734a76fdccf0b1db587f996f312c322aaaf7383bd5adfa447f19f64827222"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/menu/text/option_text_u.bin",
+  "fark": "menu_text_option_text_u.bin.fark",
+  "sifreli": true,
+  "eski": "aa5ebcdaccae18d4a43fa03caa797b7b55ccef86bf8c3916786c0df120bc5264",
+  "yeni": "c67f4fbd6ce831d57274a15666083071432deebe484e3e182a6653162558c424"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/menu/text/platform_text_u.bin",
+  "fark": "menu_text_platform_text_u.bin.fark",
+  "sifreli": true,
+  "eski": "315c7348ba551505f070c56bc71ba6bcd79c1ecc6634f0e203581eec918a8ace",
+  "yeni": "2f5aa0dd18ea9b0ac3ddd8744e24394688e5300470161f211510327cc4df5a7f"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/menu/text/save_text_u.bin",
+  "fark": "menu_text_save_text_u.bin.fark",
+  "sifreli": true,
+  "eski": "0205669fe88d4263a2524a967a817d61aeeace04f3f641c2ca785f5f9d847518",
+  "yeni": "3fec1ec0704df70d216678a166c0a1e54077fd33c24f61ae2c87a1ce82894200"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/menu/text/system_text_u.bin",
+  "fark": "menu_text_system_text_u.bin.fark",
+  "sifreli": true,
+  "eski": "3f529ce203186a157b7314a533028196952772fa42ed94ba4c8b769ee1eca848",
+  "yeni": "1387fddb521b9b2cb27aa731b51aee55d26c8c408a58d45e4c73a4dd189b4a8e"
+ },
+ {
+  "dosya": "PWAAT_Data/StreamingAssets/menu/text/title_text_u.bin",
+  "fark": "menu_text_title_text_u.bin.fark",
+  "sifreli": true,
+  "eski": "b19d3a5494b1954c76ad27aa9ed79bb2537cca62766f09c6b34702f1abc26598",
+  "yeni": "28a89f239fd88e63f67dea170eaff6772801b750d7cca750ec74737f30ca573a"
+ },
+ {
+  "dosya": "PWAAT_Data/sharedassets0.assets",
+  "fark": "sharedassets0.assets.fark",
+  "sifreli": false,
+  "eski": "790a3df5b76589f286a45a9cdf6a6e30173a86a971dd1e0ce42ded46fcfcaab6",
+  "yeni": "5103f1e217c94c63ba7548a740f71c8286553442eb61e7a2601ac51a1eb76f3a"
+ }
+]

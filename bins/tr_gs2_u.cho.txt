@@ -1,0 +1,478 @@
+@@ 0
+Evet
+@@ 1
+Hayır
+@@ 2
+Bir cüzdan
+@@ 3
+Gözlük
+@@ 4
+Bir polis rozeti
+@@ 5
+Ha, O kanıt sunma işi!
+@@ 6
+Aydınlat beni.
+@@ 7
+Sıkıştırmaya devam et
+@@ 8
+Üstünde durma
+@@ 9
+Daha da sıkıştır
+@@ 10
+Onu rahat bırak
+@@ 11
+Tabii ki ilgili
+@@ 12
+Tabii ki değil
+@@ 13
+Daha sert bastır
+@@ 14
+Onu rahat bırak
+@@ 15
+muzu çok seviyor
+@@ 16
+gözleri bozuk
+@@ 17
+beyzboldan hiç anlamıyor
+@@ 18
+Biraz daha sorgula
+@@ 19
+Geri çekil
+@@ 20
+Başka sorum yok
+@@ 21
+Bir şey var...
+@@ 22
+Evet, bir fikrim var.
+@@ 23
+Hayır, hiçbir fikrim yok.
+@@ 24
+Bunun yolu yoktu
+@@ 25
+Bir yolu vardı
+@@ 26
+grubu araştırıyor.
+@@ 27
+o grubun bir kurbanı.
+@@ 28
+o grubun bir üyesi.
+@@ 29
+Telefondaki numaralar mı?
+@@ 30
+Telefondaki parmak izleri mi?
+@@ 31
+Bekle ve gör
+@@ 32
+İtiraz et
+@@ 33
+karttaki isim.
+@@ 34
+kartın arkası.
+@@ 35
+Odaya zorla gir
+@@ 36
+Morgan'a ne yapacağını sor
+@@ 37
+Kırmayı dene
+@@ 38
+Deneme
+@@ 39
+Lotta Hair
+@@ 40
+Lotta Hart
+@@ 41
+Siz kimdiniz?
+@@ 42
+Kabul et
+@@ 43
+Kabul etme
+@@ 44
+Meşru müdafaayı savun
+@@ 45
+Suçsuzluğu savun
+@@ 46
+Boş ver
+@@ 47
+Yanlış bir şey yok.
+@@ 48
+Ufak bir şey var...
+@@ 49
+Mantıklı.
+@@ 50
+Mantıksız bir şey var.
+@@ 51
+Hiçbir şeyi değiştirmez.
+@@ 52
+Her şeyi değiştirir.
+@@ 53
+Onu rahat bırak
+@@ 54
+paravanın arkasında mı?
+@@ 55
+kapının arkasında mı?
+@@ 56
+döşemenin altında mı?
+@@ 57
+Kanıt sun
+@@ 58
+Henüz bir şey sunamam
+@@ 59
+Başka bir tane sun
+@@ 60
+Pes et
+@@ 61
+Franziska'nın üstüne git
+@@ 62
+Yargıç'a bırak
+@@ 63
+Konuyu kapat
+@@ 64
+Maya olmadığında ısrar et
+@@ 65
+Kanıtlayamam.
+@@ 66
+Kanıtlayabilirim.
+@@ 67
+Bu fotoğraf sahte.
+@@ 68
+Kurşun deliği sonradan açıldı.
+@@ 69
+Ateş eden başka biri.
+@@ 70
+odaya 3. bir kişi girmişti.
+@@ 71
+Maya odadan çıkmıştı.
+@@ 72
+henüz açıklayamadığım bir şey.
+@@ 73
+Tekrar düşün
+@@ 74
+Onu affet
+@@ 75
+Onu affetme
+@@ 76
+Onu rahat bırak
+@@ 77
+Ah, bir şey yok.
+@@ 78
+Çok önemli.
+@@ 79
+Sorma bile
+@@ 80
+Tekrar dinlemek iste
+@@ 81
+Yan Oda'daydık.
+@@ 82
+olay yerine gidiyorduk.
+@@ 83
+olay yerine vardık.
+@@ 84
+Çok önemli.
+@@ 85
+O kadar da önemli değil.
+@@ 86
+Evet, sanırım öyle.
+@@ 87
+Mümkün değil!
+@@ 88
+Az önceki ifadesinde.
+@@ 89
+Kanıtların içinde.
+@@ 90
+Yardım et, Mia!
+@@ 91
+Evet, lütfen yardım et!
+@@ 92
+Hayır, bence yapabilirim.
+@@ 93
+Hayır, yapamam.
+@@ 94
+Evet, kanıtla yapabilirim.
+@@ 95
+Doğru. Mümkün değil.
+@@ 96
+Hayır, mümkün.
+@@ 97
+Evet, yapabilirim.
+@@ 98
+Laf olsun diye sor
+@@ 99
+Dokunma
+@@ 100
+Ini Miney
+@@ 101
+Mimi Miney
+@@ 102
+Moe ile git
+@@ 103
+Sonra git
+@@ 104
+Tahta Kutu hakkında
+@@ 105
+Kilit hakkında
+@@ 106
+İçindekiler hakkında
+@@ 107
+Sorun yok.
+@@ 108
+Max olduğuna dair kanıt yok.
+@@ 109
+Ben sadece Max'i mi gördü?
+@@ 110
+Acı kötüdür
+@@ 111
+Yine de devam et
+@@ 112
+Ben yeterince spor yapmıyor.
+@@ 113
+Ben'in ifadesinde açık var.
+@@ 114
+Özel bir şey yok
+@@ 115
+Trilo'nun akşam selamı
+@@ 116
+Komedide Ben'e düşen kısım
+@@ 117
+Kimseyi görmedi.
+@@ 118
+Sanığı gördü.
+@@ 119
+Başka birini gördü.
+@@ 120
+Boş verelim...
+@@ 121
+Peki, saat sekiz o zaman...
+@@ 122
+Uzatma
+@@ 123
+Bastırmaya devam et
+@@ 124
+Tabii ki hayır!
+@@ 125
+Tabii ki evet!
+@@ 126
+Gözleri onu yanıltmış.
+@@ 127
+Doğruyu söylüyor.
+@@ 128
+Bu bir rüya, değil mi?
+@@ 129
+Memnuniyetle!
+@@ 130
+Elbette!
+@@ 131
+Senin için onu alırım!
+@@ 132
+Geri ver, maymun beyinli!
+@@ 133
+Dur!
+@@ 134
+U-u-aa! *kaşır, kaşır*
+@@ 135
+Yanlış bir şey yok
+@@ 136
+Bir çelişki var
+@@ 137
+Max'e kini var.
+@@ 138
+Acro rüya görüyordu.
+@@ 139
+Asıl suçlu Acro.
+@@ 140
+Tabii ki yaptı.
+@@ 141
+Tabii ki yapmadı.
+@@ 142
+Şu an kanıt sunamam
+@@ 143
+Kutunun boyutu
+@@ 144
+Kutunun ağırlığı
+@@ 145
+Kutunun içindekiler
+@@ 146
+Hatırlıyorum.
+@@ 147
+Unuttum.
+@@ 148
+Tabii çapraz sorgulayacağım.
+@@ 149
+Şimdi sorgulamaya gerek yok.
+@@ 150
+Tabii ki yapabilirim!
+@@ 151
+Sunamam.
+@@ 152
+Başka bir şey sun
+@@ 153
+Sunmaktan vazgeç
+@@ 154
+Hiçbir fikrim yok.
+@@ 155
+Her şeyi biliyorum.
+@@ 156
+Sadece bir kazaydı.
+@@ 157
+Bundan fazlasıydı.
+@@ 158
+Acro'nun odasını aratmak iste
+@@ 159
+Lojmanda bir yerde
+@@ 160
+Büyük Çadır'da bir yerde
+@@ 161
+Bu salonda bir yerde
+@@ 162
+Sirk Müdürü'nün Odası'nda
+@@ 163
+Kafeteryada
+@@ 164
+Orta halkada
+@@ 165
+Moe'nun odasında
+@@ 166
+Acro'nun odasında
+@@ 167
+Olay yeri yakınındaki meydanda
+@@ 168
+Yargıç kürsüsü
+@@ 169
+Savcı masası
+@@ 170
+Tanık kürsüsü
+@@ 171
+Tabii ki öyle.
+@@ 172
+Sanmıyorum.
+@@ 173
+Aslında, var.
+@@ 174
+Hayır, şu an değil.
+@@ 175
+Mümkün.
+@@ 176
+Mümkün değil.
+@@ 177
+Kişinin yüzü
+@@ 178
+Kişinin taşıdığı şey
+@@ 179
+Kişinin kıyafeti
+@@ 180
+Önemli değildi.
+@@ 181
+Çok önemliydi.
+@@ 182
+Hiçbir sorun yok
+@@ 183
+Bir kez daha düşün
+@@ 184
+Cinayet yöntemini gizlemek.
+@@ 185
+Matt Engarde'a tuzak kurmak.
+@@ 186
+Sunma teklifini reddet
+@@ 187
+Baskıyı artır
+@@ 188
+Onu affet
+@@ 189
+bunda tuhaf bir şey yok.
+@@ 190
+bunda tuhaf bir şey var.
+@@ 191
+Önce işlerin gidişini gör
+@@ 192
+İfade vermesini sağla
+@@ 193
+Bunda tuhaf bir şey yok.
+@@ 194
+Bu tuhaf...
+@@ 195
+Engarde'dan çalınmıştı.
+@@ 196
+Yedek bir kostümdü.
+@@ 197
+Suçtan bir hatıra almak
+@@ 198
+Suçu Engarde'a yıkmak
+@@ 199
+Kanıtı yok etmek
+@@ 200
+"Suçsuz" kararı iste
+@@ 201
+Andrews'u ifadeye zorla
+@@ 202
+Önce işlerin gidişini gör
+@@ 203
+Matt Engarde
+@@ 204
+Adrian Andrews
+@@ 205
+siz bir adalet kahramanısınız.
+@@ 206
+siz onun müvekkilisiniz.
+@@ 207
+siz bir yıldızsınız.
+@@ 208
+Komi'nin yüzü
+@@ 209
+Engarde'ın bahşişi
+@@ 210
+Boş ver
+@@ 211
+Üçkağıt yapmayı dene
+@@ 212
+İçerideki kişiyi sor
+@@ 213
+Bu "şey"i sor
+@@ 214
+Hiçbir şey sorma
+@@ 215
+Powers'ın ifadesi
+@@ 216
+Ayıyı alan kişi
+@@ 217
+Ayının kendisi
+@@ 218
+Kararı dinle
+@@ 219
+Celeste'in İntihar Notu
+@@ 220
+Biblo
+@@ 221
+İtirazım yok
+@@ 222
+Bir yolu var.
+@@ 223
+Yolu yok.
+@@ 224
+Geri adım at
+@@ 225
+Kararı iste
+@@ 226
+Duruşma sürsün iste
+@@ 227
+yeteneklerinize güvenmedi.
+@@ 228
+Suçu kabul et
+@@ 229
+Kanıtım var.
+@@ 230
+Hiç kanıtım yok.
+@@ 231
+Suçlu
+@@ 232
+Suçsuz
+@@ 233
+Ayrıntı için sorgula
+@@ 234
+Daha fazla ayrıntı gereksiz
+@@ 235
+Juan'ın cezasını görsün diye.
+@@ 236
+size şantaj yapmak istedi.
+@@ 237
+Yeteneklerinize güvenmedi.
+@@ 238
+Suçu kabul et

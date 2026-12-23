@@ -1,0 +1,312 @@
+@@ 0
+⟦1⟧
+⟦2⟧9 Şubat
+İç Tapınak
+Eğitim Salonu⟦3⟧Wright,⟦4⟧ Godot'nun dediği bu muydu?⟦5⟧...Evet.⟦6⟧
+⟦7⟧Hileli kilitler.⟦8⟧Pekala,⟦9⟧ Iris.⟦10⟧
+Lütfen şunları hemen açın.⟦11⟧Şey...⟦12⟧ Bay Edgeworth...⟦13⟧⟦14⟧
+Maalesef açamam...⟦15⟧Be-Ben açamam...⟦16⟧⟦17⟧Ne!?⟦18⟧(Depremde,⟦19⟧ mağara çökecek diye korkulurken Iris kaçtı.)⟦20⟧⟦21⟧(Son geldiğimde de burada⟦22⟧ sadece bir⟦23⟧ kilit vardı, biliyorum.)⟦24⟧Yani yeni kilitleri açamıyor musunuz?⟦25⟧⟦26⟧...Evet.⟦27⟧Keşke daha güçlü olsaydım...!⟦28⟧⟦29⟧⟦30⟧Edgeworth,⟦31⟧ iyi misin?⟦32⟧ Yüzün biraz solgun.⟦33⟧Yemyeşil olmuş suratınla
+bunu söyleyen de sensin. Hmph~⟦34⟧...Miles Edgeworth.⟦35⟧
+Git biraz hava al.⟦36⟧Şüpheliye ben bakarım.⟦37⟧⟦38⟧
+Sen git, kendine gel.⟦39⟧Saçmalama!⟦40⟧⟦41⟧
+Ben gayet iyihhh!⟦42⟧⟦43⟧Bu halde kim bilir ne hatalar yaparsın.⟦44⟧Git dinlen!⟦45⟧⟦46⟧
+Şu an senin işin bu,⟦47⟧ Miles Edgeworth!⟦48⟧...⟦49⟧...
+⟦50⟧...⟦51⟧
+⟦52⟧Anlaşıldı.⟦53⟧Bahçedeki incelemeyi ben yaparım...⟦54⟧ Sen buraya bak.⟦55⟧(Edgeworth...)⟦56⟧O kadar gururlu ki herhalde bahçenin bir köşesinde ağlıyordur...⟦57⟧Gurur, hayatta ayağımıza dolanan bir tuzaktır sadece.⟦58⟧Yine de...⟦59⟧ İnsanın işini iyi yapması için gururu olmalı.⟦60⟧Neyse,⟦61⟧ yollarımız burada ayrılıyor sanırım,⟦62⟧ Phoenix Wright.⟦63⟧Ben burada kalıp şu can sıkıcı bilmeceleri çözmeye yardım edeyim.⟦64⟧⟦65⟧...Anladım.⟦66⟧⟦67⟧
+Yardımın için sağ ol.⟦68⟧⟦69⟧Pekala...⟦70⟧ Size birkaç şey sorabilir miyim,⟦71⟧ Iris?⟦72⟧Tabii,⟦73⟧ buyurun...⟦74⟧
+@@ 1
+⟦1⟧(Parçaların nasıl birleştiğini nihayet görmeye başladım galiba...)⟦2⟧⟦3⟧...Savcı olarak ona sorabileceğim her şeyi sordum.⟦4⟧Bu olay...⟦5⟧Hepsi Fey ailesinin geçmişine dayanıyor.⟦6⟧⟦7⟧...Öyle görünüyor.⟦8⟧Iris...⟦9⟧ Bana söylemenizi
+istediğim bir şey daha var.⟦10⟧Nedir...?⟦11⟧Kardeşiniz Dahlia Hawthorne'un bir avukatı zehirlediği olayda...⟦12⟧⟦13⟧⟦14⟧...kanıtı saklamak için⟦15⟧⟦16⟧ bir üniversite öğrencisiyle⟦17⟧ çıkmaya başlamış.⟦18⟧O öğrenci...⟦19⟧⟦20⟧
+Onunla ilgili bir şey duydunuz mu...?⟦21⟧...⟦22⟧Şey...⟦23⟧
+Tek bir şey duydum...⟦24⟧Ondan nefret ettiğini söylemişti.⟦25⟧...⟦26⟧...Anladım.⟦27⟧⟦28⟧
+Yardımınız için teşekkürler.⟦29⟧Rica ederim...⟦30⟧Çabuk ol,⟦31⟧ Phoenix Wright!⟦32⟧⟦33⟧
+Daha araştıracak çok şey var!⟦34⟧Bu kilitleri bana bırakın.⟦35⟧
+Sizin için açacağım,⟦36⟧ söz.⟦37⟧Teşekkürler.⟦38⟧⟦39⟧
+(Ben de soruşturmaya devam edeyim.)⟦40⟧(Hâlâ kilitli dev bir⟦41⟧ sır⟦42⟧ var...)⟦43⟧(Pearls'ün⟦44⟧ Psiko-Kilit'i⟦45⟧...)
+⟦46⟧
+@@ 2
+⟦1⟧(Bu parşömende Kurain Ruh Çağırma Tekniği'nin Ustası Misty Fey'in resmi var.)⟦2⟧⟦3⟧(Ama biri niye üstüne et sosu döksün?)⟦4⟧Bu parşömende ne çizili, hiç seçemiyorum.⟦5⟧Siz Amerikalıları da sözde sanatçılarınızı da hiç anlamayacağım...⟦6⟧(Sanatçı mı? Şey,⟦7⟧ evet...)⟦8⟧⟦9⟧
+@@ 3
+⟦1⟧Antika bir şifonyer.⟦2⟧Sakın açma onu,⟦3⟧ Phoenix Wright!⟦4⟧(Maya'ya "dokunma" dediğimde ne hissediyormuş, şimdi anladım...)⟦5⟧...⟦6⟧Yazık.⟦7⟧ Çömezlerin eski kıyafetlerinden başka bir şey yok.⟦8⟧Açmayacağız
+sanıyordum!⟦9⟧Ben savcıyım.⟦10⟧
+Her şeyi yapabilirim.⟦11⟧(Tabii,⟦12⟧ her şeyi yaparsın...⟦13⟧ 9 yaşındaki bir kıza karşı koymak hariç.)⟦14⟧
+@@ 4
+⟦1⟧Bu ne?⟦2⟧ Ana Bina'da da bir tane vardı.⟦3⟧Bir çeşit ocak.⟦4⟧ Adı "hibachi".⟦5⟧Gerçekten mi?⟦6⟧ Ne ilginç.⟦7⟧Yak onu bakayım,⟦8⟧ Phoenix Wright.⟦9⟧...⟦10⟧⟦11⟧
+N-Nasıl yakılır,⟦12⟧ bilmiyorum...⟦13⟧Ay!⟦14⟧Geleceğimizi karartan kültürel çöküşün suçlusu senin gibi kalın kafalılar!⟦15⟧⟦16⟧⟦17⟧⟦18⟧⟦19⟧⟦20⟧A-Araştırıp öğrenirim!⟦21⟧⟦22⟧⟦23⟧
+(*hıçk* Artık Maya bile benden kültürlü...)⟦24⟧
+@@ 5
+⟦1⟧Hmm...⟦2⟧ Bu kapı...⟦3⟧Geçen geldiğimde tek kilit vardı,⟦4⟧ şimdi beş tane.⟦5⟧⟦6⟧Şu zincirler...⟦7⟧ Mağaradaki bir şeyi koruyorlar sanki.⟦8⟧Hiç böyle kilitler görmemiştim.⟦9⟧(Ben gördüm.⟦10⟧ Tıpkı böyle⟦11⟧ kilitler⟦12⟧, böyle⟦13⟧ zincirler⟦14⟧ gördüm.)⟦15⟧(⟦16⟧Psiko-Kilit⟦17⟧ çıkınca insanların sırlarını koruyanlara tıpatıp benziyorlar.)⟦18⟧(Bu kilitler de bir şey mi koruyor acaba?)⟦19⟧⟦20⟧(Karanlık bir mağarada
+karanlık sırlar...)⟦21⟧
+@@ 6
+⟦1⟧Şu yatakların inceliğine bak, gofret gibi!⟦2⟧Pardon,⟦3⟧ Phoenix Wright...
+⟦4⟧"Gofret gibi"?
+⟦5⟧Evet,⟦6⟧ hani.⟦7⟧ Gofret kadar ince.⟦8⟧ Yani rahatsız.⟦9⟧⟦10⟧Biz böyle yataklara öyle deriz.⟦11⟧Siz Almanya'da "gofret gibi kalın" falan mı diyorsunuz?⟦12⟧⟦13⟧Bu yataklar için demeyiz.⟦14⟧
+Kesinlikle!⟦15⟧
+@@ 7
+⟦1⟧Niye kaçtınız,⟦2⟧ Iris?⟦3⟧⟦4⟧Ben...⟦5⟧ Özür dilerim.
+⟦6⟧O şiddetli depremde İç Tapınak çok sallandı diye duydum.⟦7⟧Ben...⟦8⟧ Çok endişelendim.⟦9⟧⟦10⟧
+Gelip görmem lazımdı.⟦11⟧Yani adaletten kaçmadınız.⟦12⟧ En azından bu netleşti.⟦13⟧⟦14⟧⟦15⟧Kutsal Mağara'nın sağlam olduğunu görünce öyle rahatladım ki.⟦16⟧ Ama...⟦17⟧Ama ne?⟦18⟧Sonra şu zincirleri gördüm.⟦19⟧Biri Kutsal Mağara'nın kapısına bir sürü kilit takmış,⟦20⟧ sonra...⟦21⟧Hmm...⟦22⟧Böyle bir şeyi kim yapar ki?⟦23⟧
+@@ 8
+⟦1⟧Bu hileli kilitler Kurain geleneğinin kutsal hazinesidir.⟦2⟧Yüzlerce şekilde kurulabilirler.⟦3⟧O yüzden bir kilidi sadece onu kuran açabilir.⟦4⟧Bunları sen kurmadın mı yani?⟦5⟧O kadar basit değil bence,⟦6⟧ Franziska von Karma.⟦7⟧Buraya ilk geldiğimizde sadece⟦8⟧⟦9⟧ bir kilit vardı⟦10⟧.⟦11⟧Ama nasıl olduysa şimdi beş tane...⟦12⟧⟦13⟧⟦14⟧Bu ne demek?
+⟦15⟧Biri burayı daha da sağlama almak istemiş demek...⟦16⟧Hem de siz gelmeden önce,⟦17⟧ Iris.⟦18⟧Maya'nın çıkamayacağından emin olmak istemiştir herhalde.⟦19⟧Yani Iris bu kilitlerden sadece birini açabilir.⟦20⟧⟦21⟧
+İlkini⟦22⟧.⟦23⟧...⟦24⟧
+⟦25⟧Evet...⟦26⟧ Doğru.⟦27⟧Ne?⟦28⟧Iris!⟦29⟧ Lütfen iyice düşünün!⟦30⟧ Bunun bir yolu yok mu?⟦31⟧⟦32⟧...⟦33⟧Dediğim gibi,⟦34⟧ bu kilitler yüzlerce farklı şekilde kurulabilir.⟦35⟧⟦36⟧Hepsinde bütün ihtimalleri tek tek denersem açabilirim herhalde.⟦37⟧⟦38⟧Ama...⟦39⟧Uzun sürer,⟦40⟧ değil mi?⟦41⟧Evet.⟦42⟧ Tahminimce bir gün kadar.⟦43⟧⟦44⟧(Koca bir gün mü!?)⟦45⟧Eh,⟦46⟧ kilitli bırakmaktan iyidir.⟦47⟧⟦48⟧
+Bunu bizim için yapar mısınız?⟦49⟧Tabii.⟦50⟧ Elimden geleni yaparım.
+⟦51⟧(Bir gün daha mı bekleyeceğiz?)⟦52⟧(Dayan,⟦53⟧ Maya.⟦54⟧⟦55⟧
+Şimdi içindeki güce ihtiyacın olacak.)⟦56⟧
+@@ 9
+⟦1⟧Bakın ne diyeceğim,⟦2⟧ Iris...⟦3⟧Hâlâ tam anlamadığım bir şey var.⟦4⟧Neymiş o,⟦5⟧
+Phoenix Wright?⟦6⟧Bence belli.⟦7⟧Iris,⟦8⟧ cinayet gecesi⟦9⟧
+neredeydiniz?⟦10⟧...?⟦11⟧Lütfen,⟦12⟧ Iris!⟦13⟧
+Bana öyle bakmayın!⟦14⟧Olay sırasında⟦15⟧ Hazakura Tapınağı'ndaki⟦16⟧ odamdaydım dediniz.⟦17⟧Ama aynı akşam sizi⟦18⟧ İç Tapınak'ta⟦19⟧ görmüşler.⟦20⟧Sonra⟦21⟧⟦22⟧ Hazakura Tapınağı'ndaki⟦23⟧ olay yerinde de görmüşler.⟦24⟧⟦25⟧Hem⟦26⟧ Hazakura Tapınağı'nda⟦27⟧⟦28⟧ hem⟦29⟧ İç Tapınak'ta⟦30⟧ görülmüşsünüz,⟦31⟧⟦32⟧ sanki siz...⟦33⟧Eee,⟦34⟧ Iris?⟦35⟧⟦36⟧
+Artık bize gerçeği söyleme vaktiniz geldi bence.⟦37⟧(Biliyordum.⟦38⟧ Burada
+bilmediğimiz bir şeyler
+dönüyor.)⟦39⟧...⟦40⟧
+@@ 10
+⟦1⟧(Elimdeki kanıtlar henüz yetmez galiba...)⟦2⟧(Tekrar denemeden önce biraz daha araştırıp ipucu toplayayım...)⟦3⟧
+@@ 11
+⟦1⟧
+⟦2⟧...Bay Nick...⟦3⟧...Kendini daha fazla zorlarsan ruhun paramparça olacak...⟦4⟧⟦5⟧...Lütfen sakin olup kafanızı toplayın,⟦6⟧ sonra tekrar deneyin...⟦7⟧⟦8⟧(Nnrgh!⟦9⟧ Çok fazla hata
+yaptım!)⟦10⟧
+@@ 12
+⟦1⟧Cinayet gecesi sizi iki ayrı yerde görmüşler.⟦2⟧⟦3⟧⟦4⟧Hazakura Tapınağı'nın⟦5⟧ avlusunda,⟦6⟧ bir de⟦7⟧ İç Tapınak'ın⟦8⟧ Eğitim Salonu'nda.⟦9⟧...⟦10⟧Ama siz⟦11⟧ bütün gece⟦12⟧ odamdaydım diyorsunuz.⟦13⟧Kusura bakmayın,⟦14⟧ Iris,⟦15⟧ buna inanmıyorum.⟦16⟧Artık gerçeği söyleyin!⟦17⟧...⟦18⟧Özür dilerim,⟦19⟧ Bay Wright.
+⟦20⟧(...Aslında aklıma takılan bir şey daha var.)⟦21⟧⟦22⟧(Şu Psiko-Kilitleri bir
+kırabilsem...)⟦23⟧(...belki onun da cevabını bulurum.)⟦24⟧
+@@ 13
+⟦1⟧Ben...⟦2⟧ O gece Ana Bina'daki odamdaydım.⟦3⟧İç Tapınak'ta görüldüğümü duyar duymaz anladım.⟦4⟧⟦5⟧Kardeşim olduğunu biliyordum. ⟦6⟧Dahlia,⟦7⟧ benim öbür yarım,⟦8⟧ geçen ay... hayatını kaybetti.⟦9⟧(Tahmin ettiğim gibi.)⟦10⟧(Cinayet gecesi Rahibe
+Bikini'nin İç Tapınak'ta
+gördüğü "Iris"...)⟦11⟧(⟦12⟧Dahlia Hawthorne'du⟦13⟧!)⟦14⟧Bunu niye daha önce söylemediniz!?⟦15⟧Ç⟦16⟧-Çünkü...⟦17⟧Çünkü kardeşim hep doğru olanı yapar.⟦18⟧Efendim?⟦19⟧Yapmaya çalıştığı şeye de engel olmamalıyım.⟦20⟧Ona bir kere⟦21⟧ ihanet⟦22⟧ ettim zaten!⟦23⟧ Bir daha yapamam!⟦24⟧Ona⟦25⟧ ihanet⟦26⟧ mi ettiniz?⟦27⟧⟦28⟧
+Nasıl yani?⟦29⟧İşte bu yüzden...⟦30⟧ Suçlu bulunmayı göze almam lazım.⟦31⟧⟦32⟧
+Başka yolu yok.⟦33⟧(Ne diyor bu!?)
+⟦34⟧
+@@ 14
+⟦1⟧Biliyorsunuz,⟦2⟧ değil mi,⟦3⟧
+Bay Wright?⟦4⟧11 yıl önce burada, Eagle Dağı'ndaki⟦5⟧ sahte kaçırma⟦6⟧ olayını?⟦7⟧...!⟦8⟧Her şey öyle başladı.⟦9⟧
+Onu o yanlış yola sokan o oldu.⟦10⟧Suç üstüne suç işledi,⟦11⟧ sonunda o...⟦12⟧
+hayatını kaybetti.⟦13⟧⟦14⟧H-Hepsi ona ihanet ettiğim için!⟦15⟧⟦16⟧⟦17⟧Ona nasıl ihanet ettiniz,⟦18⟧ Iris?⟦19⟧Takas yerinin Eagle Dağı olması tesadüf değildi.⟦20⟧Çünkü ben...⟦21⟧ Her şeyi planlamasına yardım ettim.⟦22⟧⟦23⟧Ne!?⟦24⟧Ama korktum,⟦25⟧ kaçtım.⟦26⟧Siz ne diyorsunuz!?⟦27⟧⟦28⟧
+Ona niye yardım ettiniz!?⟦29⟧Kendi babanızdan...⟦30⟧
+⟦31⟧2 milyon dolar çalmak!⟦32⟧ Bu
+korkunç!⟦33⟧Ama söz vermiştim.⟦34⟧ Yardım ederim diye söz vermiştim.
+⟦35⟧Ve...⟦36⟧Bunu para için yapmadı.⟦37⟧Ha?⟦38⟧⟦39⟧İntikam⟦40⟧ içindi.⟦41⟧ Babamızdan intikam.⟦42⟧İ⟦43⟧-⟦44⟧İntikam mı⟦45⟧?⟦46⟧
+@@ 15
+⟦1⟧⟦2⟧İntikam⟦3⟧ mı? Nasıl yani...?⟦4⟧İğrenç bir adamdı.⟦5⟧
+Annemizi bir kenara attı,⟦6⟧ sonra da cehenneme gönderdi...⟦7⟧(Annesi mi?⟦8⟧⟦9⟧
+Morgan Fey'i⟦10⟧ diyor olmalı...)⟦11⟧Annemiz Fey ailesinin ana
+kolunun en büyük kızıydı.⟦12⟧O zamanlar ana ailenin iş ve siyaset dünyasında büyük nüfuzu vardı.⟦13⟧Annemiz en büyük kız olduğu için sonraki Usta olup hepsini miras alacaktı.⟦14⟧⟦15⟧Babamız da annemizle zaten bunun için evlendi.⟦16⟧
+Güç için.⟦17⟧Ama planı ters tepti.
+⟦18⟧Çünkü teyzemiz her şeyi
+annemizin elinden aldı.⟦19⟧ Kurain
+Ustası o oldu.⟦20⟧(O da⟦21⟧ Misty Fey⟦22⟧...⟦23⟧⟦24⟧
+Maya'nın annesi.)⟦25⟧Ama çok geçmeden Kurain geleneğinin itibarı yerle bir oldu.⟦26⟧⟦27⟧Yeni Usta,⟦28⟧ Usta Misty Fey,⟦29⟧⟦30⟧ korkunç bir hata⟦31⟧ yaptı...⟦32⟧⟦33⟧DL-6 Olayı'nın⟦34⟧ soruşturmasında oldu.⟦35⟧Ondan sonra...⟦36⟧...babamız beni de ikizimi de aldı, annemizi,⟦37⟧ evimizi bırakıp gitti.⟦38⟧Oradan nefret ederdi.⟦39⟧ Dağ başında köhne bir yer,⟦40⟧ kalmam için bir sebep yok derdi.⟦41⟧Siz de o zaman mı buraya, Hazakura Tapınağı'na geldiniz?⟦42⟧Evet.⟦43⟧ Babamın sonradan evlendiği kadının bir kızı vardı zaten...⟦44⟧ Valerie.⟦45⟧⟦46⟧Yeni ailesinde bana...⟦47⟧ yer yoktu.⟦48⟧⟦49⟧Ah...⟦50⟧O zamandan beri annemi hiç görmedim.⟦51⟧Usta'lık makamı elinden alındı,⟦52⟧ kendi ailesi onu dışladı...⟦53⟧Ruhen çok yıprandığını duydum.⟦54⟧⟦55⟧
+@@ 16
+⟦1⟧Şuna bir bakar mısınız,⟦2⟧ Iris?⟦3⟧Ayy!⟦4⟧Şu an kilitler çok daha önemli,⟦5⟧ sence de öyle değil mi!?⟦6⟧(Haklı...)⟦7⟧(Ona bir şey sormayı şimdilik ertelemem lazım.)⟦8⟧Üzgünüm,⟦9⟧ Bay Wright.
+⟦10⟧
+@@ 17
+⟦1⟧
+
+⟦2⟧-- Cinayet Gecesi --⟦3⟧Artık o gece ne yaptığınızı doğru dürüst anlatma vaktiniz geldi.⟦4⟧...⟦5⟧Bütün gece⟦6⟧ Hazakura Tapınağı'ndaki⟦7⟧ odamdaydım dediniz.⟦8⟧Hâlâ bunun doğru olduğunu mu söylüyorsunuz?⟦9⟧Evet...⟦10⟧
+⟦11⟧Oradaydım.⟦12⟧
+@@ 18
+⟦1⟧Iris...⟦2⟧ Suçsuz olduğunuza inanıyorum.⟦3⟧⟦4⟧O yüzden söylediklerinize de inanmak istiyorum.⟦5⟧ Ama inanamıyorum.⟦6⟧⟦7⟧Çünkü cinayet gecesi bu kişi sizi başka bir yerde görmüş!⟦8⟧
+@@ 19
+⟦1⟧Eee,⟦2⟧ Iris!?⟦3⟧Ben size güveniyorum,⟦4⟧ siz de bana güvenmelisiniz.⟦5⟧Ama,⟦6⟧ Bay Wright...⟦7⟧⟦8⟧
+Güvenemem.⟦9⟧Neden?⟦10⟧Böyle rastgele bir saçmalığa güvenemem!⟦11⟧ Hiç mantıklı değil.⟦12⟧(Ups.⟦13⟧ Çuvalladım galiba...)⟦14⟧
+@@ 20
+⟦1⟧Rahibe Bikini'den bahsediyorum tabii.⟦2⟧⟦3⟧Rahibe Bikini...⟦4⟧Bugünkü ifadesi çok netti.⟦5⟧O gece İç Tapınak'ta bir
+çömezin eğitimine yardım
+ediyordum. Ama...⟦6⟧Şey,⟦7⟧ gördüğünüz gibi belim ara sıra azıyor.⟦8⟧ Hem de fena.⟦9⟧⟦10⟧⟦11⟧Ben de çömezi Iris'e bırakıp Hazakura Tapınağı'na döndüm.⟦12⟧⟦13⟧⟦14⟧Rahibe Bikini sizi sadece görmemiş,⟦15⟧ sizinle konuşmuş da.⟦16⟧O gece Maya'nın eğitimini konuşmuşsunuz.⟦17⟧⟦18⟧Yani,⟦19⟧ Iris...⟦20⟧...cinayet gecesi İç
+Tapınak'taydınız!⟦21⟧Vay...⟦22⟧ Helal olsun,⟦23⟧ Bay Wright.⟦24⟧Çömezin asıl eğitimi o gece 10'dan sonra başlayacaktı.⟦25⟧Geç kalmayayım diye Ana Bina'dan erken çıktım.⟦26⟧⟦27⟧Saat kaçtı?
+⟦28⟧Bir düşüneyim...⟦29⟧Ana Bina'yla İç Tapınak arası yürüyerek 20 dakika kadar.⟦30⟧Yani 21:40 gibi çıkmışımdır.⟦31⟧⟦32⟧⟦33⟧...⟦34⟧Kusura bakmayın,⟦35⟧ Iris,⟦36⟧ yalan size hiç yakışmıyor.⟦37⟧Ha?⟦38⟧
+@@ 21
+⟦1⟧Ana Bina'dan 21:40'ta çıktım diyorsunuz ama bu buna uymuyor!⟦2⟧⟦3⟧⟦4⟧
+@@ 22
+⟦1⟧Kusura bakmayın,⟦2⟧ Bay Wright...⟦3⟧Ama hata da size hiç yakışmıyor.⟦4⟧Ha?⟦5⟧Bu kadarını bilirsiniz diye ummuştum.⟦6⟧Hata yapıp hayal kırıklığına uğramanızı görmek istemiyorum.⟦7⟧(Ihh...⟦8⟧ Bu kadar acımasız olabildiğini bilmiyordum...)⟦9⟧Iris,⟦10⟧ ne saklıyorsunuz...?⟦11⟧...!⟦12⟧Siz yalan söyledikçe bunun çok önemli bir şey olduğunu daha iyi anlıyorum.⟦13⟧⟦14⟧
+@@ 23
+⟦1⟧Siz kendiniz tam tersini söylemiştiniz,⟦2⟧ hatırlamıyor musunuz?⟦3⟧O gece saat 10'da yatma çanını çaldım dediniz.⟦4⟧⟦5⟧Ah!⟦6⟧Üstelik çanı çalmadan hemen önce...⟦7⟧⟦8⟧...⟦9⟧en güvendiğim tanık⟦10⟧ sizi Ana Bina'da gördü.⟦11⟧Kim o?⟦12⟧Ben.⟦13⟧Bay Wright...⟦14⟧O akşam biraz da konuşmuştuk.⟦15⟧Bunu bana o zaman verdiniz.
+⟦16⟧Unutmadınız herhalde?⟦17⟧...⟦18⟧H-Hayır...⟦19⟧ Doğru.⟦20⟧ Hatırladım...⟦21⟧⟦22⟧Bu da bizi bir tuhaflığa daha getiriyor,⟦23⟧ Iris.⟦24⟧Cinayet gecesi saat 10'da...⟦25⟧...aynı anda⟦26⟧ iki ayrı yerde⟦27⟧⟦28⟧ görülmüşsünüz!⟦29⟧...⟦30⟧Artık bana neler olduğunu tam olarak anlatın,⟦31⟧ Iris.⟦32⟧
+@@ 24
+⟦1⟧Şimdiye kadar iki şeyi kanıtladım.⟦2⟧⟦3⟧Bir:⟦4⟧ Olay gecesi⟦5⟧⟦6⟧ İç Tapınak'taydınız⟦7⟧.⟦8⟧İki:⟦9⟧ Tam o anda⟦10⟧⟦11⟧ Hazakura Tapınağı'nda⟦12⟧ çan çalıyordunuz!⟦13⟧İmkansız gibi görünen bu şeyin tek bir açıklaması olabilir!⟦14⟧
+
+⟦15⟧
+@@ 25
+⟦1⟧Sizden bir tane var,⟦2⟧ Iris.⟦3⟧Aynı anda iki yerde olamazsınız.⟦4⟧O zaman aslında büyük ihtimalle...⟦5⟧⟦6⟧Bay Wright?⟦7⟧Evet?⟦8⟧ Ne oldu?⟦9⟧Ben de onu soracaktım.⟦10⟧O "büyük ihtimalle" de neydi?⟦11⟧Ben,⟦12⟧ ııı...⟦13⟧ Şey...⟦14⟧Sorun şu ki hem Ana Bina'da hem İç Tapınak'ta tanıklarla konuşmuşsunuz.⟦15⟧⟦16⟧İkisini de çürütmek zor ama...⟦17⟧⟦18⟧Bir avukatın düşmek istemeyeceği bir durum,⟦19⟧ değil mi?⟦20⟧H-Hayır...⟦21⟧⟦22⟧⟦23⟧
+(Beni fena yakaladı!)⟦24⟧Bu bilmecenin bir çözümü yok bence.⟦25⟧En iyisi bunu unutun gitsin,⟦26⟧ Bay Wright.⟦27⟧...⟦28⟧Kusura bakmayın,⟦29⟧ Iris, ama olmaz.⟦30⟧
+@@ 26
+⟦1⟧Olay gecesi aynı anda⟦2⟧⟦3⟧⟦4⟧ iki ayrı yerde⟦5⟧ görülmüşsünüz.⟦6⟧Demek ki sizden⟦7⟧⟦8⟧⟦9⟧ iki tane var⟦10⟧.⟦11⟧Aklıma başka bir açıklama gelmiyor,⟦12⟧ Iris.⟦13⟧A-Ama bu delilik!⟦14⟧ Nasıl olur!?⟦15⟧⟦16⟧⟦17⟧Benden bir tane var!⟦18⟧⟦19⟧
+İmkansız!⟦20⟧İmkansız mı?⟦21⟧
+Acaba...⟦22⟧Öyle titremeniz hiç de öyle demiyor.⟦23⟧*yutkunma*⟦24⟧
+@@ 27
+⟦1⟧Benden birden fazla var mı diyorsunuz cidden?⟦2⟧⟦3⟧O zaman kanıtını gösterin!⟦4⟧
+Benden birden fazla olduğunu gösteren bir şey gösterin!⟦5⟧
+@@ 28
+⟦1⟧...⟦2⟧
+⟦3⟧Şey,⟦4⟧ Bay Wright...⟦5⟧"Başka bir siz" deyince...⟦6⟧...bana benzeyen birini bekliyordum.⟦7⟧
+Anlarsınız ya?⟦8⟧Sa⟦9⟧-Sanırım öyle...
+⟦10⟧Yani ben bu kişiye benziyorum,⟦11⟧ öyle mi?⟦12⟧Şey,⟦13⟧ yüzde yüz emin değilim ama...⟦14⟧⟦15⟧O zaman bana yüzde yüz emin olduğunuz bir şey gösterir misiniz...?⟦16⟧(Bu işin aslını mutlaka öğrenmem lazım.)⟦17⟧(Iris benden⟦18⟧ bir şey saklıyor⟦19⟧, kararlı.)⟦20⟧(Ona⟦21⟧ çürütemeyeceği⟦22⟧ bir kanıt göstermezsem ağzından laf alamam.)⟦23⟧Özür dilerim,⟦24⟧ Bay Wright.⟦25⟧ Zorluk çıkarmak istemem ama...⟦26⟧⟦27⟧⟦28⟧
+@@ 29
+⟦1⟧Artık her şeyi anladım,⟦2⟧ Iris.⟦3⟧Bir kardeşiniz var,⟦4⟧ değil mi?⟦5⟧⟦6⟧
+İkiziniz belki?⟦7⟧⟦8⟧Ah!⟦9⟧Evet.⟦10⟧⟦11⟧
+Dahlia Hawthorne⟦12⟧.⟦13⟧
+Çok ama çok iyi tanıdığım bir kadın.⟦14⟧...⟦15⟧Onu tanıdığınızı hiç bilmiyordum.⟦16⟧⟦17⟧
+Helal olsun,⟦18⟧ Bay Wright.⟦19⟧Ama...⟦20⟧
+⟦21⟧O artık...⟦22⟧Evet,⟦23⟧ biliyorum.⟦24⟧Cezası kısa süre önce infaz edildi,⟦25⟧ değil mi...?⟦26⟧...⟦27⟧Üzgünüm.⟦28⟧Teşekkür ederim.⟦29⟧Artık açıklamaya gerek yok,⟦30⟧ değil mi, Iris?⟦31⟧Cinayet gecesi tapınakta olan bu⟦32⟧ "ikinci siz"⟦33⟧...⟦34⟧...ikizinizdi,⟦35⟧⟦36⟧⟦37⟧ Dahlia Hawthorne⟦38⟧!⟦39⟧A-Ama daha az önce kendiniz söylediniz!⟦40⟧⟦41⟧Kardeşim öldü!⟦42⟧⟦43⟧
+Unuttunuz mu?⟦44⟧Peki siz şunu mu unuttunuz,⟦45⟧ Iris?
+⟦46⟧Burası bir ruh çağırma dojosu,⟦47⟧⟦48⟧⟦49⟧ Kurain Ruh Çağırma Tekniği'nin⟦50⟧ eğitim yeri.⟦51⟧...!⟦52⟧O gece...⟦53⟧...biri⟦54⟧ Dahlia'nın ruhunu⟦55⟧ çağırdı.⟦56⟧ Siz de bunu biliyordunuz!⟦57⟧Benden saklamaya çalıştığınız
+sır da buydu!⟦58⟧...⟦59⟧Aaaa⟦60⟧aah!⟦61⟧
+@@ 30
+⟦1⟧
+⟦2⟧9 Şubat
+İç Tapınak Kapısı⟦3⟧(Bu işin aslına nihayet yaklaşıyorum.)⟦4⟧(Kilitleri Iris'e bırakabilirim.⟦5⟧ Ben biraz daha ipucu toplayayım.)⟦6⟧(Rahibe Bikini,⟦7⟧ Edgeworth,⟦8⟧ Gumshoe...)⟦9⟧(...bir de Pearls...)⟦10⟧
+@@ 31
+⟦1⟧Buradan Dusky Köprüsü görünüyor.⟦2⟧ Epey uzun geliyor bana.⟦3⟧Uçurum iple, telle geçilmeyecek kadar geniş galiba.⟦4⟧Yani cinayet gecesinden beri iki yönde de karşıya geçen olmadı.⟦5⟧⟦6⟧Demek İç Tapınak'ın bahçesindeki o sahneyi biri sonradan kurmuş olamaz.⟦7⟧
+@@ 32
+⟦1⟧Köprüyü tutan tellerden biri buna bağlıydı.⟦2⟧Yangında kopmuş olmalı.⟦3⟧
+@@ 33
+⟦1⟧Yol boyunca dizilmiş şu Buda heykellerine bak.⟦2⟧Ama adak diye bırakılan çöreklerden biri eksik galiba.⟦3⟧⟦4⟧Gumshoe dayanamamıştır,⟦5⟧ zavallı.⟦6⟧
+@@ 34
+⟦1⟧Bu çöp fırınında bir tuhaflık var.⟦2⟧İlk gördüğümde üstünde kar vardı, eminim.⟦3⟧Kapağı da açık.⟦4⟧ Biri bir şey yakmış,⟦5⟧ orası kesin.⟦6⟧⟦7⟧Ne yazık ki içinde ne olduğuna dair bir iz kalmamış.⟦8⟧
+@@ 35
+⟦1⟧Maya Kutsal Mağara'nın içinde olmalı.⟦2⟧
+Mutlaka orada olmalı.⟦3⟧Bu kadar işe yaramaz olmaktan nefret ediyorum.⟦4⟧⟦5⟧
+Delireceğim.⟦6⟧Ama onu çıkardığımızda hazır olmak için ipucu aramam lazım.⟦7⟧
+@@ 36
+⟦1⟧Pek okuyamıyorum ama tabelada "İç Tapınak" yazıyor galiba.⟦2⟧⟦3⟧⟦4⟧Ya da "Eğitim Salonu".⟦5⟧⟦6⟧Yok.⟦7⟧ Belki hiç öyle değil.⟦8⟧ Belki "Şafak Köprüsü" yazıyor.⟦9⟧⟦10⟧...⟦11⟧...Artık işimin başına dönsem iyi olacak!⟦12⟧
+@@ 37
+⟦1⟧O küçük kapının öbür tarafı bahçe.⟦2⟧Edgeworth hâlâ orada,⟦3⟧ sessiz sessiz ağlıyordur herhalde.⟦4⟧Önce bir sarılalım, sonra da ne bulmuş, onu konuşalım bari.⟦5⟧
+@@ 38
+⟦1⟧
+⟦2⟧9 Şubat
+İç Tapınak
+Bahçe⟦3⟧Polisler hâlâ burayı didik didik arıyor.⟦4⟧ Epey gerginler...⟦5⟧Ben olsam ben de gerilirdim.⟦6⟧ Zor iş olmalı.⟦7⟧⟦8⟧⟦9⟧Hele başında durmadan sana ters ters bakan biri varken.⟦10⟧*mırıl,⟦11⟧ mırıl* Bunu nasıl yaptım ben...?⟦12⟧⟦13⟧⟦14⟧(Vay.⟦15⟧ Hâlâ bunu düşünüyor.)⟦16⟧Edgeworth...?⟦17⟧Aaaah!⟦18⟧
+⟦19⟧...⟦20⟧...⟦21⟧Hey!⟦22⟧ Sakın kaçma!⟦23⟧...Ne istiyorsun,⟦24⟧ Wright?⟦25⟧Ne mi istiyorum?⟦26⟧Bana gülmeye geldiysen gül hadi.⟦27⟧⟦28⟧Durma!⟦29⟧ Gül gülebildiğin
+kadar! Hmph~⟦30⟧(*of* Ben sarılmaya bile hazırdım ama o hâlâ aynı gururlu Edgeworth.)⟦31⟧⟦32⟧⟦33⟧Emniyet'e uğramıştın,⟦34⟧ değil mi?⟦35⟧Iris'le ilgili bir şey⟦36⟧ araştıracağım⟦37⟧ demiştin.⟦38⟧E⟦39⟧-Evet...⟦40⟧...Bulduğum şey de bana korkunç bir şeyi hatırlattı.⟦41⟧⟦42⟧
+@@ 39
+⟦1⟧Bilmediğin bir bağlantı daha var,⟦2⟧⟦3⟧ Edgeworth.⟦4⟧Neymiş o?⟦5⟧Iris'le Dahlia Hawthorne'un⟦6⟧ annesiyle⟦7⟧ ilgili.⟦8⟧Annelerinin bununla ne ilgisi var?⟦9⟧O, Morgan Fey.⟦10⟧Kurain Ruh Çağırma Tekniği'nin yan kolundan bir ruh medyumu.⟦11⟧...⟦12⟧⟦13⟧
+"Kurain Ruh Çağırma Tekniği" mi dedin...?⟦14⟧⟦15⟧B-Bir şey mi biliyorsun?⟦16⟧⟦17⟧Hem de nasıl.⟦18⟧ O sahtekar ruh medyumunun işi!⟦19⟧⟦20⟧(⟦21⟧Sahtekar mı⟦22⟧...?)⟦23⟧17 yıl önce bir kabus daha yaşamıştım.⟦24⟧⟦25⟧Bir cinayet soruşturmasının ortasında kalmıştım.⟦26⟧ Polisin elinde hiç ipucu yoktu.⟦27⟧Çıkmaza girmişlerdi...⟦28⟧⟦29⟧
+O kadını işte o zaman çağırdılar.⟦30⟧Çok ünlü bir ruh medyumuydu, kendi okulunun da "Ustası"ydı.⟦31⟧Sonra ne oldu, biliyor musun?⟦32⟧Onun yüzünden masum bir adam cinayetle suçlandı!⟦33⟧⟦34⟧Kendisi de güçleri de!⟦35⟧⟦36⟧
+Hepsi sahteydi!⟦37⟧⟦38⟧...Edgeworth...⟦39⟧Emniyet Arşivi'ne git.⟦40⟧
+Hepsi orada yazıyor.⟦41⟧⟦42⟧⟦43⟧DL-6 Olayı'nın⟦44⟧ dosyasına bir bak, anlarsın!⟦45⟧(Tabii ya...⟦46⟧ Nasıl unuttum...)⟦47⟧(O davada Edgeworth⟦48⟧ kurbandı⟦49⟧.)
+⟦50⟧Edgeworth...⟦51⟧
+⟦52⟧Bir gün anlayacaksın...⟦53⟧Kurain Ruh Çağırma Tekniği'nin gerçek olduğunu o zaman göreceksin...⟦54⟧⟦55⟧
+@@ 40
+⟦1⟧Bu fenerde Maya'nın adı yazıyor, görmüşsündür.⟦2⟧Görmemek zor zaten.⟦3⟧⟦4⟧Bayan Deauxnim'in kanıyla
+yazılmış.⟦5⟧Katil onu fenere sıkıştırmıştır herhalde.⟦6⟧O da sırtı fenere dayalıyken parmağıyla o adı yazmış.⟦7⟧⟦8⟧O yüzden⟦9⟧ baş aşağı⟦10⟧ duruyor.⟦11⟧Bunu kurbanın kendisi mi yazdı diyorsun?⟦12⟧İlk akla gelen o değil mi?⟦13⟧Ama niye Maya'nın adını yazsın?⟦14⟧...⟦15⟧Bunu seninle konuşmak istemiyorum.⟦16⟧
+@@ 41
+⟦1⟧Karın içinden muska gibi bir şey görünüyor.⟦2⟧(Epey eski.⟦3⟧
+Bir de deri kordonu var.)⟦4⟧⟦5⟧Kurbanınmış.⟦6⟧
+Artık eminiz.⟦7⟧İnceleme bitince kanıt
+odasına gidecek,⟦8⟧ o yüzden
+elini sürme,⟦9⟧ Wright.⟦10⟧Bana bunu söylemene gerek yok!⟦11⟧Eh,⟦12⟧ sevgili dostumuz Larry az önce kimse bakmazken onu yürütmeye kalktı.⟦13⟧(Saygıdeğer hocasından bir hatıra istemiştir herhalde...)⟦14⟧
+@@ 42
+⟦1⟧Küçük bir fener,⟦2⟧ küçük bir
+heykel...⟦3⟧Küçük ama her yeri inanılmaz bakımlı.⟦4⟧⟦5⟧Kafama takılan tek bir şey var.⟦6⟧Geri kalan her şey karla kaplı ya da buz tutmuş...⟦7⟧...ama şu çanağın buzunu biri kırmış.⟦8⟧...⟦9⟧Belki dedektiflerden biri yüzünü falan yıkamıştır?⟦10⟧Saçmalama,⟦11⟧ Wright!⟦12⟧⟦13⟧
+Hiçbir dedektif olay yerinde bu kadar dikkatsiz olmaz!⟦14⟧(Çok kızdı...⟦15⟧ Gumshoe yaptı demeyeyim, yoksa acısı maaşından çıkar...)⟦16⟧
+@@ 43
+⟦1⟧Bunlar bildiğin ateşli meşalelerden.⟦2⟧Dağ başında her ışığa ihtiyaç oluyordur herhalde.⟦3⟧Dedektif Gumshoe'ya göre cinayet gecesi yakılmışlar.⟦4⟧⟦5⟧Eh,⟦6⟧ Maya burada eğitim yapıyordu,⟦7⟧ bunda tuhaf bir şey yok.⟦8⟧Yalnız...⟦9⟧Eğitim sırasında bu meşaleler yakılmazmış.⟦10⟧⟦11⟧Ha?⟦12⟧Fazla ışık ruhsal eğitime iyi gelmiyormuş.⟦13⟧(Ya...⟦14⟧ Bunu bilmiyordum...)⟦15⟧
+@@ 44
+⟦1⟧Niye bir tek burada kar yok?⟦2⟧Biri temizlemiş.⟦3⟧
+Başka ne açıklaması olabilir?⟦4⟧⟦5⟧Tabii ben de "Ya o yaptıysa?"⟦6⟧ diye düşündüm...⟦7⟧⟦8⟧Ama sakarlığına güvendiğimiz Dedektif Gumshoe'ya sordum,⟦9⟧ ben yapmadım dedi.⟦10⟧⟦11⟧⟦12⟧(Edgeworth haklı galiba...)⟦13⟧(Karı kim temizlediyse bir sebebi vardır.)⟦14⟧(Ama o sebep ne olabilir, aklım almıyor.)⟦15⟧
+@@ 45
+⟦1⟧Yani...⟦2⟧ Deprem korkunu hâlâ yenemedin demek...⟦3⟧Hayır...⟦4⟧ Neyse ki kabuslarım kesildi.⟦5⟧⟦6⟧Ama yer azıcık sallansa bile nefesim daralıyor.⟦7⟧⟦8⟧⟦9⟧(...17 yıl önce...⟦10⟧ ikimiz de aynı ilkokulda ufacık çocuklarken...)⟦11⟧(Edgeworth kendini bir⟦12⟧
+cinayetin⟦13⟧ ortasında buldu...)⟦14⟧Her şey adliyeyi vuran o büyük depremle başladı...⟦15⟧Evet.⟦16⟧ Babamla asansörde mahsur kaldık.⟦17⟧ Babam savunma avukatıydı.⟦18⟧Havasız kalıp bayıldık.⟦19⟧ Ne olduysa o sırada oldu.⟦20⟧O tek el silah sesi...⟦21⟧⟦22⟧
+bütün hayatımı darmadağın etti...⟦23⟧O gün her şeyimi
+kaybettim...⟦24⟧ Hepsi o
+deprem yüzünden.⟦25⟧Hayallerimi,⟦26⟧ ailemi...⟦27⟧⟦28⟧
+kendimi.⟦29⟧...⟦30⟧Üstünden 17 yıldan fazla geçti...⟦31⟧O dava da 2 yıl önce nihayet çözüldü,⟦32⟧ değil mi?⟦33⟧Bilmiyor muyum sanıyorsun!?⟦34⟧ Oradaydım!⟦35⟧⟦36⟧
+Ama...⟦37⟧Çok sarsıldım.⟦38⟧ Kendimi de hayatımı da bu kadar yanlış bildiğim hiç aklıma gelmezdi...⟦39⟧Özür dilerim,⟦40⟧ Wright...⟦41⟧
+Söyleyecek başka bir şeyim yok.⟦42⟧Hele sen benim için avukat olmuşken...⟦43⟧ Hele beni kurtarmışken...⟦44⟧(Edgeworth...⟦45⟧ Sen sandığından güçlüsün.⟦46⟧ Artık kendine acımayı bırak,⟦47⟧ olur mu...?)⟦48⟧
+@@ 46
+⟦1⟧Bahçenin incelemesine epey emek veriyorsunuz...⟦2⟧⟦3⟧Asıl olay yeri büyük ihtimalle burası.⟦4⟧
+Ondan.⟦5⟧Kanlı yazıyla kardaki tılsım yüzünden mi?⟦6⟧⟦7⟧⟦8⟧Kesinlikle.⟦9⟧Biliyorsun,⟦10⟧ onlar cinayetten sonra buraya konmuş olamaz.⟦11⟧Ama yoksa sen...⟦12⟧⟦13⟧...Maya'dan mı şüpheleniyorsun?⟦14⟧⟦15⟧...⟦16⟧Herkese şüpheli gözüyle bakmak zorundayız. Maya'ya da,⟦17⟧ Iris'e de.⟦18⟧ İşimiz bu,⟦19⟧ Wright.⟦20⟧
+@@ 47
+⟦1⟧O kadında tanıştığımız andan beri beni rahatsız eden bir şey vardı.⟦2⟧Sanki onu daha önce bir yerde görmüştüm.⟦3⟧⟦4⟧
+Yok...⟦5⟧ Dur...⟦6⟧"Bir yerde" değil...⟦7⟧⟦8⟧
+Sanki onu mahkemede görmüştüm.⟦9⟧Emniyet'e dosyasını aramaya mı gittin?⟦10⟧Evet.⟦11⟧ Çalıştığım bütün dava dosyalarına baktım.⟦12⟧Ve haklıydım.
+⟦13⟧O yüzü altı yıl önce görmüşüm.⟦14⟧⟦15⟧⟦16⟧Altı yıl önce mi...?⟦17⟧Mahkemeye ilk çıkışımdı.⟦18⟧ Dava dersen,⟦19⟧ tam bir kabustu.⟦20⟧Eee!?⟦21⟧ Kim peki...?
+⟦22⟧...⟦23⟧Üzgünüm,⟦24⟧ Wright.⟦25⟧Bu bilgiyi bir sivile veremem.⟦26⟧⟦27⟧Ne!?⟦28⟧ Niye?⟦29⟧ Belki de bu davayı çözecek olan parça o.⟦30⟧Benim tanıdığım kadın bir kuyumcunun kızıydı.⟦31⟧Iris'le de Hazakura Tapınağı'yla
+da ilgisi yoktu.⟦32⟧Davanın da yoktu.⟦33⟧Hayır,⟦34⟧ o kadının bu cinayetle⟦35⟧
+hiçbir⟦36⟧ ilgisi yok.⟦37⟧Hiç mi?⟦38⟧Evet.⟦39⟧ Bundan⟦40⟧ adım gibi eminim⟦41⟧.⟦42⟧(Yanılıyorsun,⟦43⟧ Edgeworth!⟦44⟧
+Bu davayla dibine kadar ilgili!)⟦45⟧(Edgeworth'a her şeyi anlatmam lazım.)⟦46⟧(⟦47⟧Bağlantıyı⟦48⟧ anlatmam lazım:⟦49⟧ Iris'le⟦50⟧⟦51⟧ Edgeworth'un tanıdığı kadın⟦52⟧ arasındaki bağlantıyı.)⟦53⟧
+@@ 48
+⟦1⟧Altı yıl önceydi,⟦2⟧⟦3⟧ ilk davam.⟦4⟧Acemiydim.⟦5⟧ Tecrübesizliğim yüzünden sanık öldü.⟦6⟧⟦7⟧Terry Fawles'ı diyorsun,⟦8⟧ değil mi?⟦9⟧...!⟦10⟧⟦11⟧
+S-Sen o davayı biliyor musun...!?⟦12⟧⟦13⟧Iris'le Dahlia Hawthorne'u bir tek sen fark etmedin.⟦14⟧Mia'nın altı yıl önceki bir dosyasına baktım.⟦15⟧Evet,⟦16⟧ Dahlia o davada
+kilit tanıktı.⟦17⟧Dahlia'yla Terry Fawles 11 yıl önce birlik olup sahte bir kaçırma tezgahladılar.⟦18⟧Dahlia'nın kuyumcu babasından 2 milyon dolarlık bir mücevher çaldılar.⟦19⟧⟦20⟧Beş yıl sonra da...⟦21⟧...konuşmasın diye kendi kardeşi Valerie Hawthorne'u öldürdü.⟦22⟧⟦23⟧⟦24⟧Kardeşini mi?⟦25⟧Şey,⟦26⟧ aslında üvey kardeşi.⟦27⟧
+Aralarında kan bağı yoktu.⟦28⟧⟦29⟧Valerie, Dahlia'nın babasının
+ikinci karısının tek
+kızıydı.⟦30⟧Ah...⟦31⟧(Benim hayatıma da⟦32⟧ o⟦33⟧ sırada girdi...)⟦34⟧(Beni öldürmeye çalışan⟦35⟧
+kadın⟦36⟧.)⟦37⟧Peki Terry Fawles öldükten sonra Dahlia'ya ne oldu?⟦38⟧⟦39⟧Ona baktın mı?⟦40⟧...⟦41⟧Ne önemi var?⟦42⟧Dedim ya,⟦43⟧ Dahlia'nın⟦44⟧ bu davayla ilgisi⟦45⟧ yok.⟦46⟧Niye bu kadar eminsin?⟦47⟧Basit.⟦48⟧Dahlia Hawthorne⟦49⟧ öldü⟦50⟧.
+⟦51⟧Ne?⟦52⟧Yani,⟦53⟧ kendisi artık sadece tarihçilerin ilgi alanına giriyor,⟦54⟧ diyelim.⟦55⟧
+@@ 49
+⟦1⟧Ne demek "Dahlia Hawthorne⟦2⟧⟦3⟧⟦4⟧ öldü⟦5⟧",⟦6⟧ Edgeworth!?⟦7⟧...⟦8⟧Wright...⟦9⟧ Açık konuşayım, onun dosyasını okurken...⟦10⟧üniversitede karıştığın⟦11⟧ cinayet davasını⟦12⟧ da öğrendim.⟦13⟧...!⟦14⟧Dahlia Hawthorne suçlu
+bulundu...⟦15⟧...Mia Fey peşini bırakmadığı için.⟦16⟧...⟦17⟧...Grr...⟦18⟧ Nngghh...⟦19⟧ Hnnn...⟦20⟧MIA FEY...!⟦21⟧
+⟦22⟧MIA...⟦23⟧ FEYYYY...!!⟦24⟧(O gün...⟦25⟧ Dahlia...)⟦26⟧(Sanki içine iblis girmişti...)⟦27⟧O suçlu kararının üstünden neredeyse beş yıl geçti...⟦28⟧...cezası da nihayet infaz edildi.⟦29⟧⟦30⟧İdam edildi⟦31⟧...⟦32⟧⟦33⟧
+geçen ay.⟦34⟧İ-⟦35⟧⟦36⟧İdam mı⟦37⟧?⟦38⟧Epey sarsılmışsındır, Wright.⟦39⟧ Hem de birden fazla sebepten.⟦40⟧⟦41⟧Ama şimdi anladın mı?
+⟦42⟧Bu davayla ilgisi olamaz.⟦43⟧O öldü.⟦44⟧ Ölen birini de diriltmenin yolu yoktur.⟦45⟧⟦46⟧...⟦47⟧
+⟦48⟧(Ölüleri diriltmenin yolu
+yok mu...?)⟦49⟧(Hmm...⟦50⟧ Acaba...)⟦51⟧
+@@ 50
+⟦1⟧Efsane gibi biriymiş diye duydum.⟦2⟧⟦3⟧Hiçbir şey bilmiyormuş gibi konuşma!⟦4⟧ Ne biliyorsan söyle.⟦5⟧Aslında biraz tuhaf.⟦6⟧⟦7⟧Gerçekten özel biri olsaydı adını şimdiye kadar duyardım.⟦8⟧⟦9⟧Savcılığa gelen her aceminin haberini alırım,⟦10⟧ bilirsin.⟦11⟧Yani...⟦12⟧...hiçbir özelliği yok mu?
+⟦13⟧Hıh.⟦14⟧ Bunun cevabını sen de biliyorsundur.⟦15⟧Gerçi bir ihtimal daha var...⟦16⟧⟦17⟧Neymiş o?⟦18⟧Mesleğe başka bir yoldan girmiş olabilir.⟦19⟧Ne kanalı?⟦20⟧Savcı olmanın tek bir yolu yok,⟦21⟧ Wright.⟦22⟧Belki savunma avukatı olarak başladı,⟦23⟧ sonra bana göre değilmiş dedi?⟦24⟧Savunma avukatı mı...?⟦25⟧⟦26⟧
+(Böyle saf değiştirilebildiğini bile bilmiyordum...)⟦27⟧
+@@ 51
+⟦1⟧Hukuk dünyasının en büyük isimlerinden,⟦2⟧ sen de katılırsın herhalde.⟦3⟧İyi mi kötü mü bilmem ama onunla mahkemede sadece bir kere karşılaşmak varmış kaderimizde.⟦4⟧⟦5⟧(Biliyorum.⟦6⟧ Hepsini okudum.)
+⟦7⟧İkimizin de ilk davasıydı.⟦8⟧
+İki acemi,⟦9⟧ karşı karşıya.⟦10⟧O dava öyle bitince içime nasıl bir ağırlık çökmüştü, hâlâ hatırlarım...⟦11⟧(Mia da böyle mi hissetti acaba?)⟦12⟧⟦13⟧
+@@ 52
+⟦1⟧Maya Fey'i pek tanımam.⟦2⟧Ama bana kalırsa o kızın başı hiç beladan kurtulmuyor.⟦3⟧Bana kalırsa da onu sandığından iyi tanıyorsun!⟦4⟧Umarım ona bir şey olmaz. Bunu içtenlikle söylüyorum...⟦5⟧
+@@ 53
+⟦1⟧Az önce Dedektif Gumshoe'yla
+beraberdim.⟦2⟧ Ona makarna
+ısmarladım.⟦3⟧O kadar borcun olsun!⟦4⟧
+Maaşı zaten senin yüzünden bu kadar düşük!⟦5⟧⟦6⟧N-Neden benim yüzümden olsun?⟦7⟧⟦8⟧Hem bak,⟦9⟧ adama yemek ısmarlayacaksan bari doğru dürüst bir şey ısmarla,⟦10⟧ olur mu?⟦11⟧⟦12⟧Gumshoe zaten makarnayla, erişteyle yaşıyor.⟦13⟧Üstüne ekstra parmesan da söyledim ama.⟦14⟧Yerken sevinçten gözleri yaşardı.⟦15⟧ İnsana dokunuyordu.⟦16⟧(...Zavallının maaşına zam yapsan yeter...)⟦17⟧
+@@ 54
+⟦1⟧Pearl cinayet gecesi nehrin bu yanında mahsur kalmış.⟦2⟧Sana bir şey anlattı mı?⟦3⟧Dinle,⟦4⟧ Wright...⟦5⟧O daha çocuk.⟦6⟧ Zorla konuşturamam ki.⟦7⟧Ne biliyorsa sen öğreneceksin.⟦8⟧
+@@ 55
+⟦1⟧İfadesi baştan aşağı yalan olabilir diye bir iki kere aklımdan geçti.⟦2⟧Bir sürü sorunu var, orası kesin.⟦3⟧Ama şu var ki...⟦4⟧...görebildiğim kadarıyla bizi kandırması için bir sebep yok.⟦5⟧⟦6⟧Sanıkla İç Tapınak'ta gerçekten karşılaştı bence.⟦7⟧ Cinayete de tanık oldu.⟦8⟧⟦9⟧En azından Hazakura Tapınağı'nın avlusunda olana.⟦10⟧⟦11⟧
+@@ 56
+⟦1⟧Yine hakkında hiçbir şey bilmediğimiz bir kurban.⟦2⟧
+Her zamanki gibi.⟦3⟧Bu gizemli kadınla ilgili bir şey biliyorsan umarım bana söylersin,⟦4⟧ Wright.⟦5⟧(Elise Deauxnim'in sıradan bir misafir olmadığını biliyorum.)⟦6⟧(Ama⟦7⟧ gerçek kimliği⟦8⟧ savunmanın çok işine yarayabilir.)⟦9⟧(Bunu da öyle kolay kolay söyleyemem...)⟦10⟧
+@@ 57
+⟦1⟧Iris'i çocukken buradaki rahibeler yanlarına almış.⟦2⟧⟦3⟧Ama geçmişiyle ilgili hâlâ pek bir şey bilmiyoruz,⟦4⟧ araştırıyoruz.⟦5⟧⟦6⟧(Aklıma geldi...)⟦7⟧(Edgeworth⟦8⟧ onu⟦9⟧ araştırmak için Emniyet'e uğramıştı...)⟦10⟧(Ne bulduğunu sorsam iyi olur.)⟦11⟧
+@@ 58
+⟦1⟧Elise Deauxnim'in bir çeşit çırağı olmuş sanırım.⟦2⟧Evet.⟦3⟧ Öyle bir şey.⟦4⟧Demin benim için şu portreyi çizdi.⟦5⟧Harika...⟦6⟧...⟦7⟧Larry konusunu burada kapatalım,⟦8⟧ olur mu?⟦9⟧(Birisi, Butz'ın bugün mahkemedeki haline hâlâ kızgın galiba.)⟦10⟧
+@@ 59
+⟦1⟧Franziska'yı ben de bir yıldan fazladır görmemiştim.⟦2⟧Ama seni tekrar görmek için can atıyormuş sanırım.⟦3⟧Öyle mi dedi sahiden...?⟦4⟧Seni çiğ çiğ yemek istiyor bence!⟦5⟧ Ya da şöyle diyelim:⟦6⟧ Sersemleyene kadar kırbaçlamak.⟦7⟧Hem gerçek hem mecazi
+anlamda.⟦8⟧Ah.⟦9⟧Hadi,⟦10⟧ bırak ne yapacaksa yapsın!⟦11⟧
+Gezimden güzel bir anı olur bana!⟦12⟧Unut gitsin,⟦13⟧ Edgeworth!⟦14⟧
+@@ 60
+⟦1⟧Kusursuz bir duruşmanın nasıl yürütüldüğünü öğrenmek çok çalışma ister.⟦2⟧⟦3⟧Ya,⟦4⟧ şu an onu mu araştırıyorsun?⟦5⟧Şimdiye kadar beş ayrı ülkede savcı masasına oturdum.⟦6⟧Önce dili tam anlamıyla öğrenmen lazım.⟦7⟧ Zor iş.⟦8⟧(Ben hiçbir yere varamazdım!⟦9⟧ Bir dili şöyle böyle öğrenmem bile ömrümü aldı!)⟦10⟧
+@@ 61
+⟦1⟧Hey,⟦2⟧ Edgeworth...
+⟦3⟧Iris'in bir ikiz⟦4⟧⟦5⟧ kardeşi⟦6⟧ olduğunu biliyor muydun...?⟦7⟧NE!?⟦8⟧⟦9⟧
+İ-İkiz mi...?⟦10⟧⟦11⟧Ciddi olamazsın!
+⟦12⟧Rahibe Bikini söyledi.⟦13⟧
+⟦14⟧Ama...⟦15⟧Sorun şu ki bu ikizin adını bilmiyormuş.⟦16⟧⟦17⟧Baktığım dosyalarda Iris'in kardeşi olduğu yazmıyordu.⟦18⟧Eh,⟦19⟧ Iris'i tapınağa çok küçükken almışlar.⟦20⟧Kardeşini babası büyütmüş.⟦21⟧ Kuyumcuymuş galiba.⟦22⟧⟦23⟧⟦24⟧Kuyumcu mu⟦25⟧!?⟦26⟧...⟦27⟧
+⟦28⟧Wright,⟦29⟧ ben...⟦30⟧O ikiz kardeşin kim olduğunu biliyor olabilirim.⟦31⟧⟦32⟧Bunu diyeceğin içime doğmuştu.⟦33⟧Tahmin edeyim...⟦34⟧Adı Dahlia Hawthorne,⟦35⟧
+değil mi?⟦36⟧...⟦37⟧
+⟦38⟧Evet,⟦39⟧ aynen.⟦40⟧Onunla ilgili ne biliyorsan söyle,⟦41⟧ Edgeworth...⟦42⟧
+Lütfen.⟦43⟧
+@@ 62
+⟦1⟧Böyle öğrenmek seni çok sarsmıştır, biliyorum.⟦2⟧Yani,⟦3⟧ sevdiğin birinin sonunun böyle...⟦4⟧Bunu konuşmayalım,⟦5⟧ olur mu?⟦6⟧(Delilik, biliyorum...)
+⟦7⟧(Ama ben ona hâlâ inanıyorum.)
+⟦8⟧(Benim çıktığım kız öyle bir şey yapmış olamaz.⟦9⟧
+Yapamaz!)⟦10⟧
+@@ 63
+⟦1⟧Avukat rozetin mi bu?⟦2⟧⟦3⟧
+İlginç.⟦4⟧Seni bunlardan biriyle göreceğim hiç aklıma gelmezdi,⟦5⟧ Wright.⟦6⟧Senin yüzünden avukat oldum ben,⟦7⟧ Edgeworth.⟦8⟧...⟦9⟧Pişman olduğumdan değil.⟦10⟧
+Hiç değilim.⟦11⟧...⟦12⟧("Teşekkürler" demeye çalışıyorsan biraz daha yüksek sesle söylesen...)⟦13⟧⟦14⟧
+@@ 64
+⟦1⟧Onu sana Iris verdi,⟦2⟧
+değil mi?⟦3⟧Evet,⟦4⟧ sahiden işe yarıyor!⟦5⟧ Ateşim onun sayesinde daha çabuk düştü.⟦6⟧
+Eminim.⟦7⟧Sen öyle san!⟦8⟧ Yüzün kağıt gibi bembeyaz,⟦9⟧ yanağından da ter akıyor!⟦10⟧Neyse,⟦11⟧ ikinizin arasında bir şeyler var gibi geliyor bana.⟦12⟧...⟦13⟧
+⟦14⟧Aslında...⟦15⟧Niye bilmiyorum ama Iris'te beni çeken bir şey var.⟦16⟧⟦17⟧Onu tanıyor muyum,⟦18⟧ yoksa hiç mi tanımıyorum, çözemiyorum.⟦19⟧Gerçekten tuhaf.⟦20⟧Hmm...⟦21⟧
+@@ 65
+⟦1⟧Çek şu pisliği gözümün önünden!⟦2⟧Hâlâ kızgınsın,⟦3⟧ ha,⟦4⟧
+Edgeworth?⟦5⟧...⟦6⟧Larry Butz'ı ben de en az senin kadar tanırım.⟦7⟧⟦8⟧Olay çıkarmayı sever, ikimiz de biliyoruz.⟦9⟧
+Ama bu?⟦10⟧ Böyle bir şeyi o bile uyduramaz.⟦11⟧Bunu çizdiyse demek ki...⟦12⟧⟦13⟧
+bunu gördü.⟦14⟧⟦15⟧İnanması ne kadar zor olsa da...⟦16⟧Biliyorum.⟦17⟧
+Bence de öyle.⟦18⟧⟦19⟧Her seferinde!⟦20⟧ O herifi her gördüğümde gırtlağına kadar işin içinde oluyor!⟦21⟧⟦22⟧⟦23⟧⟦24⟧(Biliyordum.⟦25⟧ Edgeworth hâlâ
+Larry'ye köpürüyor.)⟦26⟧
+@@ 66
+⟦1⟧Sence bu ne,⟦2⟧
+Edgeworth?⟦3⟧Üzgünüm,⟦4⟧ Wright...⟦5⟧Sen avukatsın,⟦6⟧ ben savcıyım.⟦7⟧Bunları seninle bu kadar içli dışlı konuşmam doğru olmaz.⟦8⟧(Ama bugün duruşmada savunmadaydın!)⟦9⟧

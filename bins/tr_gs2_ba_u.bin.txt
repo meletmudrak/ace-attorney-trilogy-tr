@@ -1,0 +1,48 @@
+@@ 0
+Wright & Co. Hukuk Bürosu
+@@ 1
+Tutukevi
+@@ 2
+Hotti Kliniği
+@@ 3
+Kurain Köyü
+@@ 4
+Meditasyon Odası
+@@ 5
+Ruh Çağırma Odası
+@@ 6
+Dolambaçlı Yol
+@@ 7
+Yan Oda
+@@ 8
+Sirk Girişi
+@@ 9
+Büyük Çadır
+@@ 10
+Lojman Meydanı
+@@ 11
+Büyük Çadır - Kafeterya
+@@ 12
+Sirk Müdürü'nün Odası
+@@ 13
+Moe'nun Odası
+@@ 14
+Acro'nun Odası
+@@ 15
+Cinayet Masası
+@@ 16
+Engarde'ın Otel Odası
+@@ 17
+Corrida'nın Otel Odası
+@@ 18
+Koridor
+@@ 19
+Viola Salonu
+@@ 20
+Otel Lobisi
+@@ 22
+Oturma Odası
+@@ 23
+Şarap Mahzeni
+@@ 24
+Özel Dinlenme Odası

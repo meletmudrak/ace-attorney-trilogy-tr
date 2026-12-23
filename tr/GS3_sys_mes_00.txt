@@ -1,0 +1,222 @@
+@@ 0
+⟦1⟧
+Buraya kadarki ilerleme kaydedilsin mi?⟦2⟧
+@@ 1
+⟦1⟧
+Oyun kaydedilip
+askıya alınsın mı?⟦2⟧
+@@ 2
+⟦1⟧
+
+Bir bölüm seçin.⟦2⟧
+@@ 3
+⟦1⟧
+
+Kaydetme başarısız.⟦2⟧
+@@ 4
+⟦1⟧
+Veriler silinip varsayılan
+ayarlara dönülsün mü?⟦2⟧
+@@ 5
+⟦1⟧
+Yepyeni bir bölüm eklendi.⟦2⟧
+@@ 6
+⟦1⟧
+
+Oyun askıya alınıyor.⟦2⟧
+@@ 7
+⟦1⟧
+
+Yükleme başarısız.⟦2⟧
+@@ 8
+⟦1⟧
+⟦2⟧Kaydediliyor...⟦3⟧
+Sistemi kapatmayın⟦4⟧
+@@ 9
+⟦1⟧
+Anılar Davası
+Kısım 1-1: Duruşma
+⟦2⟧
+@@ 10
+⟦1⟧
+Anılar Davası
+Kısım 1-2: Duruşma
+⟦2⟧
+@@ 11
+⟦1⟧
+Çalınan Dava
+Kısım 1: Soruşturma
+⟦2⟧
+@@ 12
+⟦1⟧
+Çalınan Dava
+Kısım 2: Duruşma
+⟦2⟧
+@@ 13
+⟦1⟧
+Çalınan Dava
+Kısım 3: Soruşturma
+⟦2⟧
+@@ 14
+⟦1⟧
+Çalınan Dava
+Kısım 4-1: Duruşma
+⟦2⟧
+@@ 15
+⟦1⟧
+Çalınan Dava
+Kısım 4-2: Duruşma
+⟦2⟧
+@@ 16
+⟦1⟧
+Dava Tarifi
+Kısım 1: Soruşturma
+⟦2⟧
+@@ 17
+⟦1⟧
+Dava Tarifi
+Kısım 2: Duruşma
+⟦2⟧
+@@ 18
+⟦1⟧
+Dava Tarifi
+Kısım 3: Soruşturma
+⟦2⟧
+@@ 19
+⟦1⟧
+Dava Tarifi
+Kısım 4-1: Duruşma
+⟦2⟧
+@@ 20
+⟦1⟧
+Dava Tarifi
+Kısım 4-2: Duruşma
+⟦2⟧
+@@ 21
+⟦1⟧
+Başlangıç Davası
+Kısım 1-1: Duruşma
+⟦2⟧
+@@ 22
+⟦1⟧
+Başlangıç Davası
+Kısım 1-2: Duruşma
+⟦2⟧
+@@ 23
+⟦1⟧
+Davaya Giden Köprü
+Kısım 1-1: Soruşturma
+⟦2⟧
+@@ 24
+⟦1⟧
+Davaya Giden Köprü
+Kısım 1-2: Soruşturma
+⟦2⟧
+@@ 25
+⟦1⟧
+Davaya Giden Köprü
+Kısım 2-1: Duruşma
+⟦2⟧
+@@ 26
+⟦1⟧
+Davaya Giden Köprü
+Kısım 2-2: Duruşma
+⟦2⟧
+@@ 27
+⟦1⟧
+Davaya Giden Köprü
+Kısım 3-1: Soruşturma
+⟦2⟧
+@@ 28
+⟦1⟧
+Davaya Giden Köprü
+Kısım 3-2: Soruşturma
+⟦2⟧
+@@ 29
+⟦1⟧
+Davaya Giden Köprü
+Kısım 4-1: Duruşma
+⟦2⟧
+@@ 30
+⟦1⟧
+Davaya Giden Köprü
+Kısım 4-2: Duruşma
+⟦2⟧
+@@ 31
+⟦1⟧
+Davaya Giden Köprü
+Kısım 4-3: Duruşma
+⟦2⟧
+@@ 32
+⟦1⟧
+Hata Ayıklama - Duruşma⟦2⟧
+@@ 33
+⟦1⟧
+Hata Ayıklama - Soruşturma⟦2⟧
+@@ 34
+⟦1⟧Burada ipucu yok.⟦2⟧
+@@ 35
+⟦1⟧Burada hiç ipucu yok.⟦2⟧
+@@ 36
+⟦1⟧Artık...⟦2⟧
+daha fazla...⟦3⟧ dayanamıyorum...⟦4⟧
+Hayıııır!⟦5⟧
+@@ 37
+⟦1⟧Sayın Yargıç!⟦2⟧ Bu ifade
+bu kanıtla çelişiyor!⟦3⟧...?⟦4⟧Öyle mi?⟦5⟧ Ben çelişkili bir
+şey göremiyorum...⟦6⟧Ha?⟦7⟧ Sahi mi?⟦8⟧İtiraz reddedildi.⟦9⟧Suçlamadan önce biraz düşünün,⟦10⟧ Bay Wright!
+⟦11⟧(Eyvah!⟦12⟧
+Bu pek iyi gitmedi.)⟦13⟧
+@@ 38
+⟦1⟧Tanığın ifadesi düpedüz yanlış,⟦2⟧ Sayın Yargıç!⟦3⟧...⟦4⟧Kusura bakmayın ama ben bir yanlış göremiyorum.⟦5⟧⟦6⟧Ne yazık ki size ceza vermek zorundayım,⟦7⟧ Bay Wright.⟦8⟧⟦9⟧(Of,⟦10⟧ yanlış yoldayım herhalde...?)⟦11⟧
+@@ 39
+⟦1⟧Bu kanıt, o ifadedeki çelişkiyi gösteriyor,⟦2⟧ Sayın Yargıç!⟦3⟧Kanıtla az önceki ifadenin ne ilgisi var tam olarak?⟦4⟧Yok,⟦5⟧ değil mi...⟦6⟧Hiç de bile.⟦7⟧Bay Wright,⟦8⟧ suçlamadan önce lütfen bir daha düşünün.⟦9⟧(Bu bana Yargıç'ın gözünde puan kazandırmadı galiba...)⟦10⟧
+@@ 40
+⟦1⟧Sayın Yargıç!⟦2⟧ Tanığın ifadesine ne diyorsunuz?⟦3⟧Ee...⟦4⟧ Anladığımdan emin değilim.⟦5⟧Bu, şey,⟦6⟧ şeyle çelişiyor...⟦7⟧ ee...⟦8⟧ sanmıştım ki...⟦9⟧⟦10⟧Pek emin görünmüyorsunuz,⟦11⟧
+Bay Wright.⟦12⟧İtiraz reddedildi.⟦13⟧(Bu bana Yargıç'ın gözünde puan kazandırmadı galiba...)⟦14⟧
+@@ 41
+⟦1⟧Sayın Yargıç!⟦2⟧ Tanığın ifadesine ne diyorsunuz!?⟦3⟧Hmm...⟦4⟧⟦5⟧
+Ben bir sorun göremiyorum.⟦6⟧...⟦7⟧
+⟦8⟧Aslında...⟦9⟧
+Ben de göremiyorum.⟦10⟧O zaman niye ortalığı ayağa kaldırıyorsunuz!?⟦11⟧Konuşmadan önce düşünün,⟦12⟧ küçük hanım!
+⟦13⟧(Bu sefer ıskaladın,⟦14⟧ Mia!)⟦15⟧
+@@ 42
+⟦1⟧Sayın Yargıç!⟦2⟧ Bu ifade
+bu kanıtla çelişiyor!
+⟦3⟧Nasıl yani...?⟦4⟧⟦5⟧
+Anladığımdan emin değilim.⟦6⟧Aslında...⟦7⟧
+Ben de tam anlamadım.⟦8⟧O zaman bir daha ağzınızı açmadan önce anlayın!⟦9⟧⟦10⟧(Ahh...⟦11⟧ Bana kızdı şimdi.⟦12⟧⟦13⟧
+Ama daha pes edemezsin,⟦14⟧ Mia!)⟦15⟧
+@@ 43
+⟦1⟧Bu kanıt sanığın yalan söylediğini gösterir mi?⟦2⟧⟦3⟧⟦4⟧B-Bana sormayın!⟦5⟧ Bunu sizin bilmeniz lazım!⟦6⟧⟦7⟧Ay,⟦8⟧ pardon.⟦9⟧
+Daha yeniyim de...⟦10⟧O zaman size yeni bir şey daha,⟦11⟧ yeni bir ceza!⟦12⟧ İtiraz reddedildi!⟦13⟧⟦14⟧(Umduğum kadar iyi gitmiyor...)⟦15⟧
+@@ 44
+⟦1⟧Tanığın az önceki ifadesi düpedüz çelişkili,⟦2⟧ Sayın Yargıç!⟦3⟧Olabilir...⟦4⟧Öyle olmalı,⟦5⟧ değil mi!?⟦6⟧
+Biliyordum!⟦7⟧Ama gördüğünüzü sandığınız çelişki neyse,⟦8⟧ kanıtınız onu göstermiyor.⟦9⟧Iı...⟦10⟧İtiraz reddedildi.⟦11⟧⟦12⟧
+Bir daha düşünün.
+⟦13⟧(Eh,⟦14⟧ Yargıç'ın gözünde birkaç puan gitti...)⟦15⟧
+@@ 45
+⟦1⟧Sayın Yargıç!⟦2⟧ Tanığın ifadesine ne diyorsunuz!?⟦3⟧Bence bir şey yok.⟦4⟧⟦5⟧
+Sizce?⟦6⟧...⟦7⟧⟦8⟧
+Bence de bir şey yok galiba...⟦9⟧O zaman sorun yok.⟦10⟧
+Ama ceza var.⟦11⟧⟦12⟧(Sorun yoksa boş verse olmaz mıydı...?)⟦13⟧⟦14⟧
+@@ 46
+⟦1⟧Sayın Yargıç!⟦2⟧ Bu ifade
+bu kanıtla çelişiyor!
+⟦3⟧Kusura bakmayın ama...⟦4⟧⟦5⟧Burada yanlış yerde duran tek şey o işaret parmağınız galiba.⟦6⟧...⟦7⟧Olabilir...⟦8⟧Alın bu cezayı,⟦9⟧ sonra her şeyi bir daha düşünün.⟦10⟧(Ne var ki!?⟦11⟧
+İşaret parmağı işaret etmek içindir!)⟦12⟧
+@@ 47
+⟦1⟧Bu kanıt sanığın yalan söylediğini gösteriyor,⟦2⟧ değil mi?⟦3⟧⟦4⟧Kanıtlarınızı bana onaylatmaya kalkmayın!⟦5⟧Ö-Özür dilerim...⟦6⟧ İlk davam da...⟦7⟧⟦8⟧O zaman bunu unutulmaz yapalım...⟦9⟧ bir cezayla.⟦10⟧⟦11⟧(Ben de yeniyim diye acır sanmıştım...)⟦12⟧
+@@ 48
+⟦1⟧Bu ifade, şu kanıtla çelişiyor!⟦2⟧Öyle mi?⟦3⟧
+Nasıl yani?⟦4⟧Bağışlayın,⟦5⟧ Sayın Yargıç,⟦6⟧ ama çelişiyor diyen sizdiniz!⟦7⟧...⟦8⟧Benimle akıl oyunu oynamaya
+kalkmayın!⟦9⟧(Lanet olsun...⟦10⟧ Mahkemenin bu tarafına daha alışamadım galiba.)⟦11⟧
+@@ 49
+⟦1⟧Sayın Yargıç!⟦2⟧ Tanığın ifadesine ne diyorsunuz!?⟦3⟧Bence bir sorun yok.⟦4⟧Hıh...⟦5⟧Öyle bir şevkle söylediniz ki katılmaktan başka çarem yok herhalde.⟦6⟧...⟦7⟧Bana ukalalık etmeyin!⟦8⟧
+Alın size ceza!⟦9⟧(Demek ben bile hata yapabiliyormuşum...)⟦10⟧
+@@ 50
+⟦1⟧Bu kanıt, o ifadedeki çelişkiyi gösteriyor,⟦2⟧ Sayın Yargıç!⟦3⟧Ne yazık ki bunu kabul edemem.⟦4⟧⟦5⟧Aferin,⟦6⟧ Sayın Yargıç.⟦7⟧N⟦8⟧-Ne?⟦9⟧Sizi deniyordum sadece.⟦10⟧...⟦11⟧O zaman bir de şu cezayı deneyin bakalım!?⟦12⟧⟦13⟧⟦14⟧(Bu kadar acele konuşmasaydım keşke...)⟦15⟧
+@@ 51
+⟦1⟧İsim: Terry Fawles⟦2⟧Suç: Adam Kaçırma,⟦3⟧ Cinayet⟦4⟧Ceza: İdam⟦5⟧ ⟦6⟧
+@@ 52
+⟦1⟧Kaçtıktan sonra⟦2⟧ Fawles,⟦3⟧Başkomiserle buluştu⟦4⟧⟦5⟧ve onu⟦6⟧ öldürdü:⟦7⟧V⟦8⟧alerie Hawthorne.⟦9⟧Kaçışından yaklaşık 8 saat⟦10⟧sonra Eagle Dağı'nda⟦11⟧yeniden yakalandı. ⟦12⟧

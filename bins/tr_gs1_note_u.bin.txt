@@ -1,0 +1,156 @@
+@@ 20
+Gatewater Otelinde|komi.|
+@@ 91
+Edgeworth'un avukat talebini|kanıtlayan belge.|
+@@ 92
+Gourd Gölü'nün kuşbakışı|haritası.|
+@@ 93
+Kurbanın vücudunda bulundu.|.22 kalibre tabancadan atıldı.|
+@@ 94
+Kurbanın vücudunda bulundu.|Balistik izler cinayet|silahının namlusıyla eşleşiyor.
+@@ 95
+Cinayet silahı. .22 kalibre.|3 kez ateşlendi. Üzerinde|Edgeworth'un sağ el izleri var.
+@@ 96
+25 Aralık'ta gece yarısından|hemen sonra silah sesine|benzer iki ses duydum.
+@@ 97
+Boş bir hava tüpü. Vana açık,|etrafına bayraklı bir pankart|sarılmış.
+@@ 98
+Eğitimdeki bir polis köpeği.|Çok tatlı, gözleri parlıyor.|
+@@ 99
+Dedektif Gumshoe'nun kişisel|oltası. Ne yazık ki çok zayıf|ve pek işe yaramaz.
+@@ 100
+Metal nesneler yaklaşınca ses|çıkarır. Faydalı bir|algılama aygıtı.
+@@ 101
+Tekne dükkanı bekçisinin eski|yoldaşı. "Polly" adına|cevap verir.
+@@ 102
+Tekne dükkanı bekçisinin|servetini mi saklıyor? Sayı|"1228".
+@@ 103
+DL-6 Olayı dosyası.||
+@@ 104
+Cinayet mahallinin|fotoğrafı.|
+@@ 105
+"Miles Edgeworth'ten intikam|al." Bu not cinayeti ve|kurulan tuzağı anlatıyor.
+@@ 106
+Gregory Edgeworth'un kalbinden|çıkarıldı. Hala net balistik|izler taşıyor.
+@@ 116
+Lise öğrencisi ve kendi ilan|ettiği bilimsel araştırmacı.|Müvekkil. Lana'nın kız kardeşi.
+@@ 117
+Sanık.|Ema'nın ablası ve bölgenin|Başsavcısı.
+@@ 118
+Sanık ve bölgenin|Başsavcısı.|Sağ elinden yaralı.
+@@ 119
+Gizemli yemekçi kadın.|Cinayetin tanığı, "Öksürük|Kraliçesi" olarak bilinir.
+@@ 120
+Savcılıktaki olayı inceleyen|bir devriye polisi. Kendini|kovboy sanıyor.
+@@ 121
+Genel İşler'de çalışan polis.|Kanıt odasında Goodman'ı|öldürmekle şüpheleniliyor.
+@@ 122
+Kurban ve iyi bir adam.|Cinayet Masası 1. Birim'de|cinayet sorumlusu dedektif.
+@@ 123
+Kurban ve iyi bir adam.|SL-9 davasına bakan Cinayet|Masası dedektifi.
+@@ 124
+Bölge Emniyet Müdürü.|Öyle görünmese de Emniyet'in|en büyüğü o.
+@@ 125
+İki yıl önce SL-9 Olayı'nda|öldürülen savcı. Jake|Marshall'ın kardeşi.
+@@ 126
+İki yıl önceki SL-9 Olayı'nın|seri katili. İdam cezasına|çarptırıldı.
+@@ 127
+Bunu taşımasam kimse savunma|avukatı olduğuma|inanmazdı.
+@@ 128
+Olay yerinde bulunan katlanır|cüzdan. İçinde bir şey|var gibi.
+@@ 129
+Bir araştırmacının kimlik kartı.|Savcılıktaki olay yerinde|bulundu. (Kimlik No: 5842189)
+@@ 130
+Cinayet silahı. Normalde|Edgeworth'un alet çantasında.|Kurbanın kanı var. İz yok.
+@@ 131
+Savcılık otoparkının park|kaydı.|Otoparka 17:12'de girdi.
+@@ 132
+Cinayet günü Emniyet'te|Savcılar Kralı Edgeworth'e|verildi.
+@@ 133
+İki yıl önce Gant'in isteğiyle|"teber" çıkarıldı ve şimdiki|hali ortaya çıktı.
+@@ 134
+Dedektif Gumshoe'dan alındı.|Sahibine olay yerini|inceleme izni verir.
+@@ 135
+Ölüm nedeni kan kaybı. Tek|bıçak yarası. 16:00'dan sonra|bir buçuk saat içinde öldü.
+@@ 136
+Kurbanın not kağıdı arabanın|bagajında bulundu.|
+@@ 137
+Sahibi Lana Skye. Son arama|cinayet günü 17:18'de|yapılmış.
+@@ 138
+Sahibi Lana Skye. Son arama|cinayet günü 17:18'de kız|kardeşi Ema'ya yapılmış.
+@@ 139
+"Atkı" kelimesi 17:18'de|Ema'ya yapılan aramada|duyuldu.
+@@ 140
+Edgeworth'un arabasının|bulunduğu otopark.|
+@@ 141
+Suç anı, Angel Starr'ın|çektiği fotoğrafta.|
+@@ 142
+Angel Starr'ın suçtan sonra|çektiği fotoğraf.|
+@@ 143
+Beyaz cilalı ayakkabı.|Üzerinde Goodman ve Lana|Skye'ın kan izleri var.
+@@ 144
+Olay yerinde sanığın atkısına|sarılı bulundu. Üzerinde|küçük bir etiket var.
+@@ 145
+Olay yerinde bir atkının içinde|bulundu. Bıçak kırık.|Etiket: "SL9-2"
+@@ 146
+Kırık uç kurbanın vücudunda|bulundu. Katil Joe Darke'a|aitti.
+@@ 147
+Bilimsel incelemede kullanılan|sıvı. Kan izlerini bulur.|"Sprey" ile kullanılır.
+@@ 148
+Bayan Starr'dan alındı.|Memur Marshall'ın keyfini|yerine getirmek için birebir.
+@@ 149
+Dedektifler Şefi'nin tasarlayıp|Dedektif Gumshoe'nun yaptığı|bir "sanat eseri".
+@@ 150
+Emniyet'teki cinayet sırasında|kanıt odasında dans ettiği|iddia ediliyor.
+@@ 151
+21 Şubat'ta kanıt odasına|girenlerin kimlikleri.|
+@@ 152
+21 Şubat tarihli yarım yazılmış|belge. Yalnızca Emniyet|Müdürü'ne verilebilir.
+@@ 153
+Emniyet'te bir dedektifin|bıçaklandığı yer.|
+@@ 154
+Yalnızca görevli dedektifin|parmak izi açabilir. Açıkken|gösterge lambası yanar.
+@@ 155
+SL-9 Olayı'ndan etiketli kanıt.|Son derece ince lastik|eldiven.
+@@ 156
+Olay yerindeki parçalardan|yeniden birleştirilen çömlek.|Bir parçası eksik.
+@@ 157
+SL-9 Olayı'ndan kanıt. Son parça|Müdür Gant'in kasasında|bulundu. Kan izleri var.
+@@ 158
+Edgeworth'un eski bir davasının|kanıtı. Gant'in isteğiyle|ofisine geri getirildi.
+@@ 159
+"El izlerinden" parmak izlerini|çıkarır, parmak izi dosyasıyla|karşılaştırmak için.
+@@ 160
+Kanıt odasında kalan kanlı el|izinde bulundu. Parmak izi|silinmişti.
+@@ 161
+Marshall'ın kendi dolabındaki|kanlı el izinde bulundu.|İz silinmişti.
+@@ 162
+Kanıt nakil talebi. Dedektif|Goodman tarafından verildi.|Ayrıntı için L Tuşu'na basın.
+@@ 163
+Kanıt odasındaki güvenlik|kamerasının kaydı.|
+@@ 164
+İki yıl önce çözülen "Joe|Darke Cinayetleri" dosyaları.|
+@@ 165
+Gant, Lana ve Neil'in ödül|töreninde çekilen fotoğrafı.|
+@@ 166
+Sırtından bıçaklandı, kalp ve|akciğer delinmesinden öldü.|Yarada bıçak ucu vardı.
+@@ 167
+Edgeworth'un attığı istifa|mektubu. Ciddi olduğu belli.|
+@@ 168
+Edgeworth'un attığı istifa|mektubu. Ciddi olduğu belli.|
+@@ 169
+Emniyet kimlik kartı.|Dedektiflere açık bölümlere|girişi sağlar.
+@@ 170
+SL-9 Olayı kanıt listesi. İkiye|yırtılmış, elimde sadece bu|kısım var.
+@@ 171
+SL-9 Olayı kanıt listesi. Bu|listenin yarısı Gant'in|masasında bulundu.
+@@ 172
+Müdür Gant'in kasasında bulundu.|Bir şeyin kanıtı ama neyin?|Ema Skye'ın parmak izi var.
+@@ 173
+Bayan Skye'dan. Kanıt kanununun|iki kuralını açıklıyor.|
+@@ 174
+İki yıl önceki davanın olay|yeri fotoğrafı.|
+@@ 175
+Lise öğrencisi ve kendi ilan|ettiği bilimsel araştırmacı.
+@@ 177
+Müdür Gant'in kasasında bulunan|son parça. Yüzeyinde kanla|"Ema" yazıyor.

@@ -1,0 +1,194 @@
+@@ 6
+Cindy'nin Otopsi Raporu
+@@ 7
+Heykel
+@@ 8
+Pasaport
+@@ 22
+Makbuz
+@@ 30
+kasa
+@@ 39
+Jack'in Otopsi Raporu
+@@ 40
+Anahtar Kart
+@@ 45
+Vasquez'in Notu
+@@ 46
+Senaryo
+@@ 50
+"Zafere Giden Yol"
+@@ 54
+Beş Yıllık Fotoğraf
+@@ 55
+Minibüs
+@@ 57
+Lotta Hart (Yaşı: 22)
+@@ 58
+Robert Hammond (Yaşı: 48)
+@@ 59
+Misty Fey (Yaşı: 46)
+@@ 60
+Manfred von Karma (Yaşı: 65)
+@@ 61
+Gregory Edgeworth (Merhum)
+@@ 62
+Yaşlı Bekçi (Yaşı: ??)
+@@ 63
+Yanni Yogi (Yaşı: 52)
+@@ 64
+Konfeti Fişeği
+@@ 65
+Otopsi Raporu
+@@ 66
+Robert'ın Otopsi Raporu
+@@ 67
+Lotta'nın Kamerası
+@@ 68
+Göl Fotoğrafı
+@@ 69
+İkinci Göl Fotoğrafı
+@@ 70
+Misty Fey'in Fotoğrafı
+@@ 71
+Gourdy Makalesi
+@@ 72
+Edgeworth'un Talebi
+@@ 73
+Tabanca Mermisi
+@@ 74
+Tabanca
+@@ 75
+Lotta'nın Yeminli İfadesi
+@@ 76
+Hava Tüpü
+@@ 77
+Missile
+@@ 78
+Olta
+@@ 79
+Metal Dedektörü
+@@ 80
+Papağan
+@@ 81
+Kasa
+@@ 82
+DL-6 Dava Dosyası
+@@ 83
+DL-6 Olay Fotoğrafı
+@@ 84
+Kasadaki Mektup
+@@ 85
+DL-6 Mermisi
+@@ 86
+Rehber Harita
+@@ 87
+Kuşbakışı Harita
+@@ 88
+Cüzdan
+@@ 89
+Goodman'ın Kimliği
+@@ 90
+Edgeworth'un Bıçağı
+@@ 91
+Otopark Fişi
+@@ 92
+Savcılar Kralı Kupası
+@@ 93
+Tavsiye Mektubu
+@@ 94
+Goodman'ın Otopsi Raporu
+@@ 95
+Goodman'ın Notu
+@@ 96
+Cep Telefonu
+@@ 97
+Lana'nın Cep Telefonu
+@@ 98
+Otopark Krokisi
+@@ 99
+Suç Fotoğrafı
+@@ 100
+Kurbanın Ayakkabısı
+@@ 101
+Sustalı Bıçak
+@@ 102
+Luminol Test Sıvısı
+@@ 103
+Biftekli Öğle Yemeği
+@@ 104
+Mavi Porsuk Panosu
+@@ 105
+Kimlik Kartı Kaydı
+@@ 106
+Goodman'ın Kayıp Eşya Raporu
+@@ 107
+Kanıt Odası Krokisi
+@@ 108
+Kanıt Dolabı
+@@ 109
+Lastik Eldiven
+@@ 110
+Yapıştırılmış Çömlek
+@@ 111
+Tornavida
+@@ 112
+Parmak İzi Seti
+@@ 113
+Marshall'ın Parmak İzleri
+@@ 114
+Ema Skye
+@@ 115
+Lana Skye
+@@ 116
+Jake Marshall
+@@ 117
+Angel Starr
+@@ 118
+Bruce Goodman
+@@ 119
+Mike Meekins
+@@ 120
+Damon Gant
+@@ 121
+Dick Gumshoe
+@@ 124
+Güvenlik Kaydı
+@@ 125
+SL-9 Olay Dosyaları
+@@ 126
+Gant Ekibi Fotoğrafı
+@@ 127
+Neil'ın Otopsi Raporu
+@@ 128
+İstifa Mektubu
+@@ 129
+Gumshoe'nun Kimliği
+@@ 130
+Kanıt Listesi
+@@ 131
+Kumaş Parçası
+@@ 132
+Kanıt Kanunu
+@@ 133
+Lana'nın Fotoğrafı
+@@ 134
+Ema Skye (Yaşı: 16)
+@@ 135
+Lana Skye (Yaşı: 29)
+@@ 136
+Angel Starr (Yaşı: 31)
+@@ 137
+Jake Marshall (Yaşı: 33)
+@@ 138
+Mike Meekins (Yaşı: 22)
+@@ 139
+Bruce Goodman (Yaşı: 36)
+@@ 140
+Damon Gant (Yaşı: 65)
+@@ 141
+Neil Marshall (Merhum)
+@@ 142
+Joe Darke (Merhum)
+@@ 143
+Cep Telefonu

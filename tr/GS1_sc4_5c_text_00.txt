@@ -1,0 +1,656 @@
+@@ 0
+⟦1⟧
+⟦2⟧25 Şubat, 14:21
+Bölge Mahkemesi
+9 Numaralı Salon⟦3⟧Pekâlâ...⟦4⟧Sanık Bayan Lana Skye, lütfen
+kürsüye gelsin.⟦5⟧Bayan Lana Skye.⟦6⟧
+Siz Başsavcısınız.⟦7⟧Sizden ne beklendiğini
+elbette biliyorsunuzdur.⟦8⟧Ama Bay Edgeworth...⟦9⟧zaten biliyorsunuz⟦10⟧
+her şeyi...⟦11⟧Son iki yıldır yaptığım her
+şeyi biliyorsunuz.⟦12⟧...⟦13⟧Lütfen mahkemeye ifadenizi
+verin, Bayan Skye.⟦14⟧Ve unutmayın...
+yemin altındasınız.
+Gerçeği duymak istiyoruz.⟦15⟧Elbette... ⟦16⟧Gerçek...⟦17⟧Lana!⟦18⟧ ⟦19⟧Ne olursa olsun,⟦20⟧
+⟦21⟧ben hep senin kardeşin olacağım!⟦22⟧...⟦23⟧Şimdi ifadenizi alalım.⟦24⟧Önce Müdür Gant'la ilişkinizi anlatın.⟦25⟧(Her şey ifadene bağlı.)⟦26⟧(Gant'ı yakalamak için tek şansımız sensin!)⟦27⟧
+
+⟦28⟧-- Gant ve Sahte Delil --⟦29⟧Yıllarca Gant'la birlikte çalıştım...⟦30⟧Bu "şantaj" teorisinde
+hiçbir gerçek yok.⟦31⟧İki yıl önce delili tek
+başıma uydurdum.⟦32⟧Savcı Marshall'ın cesedini
+bulunca olay yerini
+yeniden düzenledim.⟦33⟧Tek amacım Darke'ın
+mahkum olmasıydı. ⟦34⟧Ema'yla
+hiçbir ilgisi yoktu.⟦35⟧Hmm...⟦36⟧
+⟦37⟧Bu ifadeden emin misiniz?⟦38⟧Sayın Yargıç.⟦39⟧ İdam suçu
+işlediğimi itiraf ediyorum. ⟦40⟧Elbette
+eminim.⟦41⟧Ama Lana...!⟦42⟧Bu doğruysa,⟦43⟧ Müdür Gant'ın bu işle hiçbir ilgisi yok demektir.⟦44⟧Başından beri size bunu
+söylüyorum.⟦45⟧Lütfen, ⟦46⟧Bay Wright.⟦47⟧ Ona
+yardım etmelisiniz! ⟦48⟧Benim yüzümden kendini
+feda ediyor...⟦49⟧(Ya doğruyu söylüyorsa?)⟦50⟧Söylemiyor.⟦51⟧ Ablamı
+tanırım.⟦52⟧O böyle katı konuştuğunda,⟦53⟧ içinde bir şey
+saklıyordur.⟦54⟧Aslında içten içe
+⟦55⟧acıyla çığlık atıyor!⟦56⟧...!⟦57⟧(Evet... Şimdi kendimden
+şüphe etmenin sırası değil!)⟦58⟧Savunma artık çapraz
+sorguya başlayabilir.⟦59⟧
+
+⟦60⟧-- Gant ve Sahte Delil --⟦61⟧
+@@ 1
+⟦1⟧Yıllarca Gant'la birlikte çalıştım...⟦2⟧
+@@ 2
+⟦1⟧Bu "şantaj" teorisinde
+hiçbir gerçek yok.⟦2⟧
+@@ 3
+⟦1⟧İki yıl önce delili tek
+başıma uydurdum.⟦2⟧
+@@ 6
+⟦1⟧Savcı Marshall'ın cesedini
+bulunca olay yerini
+yeniden düzenledim.⟦2⟧
+@@ 9
+⟦1⟧Tek amacım Darke'ın
+mahkum olmasıydı. Ema'yla
+hiçbir ilgisi yoktu.⟦2⟧
+@@ 12
+⟦1⟧Darke'ın bıçağının ucunu
+kırıp yaraya yerleştirdim,
+sonra cesedi taşıdım.⟦2⟧
+@@ 15
+⟦1⟧Cesette bulunan silah ucunun
+ihtiyacımız olan tek kanıt
+olacağını biliyordum.⟦2⟧
+@@ 18
+⟦1⟧Olay sırasında kırılan çömlek
+parçaları planımı
+tehlikeye attı.⟦2⟧
+@@ 20
+⟦1⟧Bay Wright!⟦2⟧ Ablam ⟦3⟧yalan söylüyor!⟦4⟧Anlaşılan sizi sonuna kadar korumaya kararlı.⟦5⟧Delili tek başına uydurduğunda
+ısrar ediyor.⟦6⟧Bunu tek başına yapmış olması
+imkansız!⟦7⟧(Lana'yı daha çok konuşturmam
+lazım.)⟦8⟧(Yalan söylüyorsa mutlaka
+bir yerde hata yapıp
+çelişkiye düşecek!)⟦9⟧
+@@ 21
+⟦1⟧Tam olarak kaç yıl?⟦2⟧Kıdemli dedektif olduğumdan
+beri.⟦3⟧Bakalım, o zaman 24 yaşındaydım...
+yani beş yıl.⟦4⟧Dedektif Gant ile Dedektif
+Skye ⟦5⟧efsanevi ortaklardı.⟦6⟧Onları sayısız davada bizzat
+tanıklık ederken gördüm.⟦7⟧(Mia'yla aynı okuldan
+gelmiş, iyi olmalı...)⟦8⟧Damon Gant saygın bir
+dedektifti. O yüzden...⟦9⟧
+@@ 22
+⟦1⟧Ama bir düşünün, Bayan Skye!⟦2⟧Siz öldürmediniz, ⟦3⟧Dedektif
+Goodman'ı!⟦4⟧Bunu bana ⟦5⟧dün hapishanede
+kendiniz söylediniz!⟦6⟧Hala anlamıyorsunuz, ⟦7⟧değil mi
+⟦8⟧Bay Wright?⟦9⟧Mahkemede sunamayacağınız
+her ifade,⟦10⟧
+boş dedikodu kadar
+değersizdir.⟦11⟧...!⟦12⟧Dedektif Goodman'ı bir
+bıçakla bıçakladım.⟦13⟧Ve...⟦14⟧
+@@ 23
+⟦1⟧Bunu kardeşine yardım etmek
+için mi yaptınız?⟦2⟧Joe Darke bir seri katildi.⟦3⟧Kardeşim o gün neredeyse
+onun son kurbanı olacaktı.⟦4⟧O olayın hayatını
+mahvetmesini istemedim.⟦5⟧Ama onun yaptığı ⟦6⟧meşru
+müdafaaydı!⟦7⟧Hakkında hiçbir dava
+açılmazdı...⟦8⟧Mesele bu değil.⟦9⟧O gün o pislik yüzünden
+çok büyük bir travma yaşadı!⟦10⟧O yüzden onu
+affedemedim.⟦11⟧Lana...⟦12⟧Demek iki yıl önce delili
+bu yüzden ⟦13⟧uydurdunuz?⟦14⟧
+@@ 24
+⟦1⟧Bunların hepsini tek
+başınıza mı yaptınız?⟦2⟧Evet.⟦3⟧Olay yerine vardığınızda ne
+bulduğunuzu anlatır mısınız?⟦4⟧...⟦5⟧Anlaşılan olay yerini ilk keşfeden bendim.⟦6⟧Kırık savcı ödülü bıçağı
+kurbanın ⟦7⟧vücuduna saplanmıştı.⟦8⟧Ne!?⟦9⟧Ama Savcı Marshall talihsiz
+bir "kaza" sonucu ölmüştü!⟦10⟧O sadece sizin kurduğunuz bir "ihtimal". ⟦11⟧...!⟦12⟧Gerçek şu ki, savcının canına
+kıyan ablam değildi!⟦13⟧Hayal kurun istediğiniz kadar,
+Bay Wright, ama bu ifadeyi asla de⟦14⟧ğiştirmeyeceğim!⟦15⟧Yani,⟦16⟧ Savcı Marshall sonunda Darke mı öldürdü?⟦17⟧Öyle bir şey...⟦18⟧Öyleyse ⟦19⟧diğer cinayet silahına
+ne oldu?⟦20⟧Darke'ın yanında bir
+⟦21⟧sustalı bıçak vardı.⟦22⟧Ha, ⟦23⟧o biraz ötede yerde
+yatıyordu.⟦24⟧Boğuşma sırasında fırlamış
+olmalı.⟦25⟧(Olay öyle olmadı!
+⟦26⟧Yalanlarını yeni yalanlarla
+örtmeye çalışıyor!)⟦27⟧Hepsi beni korumak için...⟦28⟧Peki, olay yerini böyle
+bulunca ⟦29⟧ne yaptınız?⟦30⟧Sonuçta ⟦31⟧her şey buna dayanıyor!⟦32⟧Evet...⟦33⟧
+@@ 25
+⟦1⟧Yani olay yerini yeniden
+düzenlediniz...⟦2⟧Bunu Ema'yı "katil" gibi
+göstermemek için yapmadığınızdan
+emin misiniz?⟦3⟧Kaç kere söyleyeceğim, Bay Wright?⟦4⟧Ema yapmadı. ⟦5⟧Nokta.⟦6⟧(Bunu saklamak için o kadar
+çaresizsin ki...)⟦7⟧(idam cezasını bile göze
+alıyorsun?)⟦8⟧Yalan söylüyor!⟦9⟧ Bunu, olanlardan
+ben sorumlu tutulmayayım
+diye yaptı!⟦10⟧Her halükarda...⟦11⟧bir savcı olarak yaptığım şey
+affedilemez.⟦12⟧Yaptıklarımı telafi etmek
+için elimden bir şey gelmez.⟦13⟧
+@@ 26
+⟦1⟧Darke'ın bıçağının ucunu ⟦2⟧kurbanın
+⟦3⟧yarasına yerleştirdiniz?⟦4⟧Sonra da ⟦5⟧cesedi ⟦6⟧taşıdınız?⟦7⟧Ama neden!?⟦8⟧ Bunu neden yaptınız...?⟦9⟧Bunu en iyi sen bilmelisin,
+Edgeworth.⟦10⟧Aklın her zaman yerindeydi.⟦11⟧...!⟦12⟧(Aklım o kadar da kötü değil...
+ama yine de başkaları için
+sormam gerekebilir...)⟦13⟧
+⟦14⟧
+@@ 27
+⟦1⟧Ama niye öyle yaptınız!?⟦2⟧Aman Bay Wright.⟦3⟧ ⟦4⟧Siz
+bile çıkarabilirsiniz.⟦5⟧...⟦6⟧Pekala, bunu da tanığın ifadesine ekleyelim!⟦7⟧Bayan Skye'ın bıçağı
+uydurma sebebi!⟦8⟧
+@@ 28
+⟦1⟧Olay yerine geldiğinizde
+kurbanın cesedi tam olarak
+neredeydi?⟦2⟧Sizin tahmin ettiğiniz yerde - Müdür Gant'ın masasının yanında.⟦3⟧⟦4⟧Ama ceset sizin masanızın
+yanında bulundu.⟦5⟧Onu neden oraya taşıdınız?⟦6⟧Bunun sebebi
+basit...⟦7⟧Tanığın bunu daha ayrıntılı
+açıklamasını isteyelim.⟦8⟧Bayan Skye'ın cesedi taşıma
+sebebi!⟦9⟧
+@@ 29
+⟦1⟧İfadenize göre,⟦2⟧Savcı Marshall'ın ⟦3⟧kırık
+bıçağı cinayet silahıydı,
+değil mi?⟦4⟧Evet ve öylece bırakmak suçu Darke'dan uzaklaştırabilirdi.⟦5⟧Onun mahkum edilmesinin en
+etkili yolunun,⟦6⟧bıçağının ucunun kurbanın
+vücudunda bulunması
+olduğunu düşündüm.⟦7⟧Yani...⟦8⟧onu kurbanın bıçak
+yarasına mı gömdünüz?⟦9⟧Evet.⟦10⟧Yaptığı şey yüzünden
+Darke'dan nefret ediyordum.⟦11⟧Hmm⟦12⟧...⟦13⟧
+@@ 30
+⟦1⟧"Çömlek parçaları..."
+Yani...?⟦2⟧Evet. ⟦3⟧Az önce gösterdiğiniz
+şu lanet çömlek.⟦4⟧Darke'ın suçu işlediğini
+göstermek için...⟦5⟧Cesedi taşımanın daha pratik
+olacağını düşündüm.⟦6⟧Yani...⟦7⟧cesedi ilk bulduğunuzda
+çömlek zaten...⟦8⟧Tabii. Paramparçaydı.⟦9⟧Olay yerine bakınca ⟦10⟧
+ne olduğu hemen anlaşılırdı.⟦11⟧Neil Marshall ölmüştü ve
+Darke baygın yatıyordu...⟦12⟧Yani çömlek, boğuşma
+sırasında kırılmış olmalı.⟦13⟧Anlıyorum.⟦14⟧...⟦15⟧Ne oldu, Ema?⟦16⟧Anlaşılan çömlek, suç
+işlendiği sırada
+parçalanmış.⟦17⟧Ama bana kalırsa bunda
+bundan fazlası var.⟦18⟧(Burada bir ⟦19⟧çelişki
+olmalı!)⟦20⟧Neyse, bu sahtekarlığı tamamen
+tek başıma yaptım.⟦21⟧
+@@ 31
+⟦1⟧Bayan Skye, ne hissettiğinizi
+anlıyorum.⟦2⟧Bu "suçu" iki yıl önce
+kardeşinizi korumak için
+işlediniz.⟦3⟧Neil Marshall'ın öldürüldüğü
+yerde yapılan sahteciliği mi
+kastediyorsunuz?⟦4⟧Bu gerçek şimdi ortaya
+çıkarsa, ⟦5⟧son iki yıllık
+hayatınız⟦6⟧boşa gitmiş olacak.
+⟦7⟧Yine de herkesin dikkatini
+ifadenizdeki⟦8⟧önemli bir çelişkiye çekmeliyim!⟦9⟧⟦10⟧⟦11⟧Bir çelişki... ⟦12⟧ifademde mi?⟦13⟧Şöyle ifade verdiniz, aynen
+aktarıyorum:⟦14⟧"Olay sırasında kırılan çömlek
+parçaları planımı
+tehlikeye attı."⟦15⟧Doğru...⟦16⟧Bunda bir sorun mu var?⟦17⟧Aslında basit bir
+gözden kaçırma.⟦18⟧Görüyorsunuz, bu çömleğin
+üzerine kurbanın kanıyla
+bir mesaj yazılmıştı.⟦19⟧Evet. Savcı son anlarında
+yazmış olmalı.⟦20⟧Aynen öyle. ⟦21⟧Çelişki de
+tam burada.⟦22⟧!⟦23⟧Kurbanın mesajını çömleğe
+yazabilmesi için,⟦24⟧ölmeden önce çömleğin
+kırık olmaması gerekir!⟦25⟧Ah...⟦26⟧Kırık ⟦27⟧bir ⟦28⟧çömleğe ⟦29⟧Ema'nın ⟦30⟧adını ⟦31⟧yazmış ⟦32⟧olamaz!⟦33⟧Sessizlik! Sessizlik!⟦34⟧Sayın Yargıç.⟦35⟧ Anlaşılan...⟦36⟧bu çömlekle kanlı yazıyı daha iyi bilmemiz lazım!⟦37⟧⟦38⟧Önemli bir şeyi ⟦39⟧gözden
+kaçırıyor olabiliriz!⟦40⟧(Önemli bir şey...?)⟦41⟧Başsavcı.⟦42⟧Anlaşılan siz de en az bizim kadar habersizsiniz...⟦43⟧gittiğimiz gerçek
+konusunda.⟦44⟧Ne...?⟦45⟧Ne gördüğünüzü bize tam
+olarak anlatın.⟦46⟧Bilgileri birleştirip
+gerçeğe ulaşırız.⟦47⟧Pekala!⟦48⟧ Tanık ifadesine devam edebilir!⟦49⟧...⟦50⟧
+
+⟦51⟧-- Çömlek ve Kanla Yazılan Mesaj --⟦52⟧Çömleğin üzerindeki kan
+izlerini hemen fark ettim,⟦53⟧ama odada karanlıktı ve
+inceleyecek vaktim
+olmadı.⟦54⟧Garanti olsun diye, ⟦55⟧kanı
+sildim.⟦56⟧Parçalar büyüktü, hepsini
+aldığımdan eminim.⟦57⟧Tek düşündüğüm şuydu:⟦58⟧
+⟦59⟧bulunmadan önce hepsini
+temizlemek.⟦60⟧Yani ⟦61⟧kanla yazılmış mesajı
+silen ⟦62⟧sizdiniz!?⟦63⟧O zamanlar Başsavcı değildim.⟦64⟧Darke'ın gerçek katil
+olduğunu ⟦65⟧düşünmedi.⟦66⟧O yüzden ⟦67⟧"gerçek delili"
+silmeye çalıştı.⟦68⟧Pekala.⟦69⟧ Savunma artık çapraz sorguya başlayabilir.⟦70⟧
+
+⟦71⟧-- Çömlek ve Kanla Yazılan Mesaj --⟦72⟧
+@@ 32
+⟦1⟧Çömleğin üzerindeki kan
+izlerini hemen fark ettim,⟦2⟧
+@@ 33
+⟦1⟧ama odada karanlıktı ve
+inceleyecek vaktim
+olmadı.⟦2⟧
+@@ 34
+⟦1⟧Garanti olsun diye kanı
+sildim.⟦2⟧
+@@ 35
+⟦1⟧Parçalar büyüktü, hepsini
+aldığımdan eminim.⟦2⟧
+@@ 36
+⟦1⟧Tek düşündüğüm şuydu:
+bulunmadan önce hepsini
+temizlemek.⟦2⟧
+@@ 37
+⟦1⟧İfadesinde daha fazla
+çelişki⟦2⟧
+⟦3⟧ortaya çıktı.⟦4⟧Ablanız amma direniyor.⟦5⟧Sizi çok önemsiyor olmalı.⟦6⟧Yine de bunu doğru yoldan
+yapmıyor...⟦7⟧...!⟦8⟧(Sonunda ifadesindeki çelişkileri çözdüm galiba.)⟦9⟧(Her şeyi tersine çevirecek
+son bir⟦10⟧
+"olasılık" var!)⟦11⟧
+@@ 38
+⟦1⟧Yani çömlek zaten kırıktı?⟦2⟧Daha önce kırılmaması
+mucize.⟦3⟧Savunmanın davası kadar zayıf işte...⟦4⟧⟦5⟧(Ama Yargıç'ın kararı kadar
+zayıf değil...)⟦6⟧Hiçbir ayrıntıyı kaçırmayan
+usta bir dedektiftiniz.
+Buna inanmamızı mı bekliyorsunuz,⟦7⟧çömlek parçalarında
+yazanı incelemediğinize?⟦8⟧Normalde incelerdim,⟦9⟧
+@@ 39
+⟦1⟧Yani kardeşinizin adının
+çömleğe yazıldığını
+bilmiyordunuz?⟦2⟧Hayır. ⟦3⟧Bilseydim...⟦4⟧bütün parçaları toplayıp
+⟦5⟧
+toz haline getirirdim.⟦6⟧(Eh,⟦7⟧ bu davama yarar...)⟦8⟧Lana...⟦9⟧ bunu benim için mi
+yapardın?⟦10⟧Anlaşılan ikiniz hala barışabilirsiniz.⟦11⟧Her neyse, cesedi taşımaya
+zar zor vaktim yetti.⟦12⟧Biri olay yerine gelse,
+delili silme şansını
+kaybederdiniz.⟦13⟧Acele etmiş olmalısınız.⟦14⟧Öyleydim.⟦15⟧Kimse gelmeden delili yok
+etmem gerektiğini biliyordum.⟦16⟧Bu epey şaşırtıcı...⟦17⟧
+@@ 40
+⟦1⟧Bu hareketiniz ⟦2⟧gerçekte
+ne olduğunu ortaya koyuyor.⟦3⟧Nasıl yani?⟦4⟧Darke'ın Savcı Marshall'ı öldürdüğüne sahiden inansaydınız,⟦5⟧kanı silmezdiniz.⟦6⟧...⟦7⟧O durumda başka ⟦8⟧ne
+yapabilirdim ki?⟦9⟧Lana...⟦10⟧Sadece birkaç anım vardı.⟦11⟧Parçaları toplamaktan başka
+bir şey yapmaya vaktim
+yoktu.⟦12⟧
+@@ 41
+⟦1⟧Ama elektrik kesikken nasıl görebildiniz?⟦2⟧ O oda zifiri karanlık olmalıydı.⟦3⟧Bir dedektif her zaman
+hazırlıklıdır, Bay Wright.⟦4⟧Ben şimdi bile yanımda hep ⟦5⟧bir
+cep feneri ve fotoğraf
+makinesi taşırım.⟦6⟧Ben bile ⟦7⟧nereye gitsem yanımda
+bir şişe acil durum
+Luminol taşırım!⟦8⟧Hiçbir şeyi gözden kaçırmam.
+Her son parçayı topladım.⟦9⟧
+@@ 42
+⟦1⟧Yani olay yerini yasa dışı
+şekilde değiştirdiniz?⟦2⟧Evet.⟦3⟧ ⟦4⟧Yaptıklarım için
+hiçbir mazeretim yok.⟦5⟧Çok üzgünüm, Lana.⟦6⟧
+⟦7⟧Bilmiyordum...⟦8⟧Bunca zamandır sana çok
+kötü davrandım...⟦9⟧(Henüz geç değil.)⟦10⟧(Telafi etmek için hala
+bolca vakit var...)⟦11⟧(Bu olayın aslını
+çözdükten sonra!)⟦12⟧Şüphesiz bu gün, Savcılığın
+tarihinde kalıcı bir leke
+bırakacak.⟦13⟧
+@@ 43
+⟦1⟧Bayan Skye. Bence bu çömlek
+sizin bile bilmediğiniz bir
+gerçeği saklıyor.⟦2⟧Ne?⟦3⟧Bu çömleğin son parçasını Müdür Gant'ın kasasında bulduk.⟦4⟧Müdür'ün kasasında mı?⟦5⟧⟦6⟧
+Ama nasıl...?⟦7⟧(Bildim! ⟦8⟧Bil⟦9⟧miyormuş!)⟦10⟧O son parçada daha da
+rahatsız edici bir şey var:⟦11⟧Üzerinde ⟦12⟧hala kan vardı.⟦13⟧Ama ⟦14⟧tanık az önce ifade etti ki...⟦15⟧her son parçayı toplayıp
+kanlarını sildiğini!⟦16⟧Evet, ⟦17⟧bu da bizi tek bir
+açıklamaya götürüyor.⟦18⟧Savcı Marshall'ın öldürüldüğü
+gece...⟦19⟧Siz⟦20⟧ ⟦21⟧ilk⟦22⟧ gelen kişi
+⟦23⟧olay yerinde⟦24⟧ değildiniz!⟦25⟧Müdür Gant oraya vardı sizden önce!⟦26⟧⟦27⟧⟦28⟧⟦29⟧⟦30⟧Ama sanık bir parçayı
+kaçırmış olamaz mı?⟦31⟧Bu pek olası değil.⟦32⟧Parçalar öyle büyük ki
+herkes ⟦33⟧fark eder,⟦34⟧ usta bir⟦35⟧ dedektif
+şöyle dursun!⟦36⟧Olabilir ama herkes
+hata yapar.⟦37⟧ Ben bile bir keresinde
+bir gün boyunca⟦38⟧takma dişlerimi aradım.⟦39⟧ ⟦40⟧Meğer
+hep ağzımdaymış!
+⟦41⟧Ha!⟦42⟧ Buna inanabiliyor musunuz!?⟦43⟧Unuttunuz mu,
+Sayın Yargıç?⟦44⟧Bu tanık olay yerine
+vardığında, ⟦45⟧çömlek zaten
+kırıktı.⟦46⟧Ah, o⟦47⟧...⟦48⟧Kırık bir çömleğe ⟦49⟧isim yazılmış
+olması imkansız.⟦50⟧Başka ⟦51⟧bir kişi ⟦52⟧tanıktan⟦53⟧ önce
+⟦54⟧olay yerini ⟦55⟧keşfetmiş!⟦56⟧Umarım bu "kişi"nin Müdür Gant olduğunu ima etmiyorsunuz.⟦57⟧⟦58⟧
+O sırada, aşağıda⟦59⟧Darke'ı arıyordu.⟦60⟧ Ayrıca ilk o oradaysa bile,⟦61⟧ çömleği neden kırsın?⟦62⟧⟦63⟧Asıl soru şu: Eğer oraya ilk vardıysa, bunu niye iki yıl boyunca sakladı!?⟦64⟧.⟦65⟧.⟦66⟧.⟦67⟧Peki,⟦68⟧ Sayın⟦69⟧ Yargıç?⟦70⟧
+Bize ⟦71⟧bunu ⟦72⟧cevaplar⟦73⟧ mısınız!?⟦74⟧N⟦75⟧n⟦76⟧n⟦77⟧n⟦78⟧n...⟦79⟧
+N⟦80⟧NN⟦81⟧NG⟦82⟧HA⟦83⟧AAAAAA!⟦84⟧N⟦85⟧o⟦86⟧o⟦87⟧o⟦88⟧o⟦89⟧o⟦90⟧o⟦91⟧o⟦92⟧o⟦93⟧o⟦94⟧o⟦95⟧o⟦96⟧o!⟦97⟧Dur bir dakika, ⟦98⟧burada yargılanan
+ben değilim!⟦99⟧Damon Gant olay yerine
+tanıktan önce geldi.⟦100⟧Çömleği kırmaya girişti ve kırık parçalardan birini kasten sakladı.⟦101⟧⟦102⟧Soru: ⟦103⟧Bu eyleme
+ne denir?⟦104⟧Delil uydurma.⟦105⟧A-Ama neden Müdür Gant bunu yapsın!?⟦106⟧⟦107⟧⟦108⟧Sonrasında olanlar
+ışığında, ⟦109⟧açık değil mi?⟦110⟧Sonrasında ne olmuş...?⟦111⟧Olay yerini gören Lana
+Skye, kız kardeşi Ema'nın
+kurbanı öldürdüğüne inandı.⟦112⟧Kardeşine yardım etmeye kararlı olarak,⟦113⟧⟦114⟧ Gant'tan yardım istedi.⟦115⟧Gant ona "yardım eli" uzatıp
+Darke'ı suçlayan delil
+yaratmasına destek oldu,⟦116⟧Ema'yı kurtardı.⟦117⟧
+⟦118⟧İşte sebep bu!⟦119⟧İşte Bayan Skye'ın Müdür'ün kuklası olmasının sebebi!⟦120⟧⟦121⟧⟦122⟧⟦123⟧⟦124⟧⟦125⟧.⟦126⟧.⟦127⟧.⟦128⟧!⟦129⟧!⟦130⟧H-Hayır...⟦131⟧ Ben...⟦132⟧⟦133⟧
+Bunu kendi başıma yaptım...⟦134⟧Lütfen, Abla!⟦135⟧
+Müdür'ü korumaya çalışmayı bırak!⟦136⟧Ben...⟦137⟧Benim yüzümden⟦138⟧ daha fazla
+acı çekmeni izleyemem...⟦139⟧Hayır, ⟦140⟧çekmedin!⟦141⟧ Sen yapmadın,
+Ema!⟦142⟧ Kimseyi öldürmedin!⟦143⟧Sakın inanma
+⟦144⟧Bay Wright'ın dediklerine!⟦145⟧Savunma⟦146⟧ avukatları ⟦147⟧müvekkillerini savunmak
+için en ⟦148⟧iğrenç ⟦149⟧yalanları ⟦150⟧uydurur!⟦151⟧"İğrenç yalanlar"...?⟦152⟧
+⟦153⟧(Bir de müvekkilimden
+duymak var!)⟦154⟧Hmm...⟦155⟧ Doğrusu gerçeği çarpıtmayı
+seven biri gibi
+duruyorsunuz.⟦156⟧.⟦157⟧.⟦158⟧.⟦159⟧!⟦160⟧
+⟦161⟧(Bir dakika...)⟦162⟧(Ya...)⟦163⟧(hala tam da Gant'ın tuzağının ortasındaysak!?)⟦164⟧⟦165⟧Bir sorun mu var,⟦166⟧ Bay Wright?⟦167⟧Lana... ⟦168⟧belki de haklı.⟦169⟧!
+⟦170⟧Ne demek istiyorsun, Wright?⟦171⟧Demek iğrenç yalanlar
+uyduruyorsunuz, Bay Wright?⟦172⟧Bayan Skye!⟦173⟧⟦174⟧ Lütfen bir kere daha ifade verin!⟦175⟧Ama...⟦176⟧Eğer delil "uydurulduysa"⟦177⟧
+arkanızdan...⟦178⟧o zaman Ema'nın Savcı Marshall'ı
+kazara öldürmesi...⟦179⟧belki⟦180⟧ bu da⟦181⟧ bir⟦182⟧ yalandır!⟦183⟧A-Ama,⟦184⟧ Bay Marshall'ı ittiğimi hatırlıyorum...⟦185⟧⟦186⟧Bayan Skye!⟦187⟧ Lütfen!⟦188⟧...⟦189⟧
+⟦190⟧Ben...⟦191⟧ ⟦192⟧Yapamam...⟦193⟧Artık korkacak bir şey
+yok.⟦194⟧...!⟦195⟧Bu çapraz sorgu hiçbir şeyi
+değiştirmeyebilir.⟦196⟧Ama değiştirme
+ihtimali var,⟦197⟧
+⟦198⟧gerçeği söylerseniz!⟦199⟧.⟦200⟧.⟦201⟧.⟦202⟧
+⟦203⟧Pekâlâ.⟦204⟧İfade vereceğim...⟦205⟧
+⟦206⟧gerçekte ⟦207⟧ne gördüğümü.⟦208⟧Peki.⟦209⟧⟦210⟧ Tanık bir kez daha, son kez ifade verebilir!⟦211⟧
+
+⟦212⟧-- Gerçek Olay Yeri --⟦213⟧Geldiğimde, ⟦214⟧Bay Marshall'ın cesedini o
+zırhın kılıcına saplanmış
+halde buldum.⟦215⟧Ema ve Darke yakında yerde
+baygın yatıyorlardı.⟦216⟧Olanları görünce,
+onun... ⟦217⟧yaptığını sandım.⟦218⟧O yüzden onu cinayete
+bağlayan tüm delilleri
+sildim.⟦219⟧Müdür Gant'a cesedi kılıçtan çıkarıp taşımam için yardım ettirdim...⟦220⟧Ama hepsi gerçekten uydurmaysa,⟦221⟧ Ema suçsuz olabilir!⟦222⟧İnanılmaz! ⟦223⟧Ceset ⟦224⟧zırhın kılıcına saplanmış mıydı?⟦225⟧Bunu gören ⟦226⟧tek kişi
+sizdiniz.⟦227⟧ ⟦228⟧Keşke kanıtınız olsaydı...⟦229⟧...⟦230⟧Aslında, ⟦231⟧kanıtım var.⟦232⟧!⟦233⟧Onu ⟦234⟧Bay Wright'a bu
+sabah verdim.⟦235⟧Ne?⟦236⟧ ⟦237⟧Bana mı!?⟦238⟧Olay yerini karşılaştığım
+haliyle çektiğim bir
+fotoğraf.⟦239⟧Gerekebileceğini ⟦240⟧düşündüm.⟦241⟧Ama böyle bir fotoğraf
+aldığımı hatırlamıyorum...⟦242⟧Lana bilmiş olmalı...⟦243⟧Gördünüz mü, Bay Wright?⟦244⟧ Size sahiden inanıyor!⟦245⟧
+@@ 44
+⟦1⟧Pekala, Bay Wright.⟦2⟧ Lütfen bu "fotoğrafı" sunun!⟦3⟧(Lana'dan hiç fotoğraf
+aldığımı hatırlamıyorum...)⟦4⟧Lana bunu sana bu sabah
+verdiğini söyledi, değil mi?⟦5⟧O sırada ondan bir şey
+aldığımı hatırlar gibiyim...⟦6⟧Şu kanıtlara tekrar bakalım!⟦7⟧Orada bir yerde ⟦8⟧bir fotoğraf
+olmalı!⟦9⟧
+@@ 45
+⟦1⟧Hey...⟦2⟧ Burada bir fotoğraf var!⟦3⟧Ah...⟦4⟧ Aman tanrım...⟦5⟧Bu...⟦6⟧ gerçek olay yeri...!⟦7⟧
+@@ 46
+⟦1⟧Başka hiçbir dedektif olay
+yerini böyle görmedi...⟦2⟧çünkü Cinayet Masası'nı
+ancak her şeyi yeniden
+düzenledikten sonra aradım.⟦3⟧Lana'nın Fotoğrafı
+Mahkeme Kaydı'na eklendi.⟦4⟧*Hah!* ⟦5⟧Bay Wright!⟦6⟧Yeleğinden kesilen şu parça!⟦7⟧ Yoksa...⟦8⟧(Müdür Gant'ın kasasında bulduğumuz kumaş!)⟦9⟧Bu da ne?⟦10⟧Bu el izi, değil mi?⟦11⟧O kumaş...⟦12⟧
+Üzerinde parmak izleri vardı!⟦13⟧Bu parmak izleri kime aitse,
+⟦14⟧gerçek katil o!⟦15⟧(Ne!?⟦16⟧ ⟦17⟧Ama o parmak izleri...)⟦18⟧(Bun⟦19⟧lar se⟦20⟧nin, E⟦21⟧ma!)⟦22⟧Dudaklarınız niye mosmor oldu, Bay Wright?⟦23⟧Neyse, çapraz sorguya
+devam edelim.⟦24⟧Doğruyu söylediğiniz sürece,⟦25⟧
+⟦26⟧gerçek katili ortaya
+çıkarabiliriz.⟦27⟧Pekala.⟦28⟧ Savunma artık çapraz sorguya başlayabilir.⟦29⟧
+⟦30⟧
+-- Gerçek Olay Yeri --⟦31⟧
+@@ 47
+⟦1⟧Geldiğimde, Bay Marshall'ın
+cesedini o zırhın kılıcına
+saplanmış halde buldum.⟦2⟧
+@@ 48
+⟦1⟧Hadi ama, Udgey.⟦2⟧Bu şimdiye kadar gördüğüm en
+zavallı duruşma!⟦3⟧Şef Gant...⟦4⟧Ne, şimdi beni de kötü adam mı
+yapmak istiyorsunuz?⟦5⟧Öyleyse savunmamda bir iki
+şey söylemek isterim.⟦6⟧Bunun için artık çok geç.⟦7⟧Ne?⟦8⟧İfade vermeyi zaten
+reddettiniz.⟦9⟧Bu da şu demek: ⟦10⟧her türlü beyanda bulunma
+hakkınızı kaybettiniz.⟦11⟧...⟦12⟧(Bu, az önce konuştuğumuz ⟦13⟧"risk" olmalı...)⟦14⟧Arkanıza yaslanın, rahatlayın...⟦15⟧ve kendi boynunuzdaki ilmeğin
+sıkılma sesinin tadını çıkarın.⟦16⟧G⟦17⟧GG⟦18⟧C⟦19⟧C⟦20⟧K⟦21⟧C⟦22⟧KC⟦23⟧CK⟦24⟧KK⟦25⟧K...!⟦26⟧
+⟦27⟧.⟦28⟧.⟦29⟧.⟦30⟧ ⟦31⟧Ah,⟦32⟧ ne olmuş yani? ⟦33⟧
+⟦34⟧Endişelendiğimi ⟦35⟧mi sanıyorsun?⟦36⟧...!⟦37⟧Seni hayal kırıklığına
+uğratacağım,⟦38⟧ama benim ⟦39⟧hiçbir beyanda bulunmama
+gerek yok.⟦40⟧Nasıl yani?⟦41⟧Kanıtlar benim yerime
+her şeyi anlatacak.⟦42⟧İfade veremesem bile kanıt
+sunabilirim.⟦43⟧Evet, bu doğru...⟦44⟧
+⟦45⟧Dur!⟦46⟧ Yani...⟦47⟧hala elinde kesin bir
+kanıt mı var?⟦48⟧Hayır, yok.⟦49⟧ ⟦50⟧
+⟦51⟧Ama birinde var.⟦52⟧"Biri"nde mi...?⟦53⟧Peki...⟦54⟧ senin bahanen ne,⟦55⟧
+⟦56⟧Wrighto?⟦57⟧...!⟦58⟧Niye bunca zamandır sessiz kaldın?⟦59⟧Bize gösterecek bir şeyin
+var, değil mi?⟦60⟧Neil Marshall'ı iterek
+ölümüne yol açanın kim
+olduğunu kanıtlayan bir şey.⟦61⟧Kesin⟦62⟧ kanıt, ⟦63⟧öyle ki
+⟦64⟧şüpheye yer bırakmıyor!⟦65⟧B-Bu doğru mu,⟦66⟧ Bay Wright!?⟦67⟧...⟦68⟧(O kanıtı şimdi gösterirsem...)⟦69⟧(Ema kesin katil
+⟦70⟧ilan edilecek!)⟦71⟧Bay Wright!⟦72⟧ Daha fazla kanıtınız varsa
+şimdi sunun!
+⟦73⟧Bir şeyi saklamaya⟦74⟧kalkarsanız... çıkacak olan
+kişi siz olursunuz:
+⟦75⟧Soruşturma Kurulu önüne!⟦76⟧
+@@ 49
+⟦1⟧(Şimdi ne yapacağım!?)⟦2⟧(İyice düşünsem iyi olur.⟦3⟧ Yanlış karar veremem!)⟦4⟧(O kanıtı sunmalı mıyım?)⟦5⟧(Savcı Marshall'ı gerçekte
+kimin öldürdüğünü gösteren
+kanıtı?)⟦6⟧
+⟦7⟧
+@@ 50
+⟦1⟧Evet, Sayın Yargıç.⟦2⟧ ⟦3⟧Elimde başka kanıt
+var.⟦4⟧Tamam!⟦5⟧ Sonunda onlara
+göstermenin zamanı geldi!⟦6⟧O parmak izleri Müdür'ün,⟦7⟧ kesin!⟦8⟧Şimdi şu "kesin" kanıtı
+görelim!⟦9⟧Savcı Marshall'ı gerçekte
+kimin öldürdüğünü gösteren
+kanıt!⟦10⟧
+@@ 51
+⟦1⟧(Hayır...⟦2⟧ Yapamam!
+Onu henüz gösteremem!)⟦3⟧Niye olmasın?⟦4⟧
+Hangi kanıtı göstereceğinizi biliyorsunuz!⟦5⟧Bay Wright.⟦6⟧Emin değilseniz, ⟦7⟧iyice bir daha
+düşünün...⟦8⟧O kanıtı ⟦9⟧lehinize nasıl
+kullanabilirsiniz?⟦10⟧
+@@ 52
+⟦1⟧Bu... ⟦2⟧deri bir kumaş
+parçası mı?⟦3⟧Evet. ⟦4⟧Büyük ihtimalle kurbanın
+yeleğinden, göğsünün
+yakınından kesilmiş.⟦5⟧Bu da ne!?⟦6⟧Üz⟦7⟧erinde bir⟦8⟧ büyük⟦9⟧ el izi⟦10⟧ var!⟦11⟧Bu izi kumaşa,⟦12⟧ kurbanı kılıca iten kişi bıraktı.⟦13⟧Ne?⟦14⟧ Bunun üzerindeki
+parmak izleri kime ait!?⟦15⟧Wrighto'nun kontrol ettiğine
+eminim, ⟦16⟧değil mi?⟦17⟧...!⟦18⟧Peki?⟦19⟧ Kimin onlar!?⟦20⟧.⟦21⟧.⟦22⟧.⟦23⟧.⟦24⟧.⟦25⟧.⟦26⟧...Bayan Skye'ın.
+⟦27⟧Bayan Ema Skye'ın.⟦28⟧Ne⟦29⟧!?⟦30⟧
+⟦31⟧On⟦32⟧lar ⟦33⟧be⟦34⟧nim...?⟦35⟧Demek sahiden ben yaptım...⟦36⟧⟦37⟧Gördün mü? ⟦38⟧Kesin bir kanıt
+⟦39⟧olduğunu söylemiştim.⟦40⟧Ama ⟦41⟧bu senin⟦42⟧
+kasanda bulundu!⟦43⟧Yani sahte olabilir!⟦44⟧Neden bahsettiğini
+bilmiyorum.⟦45⟧!⟦46⟧Kasamda kumaş falan hatırlamıyorum.⟦47⟧⟦48⟧Buna inanacağımı mı sandın?⟦49⟧⟦50⟧Ama⟦51⟧...!⟦52⟧Vazgeç, Bay Wright.⟦53⟧
+⟦54⟧Bitti.⟦55⟧!⟦56⟧Bunu sunmamalıydın...⟦57⟧Bu kanıtı sunarak,⟦58⟧Ema Skye'ı Neil
+⟦59⟧Marshall'ın ölümüne bağladın.⟦60⟧Hayır...⟦61⟧Anlaşılan katilimizi bulduk.⟦62⟧⟦63⟧N⟦64⟧N⟦65⟧N⟦66⟧O... ⟦67⟧N⟦68⟧O⟦69⟧O⟦70⟧O⟦71⟧O⟦72⟧O⟦73⟧O⟦74⟧!!!⟦75⟧Her şey o noktaya
+bağlıydı.⟦76⟧Sonunda,⟦77⟧ yalnızca Lana tüm
+suçlamalardan suçlu bulundu...⟦78⟧
+@@ 53
+⟦1⟧Sayın Yargıç, ⟦2⟧şu anda sunabileceğim bir
+kanıtım yok.⟦3⟧Ne!?⟦4⟧
+⟦5⟧Yal⟦6⟧an!⟦7⟧Şef Gant?⟦8⟧Sen... ⟦9⟧kasamı açtın!
+⟦10⟧İçindekini ⟦11⟧aldığını
+biliyorum!⟦12⟧O ⟦13⟧kesin ⟦14⟧kanıtı!⟦15⟧Neden bahsettiğinizi
+bilmiyorum.⟦16⟧Bay Wright!⟦17⟧ Niye onlara göstermiyorsunuz?⟦18⟧Onu beraber ⟦19⟧bulduk!⟦20⟧Ha, anladım.⟦21⟧ Çünkü ⟦22⟧gerçeği
+biliyorsun, değil mi?⟦23⟧Kimin parmak izlerinin
+üzerinde olduğunu biliyorsun. ⟦24⟧Bu yüzden
+sunmuyorsun!⟦25⟧Neden bahsediyorsunuz,⟦26⟧ Müdür Gant!?⟦27⟧Anlayamadın mı? ⟦28⟧Şu fotoğrafa
+iyice bir bak.⟦29⟧Kurbanın yeleğini görüyor musun?⟦30⟧
+⟦31⟧Göğüs bölgesinde tuhaf bir
+şey fark ettin mi?⟦32⟧Bir kısmı nedense kesilmiş gibi.⟦33⟧Yani bu sende miydi...?⟦34⟧
+⟦35⟧Kasanda mı?⟦36⟧Ne!?⟦37⟧
+⟦38⟧Yani siz...
+Emniyet Müdürü... ⟦39⟧delil sakladınız!⟦40⟧Bu, Emniyet tarihinin⟦41⟧
+⟦42⟧en büyük skandalı
+olacak!!!⟦43⟧...⟦44⟧
+Etkileyici...⟦45⟧Doğrusu, bunu yapacak cesaretin
+olduğunu sanmazdım, Wrighto.⟦46⟧...!⟦47⟧Pekala, ⟦48⟧beni katil
+ilan etmene izin veremem.⟦49⟧Sana ⟦50⟧gerçekte ⟦51⟧ne
+olduğunu anlatacağım.⟦52⟧Ne!?⟦53⟧ ⟦54⟧Yani ⟦55⟧itiraf ⟦56⟧mi
+ediyorsunuz!?⟦57⟧O gün olay yerine ilk
+ben vardım.⟦58⟧Sonra ⟦59⟧Lana'yı
+kontrol etmek için durumu
+kullanabileceğimi düşündüm.⟦60⟧Yani onu sahiden parmağınızda oynatıyordunuz!⟦61⟧⟦62⟧Lana'yı ⟦63⟧tanırdım.⟦64⟧Suçu kız kardeşine
+yükletirsem...⟦65⟧O olay yerini görünce,⟦66⟧
+benden yardım isteyeceğini.⟦67⟧Yani Bayan Skye'a
+"yardım" ettiniz!⟦68⟧Ona tüm delilleri
+düzenlemesini söyledim.⟦69⟧Bıçak ucunu kurbanın vücuduna
+yerleştirtip cesedi odanın
+öbür ucuna taşıttım.⟦70⟧Sonunda o delili
+⟦71⟧kullanarak⟦72⟧ Joe ⟦73⟧Darke'ı
+mah⟦74⟧kum ettirdim!⟦75⟧Olay yerine müdahale
+ettiğimde,⟦76⟧iki delil sakladım.⟦77⟧Bunu Lana olay yerine
+gelmeden önce yaptım,
+unutma.⟦78⟧İki delil... ⟦79⟧Yani sizin
+ka⟦80⟧sanızdaki şeyler!⟦81⟧Ama... neden?⟦82⟧Sigorta için, ⟦83⟧tabii ki.⟦84⟧"Sigorta" mı...?⟦85⟧Planımın işleyeceğinden
+emindim ama en kötüsüne
+hazırlıklı olmak iyidir.⟦86⟧O kızın işlediği bir cinayet yüzünden kimseye kendimi suçlatmazdım.⟦87⟧Yani bu kadar ilerisini
+hesaplamıştınız, ⟦88⟧delil
+uydururken!?⟦89⟧Beni ne sanıyorsun?⟦90⟧
+Aptal mı? ⟦91⟧Emniyet müdürlüğüne
+şans eseri gelmedim.⟦92⟧Şu çömlek parçasını
+görüyor musun?⟦93⟧Ema'nın adının en okunaklı
+kısmını sakladım.⟦94⟧Ben ⟦95⟧Lana'nın... 
+⟦96⟧tüm parçalardaki kanı
+sileceğini beklemiyordum.⟦97⟧Ama tüm delilleri
+uydurduysan...⟦98⟧bu çömlekteki ⟦99⟧mesajı da ⟦100⟧uydurmadığını
+⟦101⟧ ⟦102⟧kim ⟦103⟧garanti
+edebilir⟦104⟧ ⟦105⟧ki?⟦106⟧Ho ⟦107⟧ho ⟦108⟧ho...⟦109⟧Bazı insanlar ne zaman
+bırakacaklarını bilmiyor.⟦110⟧O yüzden ⟦111⟧bir
+"sigorta" daha sakladım.⟦112⟧Yani ⟦113⟧o kumaş parçası mı?⟦114⟧Hadi, Wrighto. ⟦115⟧Çıkar
+şunu artık. ⟦116⟧Bende olduğunu
+biliyorum.⟦117⟧...⟦118⟧Ne bekliyorsunuz, ⟦119⟧
+Bay Wright?⟦120⟧Yani bunu kabul ediyorsunuz,⟦121⟧⟦122⟧ Müdür Gant?⟦123⟧Kasanızda ⟦124⟧kurbanın yeleğinden
+kestiğiniz kumaşı
+sakladığınızı?⟦125⟧Evet, kabul ediyorum.⟦126⟧
+Müdür olarak bunu yapmak istemezdim,⟦127⟧ama bu, ⟦128⟧
+⟦129⟧katil gösterilmekten çok
+daha iyi!⟦130⟧
+@@ 54
+⟦1⟧Eee, Bay Wright?⟦2⟧
+⟦3⟧Söyleyecek neyiniz var?⟦4⟧Az önce gösterecek kanıtım yok demiştiniz.⟦5⟧Aptalca hareket, Wrighto.⟦6⟧
+⟦7⟧Geç olmadan o zaman
+göstermeliydin.⟦8⟧(Uzun bir savaştı...)⟦9⟧(ama gerçeğin anı so⟦10⟧nunda geldi!)⟦11⟧(Burada hata yapmadığım
+sürece, ⟦12⟧zafer benim!)⟦13⟧
+⟦14⟧
+@@ 55
+⟦1⟧(Hayır! Kanıtı göstermek için
+artık çok geç!)⟦2⟧(Üstelik göstersem bile...)⟦3⟧(o zavallı kızın parmak
+izlerini ortaya çıkarırdı!)⟦4⟧Wright.⟦5⟧ ⟦6⟧Koşulları iyice düşünün.⟦7⟧Koşulları mı...?⟦8⟧"O zaman" ile "şimdi"den
+söz ediyorum.⟦9⟧İkisi arasında büyük bir
+fark var.⟦10⟧O farkı beklemiyor
+muydunuz?⟦11⟧...!
+⟦12⟧(Demek...)⟦13⟧(Edgeworth planımı
+anlamış!)⟦14⟧Bay Wright!⟦15⟧ ⟦16⟧Tek şansınız bu!⟦17⟧
+@@ 56
+⟦1⟧Sayın Yargıç, ⟦2⟧şimdi sunacak bir
+kanıtım var.⟦3⟧Pekala o zaman, şu "kesin" kanıtı görelim!⟦4⟧Savcı Marshall'ı gerçekte
+kimin öldürdüğünü gösteren
+kanıt!⟦5⟧
+@@ 57
+⟦1⟧...⟦2⟧
+⟦3⟧Bay Edgeworth?⟦4⟧ Sizin
+görüşünüz?⟦5⟧Bay Wright'ın mizah anlayışı
+gelişmiş... savunmasının
+pahasına.⟦6⟧Savunmanızı biraz
+cilalasanız iyi olur,
+Bay Wright!⟦7⟧Hadi ama,⟦8⟧ Bay Wright!⟦9⟧Üzerinde katilin el izi olan
+o şeyi hatırlıyorsunuz,
+değil mi?⟦10⟧Kaçış yok, Bay Wright.⟦11⟧ Şimdi bir kez daha deneyelim.⟦12⟧...⟦13⟧
+@@ 58
+⟦1⟧Bir kere daha doğrulayayım.⟦2⟧Olay günü,⟦3⟧kurbanın yeleğinden bu
+parçayı bizzat kesen
+siz miydiniz?⟦4⟧Ah,⟦5⟧ ⟦6⟧evet! ⟦7⟧Sonunda
+nihayet ortaya çıkardın.⟦8⟧Bu kumaş parçasında ⟦9⟧el izi ⟦10⟧var!⟦11⟧Sayın Yargıç!⟦12⟧⟦13⟧ İddia makamı bunun derhal laboratuvarda incelenmesini istiyor!⟦14⟧Deri üzerindeki bu el
+izi...⟦15⟧Bu kadar net kalması için
+çok gü⟦16⟧çlü bir darbe
+olmuş olmalı!⟦17⟧!⟦18⟧
+⟦19⟧Yani...⟦20⟧Sahte olamaz.⟦21⟧ Bu gerçek,⟦22⟧ orijinal,⟦23⟧⟦24⟧ kesin kanıt!⟦25⟧⟦26⟧⟦27⟧⟦28⟧Ho⟦29⟧ ho⟦30⟧ ho⟦31⟧...⟦32⟧Her zamanki gibi geç
+anlıyorsun, Worthy!⟦33⟧Ne?⟦34⟧Düşünsene. ⟦35⟧Wrighto'nun bu kanıtı
+sunmak için tüm bu zaman
+vardı...⟦36⟧Ama bunu yapmaya isteksizdi.⟦37⟧
+Bu neden olabilir?⟦38⟧...!⟦39⟧
+⟦40⟧Yani zaten biliyor musunuz?⟦41⟧Üzerindeki parmak izlerinin
+kime ait olduğunu biliyor musunuz?⟦42⟧B-Bay Wright...⟦43⟧ Sahiden biliyor musunuz?⟦44⟧⟦45⟧
+@@ 59
+⟦1⟧Parmak izleri kime aitse
+gerçek katil odur!⟦2⟧Kimin ⟦3⟧parmak izleri bunlar!?⟦4⟧Pekâlâ. ⟦5⟧Söyleyeceğim.⟦6⟧(Artık sorun olmamalı.⟦7⟧
+⟦8⟧Her şey tahmin edildiği gibi
+⟦9⟧ilerliyor.)⟦10⟧Bu parmak izlerinin sahibi
+olan kişi...⟦11⟧
+@@ 60
+⟦1⟧(Hayır, burada yalan söylemek
+işe yaramaz.)⟦2⟧(Analiz eder etmez
+gerçeği keşfedecekler.)⟦3⟧Ne oldu, Wrighto?⟦4⟧
+⟦5⟧Hadi, söyle artık!⟦6⟧Biliyorsunuz, ⟦7⟧değil mi,
+Bay Wright?⟦8⟧
+@@ 61
+⟦1⟧Ema?⟦2⟧ ⟦3⟧E⟦4⟧ma Sk⟦5⟧ye!?⟦6⟧Ne!?⟦7⟧
+⟦8⟧Bun⟦9⟧lar be⟦10⟧nim...!?⟦11⟧Üzgünüm, Ema...⟦12⟧Ama...⟦13⟧Niye bana hiç söylemedin!?⟦14⟧⟦15⟧⟦16⟧Oh⟦17⟧ ho⟦18⟧ ho⟦19⟧ ⟦20⟧ho!⟦21⟧Harikasın,⟦22⟧ Wrighto!⟦23⟧Bu kızın hepsini yaptığını
+baştan beri biliyordun,⟦24⟧ve yine de cinayeti
+bana yıkmaya çalıştın!⟦25⟧Demek doğru.⟦26⟧ Trajik ama
+gerçek.⟦27⟧Bu kız Savcı Marshall'ı gerçekten ölüme itmiş.⟦28⟧⟦29⟧Nasıl⟦30⟧ cesaret ⟦31⟧edersiniz!?⟦32⟧ ⟦33⟧
+Siz... ⟦34⟧siz ⟦35⟧canavar!!!⟦36⟧Bayan Skye...⟦37⟧O parmak izlerinin kimin olduğunu baştan beri biliyordunuz,⟦38⟧ yine de...⟦39⟧hiç bilmiyormuş gibi davrandınız...⟦40⟧Bayan Skye.⟦41⟧
+⟦42⟧Daha bitmedi...⟦43⟧Ne!?⟦44⟧Bu duruşmanın daha 
+⟦45⟧bitmediğini söyledim.⟦46⟧Ha!⟦47⟧ ⟦48⟧Ama bitti artık, evlat!⟦49⟧ ⟦50⟧Yalnızca bu duruşma değil...⟦51⟧kariyerin de!⟦52⟧...⟦53⟧Bu kesin kanıtı ⟦54⟧bilerek
+sakladın.⟦55⟧Bu, dostum, ⟦56⟧ciddi bir
+suçtur.⟦57⟧...⟦58⟧Dört gözle bekliyorum,⟦59⟧
+⟦60⟧sanık mahkum edildikten sonra
+sana dava açmayı.⟦61⟧Rozetini alacağım, evlat!⟦62⟧...⟦63⟧Ne oldu, dilini mi yuttun?⟦64⟧Bize nasıl bir his olduğunu
+anlatmayacak mısın?⟦65⟧Zavallı küçük bir kızı katile çevirmek nasıl bir his!?⟦66⟧...⟦67⟧
+⟦68⟧Bunu yapmadan önce...⟦69⟧halletmem gereken küçük bir
+şey var.⟦70⟧Oh?⟦71⟧ Nedir o?⟦72⟧Savcı Neil Marshall'ı ⟦73⟧gerçekte ⟦74⟧kimin
+öldürdüğü.⟦75⟧Ne!?⟦76⟧Müdür Gant, çok haklısınız.⟦77⟧Bu parça ⟦78⟧gerçek katili
+kanıtlıyor.⟦79⟧ Neil Marshall'ı kim
+öldürdü derseniz?⟦80⟧Ema Skye diyeceksiniz,⟦81⟧ değil mi?⟦82⟧Maalesef bu olmaz.⟦83⟧Görüyorsunuz, ⟦84⟧bu kumaş parçası
+şunu içeriyor: ⟦85⟧kritik bir
+çelişki!⟦86⟧Ne!?⟦87⟧
+⟦88⟧Bir ⟦89⟧çelişki mi!?⟦90⟧Bu aptal ne saçmalıyor!?⟦91⟧Bir çelişkiden
+bahsediyorum.⟦92⟧ Şunu
+kanıtlayan:...⟦93⟧ger⟦94⟧çek ka⟦95⟧tilin kim ⟦96⟧olduğunu!⟦97⟧B-Bay Wright!⟦98⟧ Bu kumaş parçası...⟦99⟧⟦100⟧⟦101⟧Neyle çelişebilir ki!?⟦102⟧
+@@ 62
+⟦1⟧(Müdür Gant,⟦2⟧ sizin zalim saltanatınız burada bitiyor!)⟦3⟧⟦4⟧⟦5⟧İşte!⟦6⟧ Bu kumaşla
+⟦7⟧çelişen kanıt!⟦8⟧
+@@ 63
+⟦1⟧Oh⟦2⟧ ho⟦3⟧ ho⟦4⟧ ho!⟦5⟧Seni çırpınırken izlemek
+çok eğlenceli, Wrighto!⟦6⟧Bu kanıt gerçekten bir şeyle çelişiyor gibi...⟦7⟧⟦8⟧akıl sağlığı görüntünle!!!⟦9⟧(Ne yapıyorum ben!?)⟦10⟧(Bu kumaş, Savcı Marshall
+öldükten sonra yeleğinden
+kesildiyse...)⟦11⟧(O zaman bu işte bir terslik var!)⟦12⟧⟦13⟧⟦14⟧Geri dönmek için artık çok
+geç.⟦15⟧Buna son verebilecek tek kişi
+sizsiniz,⟦16⟧ Wright!⟦17⟧
+@@ 64
+⟦1⟧Peki ⟦2⟧bu da neyin nesi...?⟦3⟧Bu, Bayan Skye'ın çektiği
+fotoğraf. ⟦4⟧İyice bakın.⟦5⟧Yeleğinin parçasının nereden
+kesildiğini görüyor musunuz?⟦6⟧Evet...⟦7⟧
+⟦8⟧Altından gömleği görünüyor.⟦9⟧Yeleğindeki bunca kandan
+dolayı seçmesi zor ama.⟦10⟧Tam da demek istediğim bu.⟦11⟧ Göğsü
+kana bulanmış.⟦12⟧ Bu
+gayet doğal.⟦13⟧Akciğerleri şüphesiz
+delinmişti.⟦14⟧ Ağzından
+kan boşandı.⟦15⟧Oh!⟦16⟧ Ama o ⟦17⟧kumaş parçası...⟦18⟧Dur...⟦19⟧
+⟦20⟧Üzerinde hiç kan yok!⟦21⟧AA⟦22⟧AA⟦23⟧AA⟦24⟧AH⟦25⟧HH⟦26⟧HHH!!!⟦27⟧Ema Skye'ın parmak izleri bu
+kumaşta olduğuna göre,⟦28⟧savcıyı ittiğine
+dair hiç şüphe yok!⟦29⟧Ancak!⟦30⟧Bay Mars⟦31⟧hall o sırada ⟦32⟧k⟦33⟧ılıca sa⟦34⟧planmış
+de⟦35⟧ğildi!⟦36⟧Hayır!⟦37⟧⟦38⟧ Bu-Bu saçmalık!⟦39⟧⟦40⟧Şimdi, Müdür Gant.⟦41⟧ Size bir şey sorayım.⟦42⟧Savcı Marshall itildiğinde
+kılıca saplanmış değildi.⟦43⟧Başını yere çarpıp bayıldı herhalde.⟦44⟧Öyleyse söyleyin.⟦45⟧ ⟦46⟧Bu kim
+olabilir?⟦47⟧Bayan Lana Skye'dan önce
+olay yerine gelebilecek,⟦48⟧baygın savcıyı kaldırıp⟦49⟧ve ⟦50⟧onu ⟦51⟧zırhın
+kılıcına saplayabilecek kim?⟦52⟧Hn⟦53⟧nngnggh⟦54⟧gghh...⟦55⟧Sonra Ema'nın savcının
+ölümünden sorumlu olduğunu
+göstermek için,⟦56⟧o kişi ⟦57⟧kurbanın kanıyla
+onun adını ⟦58⟧çömleğe
+yazmaya girişti.⟦59⟧Sonra ipucu bırakmak için
+kasten kırdığı bir çömlek,⟦60⟧ve Lana'ya kardeşinin
+yaptığını düşündürmek!⟦61⟧.⟦62⟧.⟦63⟧.⟦64⟧Az önce itiraf ettiğinizi⟦65⟧
+⟦66⟧hatırlıyor musunuz?⟦67⟧Kurbanın yeleğinden bu kansız
+parçayı bizzat kestiğinizi?⟦68⟧Ne ironik,⟦69⟧ değil mi?⟦70⟧"Sigorta" oluşturma eyleminin
+ta kendisiyle⟦71⟧siz ⟦72⟧kanıtladınız ki⟦73⟧ gerçek ⟦74⟧katil
+⟦75⟧sizsiniz!⟦76⟧NN⟦77⟧NN⟦78⟧N⟦79⟧NOOO⟦80⟧OOOOO⟦81⟧OOO⟦82⟧OO⟦83⟧
+OOO⟦84⟧OOO⟦85⟧OOOOOOO⟦86⟧OOOO
+⟦87⟧OOO⟦88⟧OOO⟦89⟧OOOOOOOOOOO!!!⟦90⟧(Sonunda her şey bitti...)⟦91⟧Heh...⟦92⟧Heh ⟦93⟧heh heh!⟦94⟧Oh⟦95⟧ ho⟦96⟧ ⟦97⟧ho⟦98⟧ ho⟦99⟧ ⟦100⟧ho ⟦101⟧ho ⟦102⟧ho!⟦103⟧Az kalsın, ⟦104⟧az kalsın,⟦105⟧ ⟦106⟧Wrighto!⟦107⟧
+⟦108⟧Beni ⟦109⟧yakalıyordun!⟦110⟧!⟦111⟧Üzgünüm ama bundan daha iyisini yapmalısın.⟦112⟧ İddialarını çürütüyorum.⟦113⟧⟦114⟧⟦115⟧⟦116⟧⟦117⟧⟦118⟧⟦119⟧Ne demek ⟦120⟧onun iddialarını
+"çürütüyorsunuz"?⟦121⟧Görüyorsunuz, o kumaş
+parçası...⟦122⟧ ⟦123⟧bir ⟦124⟧ya⟦125⟧sa dışı ka⟦126⟧nıt!⟦127⟧Sessizlik!⟦128⟧ Sessizlik!⟦129⟧
+⟦130⟧Bu ne saçmalık!?⟦131⟧Yasa dışı ⟦132⟧kanıtla ⟦133⟧hiçbir şüpheli
+⟦134⟧mahkum ⟦135⟧edilemez!⟦136⟧Hatırlasana, ⟦137⟧Udgey?⟦138⟧Az önce şu eski ⟦139⟧dost Wrighto
+⟦140⟧o kumaş parçasını gizledi!⟦141⟧Peki... bahanen ne
+⟦142⟧Wrighto?⟦143⟧Elinde ⟦144⟧kesin bir kanıt
+var, değil mi?⟦145⟧...⟦146⟧Sayın Yargıç, ⟦147⟧şu anda sunabileceğim
+kanıtım yok.⟦148⟧Eh, bu doğru...⟦149⟧Savunma ⟦150⟧kanıt sunmayı
+reddetti!⟦151⟧O anda, ⟦152⟧o kumaş parçası
+⟦153⟧"yasal kanıt"
+olmaktan çıktı!⟦154⟧Ama ⟦155⟧bu ⟦156⟧haksızlık...!⟦157⟧Hoo ⟦158⟧hoo ⟦159⟧hoo ⟦160⟧hoo⟦161⟧ooo!⟦162⟧
+⟦163⟧Beni ⟦164⟧gerçekten ⟦165⟧yenebileceğini
+⟦166⟧sandın ⟦167⟧mahkemede⟦168⟧mi?⟦169⟧Son ⟦170⟧gülen ⟦171⟧ben ⟦172⟧oldum
+gibi,⟦173⟧ evlat!⟦174⟧Maalesef Bay Gant'ın iddiası yasal olarak doğru.⟦175⟧⟦176⟧Evet, Bay Edgeworth?⟦177⟧Doğru... ⟦178⟧Yasa dışı kanıtla bir kişi
+mahkum edilemez...⟦179⟧tabii kanıt gerçekten yasa dışıysa.⟦180⟧Hmm?⟦181⟧
+⟦182⟧Eee, Bay Wright?⟦183⟧...⟦184⟧⟦185⟧⟦186⟧⟦187⟧
+(Anlaşılan...⟦188⟧ sonunda...)⟦189⟧(Planımı açıklama zamanı
+nihayet geldi.)⟦190⟧Bay Wright.⟦191⟧
+⟦192⟧Bunu kabul ediyor musunuz?⟦193⟧Bu kumaş parçasını bilerek ve
+yasa dışı biçimde sakladığınızı?⟦194⟧
+⟦195⟧
+@@ 65
+⟦1⟧(Hayır! Bunu kabul edersem...)⟦2⟧(tüm planım boşa gitmiş olacak!)⟦3⟧Görünüşe göre...⟦4⟧Bay Wright davranışının
+sonuçlarını anlamamış.⟦5⟧Tutumunuzu değiştirecekseniz,
+⟦6⟧tek şansınız bu, Wright!⟦7⟧(Haklı...)⟦8⟧
+@@ 66
+⟦1⟧Kabul ediyorum, ⟦2⟧bir noktada kanıt
+sunmayı reddettim.⟦3⟧Aha! ⟦4⟧Demek kanıt
+yasa dışı!⟦5⟧Hayır, değil,⟦6⟧ Bay Gant.⟦7⟧Ha?⟦8⟧Mesele şu: o zaman ⟦9⟧kanıt "sunmadım"
+değil...⟦10⟧"sunamadım."⟦11⟧Ne ⟦12⟧demek istiyorsunuz, ⟦13⟧
+⟦14⟧"sunamadım"?⟦15⟧Kanıt ⟦16⟧sunarken
+⟦17⟧uyulması gereken bazı usuller var!⟦18⟧Hayır, Udgey! ⟦19⟧Onun yal⟦20⟧anlarına
+kulak a⟦21⟧sma!⟦22⟧O sadece bir kor⟦23⟧kak!⟦24⟧
+⟦25⟧İ⟦26⟧nanmazsın--⟦27⟧Geriye çözülmesi gereken⟦28⟧
+⟦29⟧tek bir mesele kaldı:⟦30⟧Bu kanıt yasal mı, değil mi?⟦31⟧
+@@ 67
+⟦1⟧Pekala.⟦2⟧⟦3⟧ Bunu bir kez ve herkes için çözelim.⟦4⟧Daha önce kanıt sunmayı
+reddettiniz.⟦5⟧Yaptığınız yasaya uygunsa hemen kanıtlayın!⟦6⟧
+@@ 68
+⟦1⟧Görünüşe göre...⟦2⟧varlığınız bile
+"yasa dışı."⟦3⟧Ha...?⟦4⟧Aklınızı kaçırmışsınız, Wright.⟦5⟧
+Bunca zamandır Müdür'ün yasa bilgisini⟦6⟧ona karşı kullandığınızı sanıyordum.⟦7⟧ Anlaşılan tuzağa düşen sizsiniz.⟦8⟧Ben alıştığım şeye bağlı kalmalıyım galiba.⟦9⟧⟦10⟧Bir savunma avukatından bunu
+duymayı hiç beklemezdim.⟦11⟧(Gant, yasadaki açıklardan
+sıyrılmakta usta...)⟦12⟧(Yine de yasa, tek
+silahım; ⟦13⟧onu yenmek için
+kullanabileceğim!)⟦14⟧

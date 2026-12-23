@@ -1,0 +1,290 @@
+@@ 1
+Neler oldu
+@@ 3
+Mia
+@@ 4
+Maya
+@@ 5
+Edgeworth
+@@ 8
+Cep telefonun
+@@ 9
+Ailen
+@@ 10
+Annen
+@@ 13
+Bayan May
+@@ 14
+Bu oda
+@@ 16
+O tablo
+@@ 17
+O "adam"
+@@ 18
+Telefon dinleme
+@@ 22
+O tablo
+@@ 23
+Bay White
+@@ 26
+Bayan May
+@@ 28
+Otel
+@@ 29
+Cinayet gecesi
+@@ 30
+Bluecorp
+@@ 33
+Herhangi bir fikir
+@@ 35
+Neler oldu
+@@ 38
+Senin mazeretin
+@@ 41
+Will Powers
+@@ 42
+Bay Hammer
+@@ 45
+Otomatik kamera
+@@ 48
+Tutuklama nedeni
+@@ 51
+Birini hissetmek
+@@ 57
+Kodamanlar
+@@ 60
+Bay Hammer
+@@ 65
+Tabak
+@@ 70
+"Rehine"
+@@ 71
+Ne oldu?
+@@ 73
+Herhangi bir fikir
+@@ 74
+Ne oldu
+@@ 76
+Sen mi yaptın
+@@ 77
+DL-6 Olayı
+@@ 78
+Şüpheli
+@@ 79
+Baban
+@@ 80
+Edgeworth
+@@ 81
+Savunma talebi
+@@ 82
+Tanık
+@@ 83
+Samurai Dogs
+@@ 84
+Gourdy
+@@ 85
+Adın
+@@ 86
+Lotta
+@@ 87
+Kamera
+@@ 88
+Kurban
+@@ 89
+Toplantı
+@@ 90
+Edgeworth'a güven
+@@ 91
+Otopsi raporu
+@@ 92
+Lotta'nın ifadesi
+@@ 93
+Yarınki duruşma
+@@ 94
+O tablo
+@@ 95
+Robert Hammond
+@@ 96
+DL-6 Olayı
+@@ 97
+Sorgulama
+@@ 98
+Mia
+@@ 99
+Bugünkü duruşma
+@@ 100
+Uydurma
+@@ 101
+Koca samuray
+@@ 102
+Uçan hava tüpü
+@@ 103
+Savcı Edgeworth
+@@ 104
+Maya Fey
+@@ 105
+Dava bilgisi
+@@ 106
+Soruşturma
+@@ 107
+Gizli silahlar
+@@ 108
+Tekne bekçisi
+@@ 109
+Makarna restoranı
+@@ 110
+Tekne kiralama dükkanı
+@@ 111
+Polly
+@@ 112
+Gördüklerin
+@@ 113
+Dava özeti
+@@ 114
+Kurban verileri
+@@ 115
+Şüpheli verileri
+@@ 116
+Sınıf mahkemesi
+@@ 117
+Duruşmadan sonra
+@@ 118
+Neden savcılık
+@@ 119
+Savcı von Karma
+@@ 120
+Yanni Yogi
+@@ 121
+Kabus
+@@ 122
+Gregory Edgeworth
+@@ 123
+Ruh medyumu
+@@ 124
+Gregory ve Manfred
+@@ 125
+Ema
+@@ 126
+Dava
+@@ 127
+Bilimsel araştırmacı
+@@ 128
+Mia ile ilişkisi
+@@ 129
+Kurban
+@@ 130
+Lana
+@@ 131
+Tanık olduğun şeyler
+@@ 132
+Angel
+@@ 133
+Savcılık
+@@ 134
+Kurban
+@@ 135
+Marshall
+@@ 136
+Lana Skye
+@@ 137
+Ofisteki hava
+@@ 138
+Edgeworth
+@@ 139
+Suç günü
+@@ 140
+Soruşturma
+@@ 141
+Bruce Goodman
+@@ 142
+Edgeworth'un sorunları
+@@ 143
+Ne yapmalı
+@@ 144
+Herhangi bir fikir
+@@ 145
+Kurban
+@@ 146
+Sargılı el
+@@ 147
+Suçun ayrıntıları
+@@ 148
+Tutuklama nedeni
+@@ 149
+Bugünkü duruşma
+@@ 150
+Dedektif Starr
+@@ 151
+SL-9 Olayı
+@@ 152
+Dedektif Marshall
+@@ 153
+Soruşturma kurulu
+@@ 154
+Yarınki duruşma
+@@ 155
+Sahtecilik iddiaları
+@@ 156
+Kanıt odası olayı
+@@ 157
+Girme izni
+@@ 158
+Bir günlük patron
+@@ 159
+Kanıt dolapları
+@@ 160
+Nöbet noktası
+@@ 161
+Güvenlik sistemi
+@@ 162
+Nakil
+@@ 163
+Olaydan sonra
+@@ 164
+Kalıcı fotoğraf
+@@ 165
+Kafa karıştıran şey
+@@ 166
+Dedektif Lana Skye
+@@ 167
+Darke soruşturması
+@@ 168
+Olay yerindeki ilk kişi
+@@ 169
+Sessiz kalmak
+@@ 170
+Damon Gant
+@@ 171
+"Emirler"
+@@ 172
+Darke'ın bıçağı
+@@ 173
+Dava kapandıktan sonra
+@@ 174
+Efsanevi ikili
+@@ 175
+"Kullanılmak"
+@@ 176
+Sahte kanıt
+@@ 177
+Savcılar Kralı Kupası
+@@ 178
+Darke duruşması
+@@ 179
+Savcı Marshall
+@@ 180
+Yara izleri
+@@ 181
+Gant ve Skye
+@@ 182
+Müdürün odası
+@@ 183
+Müdür Gant
+@@ 184
+Edgeworth'un krizi
+@@ 185
+SL-9 Olayı
+@@ 186
+Darke'ın suçları
+@@ 187
+Cinayet silahı
