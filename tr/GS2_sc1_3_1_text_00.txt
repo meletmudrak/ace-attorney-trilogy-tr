@@ -2,7 +2,7 @@
 ⟦1⟧
 ⟦2⟧22 Haziran, 12:04
 Bölge Mahkemesi
-3 Numaralı Sanık Bekleme Odası⟦3⟧...⟦4⟧ Teyzemle ilgili söyledikleriniz...⟦5⟧ sahiden doğru mu...?⟦6⟧Maalesef öyle,⟦7⟧ Maya.⟦8⟧
+3 Numaralı Sanık Bekleme Odası⟦3⟧...⟦4⟧ Teyzemle ilgili söyledikleriniz...⟦5⟧ cidden doğru mu...?⟦6⟧Maalesef öyle,⟦7⟧ Maya.⟦8⟧
 Ini, Dr. Grey'i tek başına öldüremezdi.⟦9⟧Bu durumda da geriye bir tek teyzen kalıyor:⟦10⟧ Morgan.⟦11⟧⟦12⟧⟦13⟧Bu...⟦14⟧ Bu korkunç...⟦15⟧ Neden?⟦16⟧ Teyzem neden...?⟦17⟧Her şey tam tahmin ettiğim gibi gidiyor,⟦18⟧ Bay Phoenix Wright.⟦19⟧Ah!⟦20⟧
 Bayan von Karma!⟦21⟧Bunu niye yapıyorsun!?⟦22⟧⟦23⟧
 Niye Nick'ten intikam almaya çalışıyorsun!?⟦24⟧Babanın başına gelenlerin Nick'le hiçbir ilgisi yok.⟦25⟧Dert edecek daha önemli bir şeyin yok mu?⟦26⟧Mesela kendi halin?⟦27⟧⟦28⟧Of...⟦29⟧⟦30⟧
@@ -54,7 +54,7 @@ Yani bitkin mi?⟦3⟧⟦4⟧Yani,⟦5⟧ polise ifade veriyordu,⟦6⟧ yani,�
 @@ 22
 ⟦1⟧(Ablasını sormaktan bir şey çıkmaz.)⟦2⟧(Ini hakkında daha fazla şey öğrenmeliyim!)⟦3⟧Yani,⟦4⟧ hani,⟦5⟧ devam edebilir miyim?⟦6⟧
 @@ 23
-⟦1⟧Peki niye yer değiştirmeyi önermediniz?⟦2⟧⟦3⟧Ha?⟦4⟧
+⟦1⟧Peki neden yer değiştirmeyi önermediniz?⟦2⟧⟦3⟧Ha?⟦4⟧
 Yani,⟦5⟧ neden bahsediyorsunuz?⟦6⟧Direksiyona geçmeyi diyorum.⟦7⟧Ablanız o kadar yorgunsa siz sürseydiniz ya.⟦8⟧⟦9⟧Doğru,⟦10⟧ doğru.⟦11⟧Ah,⟦12⟧ ama yani...⟦13⟧
 Benim,⟦14⟧ yani, ehliyetim
 yok...⟦15⟧Bunu yeni öğreniyorum.⟦16⟧ Ehliyetiniz olmadığını bilmiyordum,⟦17⟧ Bayan Miney.⟦18⟧Hmm...⟦19⟧ Bayan Miney,⟦20⟧ ifadenizi düzeltin lütfen.⟦21⟧Yani,⟦22⟧ tamam.⟦23⟧
@@ -100,7 +100,7 @@ Kıpkırmızı bir spor araba...⟦126⟧⟦127⟧Pekala,⟦128⟧ savunma tanı
 @@ 36
 ⟦1⟧Bu ifadede çok büyük bir şey var.⟦2⟧Bu kadar doğal bir ifadeyi
 çürütmek zor olacak.⟦3⟧Ama üstüne gitmeliyiz.⟦4⟧
-O zaman bir açık çıkar.⟦5⟧ Çıkmak zorunda.⟦6⟧⟦7⟧S-Sahi mi?⟦8⟧⟦9⟧İnan.⟦10⟧
+O zaman bir açık çıkar.⟦5⟧ Çıkmak zorunda.⟦6⟧⟦7⟧G-Gerçekten mi?⟦8⟧⟦9⟧İnan.⟦10⟧
 Bir yolu var,⟦11⟧ biliyorum.⟦12⟧(Hmm ...⟦13⟧ Şef bir an kahin gibi konuştu...)⟦14⟧⟦15⟧
 @@ 38
 ⟦1⟧Ablamın yeni arabası, yani, çok özel bir İngiliz modeliydi.⟦2⟧
@@ -114,7 +114,7 @@ Birkaç dakikadır saçmalıyor...)⟦18⟧Yani,⟦19⟧ hani,⟦20⟧ devam ede
 ⟦1⟧"Gözü gibi" mi bakardı?⟦2⟧ Ne kadar yani?⟦3⟧⟦4⟧Şey,⟦5⟧ yani,⟦6⟧ bir damla yağmur düşse çıldırırdı...⟦7⟧⟦8⟧⟦9⟧biri,⟦10⟧ yani,⟦11⟧ kapıya kirli elle dokunsa hemen fark ederdi.⟦12⟧⟦13⟧(O zaman garajdan niye çıkarıyordu ki!?)⟦14⟧⟦15⟧⟦16⟧
 ⟦17⟧
 @@ 45
-⟦1⟧Arabasına niye bu kadar titizleniyordu?⟦2⟧Nasıl böyle dersiniz!?⟦3⟧
+⟦1⟧Arabasına neden bu kadar titizleniyordu?⟦2⟧Nasıl böyle dersiniz!?⟦3⟧
 Sıfır kilometre, gıcır gıcır bir araba!⟦4⟧...Yeni araba mı?⟦5⟧Yani,⟦6⟧ siz de kirletmek istemezdiniz,⟦7⟧ değil mi,⟦8⟧ Bay Avukat?⟦9⟧⟦10⟧⟦11⟧(Araba dediğin kirlenir sanıyordum ama...)⟦12⟧⟦13⟧(Araba hastaları öyle düşünmüyor herhalde...)⟦14⟧Phoenix,⟦15⟧ biraz daha önemli bir şey sor,⟦16⟧ tamam mı?⟦17⟧Peki Bayan Miney,⟦18⟧ nasıl bir arabaydı?⟦19⟧⟦20⟧
 @@ 46
 ⟦1⟧(Arabaların nesi bu kadar özel, hala anlamıyorum...)⟦2⟧Pekala,⟦3⟧ o halde ablanızın arabasını anlatın.⟦4⟧
@@ -153,7 +153,7 @@ Phoenix?⟦37⟧Bu davanın ardındaki gerçek "çelişki" yavaş yavaş ortaya 
 @@ 55
 ⟦1⟧(Araba muhabbetinden hiç anlamam...)⟦2⟧(Yanlış bir şey sorarsam birini kızdırabilirim...)⟦3⟧⟦4⟧Bayan Miney,⟦5⟧ ifadenize devam edebilirsiniz.⟦6⟧
 @@ 56
-⟦1⟧Bayan Miney.⟦2⟧Bu haberi hatırlıyor musunuz?⟦3⟧...?⟦4⟧Kazayla ilgili bir haber.⟦5⟧ Şöyle demişsiniz:⟦6⟧"Ama, yani,⟦7⟧ sağ kapıyı⟦8⟧ açıp dışarı çıktım"...⟦9⟧⟦10⟧⟦11⟧⟦12⟧Doğru,⟦13⟧ değil mi?⟦14⟧Yani,⟦15⟧ bunu birden niye sordunuz...?⟦16⟧Sayın Yargıç.⟦17⟧
+⟦1⟧Bayan Miney.⟦2⟧Bu haberi hatırlıyor musunuz?⟦3⟧...?⟦4⟧Kazayla ilgili bir haber.⟦5⟧ Şöyle demişsiniz:⟦6⟧"Ama, yani,⟦7⟧ sağ kapıyı⟦8⟧ açıp dışarı çıktım"...⟦9⟧⟦10⟧⟦11⟧⟦12⟧Doğru,⟦13⟧ değil mi?⟦14⟧Yani,⟦15⟧ bunu birden neden sordunuz...?⟦16⟧Sayın Yargıç.⟦17⟧
 Yolcu koltuğu hangi taraftadır, solda mı, sağda mı?⟦18⟧Yolcu koltuğu⟦19⟧⟦20⟧ sağdadır⟦21⟧ tabii,⟦22⟧ çünkü sürücü solda oturur.⟦23⟧⟦24⟧Amerikan arabası olsaydı öyle olurdu.⟦25⟧ Ama İngiliz arabasında⟦26⟧ tam tersidir⟦27⟧.⟦28⟧Tam tersi...?⟦29⟧İkisi⟦30⟧ İngiliz arabasındaydı⟦31⟧!⟦32⟧O zaman yolcu koltuğu⟦33⟧⟦34⟧ solda⟦35⟧ olmalı!⟦36⟧Aa⟦37⟧aa⟦38⟧ah!⟦39⟧N-Bu ne demek!?⟦40⟧⟦41⟧Bayan Miney!⟦42⟧ Arabadan kaçarken⟦43⟧ sağ kapıyı⟦44⟧ kullandığınızı söylediniz!⟦45⟧Ama oradan çıktıysanız⟦46⟧⟦47⟧demek ki siz⟦48⟧⟦49⟧⟦50⟧⟦51⟧ sürücü koltuğundaydınız⟦52⟧!⟦53⟧Aa⟦54⟧aa⟦55⟧aa⟦56⟧aah!⟦57⟧S-Sessizlik!⟦58⟧ Salonda sessizlik!⟦59⟧ Sessizlik!⟦60⟧
 Seeeeeessizlik!!⟦61⟧⟦62⟧Sessizlik⟦63⟧...⟦64⟧Ah!⟦65⟧Bay Phoenix Wright yine
 saçmalıyor!⟦66⟧Ini,⟦67⟧ arabayı ablası Mimi Miney'nin sürdüğünü söyledi!⟦68⟧Evet, öyle söyledi.⟦69⟧⟦70⟧
@@ -222,7 +222,7 @@ içindeydim,⟦27⟧ değil mi?⟦28⟧O kutu...⟦29⟧Eskiden giysilerini sakl
 ⟦1⟧(Morgan'ın Mimi'ye yardım etmesinin sebebi...)⟦2⟧
 @@ 69
 ⟦1⟧...?⟦2⟧
-⟦3⟧Anlamıyorum.⟦4⟧Evet,⟦5⟧ ben de.⟦6⟧Morgan, Mimi Miney'yle niye işbirliği yaptı, ben de bilmiyorum...⟦7⟧...⟦8⟧Bak,⟦9⟧ bu iş bitti,⟦10⟧ geçmişi deşmeyelim,⟦11⟧ tamam mı?⟦12⟧Evet⟦13⟧...⟦14⟧
+⟦3⟧Anlamıyorum.⟦4⟧Evet,⟦5⟧ ben de.⟦6⟧Morgan, Mimi Miney'yle neden işbirliği yaptı, ben de bilmiyorum...⟦7⟧...⟦8⟧Bak,⟦9⟧ bu iş bitti,⟦10⟧ geçmişi deşmeyelim,⟦11⟧ tamam mı?⟦12⟧Evet⟦13⟧...⟦14⟧
 ⟦15⟧Sağ ol,⟦16⟧ Nick.⟦17⟧(Bu sorunun cevabını
 bilmiyorum işte...)⟦18⟧(Ben de onun kadar şaşkınım...⟦19⟧ Peki niye "⟦20⟧sağ ol⟦21⟧" dedi?)⟦22⟧
 @@ 70

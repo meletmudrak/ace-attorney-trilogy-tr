@@ -72,7 +72,7 @@ Toplantıda olman
 gerekmiyor muydu?⟦6⟧Ben, şey...⟦7⟧ biraz nefes alıyorum.⟦8⟧ Ayaklarım ağrıyor.⟦9⟧Çok oturmaktan mı?⟦10⟧Aslında...⟦11⟧Herkese kahve
 servis etmekten.⟦12⟧(Anlaşılan Dedektif Gumshoe
 hala olan bitenden habersiz...)⟦13⟧Bu arada, ikiniz Bay
-Edgeworth'u gördünüz mü?⟦14⟧Edgeworth mu?⟦15⟧ Hayır.⟦16⟧ Niye soruyorsun?⟦17⟧Hem Emniyet'in hem de
+Edgeworth'u gördünüz mü?⟦14⟧Edgeworth mu?⟦15⟧ Hayır.⟦16⟧ Neden soruyorsun?⟦17⟧Hem Emniyet'in hem de
 Savcılık'ın hedefinde.⟦18⟧Tıpkı sizin mahkemedeki
 kapışmalarınız gibi!⟦19⟧Bu ciddi görünüyor...⟦20⟧Ablamın söylediği yüzünden mi?⟦21⟧Özünde olay bundan ibaret.⟦22⟧İki yıl önceki sahte kanıt.⟦23⟧Şimdi Bay Edgeworth'un
 kanına susamış koca dünya!⟦24⟧Eyvah...⟦25⟧
@@ -101,7 +101,7 @@ Yaptı"⟦6⟧Ne ⟦7⟧yapacağım!?⟦8⟧ Çabuk!⟦9⟧ ⟦10⟧Biri
 bana küçük ilanları getirsin!⟦11⟧
 İş İlanları⟦12⟧ sayfasını!!!⟦13⟧("Görev" aşkı da buraya kadarmış...)⟦14⟧
 @@ 120
-⟦1⟧Ama Edgeworth niye suçlansın ki?⟦2⟧ Kanıtın sahte olduğunu bilmiyordu ki!⟦3⟧Suçlu olan Lana Skye, değil
+⟦1⟧Ama Edgeworth neden suçlansın ki?⟦2⟧ Kanıtın sahte olduğunu bilmiyordu ki!⟦3⟧Suçlu olan Lana Skye, değil
 mi?⟦4⟧...⟦5⟧Ne olursa olsun, bir savcı
 mahkemeye sunduğu kanıttan
 sorumludur.⟦6⟧Üstelik,⟦7⟧bildiğin gibi Bay Edgeworth'la ilgili çok dedikodu dönüyordu.⟦8⟧Savcı olarak olağanüstü yeteneği
@@ -196,7 +196,7 @@ gün aldığı "Savcılar Kralı"
 ödülü!⟦3⟧Ödül töreninde miydiniz,
 Dedektif Gumshoe?⟦4⟧Elbette, dostum!⟦5⟧
 Ben de çalışkanlık ödülü
-aldım.⟦6⟧Ah...⟦7⟧ tebrikler.⟦8⟧Merak ediyorum, ödül niye kalkan şeklinde?⟦9⟧Ve...⟦10⟧ niye kırık?⟦11⟧Oh, bir nedeni var.⟦12⟧Şey...⟦13⟧
+aldım.⟦6⟧Ah...⟦7⟧ tebrikler.⟦8⟧Merak ediyorum, ödül neden kalkan şeklinde?⟦9⟧Ve...⟦10⟧ neden kırık?⟦11⟧Oh, bir nedeni var.⟦12⟧Şey...⟦13⟧
 ⟦14⟧Ne olduğunu sana sonra
 anlatırım.⟦15⟧(Anlaşılan unutmuş.)⟦16⟧
 @@ 128
@@ -404,7 +404,7 @@ gereken bir toplantı var.⟦58⟧
 bekliyorum!⟦12⟧İ⟦13⟧İİ⟦14⟧İİ⟦15⟧İİ⟦16⟧İK!⟦17⟧G⟦18⟧AA⟦19⟧AA⟦20⟧AA⟦21⟧AA⟦22⟧H!⟦23⟧Pardon,⟦24⟧ seni hayalet
 sandım.⟦25⟧Bir hayaleti tokatlayabileceğini
 bilmiyordum bile.⟦26⟧AAAAH!⟦27⟧
-⟦28⟧Dedektif Gumshoe!⟦29⟧Niye bizi sinsice gözetliyorsun!?⟦30⟧Ben-Ben-Ben gözetlemiyordum.⟦31⟧ Sadece bir şeylerin ters gitmesinden endişelendim...⟦32⟧⟦33⟧⟦34⟧⟦35⟧⟦36⟧o yüzden ben de geldim.⟦37⟧Sen buradaysan,
+⟦28⟧Dedektif Gumshoe!⟦29⟧Neden bizi sinsice gözetliyorsun!?⟦30⟧Ben-Ben-Ben gözetlemiyordum.⟦31⟧ Sadece bir şeylerin ters gitmesinden endişelendim...⟦32⟧⟦33⟧⟦34⟧⟦35⟧⟦36⟧o yüzden ben de geldim.⟦37⟧Sen buradaysan,
 ⟦38⟧kimlik kartını bize vermenin
 ne anlamı var!?⟦39⟧Gumshoe'nun Kimliği cepte
 ezildi, kullanılamaz oldu.⟦40⟧Hey⟦41⟧,⟦42⟧ kartıma bunu yapma!⟦43⟧Buraya girme fırsatım pek
@@ -499,7 +499,7 @@ arıyor...?)⟦7⟧(Bu listeye biraz daha
 bakmalıyız.)⟦8⟧
 @@ 154
 ⟦1⟧Bu bir kasa, değil mi?⟦2⟧"Kasa"...⟦3⟧ bu kelime entrikayla
-dolu!⟦4⟧Şey, tamam.⟦5⟧ Sen öyle diyorsan...⟦6⟧Açmak için bu panele bir kod girilecek galiba.⟦7⟧(Yedi haneli bir sayı.⟦8⟧ Ne olduğunu biliyorum galiba...)⟦9⟧
+dolu!⟦4⟧Şey, tamam.⟦5⟧ Sen öyle diyorsan...⟦6⟧Açmak için bu panele bir kod girilecek galiba.⟦7⟧(Yedi haneli bir sayı.⟦8⟧ Ne olduğunu biliyorum sanırım...)⟦9⟧
 ⟦10⟧
 @@ 155
 ⟦1⟧(Yanlış kodu girersek ne
@@ -640,7 +640,7 @@ istiyorum.⟦4⟧Hey,⟦5⟧ bunun ne olduğunu biliyorum!⟦6⟧
 ⟦7⟧Yani parmak izi mi
 almak istiyorsun?⟦8⟧Harika bir fikir,
 Dedektif!⟦9⟧Pekala, buyur başla.⟦10⟧
-Yahu!⟦11⟧...⟦12⟧...⟦13⟧Ne yapıyorsun?⟦14⟧ Niye elini öyle uzatıyorsun?⟦15⟧Hadi.⟦16⟧
+Yahu!⟦11⟧...⟦12⟧...⟦13⟧Ne yapıyorsun?⟦14⟧ Neden elini öyle uzatıyorsun?⟦15⟧Hadi.⟦16⟧
 Parmak izlerimi al.⟦17⟧...⟦18⟧Şey,⟦19⟧ almak istediğimiz senin
 parmak izlerin değil.⟦20⟧Ha?⟦21⟧Hadi ama, şaka zamanı değil.⟦22⟧Kasada bulduğumuz o kumaştan
 bahsediyoruz!⟦23⟧Ah!⟦24⟧ He⟦25⟧ he!⟦26⟧
@@ -700,7 +700,7 @@ Olumlu...⟦11⟧ kalmak...⟦12⟧ lazım!⟦13⟧
 ⟦3⟧(Listenin arkasına bir şeyler
 çiziktirilmiş!)⟦4⟧Ne o?⟦5⟧
 Bir şey mi buldun!?⟦6⟧(Bir tür resme benziyor.⟦7⟧ Şimdilik bu konuda
-sessiz kalsam iyi olur...)⟦8⟧Hayır, bir şey değil.⟦9⟧Niye terliyorsun, Bay Wright?⟦10⟧(Bu resmi unutmayayım!)⟦11⟧
+sessiz kalsam iyi olur...)⟦8⟧Hayır, bir şey değil.⟦9⟧Neden terliyorsun, Bay Wright?⟦10⟧(Bu resmi unutmayayım!)⟦11⟧
 @@ 177
 ⟦1⟧Bakayım, şu parçayı bana ver.⟦2⟧
 Bir de ben deneyeyim.⟦3⟧Buyur, dostum.⟦4⟧ Çaylak neler yapabiliyor

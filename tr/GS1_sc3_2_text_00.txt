@@ -17,7 +17,7 @@ düştü.⟦5⟧ Sonra ayağım da
 ağrıdı.⟦6⟧
 @@ 4
 ⟦1⟧Karşıdaki otelde yine
-temizlik günü galiba.⟦2⟧Şehir dışında ikinci bir
+temizlik günü sanırım.⟦2⟧Şehir dışında ikinci bir
 şube açmayı planlıyorlarmış.⟦3⟧Komiyi görebiliyorum,
 çekmecedeki tornavidanın
 açısını tam ayarlıyor.⟦4⟧
@@ -56,7 +56,7 @@ olduğunu biliyorsun!⟦4⟧ Bir tanık daha getiriyor!⟦5⟧
 ⟦2⟧26 Aralık
 Tutukevi
 Görüşme Odası⟦3⟧Maya!⟦4⟧Hey!⟦5⟧ Nick, sen miydin!⟦6⟧Bay Edgeworth'un günü sağ
-salim atlattığına sevindim.⟦7⟧Rahatladım...⟦8⟧Hey.⟦9⟧Peki, onu niye yaptın?⟦10⟧...⟦11⟧Bilmiyorum.⟦12⟧Ben...⟦13⟧ sadece bir şey yapmam
+salim atlattığına sevindim.⟦7⟧Rahatladım...⟦8⟧Hey.⟦9⟧Peki, onu neden yaptın?⟦10⟧...⟦11⟧Bilmiyorum.⟦12⟧Ben...⟦13⟧ sadece bir şey yapmam
 gerektiğini biliyordum.⟦14⟧Ablam gibi bir avukat
 olmadığımı biliyorum...⟦15⟧...⟦16⟧Özür dilerim.⟦17⟧Neyse, duruşmayı
 kurtardın...⟦18⟧Sadece bundan sonra uslu
@@ -98,7 +98,7 @@ artık pek emin değilim.)⟦5⟧(Hayır...⟦6⟧ Yanlış bir şey yaptığım
 neredeyse eminim.)⟦7⟧
 @@ 19
 ⟦1⟧Ben de Gourdy'yi görmek
-istiyorum!⟦2⟧Sahiden varsa tabii.⟦3⟧Bir fotoğraf bence gayet
+istiyorum!⟦2⟧Gerçekten varsa tabii.⟦3⟧Bir fotoğraf bence gayet
 iyi bir kanıt!⟦4⟧Bu dava bitince birkaç olta
 alıp göle gidelim!⟦5⟧(O gölde canavar olsa bile, ⟦6⟧olta⟦7⟧
 çok KÖTÜ bir fikir...)⟦8⟧
@@ -114,7 +114,7 @@ hangileri?⟦5⟧Ben...⟦6⟧ pek emin değilim.⟦7⟧
 ⟦1⟧Bay Edgeworth'un parmak
 izleri bu tabancanın üstünde,
 değil mi?⟦2⟧Evet...⟦3⟧ sağ elinin izleri.⟦4⟧Ama oraya ateşten başka bir
-zamanda bulaşmış olmalı.⟦5⟧Ne?⟦6⟧ Sahi mi!?⟦7⟧(Sonuçta ateş eden kişi ⟦8⟧sol
+zamanda bulaşmış olmalı.⟦5⟧Ne?⟦6⟧ Cidden mi!?⟦7⟧(Sonuçta ateş eden kişi ⟦8⟧sol
 elini⟦9⟧ kullanmıştı...)⟦10⟧
 @@ 22
 ⟦1⟧Üzgünüm...⟦2⟧
@@ -148,7 +148,7 @@ Bundan fazlasını değil, hayır.⟦9⟧(Muhtemelen hala Mia için üzgün.⟦1
 ⟦1⟧
 26 Aralık
 Tutukevi
-Görüşme Odası⟦2⟧Edgeworth sorguda galiba.⟦3⟧Sonra tekrar gelelim.⟦4⟧Öyle galiba...⟦5⟧
+Görüşme Odası⟦2⟧Edgeworth sorguda herhalde.⟦3⟧Sonra tekrar gelelim.⟦4⟧Öyle herhalde...⟦5⟧
 @@ 27
 ⟦1⟧
 26 Aralık
@@ -211,7 +211,7 @@ oluyorsunuz, biliyor musun?⟦5⟧Hem paranız olmadığı belli,
 @@ 33
 ⟦1⟧(Başka ipucumuz yok, o yüzden
 burada seçeneğimiz yok
-galiba...)⟦2⟧Tamam.
+sanırım...)⟦2⟧Tamam.
 ⟦3⟧Ne kadar?⟦4⟧Ha?⟦5⟧Sen ⟦6⟧büsbütün kafayı mı
 yedin?⟦7⟧Kaba olabilirim ama
 fakirleri soymaya çalışmıyorum!⟦8⟧
@@ -295,7 +295,7 @@ değiştirdi...⟦16⟧Okul mu değiştirdi?⟦17⟧(Doğru...⟦18⟧ DL-6 Olay
 haberi yok gibi.)⟦20⟧
 @@ 42
 ⟦1⟧Hey Larry.⟦2⟧O koca...⟦3⟧ şeyi ne zaman aldın?⟦4⟧Ha?⟦5⟧ A, koca adamı mı?⟦6⟧Yaklaşık bir aydır bende,
-evet.⟦7⟧Çocuklar bayılıyor!⟦8⟧Dün niye orada değildi?⟦9⟧Ha?⟦10⟧ Ha!?⟦11⟧ Ah...⟦12⟧ doğru.⟦13⟧K-Kompresör bozulmuştu.⟦14⟧⟦15⟧Kompresör mü?⟦16⟧Evet--sosisli standımın
+evet.⟦7⟧Çocuklar bayılıyor!⟦8⟧Dün neden orada değildi?⟦9⟧Ha?⟦10⟧ Ha!?⟦11⟧ Ah...⟦12⟧ doğru.⟦13⟧K-Kompresör bozulmuştu.⟦14⟧⟦15⟧Kompresör mü?⟦16⟧Evet--sosisli standımın
 yanındaki o küçük makine.⟦17⟧Çelik Samuray'a hava basmak
 için onu kullanıyorum!⟦18⟧Bir süre önce bozuldu,
 tamire gönderdim.⟦19⟧Ha.⟦20⟧Ben de onu kendi başına
@@ -369,12 +369,12 @@ belli...)⟦25⟧
 @@ 51
 ⟦1⟧Bunu onu şişirmek için
 kullandın, değil mi?⟦2⟧N-Neyi şişirmek!?⟦3⟧⟦4⟧Başka ne?⟦5⟧Şu kocaman şişme
-⟦6⟧Çelik Samuray⟦7⟧'ı!⟦8⟧!⟦9⟧!!⟦10⟧...⟦11⟧B-Bana niye böyle bir soru soruyorsun şimdi.⟦12⟧⟦13⟧(Tam üstüne bastım galiba.)⟦14⟧...⟦15⟧Tamam...⟦16⟧ tamam...⟦17⟧Aslında, şey...⟦18⟧Bak, hep kullandığım
+⟦6⟧Çelik Samuray⟦7⟧'ı!⟦8⟧!⟦9⟧!!⟦10⟧...⟦11⟧B-Bana niye böyle bir soru soruyorsun şimdi.⟦12⟧⟦13⟧(Tam üstüne bastım sanırım.)⟦14⟧...⟦15⟧Tamam...⟦16⟧ tamam...⟦17⟧Aslında, şey...⟦18⟧Bak, hep kullandığım
 kompresör bozuldu.⟦19⟧Ben de tüpü kullanmayı
 denedim, sadece bir kez.⟦20⟧Ve şey, pek iyi gitmedi.⟦21⟧(Tahmin ettiğim gibi!)⟦22⟧
 ⟦23⟧
 @@ 52
-⟦1⟧(O gizemi çözdüm galiba!)⟦2⟧He.⟦3⟧ Pardon!⟦4⟧
+⟦1⟧(O gizemi çözdüm sanırım!)⟦2⟧He.⟦3⟧ Pardon!⟦4⟧
 @@ 53
 ⟦1⟧"Pek iyi gitmedi" mi?⟦2⟧Şey, evet.⟦3⟧Biraz daha açık olabilir
 misin?⟦4⟧A-Ama hadi ama...⟦5⟧⟦6⟧Bak, utanç verici, o yüzden
@@ -420,7 +420,7 @@ kadar tatile çıktılar.⟦7⟧Anladım.⟦8⟧
 bir şey buldu!⟦12⟧Yeterince gürültü de
 yapıyor.⟦13⟧(Her ne ise, şu çalıların
 içinde olmalı...)⟦14⟧Git bak, Maya.⟦15⟧Niye ben bakıyorum?⟦16⟧...⟦17⟧Nick.⟦18⟧Bak!⟦19⟧Ha...?⟦20⟧
-Bir hava tüpü mü?⟦21⟧Hmm.⟦22⟧ Vana kırık gibi.⟦23⟧Gourdy sandım...⟦24⟧Maya, önce şunu söyleyeyim...⟦25⟧Gourdy niye çalılıkta olsun ki!?⟦26⟧İkincisi, bir metal dedektörü niye deniz canavarına tepki versin!?⟦27⟧Ah.⟦28⟧Ha?⟦29⟧(Bu hava tüpünün etrafına
+Bir hava tüpü mü?⟦21⟧Hmm.⟦22⟧ Vana kırık gibi.⟦23⟧Gourdy sandım...⟦24⟧Maya, önce şunu söyleyeyim...⟦25⟧Gourdy neden çalılıkta olsun ki!?⟦26⟧İkincisi, bir metal dedektörü neden deniz canavarına tepki versin!?⟦27⟧Ah.⟦28⟧Ha?⟦29⟧(Bu hava tüpünün etrafına
 bir şey dolanmış...)⟦30⟧(Sanki...⟦31⟧ bir bayrak dizisi...?)⟦32⟧Madem bulduk, belki
 yanımıza almalıyız.⟦33⟧(Ağır...)⟦34⟧Şüpheli değerli Hava Tüpü
 alındı.⟦35⟧
@@ -473,7 +473,7 @@ salonunda ne olurdu
 bilmiyorum.⟦8⟧Mübaşirin onu sürükleyerek çıkardığını görünce...⟦9⟧Sana dürüst olayım dostum.⟦10⟧
 Bir iki damla gözyaşı döktüm.⟦11⟧Bay Edgeworth öyle
 duygulandı ki dudağının
-titrediğini gördüm.⟦12⟧Sahi mi!?⟦13⟧⟦14⟧
+titrediğini gördüm.⟦12⟧Gerçekten mi!?⟦13⟧⟦14⟧
 (Buz gibi soğuk Edgeworth mı!?)⟦15⟧Yaptığına çok duygulandı, biliyor musun?⟦16⟧
 @@ 66
 ⟦1⟧Bence o şeyi gururla
@@ -690,7 +690,7 @@ ona daha önce söyle!⟦21⟧Şey, pardon.⟦22⟧...⟦23⟧Anladım dostum.�
 Gourdy aramanıza yardım
 edeceğim!⟦29⟧A-⟦30⟧ha!?⟦31⟧Kanıt bulmak için en yeni
 ⟦32⟧gizli silahlarımızdan⟦33⟧ birini
-ödünç vereceğim!⟦34⟧Sahi mi!?⟦35⟧Hangisini istersen
+ödünç vereceğim!⟦34⟧Cidden mi!?⟦35⟧Hangisini istersen
 alabilirsin!⟦36⟧
 @@ 98
 ⟦1⟧Tamam, malları göster!⟦2⟧Dur bakalım, her şeyin
@@ -774,7 +774,7 @@ soracaktık...⟦8⟧Evet?⟦9⟧
 Arşiv Odası⟦6⟧ var.⟦7⟧İçeri girip ihtiyacın olanı
 bulman için sana özel izin
 veriyorum.⟦8⟧Harika!⟦9⟧ Bravo, Dedektif Gumshoe!⟦10⟧Tamam Nick!⟦11⟧
-Arşiv Odası'na!⟦12⟧(Edgeworth'un geçmişiyle yüzleşme zamanı geldi galiba...)⟦13⟧
+Arşiv Odası'na!⟦12⟧(Edgeworth'un geçmişiyle yüzleşme zamanı geldi herhalde...)⟦13⟧
 @@ 109
 ⟦1⟧Gourd Gölü'ndeki tekne
 kiralama dükkânını biliyor

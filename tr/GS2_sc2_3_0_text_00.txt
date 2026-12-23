@@ -8,7 +8,7 @@ Hazırlanıyorum.⟦14⟧Hihi...⟦15⟧ Heyecanlanma,⟦16⟧
 Maxy...⟦17⟧ Al,⟦18⟧ bir bardak süt iç.⟦19⟧R⟦20⟧-Regina!!⟦21⟧Ne şahane!!⟦22⟧
 Tatlı balım!!⟦23⟧
 Tatlı balım, prensesim!!⟦24⟧Beni izlemeye mi geldin?⟦25⟧Tabii ki geldim!⟦26⟧Moe mutlaka izle dedi.⟦27⟧(Moe mu öyle dedi...?)⟦28⟧Bugün nasıl bir gösteri yapacaksın?⟦29⟧ Dur bileyim,⟦30⟧ sonunda uçacaksın,⟦31⟧ değil mi?⟦32⟧Ii...⟦33⟧Öyle bir gösteri değil bu...⟦34⟧⟦35⟧
-Değil mi,⟦36⟧ tatlılarım?⟦37⟧Ha?⟦38⟧Tatlı balım prensesim galiba pek...⟦39⟧Evet.⟦40⟧ Olanların pek farkında değil...⟦41⟧ Nerede olduğunun bile...⟦42⟧Hmm...⟦43⟧Eh Max,⟦44⟧ perde açılıyor.⟦45⟧⟦46⟧Sonra görüşürüz.⟦47⟧ Ben bugün sadece seyirciyim!⟦48⟧Ş-Şahane!⟦49⟧ Gösterinin tadını çıkar!!⟦50⟧⟦51⟧⟦52⟧Bol şans, Max!⟦53⟧
+Değil mi,⟦36⟧ tatlılarım?⟦37⟧Ha?⟦38⟧Tatlı balım prensesim sanırım pek...⟦39⟧Evet.⟦40⟧ Olanların pek farkında değil...⟦41⟧ Nerede olduğunun bile...⟦42⟧Hmm...⟦43⟧Eh Max,⟦44⟧ perde açılıyor.⟦45⟧⟦46⟧Sonra görüşürüz.⟦47⟧ Ben bugün sadece seyirciyim!⟦48⟧Ş-Şahane!⟦49⟧ Gösterinin tadını çıkar!!⟦50⟧⟦51⟧⟦52⟧Bol şans, Max!⟦53⟧
 Sen bir tanesin!!⟦54⟧Regina değişik biri,⟦55⟧ değil mi Nick?⟦56⟧⟦57⟧Günaydın millet!⟦58⟧⟦59⟧Hazır mısınız...⟦60⟧ Bugün hukukla oynaşacağız!⟦61⟧⟦62⟧M⟦63⟧-Moe.⟦64⟧Günaydın efendim.⟦65⟧⟦66⟧Şey...⟦67⟧
 Günaydın.⟦68⟧İşte bu!⟦69⟧
 Güne enerjiyle başlayacaksın!⟦70⟧Erken kalkan yol alır.⟦71⟧ Solucansan geç kalk ama,⟦72⟧ kuşa yem olursun.⟦73⟧Aha!⟦74⟧ Aha!⟦75⟧ Aha!⟦76⟧ Aha!⟦77⟧ Aha!⟦78⟧⟦79⟧
@@ -140,7 +140,7 @@ Eminim bu suçlama çok sağlamdır.⟦15⟧Temel mi...⟦16⟧Evet,⟦17⟧ Bay
 Lafı nereye getiriyorsun!?⟦21⟧Herkesi diken üstünde
 tutmak diye buna derim,⟦22⟧ Nick!⟦23⟧Şimdi bunu kanıtlamam gerekecek...⟦24⟧Acro'nun Russell Berry'yi
 nasıl öldürdüğünü göstermeliyim.⟦25⟧Yapabilir misin, Nick?⟦26⟧
-Sahiden yapabilir misin!?⟦27⟧Artık duramam ...⟦28⟧
+Cidden yapabilir misin!?⟦27⟧Artık duramam ...⟦28⟧
 Saldırmayı bırakırsam biterim!⟦29⟧⟦30⟧⟦31⟧⟦32⟧Tamam!⟦33⟧
 ⟦34⟧O zaman yapalım!!⟦35⟧Bay Phoenix Wright...⟦36⟧Katil bu tanıksa söylediği her şey yalan demektir,⟦37⟧ değil mi?⟦38⟧⟦39⟧
 @@ 33
@@ -218,7 +218,7 @@ Göster onlara!⟦10⟧Dikkatli olmalıyım.⟦11⟧ Tam oturan bir şey bulmal�
 ⟦1⟧Sizce ne zamana iyileşirsiniz?⟦2⟧Hmm...⟦3⟧
 Sinirlerim ciddi hasar gördü, unutmayın.⟦4⟧Şu an yoğun bir tedavi görüyorum,⟦5⟧ama eski halime dönmem zaman alacak.⟦6⟧Çok önemli bir şeyi daha hatırlatayım.⟦7⟧Tanık büstü tutarken pencerenin altını göremez.⟦8⟧⟦9⟧
 @@ 53
-⟦1⟧Niye göremezsiniz?⟦2⟧Açıklayayım.⟦3⟧Büstü tutarken pencerenin altını göremem,⟦4⟧ kabul ediyor musunuz?⟦5⟧O halde Sirk Müdürü'nün başı nerede,⟦6⟧ bilemezdim.⟦7⟧Şey...⟦8⟧ Haklısınız galiba.⟦9⟧Hey,⟦10⟧ Nick?⟦11⟧Ha?⟦12⟧⟦13⟧Tersinden düşünsek⟦14⟧ mi?⟦15⟧ Mesela şöyle...⟦16⟧"Sirk Müdürü'nün başının yerini biliyorsa büstü bırakabilirdi."⟦17⟧⟦18⟧Aslında mantıklı...⟦19⟧(Bir şekilde
+⟦1⟧Neden göremezsiniz?⟦2⟧Açıklayayım.⟦3⟧Büstü tutarken pencerenin altını göremem,⟦4⟧ kabul ediyor musunuz?⟦5⟧O halde Sirk Müdürü'nün başı nerede,⟦6⟧ bilemezdim.⟦7⟧Şey...⟦8⟧ Haklısınız sanırım.⟦9⟧Hey,⟦10⟧ Nick?⟦11⟧Ha?⟦12⟧⟦13⟧Tersinden düşünsek⟦14⟧ mi?⟦15⟧ Mesela şöyle...⟦16⟧"Sirk Müdürü'nün başının yerini biliyorsa büstü bırakabilirdi."⟦17⟧⟦18⟧Aslında mantıklı...⟦19⟧(Bir şekilde
 kanıtlayabilsem...)⟦20⟧(Acro'nun aşağı bakmadan başının yerini bildiğini...)⟦21⟧...⟦22⟧Yeterince açıkladım galiba.⟦23⟧
 @@ 54
 ⟦1⟧Sadece bırakmanız gerekiyorsa sorun kalmaz!⟦2⟧⟦3⟧Sadece bırakacaksam ...⟦4⟧ evet,⟦5⟧ onu yaparım;⟦6⟧ama Sirk Müdürü'nün başına isabet ettirmem imkansız.⟦7⟧⟦8⟧Hmm...⟦9⟧ O zaman teoriniz pek tutmuyor,⟦10⟧ değil mi,⟦11⟧ Bay Wright?⟦12⟧
@@ -259,7 +259,7 @@ Kafeteryadaki masanın üstünde.⟦3⟧Hmm...⟦4⟧⟦5⟧
 Peki sonra ne oldu?⟦6⟧
 @@ 62
 ⟦1⟧Şey...⟦2⟧
-Unuttum galiba.⟦3⟧N-N-Nick!!⟦4⟧ Sakın hafızanı kaybettim deme!⟦5⟧⟦6⟧⟦7⟧⟦8⟧Yok yok yok...⟦9⟧
+Unuttum sanırım.⟦3⟧N-N-Nick!!⟦4⟧ Sakın hafızanı kaybettim deme!⟦5⟧⟦6⟧⟦7⟧⟦8⟧Yok yok yok...⟦9⟧
 O kadar da değil...⟦10⟧Uzat bakayım kafanı!⟦11⟧ Bunun ilacı bende...⟦12⟧⟦13⟧ MAYA TEKMESİ!!⟦14⟧Yeter! Bu salonda itişmek yok!⟦15⟧ Savunma avukatını tekmelemek de yok!!⟦16⟧⟦17⟧Mahkeme Kaydı'na göre büst "kafeteryadan kaybolmuş."⟦18⟧⟦19⟧⟦20⟧
 @@ 63
 ⟦1⟧Önemli bir şeyi hatırlayın,⟦2⟧ Bay Wright...⟦3⟧Ben lojmandan tek başıma çıkamam.⟦4⟧Ah!⟦5⟧

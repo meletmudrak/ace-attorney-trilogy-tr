@@ -14,7 +14,7 @@ Belki de lanetli.⟦4⟧⟦5⟧
 @@ 100
 ⟦1⟧Ana Bina'nın aksi yönüne giden dar bir patika var.⟦2⟧Biri zahmet edip tabelaya "Cennet Köşkü'ne gider" yazmış.⟦3⟧
 @@ 101
-⟦1⟧Şu karşıki uçurum 20 metre falan var galiba.⟦2⟧Ama buradan İç Tapınak
+⟦1⟧Şu karşıki uçurum 20 metre falan var herhalde.⟦2⟧Ama buradan İç Tapınak
 görünmüyor.⟦3⟧Umarım Maya iyidir...⟦4⟧
 @@ 102
 ⟦1⟧
@@ -34,7 +34,7 @@ Bu buz gibi kulübede bir gece geçirirsen...⟦10⟧...sabaha cennetin kapısı
 ⟦3⟧Rahibe Bikini'yi bikiniyle görmek gibi!⟦4⟧ *ürperir* ...Yavru kedileri düşün,⟦5⟧ yavru kedileri...⟦6⟧
 @@ 105
 ⟦1⟧Bu basamaklar Dusky
-Köprüsü'nün dibine çıkıyor.⟦2⟧İnmesi kolay da çıkması hiç öyle görünmüyor.⟦3⟧⟦4⟧Nehirler niye hep aşağı akar,⟦5⟧ şimdi anlamaya başladım.⟦6⟧
+Köprüsü'nün dibine çıkıyor.⟦2⟧İnmesi kolay da çıkması hiç öyle görünmüyor.⟦3⟧⟦4⟧Nehirler neden hep aşağı akar,⟦5⟧ şimdi anlamaya başladım.⟦6⟧
 @@ 106
 ⟦1⟧Yukarıdaki Dusky Köprüsü.⟦2⟧
 Bu kadar uzaktan bu kadar net görünmesi ilginç.⟦3⟧Larry her şeyi kulübenin penceresinden görmüş, öyle diyor.⟦4⟧Buraya pek ışık gelmiyor,⟦5⟧ geceleri zifiri karanlıktır...⟦6⟧Ama o gece yukarıda yanan köprü buraları aydınlatmıştır.⟦7⟧
@@ -52,7 +52,7 @@ Alevleri böyle çizmek zordur,⟦23⟧ haberin olsun.⟦24⟧Havada uçan Rahib
 Harika bir masal.⟦30⟧Yok,⟦31⟧ yok,⟦32⟧ yok!⟦33⟧ Rüya değildi!⟦34⟧Sahiden uçtu!⟦35⟧ Diyorum size,⟦36⟧ Iris o gece sahiden uçtu.⟦37⟧Ama Bay Laurice...
 ⟦38⟧*of*⟦39⟧Sen de mi...⟦40⟧ Bana öyle bakma, Pearl,⟦41⟧ lütfen...⟦42⟧Kafadan çatlakmışım gibi bakma bana.⟦43⟧ Yalvarırım!⟦44⟧⟦45⟧⟦46⟧⟦47⟧(Demek bu resim Larry'nin sahiden gördüm sandığı şey...)⟦48⟧Tamam,⟦49⟧ o gece buradayken
 yarı uykudaydım.⟦50⟧Ama yıldırım düşünce gözüm açıldı!⟦51⟧Ne gördüysem gördüm!⟦52⟧⟦53⟧
-Tıpkı resimdeki gibiydi.⟦54⟧⟦55⟧(Bu çizimi olduğu gibi kabul etmekten başka çarem yok galiba...)⟦56⟧Hey!⟦57⟧ O şüpheli bakış da ne!?⟦58⟧
+Tıpkı resimdeki gibiydi.⟦54⟧⟦55⟧(Bu çizimi olduğu gibi kabul etmekten başka çarem yok herhalde...)⟦56⟧Hey!⟦57⟧ O şüpheli bakış da ne!?⟦58⟧
 @@ 110
 ⟦1⟧Şey,⟦2⟧ Pearls...⟦3⟧E-Efendim,⟦4⟧ Bay Nick?⟦5⟧⟦6⟧Sana cinayet gecesini soracaktım...⟦7⟧...!⟦8⟧O sırada neredeydin,⟦9⟧ tam olarak ne yapıyordun?⟦10⟧Ben,⟦11⟧ şey...⟦12⟧ Ben...⟦13⟧Ben sadece...⟦14⟧ Yani...⟦15⟧
 Ben daha çocuğum.⟦16⟧⟦17⟧N-Ne yaptığımın bir önemi y-yoktur,⟦18⟧ d-d-değil mi,⟦19⟧ Bay Nick?⟦20⟧⟦21⟧⟦22⟧⟦23⟧⟦24⟧Kusura bakma,⟦25⟧ Pearls...⟦26⟧ Ama var.⟦27⟧⟦28⟧Cinayet gecesi...⟦29⟧...Bayan Deauxnim'in odasında olacaktın,⟦30⟧ birlikte kitap okuyacaktınız.⟦31⟧Ama...⟦32⟧Bayan Deauxnim öldürüldü,⟦33⟧ sen ise İç Tapınak'taydın,⟦34⟧ Pearls.⟦35⟧⟦36⟧Nngh⟦37⟧...⟦38⟧O gece tam olarak ne oldu,⟦39⟧
@@ -61,10 +61,10 @@ Pearls...?⟦40⟧...⟦41⟧Çok özür dilerim,⟦42⟧ Bay Nick...
 @@ 111
 ⟦1⟧Hadi,⟦2⟧ Pearls.⟦3⟧
 Bana anlatabilirsin.⟦4⟧Cinayet gecesi sana
-ne oldu?⟦5⟧Bugün niye İç Tapınak'a sığınmıştın?⟦6⟧Ben...⟦7⟧ Ben...⟦8⟧(Vay.⟦9⟧ Sakladığı şey epey büyük olmalı.)⟦10⟧
+ne oldu?⟦5⟧Bugün neden İç Tapınak'a sığınmıştın?⟦6⟧Ben...⟦7⟧ Ben...⟦8⟧(Vay.⟦9⟧ Sakladığı şey epey büyük olmalı.)⟦10⟧
 @@ 112
 ⟦1⟧Gücün yok oldu ne demek,⟦2⟧ Pearls?⟦3⟧...⟦4⟧Benim...⟦5⟧ Benim için her şey bitti.
-⟦6⟧Ruh çağıramayan bir medyum...⟦7⟧ resim yapamayan ressam gibidir.⟦8⟧...⟦9⟧Hey!⟦10⟧ Bana niye bakıyorsun!?⟦11⟧Pearls.⟦12⟧ Burada, Hazakura Tapınağı'nda⟦13⟧ birinin ruhunu⟦14⟧⟦15⟧ mu çağırmaya çalıştın?⟦16⟧Belki denedin ama⟦17⟧ olmadı⟦18⟧,⟦19⟧ ha?⟦20⟧Ah...⟦21⟧Uaaa⟦22⟧aaaa⟦23⟧aah!⟦24⟧Aferin sana,⟦25⟧ Nick!⟦26⟧⟦27⟧
+⟦6⟧Ruh çağıramayan bir medyum...⟦7⟧ resim yapamayan ressam gibidir.⟦8⟧...⟦9⟧Hey!⟦10⟧ Bana neden bakıyorsun!?⟦11⟧Pearls.⟦12⟧ Burada, Hazakura Tapınağı'nda⟦13⟧ birinin ruhunu⟦14⟧⟦15⟧ mu çağırmaya çalıştın?⟦16⟧Belki denedin ama⟦17⟧ olmadı⟦18⟧,⟦19⟧ ha?⟦20⟧Ah...⟦21⟧Uaaa⟦22⟧aaaa⟦23⟧aah!⟦24⟧Aferin sana,⟦25⟧ Nick!⟦26⟧⟦27⟧
 Ağlattın kızı!⟦28⟧Bu...⟦29⟧ Bu ç-çok acımasızcaydı...⟦30⟧ Uaaaaaaah!⟦31⟧⟦32⟧⟦33⟧⟦34⟧⟦35⟧⟦36⟧⟦37⟧(Tahmin ettiğim gibi...)⟦38⟧(Gerçeği öğrenmek için⟦39⟧ Psiko-Kilitlerini⟦40⟧ kırmam gerekecek...)⟦41⟧
 @@ 113
 ⟦1⟧Şey,⟦2⟧ Pearls...?⟦3⟧...⟦4⟧(...Faydasız.)⟦5⟧(Şu an bir şeye bakacak halde değil.)⟦6⟧
@@ -81,7 +81,7 @@ Geç kaldın,⟦11⟧ Nick!⟦12⟧Patateslerimize geldiysen hepsini silip süp�
 ⟦1⟧Sağ ol,⟦2⟧ Pearls.⟦3⟧
 Bana çok yardım ettin.⟦4⟧Rica ederim!⟦5⟧Annem bizi koruyor!⟦6⟧O yüzden Usta Maya'ya bir şey olmaz,⟦7⟧ eminim!⟦8⟧...⟦9⟧
 ⟦10⟧(Şu yüzündeki masum
-gülümsemeye bak.)⟦11⟧(Ona ne diyeceğim ben şimdi?)⟦12⟧Ha...!⟦13⟧Nihayet anladın mı,⟦14⟧ Trite?⟦15⟧⟦16⟧Gözünün önündekini görmemek ne korkunç bir suçmuş, nihayet kavradın mı?⟦17⟧G⟦18⟧-Go⟦19⟧dot!⟦20⟧Kutsal Mağara'nın girişi bilmece atölyesine dönmüş, lanet olası.⟦21⟧(Iris'in kilitleri açmaya uğraşmasını diyor herhalde...)⟦22⟧...Ama hepsi vakit kaybı.⟦23⟧N-Niye öyle diyorsunuz?⟦24⟧⟦25⟧Çünkü Maya Fey geri gelmeyecek.⟦26⟧Ne?⟦27⟧Siz ne dediğinizi bilmiyorsunuz!⟦28⟧ Nasıl böyle bir şey dersiniz?⟦29⟧⟦30⟧⟦31⟧⟦32⟧Onu korumak senin görevindi,⟦33⟧
+gülümsemeye bak.)⟦11⟧(Ona ne diyeceğim ben şimdi?)⟦12⟧Ha...!⟦13⟧Nihayet anladın mı,⟦14⟧ Trite?⟦15⟧⟦16⟧Gözünün önündekini görmemek ne korkunç bir suçmuş, nihayet kavradın mı?⟦17⟧G⟦18⟧-Go⟦19⟧dot!⟦20⟧Kutsal Mağara'nın girişi bilmece atölyesine dönmüş, lanet olası.⟦21⟧(Iris'in kilitleri açmaya uğraşmasını diyor herhalde...)⟦22⟧...Ama hepsi vakit kaybı.⟦23⟧N-Neden öyle diyorsunuz?⟦24⟧⟦25⟧Çünkü Maya Fey geri gelmeyecek.⟦26⟧Ne?⟦27⟧Siz ne dediğinizi bilmiyorsunuz!⟦28⟧ Nasıl böyle bir şey dersiniz?⟦29⟧⟦30⟧⟦31⟧⟦32⟧Onu korumak senin görevindi,⟦33⟧
 Trite.⟦34⟧Mia Fey'i korumak da senin görevindi...⟦35⟧İki kardeş,⟦36⟧ ikisi de en kötüsünü yaşadı.⟦37⟧Ben...⟦38⟧ Farkındayım ama...⟦39⟧⟦40⟧Yanlarında bir tek sen vardın.⟦41⟧Onları bir tek sen kurtarabilirdin.
 ⟦42⟧Ama olup bitenden hiç haberim yoktu!⟦43⟧⟦44⟧Ha...!⟦45⟧⟦46⟧
 Ben az önce ne dedim,⟦47⟧ Trite?⟦48⟧Görmemek başlı başına iğrenç bir suçtur.⟦49⟧...!⟦50⟧Yarın...⟦51⟧Yarın mahkemede hepsini halledeceğiz.⟦52⟧⟦53⟧
@@ -100,7 +100,7 @@ Tam vaktinde yetişmişim...⟦83⟧
 @@ 117
 ⟦1⟧Ben...⟦2⟧ O gece yemekten sonra İç Tapınak'a gittim.⟦3⟧⟦4⟧Elimde bir tencere dolusu artan et sosuyla.⟦5⟧Et sosu mu?⟦6⟧Kutsal Mağara'nın yanındaki
 asılı parşömende resmi
-gördüm.⟦7⟧Kurain Ustası buydu, emindim.⟦8⟧ Mektupta yazdığı gibi.⟦9⟧Anlıyorum.⟦10⟧ Sonra?⟦11⟧Şey,⟦12⟧ kar yüzünden oraya varana kadar saat 10'u çoktan geçmişti.⟦13⟧Ben de İç Tapınak'ın misafir odasına gittim.⟦14⟧Misafir odası mı?⟦15⟧Evet.⟦16⟧ Eğitim bitene kadar orada beklerim dedim.⟦17⟧Niye doğru Eğitim Salonu'na gitmedin?⟦18⟧Çünkü Usta Maya'nın asıl eğitimi çoktan başlamıştı,⟦19⟧ araya giremezdim!⟦20⟧Ben de olduğum yerde kaldım, başarsın diye dua ettim.⟦21⟧Ama sonra...⟦22⟧ Ben...⟦23⟧
+gördüm.⟦7⟧Kurain Ustası buydu, emindim.⟦8⟧ Mektupta yazdığı gibi.⟦9⟧Anlıyorum.⟦10⟧ Sonra?⟦11⟧Şey,⟦12⟧ kar yüzünden oraya varana kadar saat 10'u çoktan geçmişti.⟦13⟧Ben de İç Tapınak'ın misafir odasına gittim.⟦14⟧Misafir odası mı?⟦15⟧Evet.⟦16⟧ Eğitim bitene kadar orada beklerim dedim.⟦17⟧Neden doğru Eğitim Salonu'na gitmedin?⟦18⟧Çünkü Usta Maya'nın asıl eğitimi çoktan başlamıştı,⟦19⟧ araya giremezdim!⟦20⟧Ben de olduğum yerde kaldım, başarsın diye dua ettim.⟦21⟧Ama sonra...⟦22⟧ Ben...⟦23⟧
 ⟦24⟧...⟦25⟧Pearls,⟦26⟧ uyuyakaldın mı?⟦27⟧Özür dilerim!⟦28⟧ İsteyerek olmadı!⟦29⟧⟦30⟧
 Elimde değildi!⟦31⟧Hey,⟦32⟧ dert etme,⟦33⟧ Pearl!⟦34⟧ Uyuyakaldıysan ne olmuş?⟦35⟧Ben de Iris'i beklerken uyuyakaldım.⟦36⟧ Olur öyle.⟦37⟧⟦38⟧Neyse...⟦39⟧ Sonra da İç Tapınak'ta mahsur kaldın?⟦40⟧Evet.⟦41⟧ Uyandığımda sabah olmuştu.⟦42⟧ Ağlamamaya çalıştım ama...⟦43⟧⟦44⟧⟦45⟧...Dusky Köprüsü yoktu, Eğitim Salonu'nda da kimse yoktu.⟦46⟧Çok uyudum diye herkes beni bırakıp gitti sandım!⟦47⟧Mektubu yakma fırınına attım,⟦48⟧ sonra da artan sosu ısıttım ve...⟦49⟧⟦50⟧(Ağlaya ağlaya sosu parşömene fırlatıp hıncını mı aldın...?)⟦51⟧⟦52⟧Epey korkmuşsundur,⟦53⟧ Pearl.⟦54⟧Bilirim o duyguyu.⟦55⟧ Okulda uyuyakalınca Nick beni de bırakıp giderdi.⟦56⟧⟦57⟧Onun yaşadığını böyle ufak bir şeyle bir tutma,⟦58⟧ Larry.⟦59⟧
 @@ 118
@@ -132,7 +132,7 @@ bilmiyordum.⟦21⟧ Çok gergindim.⟦22⟧
 Deauxnim'in odasına hiç
 gitmemiş...)⟦2⟧(Çünkü⟦3⟧ aklı başka bir şeyde ya da başka birindeymiş⟦4⟧...)⟦5⟧...Pearls.⟦6⟧Cinayet gecesi şuraya gittin,⟦7⟧ değil mi...?⟦8⟧⟦9⟧
 @@ 122
-⟦1⟧Buraya gittin,⟦2⟧ değil mi, Pearls?⟦3⟧...⟦4⟧(Hâlâ bana açılmayacak galiba.)⟦5⟧Buraya gittin, çünkü⟦6⟧ çok
+⟦1⟧Buraya gittin,⟦2⟧ değil mi, Pearls?⟦3⟧...⟦4⟧(Hâlâ bana açılmayacak sanırım.)⟦5⟧Buraya gittin, çünkü⟦6⟧ çok
 endişeliydin⟦7⟧,⟦8⟧
 değil mi?⟦9⟧O zaman sıradaki soru:⟦10⟧
 Kim için, ne için bu kadar endişelendin?⟦11⟧Şimdi bir tahminde bulunacağım.⟦12⟧ Doğru mu yanlış mı,⟦13⟧ sen söyle,⟦14⟧ olur mu?⟦15⟧Y-Yani biliyor musunuz!?⟦16⟧⟦17⟧Doğru bilirsem bana her şeyi anlatır mısın?⟦18⟧⟦19⟧...⟦20⟧
@@ -142,7 +142,7 @@ Kim için, ne için bu kadar endişelendin?⟦11⟧Şimdi bir tahminde bulunaca�
 Yüzünüz çok tuhaf bir renk oldu.⟦12⟧Ha?⟦13⟧Bu kadar çok çalışmamalısınız.⟦14⟧
 Arada bir dinlenin.⟦15⟧⟦16⟧(...9 yaşında bir çocuktan azar işitmek.⟦17⟧ Ne utanç verici...)⟦18⟧(Ama Pearls'ün o gece
 endişelenebileceği tek bir
-şey var.)⟦19⟧("Onun" için endişelenmiş olmalı.⟦20⟧ Başka kimse olamaz.)⟦21⟧Çarşaf getireyim de size bir yatak yapayım.⟦22⟧Yok,⟦23⟧ yok,⟦24⟧ gerek yok!⟦25⟧ Böyle cereyanlı bir kulübede uyursam zatürreden ölürüm!⟦26⟧(Bunu en baştan bir daha düşünmem lazım galiba.)⟦27⟧
+şey var.)⟦19⟧("Onun" için endişelenmiş olmalı.⟦20⟧ Başka kimse olamaz.)⟦21⟧Çarşaf getireyim de size bir yatak yapayım.⟦22⟧Yok,⟦23⟧ yok,⟦24⟧ gerek yok!⟦25⟧ Böyle cereyanlı bir kulübede uyursam zatürreden ölürüm!⟦26⟧(Bunu en baştan bir daha düşünmem lazım sanırım.)⟦27⟧
 @@ 124
 ⟦1⟧Ne için bu kadar endişelendiğin belli,⟦2⟧ Pearls.⟦3⟧⟦4⟧Maya⟦5⟧ içindi,⟦6⟧ değil mi?⟦7⟧Ah!⟦8⟧Maya'nın yaptığı eğitim tehlikeliydi, bunu biliyordun.⟦9⟧Sonuçta Özel Kurs'tu.⟦10⟧⟦11⟧...⟦12⟧"Özel Kurs"unuza yazılmıştım!⟦13⟧⟦14⟧Aman,⟦15⟧ aman,⟦16⟧ aman.⟦17⟧ Bu soğukta çok cesursun!⟦18⟧⟦19⟧Gençler sağlıklarını hiç düşünmüyor!⟦20⟧Çağırdığın ruhların arasına katılırsan beni suçlama.⟦21⟧⟦22⟧
 Va ha ha!⟦23⟧ Ho ho ho!⟦24⟧Rahibe Bikini dedikleriyle seni korkuttu,⟦25⟧ değil mi?⟦26⟧Üstelik Maya'ya Hazakura Tapınağı'nı ilk sen anlattığın için...⟦27⟧...kendini sorumlu hissettin,⟦28⟧
@@ -153,13 +153,13 @@ Saatin kaç olduğunu nereden bildin?⟦47⟧Çünkü yatma çanını duydum.⟦
 duymuş⟦50⟧...?)⟦51⟧Ama Hazakura Tapınağı'nın
 çanı epey küçük,⟦52⟧ değil mi?⟦53⟧Kulakların çok keskin olmalı.⟦54⟧Ben...⟦55⟧ O çanın sesini duymak için çok uğraştım da ondan.⟦56⟧⟦57⟧Kaçırmak istemedim.⟦58⟧
 Çok kötü olurdu.⟦59⟧(Çanı duymaya mı
-çalışıyormuş...?)⟦60⟧Söyler misin,⟦61⟧ Pearls...⟦62⟧O çanı duymak niye bu kadar önemliydi?⟦63⟧
+çalışıyormuş...?)⟦60⟧Söyler misin,⟦61⟧ Pearls...⟦62⟧O çanı duymak neden bu kadar önemliydi?⟦63⟧
 @@ 125
 ⟦1⟧Ha!?⟦2⟧
 ⟦3⟧Ah!⟦4⟧ Ben...⟦5⟧Galiba biliyorum.⟦6⟧ O çanı bu kadar dert etmenin sebebi şuydu:⟦7⟧
 @@ 126
 ⟦1⟧...⟦2⟧Biliyor musunuz,⟦3⟧ Bay Nick,⟦4⟧ bence artık dinlenin.
-⟦5⟧Ha?⟦6⟧Saçlarınız bile yorgun görünüyor.⟦7⟧ Dikenleri pek sivri durmuyor.⟦8⟧(Bu kanıtı seçmem de pek sivri zeka işi değildi galiba.)⟦9⟧⟦10⟧...N⟦11⟧-Neyse!⟦12⟧Yatma çanını kaçıramazdım dedin...⟦13⟧
+⟦5⟧Ha?⟦6⟧Saçlarınız bile yorgun görünüyor.⟦7⟧ Dikenleri pek sivri durmuyor.⟦8⟧(Bu kanıtı seçmem de pek sivri zeka işi değildi herhalde.)⟦9⟧⟦10⟧...N⟦11⟧-Neyse!⟦12⟧Yatma çanını kaçıramazdım dedin...⟦13⟧
 @@ 127
 ⟦1⟧O gece uyman için sana bazı⟦2⟧ talimatlar⟦3⟧ verilmişti,⟦4⟧ değil mi?⟦5⟧...!⟦6⟧Bu kağıt parçalarını tanıyorsundur herhalde?⟦7⟧⟦8⟧Aaaaah!⟦9⟧⟦10⟧
 N-Nereden buldunuz...?⟦11⟧⟦12⟧İç Tapınak'taki⟦13⟧ yakma
@@ -186,7 +186,7 @@ talimatlar,⟦26⟧ Pearls...⟦27⟧Onları kim yazdı?
 ⟦1⟧Talimatları yazan kişi bu,⟦2⟧ değil mi, Pearls?⟦3⟧Dediklerini harfi harfine yaptığına göre ona çok inanıyor olmalısın!⟦4⟧⟦5⟧⟦6⟧⟦7⟧⟦8⟧⟦9⟧...⟦10⟧
 ⟦11⟧Ben...⟦12⟧Ben size çok inanıyordum...⟦13⟧ size,⟦14⟧ Bay Nick.⟦15⟧Aa!⟦16⟧ Sağ ol!⟦17⟧Ama...⟦18⟧...Artık size güvenemem galiba.⟦19⟧(Ah...⟦20⟧ Pearls isteyince lafını hiç sakınmıyor...)⟦21⟧(Pekala,⟦22⟧ düşün!⟦23⟧ Pearls'ün⟦24⟧ hiç soru sormadan⟦25⟧ güveneceği biri...)⟦26⟧⟦27⟧(O kadar çok kişi olamaz.)⟦28⟧
 @@ 133
-⟦1⟧Pearls...⟦2⟧Bir şeyi merak ediyorum...⟦3⟧⟦4⟧Bu talimatların ne anlama geldiğini hiç bilmiyordun,⟦5⟧ değil mi?⟦6⟧...*güm güm*⟦7⟧Ama yine de harfi harfine uydun.⟦8⟧Niye?⟦9⟧ Çünkü bunu senden kendi annen istedi.⟦10⟧
+⟦1⟧Pearls...⟦2⟧Bir şeyi merak ediyorum...⟦3⟧⟦4⟧Bu talimatların ne anlama geldiğini hiç bilmiyordun,⟦5⟧ değil mi?⟦6⟧...*güm güm*⟦7⟧Ama yine de harfi harfine uydun.⟦8⟧Neden?⟦9⟧ Çünkü bunu senden kendi annen istedi.⟦10⟧
 İşte bu yüzden.⟦11⟧N-Nereden biliyorsunuz...?⟦12⟧⟦13⟧Çözdüm.⟦14⟧Sana bu mektubu yazan kendi annen,⟦15⟧⟦16⟧ Morgan Fey'di!⟦17⟧Ah...⟦18⟧Uaaa⟦19⟧aaaa⟦20⟧ah!⟦21⟧Pekala,⟦22⟧ Pearls!⟦23⟧ Artık bana gerçeği söyleme vakti geldi.⟦24⟧B-B-Bay N-Nick...⟦25⟧ B-Be-Ben...⟦26⟧⟦27⟧⟦28⟧⟦29⟧⟦30⟧⟦31⟧⟦32⟧(Niye benden bir şey saklıyor?⟦33⟧ Bu hiç hoşuma gitmedi...)⟦34⟧B-B-Beni hafife a-almayın,⟦35⟧ d-daha ç-çocuğum diye!⟦36⟧⟦37⟧⟦38⟧⟦39⟧⟦40⟧⟦41⟧⟦42⟧Ha?⟦43⟧Bu talimatlara uydun demek istiyorsanız...⟦44⟧K-Kanıtını görmek isterim!⟦45⟧⟦46⟧⟦47⟧Ne⟦48⟧eee⟦49⟧e!?⟦50⟧Çünkü...⟦51⟧ Ben...⟦52⟧⟦53⟧
 B-Bence h-h-hiç k-k-kanıtınız yok!⟦54⟧⟦55⟧⟦56⟧⟦57⟧⟦58⟧⟦59⟧⟦60⟧Nnn⟦61⟧nnn⟦62⟧gh...⟦63⟧(O talimatlara uydum dememek için ne olsa söyleyecek...)⟦64⟧(O zaman bir kanıt daha göstermem lazım.⟦65⟧ Bir tane daha yeter.)⟦66⟧⟦67⟧...Pekala,⟦68⟧ Pearls.⟦69⟧Cinayet gecesi biri bu talimatlara uydu,⟦70⟧ bunu ikimiz de biliyoruz.⟦71⟧Ama haklısın.⟦72⟧ Onun sen olduğunu gösteren bir kanıt yok.⟦73⟧B-B-Biliyordum!⟦74⟧⟦75⟧⟦76⟧Ancak...⟦77⟧Ama yapanın bir⟦78⟧⟦79⟧ çocuk⟦80⟧ olduğunu biliyorum.⟦81⟧Ha?⟦82⟧⟦83⟧
 N-Nereden biliyorsunuz!?⟦84⟧⟦85⟧
@@ -235,7 +235,7 @@ Ana Bina⟦3⟧Rahibe Bikini burada yok galiba.⟦4⟧Depremden sonra ortalığ�
 @@ 143
 ⟦1⟧Sunakta komik derecede büyük bir Magatama var.⟦2⟧Benim minicik Magatama'yla Psiko-Kilitleri görebiliyorsam...⟦3⟧...bu koca oğlanın kaputunun altında kim bilir ne güç vardır!⟦4⟧
 @@ 144
-⟦1⟧Bir sunak.⟦2⟧ Biraz eski ama biri ona iyi bakıyor.⟦3⟧⟦4⟧Geçen yıl Kurain Köyü'nde de böyle bir sunak görmüştüm.⟦5⟧⟦6⟧Demek ruhsal güçle sahiden bir ilgisi var.⟦7⟧
+⟦1⟧Bir sunak.⟦2⟧ Biraz eski ama biri ona iyi bakıyor.⟦3⟧⟦4⟧Geçen yıl Kurain Köyü'nde de böyle bir sunak görmüştüm.⟦5⟧⟦6⟧Demek ruhsal güçle gerçekten bir ilgisi var.⟦7⟧
 @@ 145
 ⟦1⟧Bu sürgülü kapılardaki yazılar kesin ruh çağırma talimatıdır...⟦2⟧Hani ezberleyelim diye tuvalet duvarına matematik formülü yazardık ya, öyle.⟦3⟧Yalnız sınavda tuvalete çıkamazdık...⟦4⟧ Bu duvarları da okuyamıyorum zaten.⟦5⟧
 @@ 146
@@ -249,11 +249,11 @@ Hazakura Tapınağı
 Ana Bina⟦3⟧Eee!?⟦4⟧ Hasar var mı!?⟦5⟧
 Kutsal Mağara ne durumda!?⟦6⟧Ayakta kalmış.⟦7⟧⟦8⟧
 Ama şimdi daha büyük bir derdimiz var.⟦9⟧(Rahibe Bikini'ye her şeyi
-anlattım...)⟦10⟧(Kutsal Mağara'ya girmemizi engelleyen⟦11⟧ beş kilidi⟦12⟧.)⟦13⟧...⟦14⟧Ama bunu kim...⟦15⟧ kim yapmış olabilir...?⟦16⟧O hileli kilitleri kurmayı sadece Kurain geleneğinden olanlar bilir.⟦17⟧Iris şu an Kutsal Mağara'da,⟦18⟧ onları açmak için elinden geleni yapıyor.⟦19⟧Aslında sizinle konuşmak istediğim bir şey vardı,⟦20⟧ Rahibe Bikini.⟦21⟧⟦22⟧Ah,⟦23⟧ evet.⟦24⟧ Lafımız yarım kalmıştı,⟦25⟧ değil mi?⟦26⟧Evet.⟦27⟧ Kurain Ustası'nın 17 yıl önce nasıl kaybolduğunu anlatıyordunuz.⟦28⟧Misty Fey birdenbire niye bu tapınağa geldi,⟦29⟧ onu öğrenmek istiyorum.⟦30⟧Usta Elise...⟦31⟧ Yok,⟦32⟧ yani Usta Misty bir hafta kadar önce geldi.⟦33⟧⟦34⟧Bana Usta olduğunu gösteren tılsımı çıkardı,⟦35⟧ sonra da dedi ki...⟦36⟧"Biri Kurain geleneğinin ana ailesini yok etmeye çalışıyor."⟦37⟧"Ben de buna engel olmaya geldim."⟦38⟧Biri⟦39⟧ ana aileyi⟦40⟧ mi yok etmeye çalışıyormuş?⟦41⟧"Usta" unvanının her zaman tek bir varisi olur,⟦42⟧ o da genelde en büyük kızdır.⟦43⟧O çocuk yeni Kurain Ustası olur,⟦44⟧ kızları da⟦45⟧⟦46⟧ ana aile⟦47⟧ sayılır.⟦48⟧Öbür medyumlar⟦49⟧ yan kola⟦50⟧ geçer,⟦51⟧ aileyi yönetme umutları da kalmaz.⟦52⟧O yüzden ailenin geçmişinde hiçbir şey değişmedi...⟦53⟧Yan kollar⟦54⟧ eskiden beri⟦55⟧ ana aileyi⟦56⟧⟦57⟧ silmek için⟦58⟧ plan kurmuştur, hep de kuracaktır⟦59⟧.⟦60⟧...!⟦61⟧(⟦62⟧Usta'nın⟦63⟧ gücü bunca kan
+anlattım...)⟦10⟧(Kutsal Mağara'ya girmemizi engelleyen⟦11⟧ beş kilidi⟦12⟧.)⟦13⟧...⟦14⟧Ama bunu kim...⟦15⟧ kim yapmış olabilir...?⟦16⟧O hileli kilitleri kurmayı sadece Kurain geleneğinden olanlar bilir.⟦17⟧Iris şu an Kutsal Mağara'da,⟦18⟧ onları açmak için elinden geleni yapıyor.⟦19⟧Aslında sizinle konuşmak istediğim bir şey vardı,⟦20⟧ Rahibe Bikini.⟦21⟧⟦22⟧Ah,⟦23⟧ evet.⟦24⟧ Lafımız yarım kalmıştı,⟦25⟧ değil mi?⟦26⟧Evet.⟦27⟧ Kurain Ustası'nın 17 yıl önce nasıl kaybolduğunu anlatıyordunuz.⟦28⟧Misty Fey birdenbire neden bu tapınağa geldi,⟦29⟧ onu öğrenmek istiyorum.⟦30⟧Usta Elise...⟦31⟧ Yok,⟦32⟧ yani Usta Misty bir hafta kadar önce geldi.⟦33⟧⟦34⟧Bana Usta olduğunu gösteren tılsımı çıkardı,⟦35⟧ sonra da dedi ki...⟦36⟧"Biri Kurain geleneğinin ana ailesini yok etmeye çalışıyor."⟦37⟧"Ben de buna engel olmaya geldim."⟦38⟧Biri⟦39⟧ ana aileyi⟦40⟧ mi yok etmeye çalışıyormuş?⟦41⟧"Usta" unvanının her zaman tek bir varisi olur,⟦42⟧ o da genelde en büyük kızdır.⟦43⟧O çocuk yeni Kurain Ustası olur,⟦44⟧ kızları da⟦45⟧⟦46⟧ ana aile⟦47⟧ sayılır.⟦48⟧Öbür medyumlar⟦49⟧ yan kola⟦50⟧ geçer,⟦51⟧ aileyi yönetme umutları da kalmaz.⟦52⟧O yüzden ailenin geçmişinde hiçbir şey değişmedi...⟦53⟧Yan kollar⟦54⟧ eskiden beri⟦55⟧ ana aileyi⟦56⟧⟦57⟧ silmek için⟦58⟧ plan kurmuştur, hep de kuracaktır⟦59⟧.⟦60⟧...!⟦61⟧(⟦62⟧Usta'nın⟦63⟧ gücü bunca kan
 dökmeye değer mi...?)⟦64⟧
 @@ 149
 ⟦1⟧...⟦2⟧
-⟦3⟧Çok teşekkür ederim.⟦4⟧Sayenizde pek çok şey netleşti.⟦5⟧Demek Pearls'ün iki ablası varmış...⟦6⟧⟦7⟧Evet,⟦8⟧ doğru...⟦9⟧Bunların hepsi Usta Morgan'ın⟦10⟧ ana aileye⟦11⟧ duyduğu öfkeden, eminim...⟦12⟧Öfke mi?⟦13⟧ Nasıl yani?⟦14⟧Kuyumcu kocası ikiz kızlarını elinden aldı.⟦15⟧Ama bu bile bir gün kendi çocuğunun aileyi yöneteceği hayalini yıkamadı.⟦16⟧(Pearls'ü o yüzden mi doğurmuş?)⟦17⟧Buradaki olay da Usta Morgan'ın öfkesinin sonucu galiba.⟦18⟧O öfkeyi parmaklıklar bile tutamadı.⟦19⟧(Demek Iris'in ikizi var...)
+⟦3⟧Çok teşekkür ederim.⟦4⟧Sayenizde pek çok şey netleşti.⟦5⟧Demek Pearls'ün iki ablası varmış...⟦6⟧⟦7⟧Evet,⟦8⟧ doğru...⟦9⟧Bunların hepsi Usta Morgan'ın⟦10⟧ ana aileye⟦11⟧ duyduğu öfkeden, eminim...⟦12⟧Öfke mi?⟦13⟧ Nasıl yani?⟦14⟧Kuyumcu kocası ikiz kızlarını elinden aldı.⟦15⟧Ama bu bile bir gün kendi çocuğunun aileyi yöneteceği hayalini yıkamadı.⟦16⟧(Pearls'ü o yüzden mi doğurmuş?)⟦17⟧Buradaki olay da Usta Morgan'ın öfkesinin sonucu herhalde.⟦18⟧O öfkeyi parmaklıklar bile tutamadı.⟦19⟧(Demek Iris'in ikizi var...)
 ⟦20⟧(İş gittikçe karışıyor...)⟦21⟧(Ama biraz daha ayrıntı öğrenmeden bu bilgi bir işe yaramaz.)⟦22⟧(Biraz daha soru sorup⟦23⟧⟦24⟧ bilgi⟦25⟧ toplamam lazım!)⟦26⟧
 @@ 150
 ⟦1⟧Tekniğe inanıyorsun,⟦2⟧ değil mi, Bay Wright?⟦3⟧ Gücünün gerçek olduğunu bilirsin...⟦4⟧Evet...⟦5⟧ Bilirim...⟦6⟧(Maya'yla tanışalı iki yıl oldu.)⟦7⟧(O zamandan beri kaç kere⟦8⟧⟦9⟧ ölülerin⟦10⟧ ruhunu çağırdığını gördüm.)⟦11⟧(Mask☆DeMasque davasında da,⟦12⟧ Maggey Byrde'nin duruşmasında da.)⟦13⟧⟦14⟧(Maya sayesinde Mia en çok ihtiyacım olduğunda hep yanımda oluyor.)⟦15⟧⟦16⟧Kurain Tekniği dünyayı çok değiştirdi,⟦17⟧ biliyor musun.⟦18⟧Yani,⟦19⟧ ölülerle konuşabilmek...⟦20⟧ Gerçek bir ruhsal güç bu.⟦21⟧⟦22⟧Geleneğimizden biri her zaman,⟦23⟧ her önemli liderin arkasındaydı.⟦24⟧Böyle muazzam bir yeteneğe kim saygı duymaz?⟦25⟧Öyledir herhalde ama...⟦26⟧⟦27⟧Bunca güçle,⟦28⟧ bunca nüfuzla şimdiye kadar çok zengin olursunuz sanırdım...⟦29⟧Yani bize fakir mi diyorsun,⟦30⟧ Bay Wright?⟦31⟧
@@ -277,7 +277,7 @@ kandadır⟦3⟧.⟦4⟧(Maya da bana aynen
 bunu söylemişti...)⟦5⟧Biz Fey ailesinin kadınları eskiden beri ruh medyumuyuz.⟦6⟧⟦7⟧⟦8⟧Ruhlarla konuşma gücü damarlarımızda akar da ondan.⟦9⟧(Maya'ya göre⟦10⟧ o güç sadece ailenin kadınlarına⟦11⟧ geçiyormuş.)⟦12⟧Ana ailenin soyu doğrudan Usta Ami'ye dayanır.⟦13⟧Ama her kuşakta kızlardan sadece biri yeni Usta olur.⟦14⟧⟦15⟧⟦16⟧Olmayanlar da⟦17⟧ yan kol⟦18⟧ oluyor,⟦19⟧ değil mi?⟦20⟧Evet.⟦21⟧⟦22⟧
 Bütün acıların sebebi de hep budur.⟦23⟧...⟦24⟧Maya'nın da bir kardeşi vardı,⟦25⟧ biliyor musunuz?⟦26⟧
 Mia adında bir ablası...⟦27⟧⟦28⟧Ah, evet.⟦29⟧ Duymuştum.
-⟦30⟧Ne!?⟦31⟧ Mia'yı biliyor musunuz!?⟦32⟧Tabii.⟦33⟧ Annesine ne olduğunu öğrenmek için avukat olmuştu.⟦34⟧(Sonunda da canından oldu...)⟦35⟧⟦36⟧Usta Mia ne demiş, biliyor musun?⟦37⟧Sadece annem için avukat olmadım demiş...⟦38⟧Geleneğin başına geçmek için kardeşiyle kavga etmek de istememiş.⟦39⟧Sahi mi...!?⟦40⟧Kendi annesinin,⟦41⟧ Usta Misty'nin başına gelenleri göre göre büyüdü çünkü.⟦42⟧⟦43⟧⟦44⟧Usta Mia annesiyle teyzesinin çekişmesini görmekten bıktı galiba.⟦45⟧(Doğru.⟦46⟧ Misty Fey'in de bir⟦47⟧⟦48⟧ ablası⟦49⟧ vardı.)⟦50⟧⟦51⟧(Misty'nin gücü daha fazlaydı,⟦52⟧ onun elinden⟦53⟧⟦54⟧ Usta'lık makamını⟦55⟧ aldı...)⟦56⟧Usta Misty'nin ablası da⟦57⟧ Usta Morgan⟦58⟧,⟦59⟧ biliyorsundur herhalde.⟦60⟧Morgan mı?⟦61⟧
+⟦30⟧Ne!?⟦31⟧ Mia'yı biliyor musunuz!?⟦32⟧Tabii.⟦33⟧ Annesine ne olduğunu öğrenmek için avukat olmuştu.⟦34⟧(Sonunda da canından oldu...)⟦35⟧⟦36⟧Usta Mia ne demiş, biliyor musun?⟦37⟧Sadece annem için avukat olmadım demiş...⟦38⟧Geleneğin başına geçmek için kardeşiyle kavga etmek de istememiş.⟦39⟧Gerçekten mi...!?⟦40⟧Kendi annesinin,⟦41⟧ Usta Misty'nin başına gelenleri göre göre büyüdü çünkü.⟦42⟧⟦43⟧⟦44⟧Usta Mia annesiyle teyzesinin çekişmesini görmekten bıktı galiba.⟦45⟧(Doğru.⟦46⟧ Misty Fey'in de bir⟦47⟧⟦48⟧ ablası⟦49⟧ vardı.)⟦50⟧⟦51⟧(Misty'nin gücü daha fazlaydı,⟦52⟧ onun elinden⟦53⟧⟦54⟧ Usta'lık makamını⟦55⟧ aldı...)⟦56⟧Usta Misty'nin ablası da⟦57⟧ Usta Morgan⟦58⟧,⟦59⟧ biliyorsundur herhalde.⟦60⟧Morgan mı?⟦61⟧
 O adı çok iyi bilirim.⟦62⟧Bir yıl önceydi,⟦63⟧ Maya'nın köyünde,⟦64⟧ Kurain'de⟦65⟧.⟦66⟧Yaptığı şey korkunçtu.⟦67⟧ Hepsi⟦68⟧
 kendi kızını⟦69⟧ sıradaki Usta
 yapmak içindi.⟦70⟧Usta Morgan'ın kızını biliyorsan...⟦71⟧...o zaman⟦72⟧ Iris'in⟦73⟧... onu da anlamışsındır...⟦74⟧Ha?⟦75⟧ Iris mi...?⟦76⟧

@@ -14,7 +14,7 @@ Yoksa ben de kayardım.⟦20⟧⟦21⟧⟦22⟧
 ⟦1⟧Hey,⟦2⟧ bak.⟦3⟧ Güvercinler!⟦4⟧Evet.⟦5⟧ Hem de ne çok.⟦6⟧⟦7⟧Güvercin barış simgesidir, biliyor muydun?⟦8⟧O beyaz güvercin.⟦9⟧
 Bunlar değil.⟦10⟧...⟦11⟧Zavallıcıklar.⟦12⟧Yani sırf gri diye barış simgesi olamıyorlar mı? Öyle mi?⟦13⟧Biraz fazla kafaya takıyorsun,⟦14⟧ Maya.⟦15⟧
 @@ 195
-⟦1⟧Kum havuzuna bayılırdım, bilemezsin!⟦2⟧Sahi mi?⟦3⟧ Sen mi?⟦4⟧Tabii.⟦5⟧ Mıknatısla kumda demir tozu aramak en sevdiğim şeydi.⟦6⟧Demir tozu mu?⟦7⟧⟦8⟧
+⟦1⟧Kum havuzuna bayılırdım, bilemezsin!⟦2⟧Gerçekten mi?⟦3⟧ Sen mi?⟦4⟧Tabii.⟦5⟧ Mıknatısla kumda demir tozu aramak en sevdiğim şeydi.⟦6⟧Demir tozu mu?⟦7⟧⟦8⟧
 Vay...⟦9⟧ Heyecandan dilim tutuldu.⟦10⟧Havuzdaki bütün demiri son zerresine kadar toplayacaktım.⟦11⟧Ne çocukmuşum!
 ⟦12⟧Eee,⟦13⟧ bütün demiri toplayabildin mi?⟦14⟧Yok,⟦15⟧ başaramadım.⟦16⟧⟦17⟧
 Ama yaklaşmıştım galiba.⟦18⟧⟦19⟧Aklıma gelmişken,⟦20⟧ o zaman topladığım demir tozları hâlâ bende.⟦21⟧İster misin?⟦22⟧Hayır.⟦23⟧
@@ -67,7 +67,7 @@ Bence keyfi kaçık,⟦28⟧ o kadar...⟦29⟧⟦30⟧İçimde tsunami gibi bir
 ⟦1⟧(Bırakayım konuşsun bari...)⟦2⟧Bu devirde zanaatkarlara pek iş yok demek?⟦3⟧⟦4⟧⟦5⟧Tabii ki yok,⟦6⟧ aptal!⟦7⟧⟦8⟧
 Beni bir tek ayak işine koşturuyorlar!⟦9⟧Ayak işleri mi?⟦10⟧Herkes yaşlıları kullanıyor!⟦11⟧"Ekmek al,⟦12⟧ dede!"⟦13⟧
 "Köpeği gezdir,⟦14⟧ dede!"⟦15⟧"Güvercinleri yemle,⟦16⟧ ihtiyar!"⟦17⟧⟦18⟧
-Neyim ben?⟦19⟧ Üç kuruşluk mahalle hademesi mi!?⟦20⟧Şey,⟦21⟧ yani...⟦22⟧"Ekmek al"ı anlarım.⟦23⟧⟦24⟧Ama pis güvercinleri yemlemenin ne anlamı var!?⟦25⟧⟦26⟧İnsanlar niye açık açık söylemez!?⟦27⟧ "Toz ol!"⟦28⟧ demek istiyorlar işte!⟦29⟧⟦30⟧⟦31⟧⟦32⟧Evet!⟦33⟧ Ben herkese yüküm!⟦34⟧⟦35⟧⟦36⟧Evde...⟦37⟧ O restoranda...⟦38⟧
+Neyim ben?⟦19⟧ Üç kuruşluk mahalle hademesi mi!?⟦20⟧Şey,⟦21⟧ yani...⟦22⟧"Ekmek al"ı anlarım.⟦23⟧⟦24⟧Ama pis güvercinleri yemlemenin ne anlamı var!?⟦25⟧⟦26⟧İnsanlar neden açık açık söylemez!?⟦27⟧ "Toz ol!"⟦28⟧ demek istiyorlar işte!⟦29⟧⟦30⟧⟦31⟧⟦32⟧Evet!⟦33⟧ Ben herkese yüküm!⟦34⟧⟦35⟧⟦36⟧Evde...⟦37⟧ O restoranda...⟦38⟧
 Hep ayak altındayım,⟦39⟧ değil mi!?⟦40⟧Ö-Öyle olmadığına eminim.⟦41⟧⟦42⟧(Bir dakika!⟦43⟧⟦44⟧
 Ne dedi o?)⟦45⟧(Evde, bir de...⟦46⟧ o restoranda⟦47⟧ mı?)⟦48⟧Bir saniye...⟦49⟧ "Restoran" dediğiniz Tres Bien mi?⟦50⟧⟦51⟧Orada da mı sizi ayak işine yolladılar?⟦52⟧⟦53⟧⟦54⟧Evet!⟦55⟧ Tam da o genç veledin zehirlendiği gün.⟦56⟧⟦57⟧NE⟦58⟧-NE!?⟦59⟧
 @@ 204
@@ -144,7 +144,7 @@ Mahkeme Kaydı'na eklendi.⟦29⟧(Bu kibrit bir işe yarayabilir.⟦30⟧ Belki
 Tam ıska.⟦36⟧
 @@ 212
 ⟦1⟧Bakalım...⟦2⟧
-Bu yuvarlak bebeğin adı "daruma"...⟦3⟧ galiba.⟦4⟧Bir iki kitap okuyup kültürümü artırayım dedim,⟦5⟧ merak ettiysen.⟦6⟧Yani bu sefer kafandan uydurmuyor musun?⟦7⟧Heh.⟦8⟧ Şunu da bilmiyorsundur:⟦9⟧
+Bu yuvarlak bebeğin adı "daruma"...⟦3⟧ herhalde.⟦4⟧Bir iki kitap okuyup kültürümü artırayım dedim,⟦5⟧ merak ettiysen.⟦6⟧Yani bu sefer kafandan uydurmuyor musun?⟦7⟧Heh.⟦8⟧ Şunu da bilmiyorsundur:⟦9⟧
 ne olursa olsun hep doğrulur.⟦10⟧Hadi,⟦11⟧ Nick!⟦12⟧
 Sıkı bir it şunu!⟦13⟧Ancak canıma susarsam!⟦14⟧Şu sarı şey de...⟦15⟧ Japon satrancının taşı.⟦16⟧
 "Şah" galiba?⟦17⟧⟦18⟧Uzmanı değilim tabii...⟦19⟧ Ben daha çok Reversi oynarım.⟦20⟧⟦21⟧(Dedikleri doğruysa bunlar pek...)⟦22⟧⟦23⟧(..."mafya özentisi" eşyası sayılmaz. Bunlar...⟦24⟧ "ganimet" değildir,⟦25⟧ değil mi...?⟦26⟧ *yutkunur*)⟦27⟧Hey...⟦28⟧Şuranın altından⟦29⟧ bir kağıt⟦30⟧ sarkıyor.⟦31⟧Ne o?⟦32⟧
@@ -154,7 +154,7 @@ Arabası var mı ki...?)⟦36⟧Tamponla far değişimi 15.000 dolar mı!?⟦37�
 Kaydı'na eklendi.⟦47⟧
 @@ 213
 ⟦1⟧Müthiş bir halının üstünde müthiş bir masa!⟦2⟧Som altın,⟦3⟧ Nick!⟦4⟧ Altın!⟦5⟧⟦6⟧
-Şu parıltıya bak!⟦7⟧ Sadece gerçek altın böyle parlar.⟦8⟧Ama sahiden böyle parlak bir masa ister miydin?⟦9⟧⟦10⟧Bilmem ama som altın masada oturmak nasıl bir şeymiş,⟦11⟧ bakalım...⟦12⟧Vay!⟦13⟧⟦14⟧
+Şu parıltıya bak!⟦7⟧ Sadece gerçek altın böyle parlar.⟦8⟧Ama gerçekten böyle parlak bir masa ister miydin?⟦9⟧⟦10⟧Bilmem ama som altın masada oturmak nasıl bir şeymiş,⟦11⟧ bakalım...⟦12⟧Vay!⟦13⟧⟦14⟧
 Gözüm kamaştı!⟦15⟧⟦16⟧Göz kamaştırıcı da ondan!⟦17⟧Yansımadan burnumun içi görünüyor!⟦18⟧ Bunun başında çalışılmaz ki!⟦19⟧(Demek masa kullanışlı değil.⟦20⟧⟦21⟧
 Şaşırmadım.)⟦22⟧
 @@ 214
@@ -241,7 +241,7 @@ Ama çok daha gerçek...⟦19⟧
 @@ 224
 ⟦1⟧Şey,⟦2⟧ bu...⟦3⟧Biraz daha kahve...?⟦4⟧
 Biraz daha için...⟦5⟧Yok!⟦6⟧ Şey,⟦7⟧ sağ olun!⟦8⟧
-Bu kadar yeter.⟦9⟧ Sahiden!⟦10⟧⟦11⟧
+Bu kadar yeter.⟦9⟧ Gerçekten!⟦10⟧⟦11⟧
 (Dilim damağım kurudu!)⟦12⟧Ofisten çıkmam ben...⟦13⟧
 Size hiçbir şey anlatamam...⟦14⟧
 Don Tigre dışında.⟦15⟧
@@ -322,7 +322,7 @@ Don Tigre bana dedi ki...⟦47⟧
 @@ 238
 ⟦1⟧Ameliyatın parasını ödemiş, çünkü...⟦2⟧⟦3⟧
 beni⟦4⟧ önemsiyormuş⟦5⟧...⟦6⟧Ona...⟦7⟧ inanıyorum...
-⟦8⟧Sahi mi?⟦9⟧ Ama siz buna inanıyor musunuz?⟦10⟧...⟦11⟧Ne düşündüğümü söyleyeyim mi...?⟦12⟧Bence ameliyatın parasını sizin için değil,⟦13⟧ başkası yüzünden ödedi...⟦14⟧
+⟦8⟧Gerçekten mi?⟦9⟧ Ama siz buna inanıyor musunuz?⟦10⟧...⟦11⟧Ne düşündüğümü söyleyeyim mi...?⟦12⟧Bence ameliyatın parasını sizin için değil,⟦13⟧ başkası yüzünden ödedi...⟦14⟧
 @@ 239
 ⟦1⟧Bu sizin için büyük bir şok,⟦2⟧ biliyorum ama...⟦3⟧Palto...?⟦4⟧E⟦5⟧-Efendim?⟦6⟧Kendim diktim...⟦7⟧
 Bu aralar hava...⟦8⟧ çok soğuk...⟦9⟧(Evet,⟦10⟧ sesiniz bile insanın içini ürpertiyor!)⟦11⟧Lütfen bir deneyin...⟦12⟧ ...⟦13⟧
@@ -333,7 +333,7 @@ Paltoda unutmuşum...⟦23⟧Y-Yok,⟦24⟧ vazgeçtim,⟦25⟧ sağ olun!⟦26�
 ⟦1⟧Belki söylemesem daha iyi ama...⟦2⟧⟦3⟧...dedeniz Bruto Cadaverini'nin elinden epey "şüpheli" para geçiyor,⟦4⟧ değil mi?⟦5⟧⟦6⟧⟦7⟧Siz de onun gözbebeği, biricik torunusunuz.⟦8⟧...⟦9⟧Ameliyat tam olarak ne kadar tuttu,⟦10⟧ bilmiyorum ama...⟦11⟧⟦12⟧...Bay Cadaverini'nin torunu
 olmasaydınız...⟦13⟧...Bay Tigre o parayı yine de öder miydi?⟦14⟧...⟦15⟧Bir milyon dolar...⟦16⟧
 @@ 241
-⟦1⟧(Elimdeki kanıtlar yetmez galiba...)⟦2⟧(Tekrar denemeden önce biraz daha araştırıp ipucu toplayayım...)⟦3⟧
+⟦1⟧(Elimdeki kanıtlar yetmez herhalde...)⟦2⟧(Tekrar denemeden önce biraz daha araştırıp ipucu toplayayım...)⟦3⟧
 @@ 242
 ⟦1⟧
 ⟦2⟧...Bay Nick...⟦3⟧...Kendini daha fazla zorlarsan ruhun paramparça olacak...⟦4⟧⟦5⟧...Lütfen sakinleş,⟦6⟧ kafanı topla ve tekrar dene...⟦7⟧⟦8⟧(Nnrgh!⟦9⟧ Çok fazla

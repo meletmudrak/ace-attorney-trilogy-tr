@@ -132,14 +132,14 @@ Sonra gitti.⟦2⟧
 Benim Dahlia'm değil!⟦2⟧
 @@ 21
 ⟦1⟧Belli zaten ama...⟦2⟧ yalan söylüyor.⟦3⟧⟦4⟧⟦5⟧Lanetlenmiş...⟦6⟧⟦7⟧
-Dahlia Hawthorne lanetlemiş onu.⟦8⟧Herhalde mezara kadar ona inanacak.⟦9⟧Bay Fawles...⟦10⟧Yalan söylediğini göstersen bile zavallının laneti bitmez...⟦11⟧⟦12⟧Sen yine de çelişkiyi göstereceksin.⟦13⟧Avukatlığın laneti de bu galiba...⟦14⟧⟦15⟧
+Dahlia Hawthorne lanetlemiş onu.⟦8⟧Herhalde mezara kadar ona inanacak.⟦9⟧Bay Fawles...⟦10⟧Yalan söylediğini göstersen bile zavallının laneti bitmez...⟦11⟧⟦12⟧Sen yine de çelişkiyi göstereceksin.⟦13⟧Avukatlığın laneti de bu herhalde...⟦14⟧⟦15⟧
 @@ 22
 ⟦1⟧Nota göre saat 4:30'da buluşacaktınız.⟦2⟧⟦3⟧Epey erken gelmişsiniz,⟦4⟧
 değil mi?⟦5⟧Yağmur vardı...⟦6⟧
 Hava da kararmıştı...⟦7⟧⟦8⟧Köprüde 30 dakika mı
 beklediniz?⟦9⟧...⟦10⟧Bay Fawles...?⟦11⟧Eagle Dağı...⟦12⟧ O yer...⟦13⟧⟦14⟧
 Çok,⟦15⟧ çok hatıra...⟦16⟧...⟦17⟧⟦18⟧
-(Niye birden sustu?)⟦19⟧(Yoksa...⟦20⟧
+(Neden birden sustu?)⟦19⟧(Yoksa...⟦20⟧
 ⟦21⟧burada bir şey mi saklıyor?)⟦22⟧
 @@ 23
 ⟦1⟧Epey erken geldiniz,⟦2⟧ o yüzden
@@ -162,7 +162,7 @@ Araba yok,⟦26⟧ bişiy yok!⟦27⟧
 ⟦1⟧Bay Fawles.⟦2⟧
 Şimdi iyi düşünün.⟦3⟧O kadının Valerie Hawthorne olduğuna emin misiniz?⟦4⟧Iı.⟦5⟧ Iı.⟦6⟧ Iı...⟦7⟧Ben hiç yalan söylemem!⟦8⟧⟦9⟧
 Bu-Bu doğru!⟦10⟧⟦11⟧O...⟦12⟧ Valerie'ydi!⟦13⟧⟦14⟧
-Yüzünü hatırladım!⟦15⟧Bir dakika.⟦16⟧ Yüzünü hatırladıysanız...⟦17⟧...onu tanımak için niye atkı tak dediniz?⟦18⟧...⟦19⟧⟦20⟧
+Yüzünü hatırladım!⟦15⟧Bir dakika.⟦16⟧ Yüzünü hatırladıysanız...⟦17⟧...onu tanımak için neden atkı tak dediniz?⟦18⟧...⟦19⟧⟦20⟧
 Of.⟦21⟧⟦22⟧
 Pardon.⟦23⟧ Küçük bi yalan söyledim.⟦24⟧......⟦25⟧Ama!⟦26⟧ Buluştuğum kadın...⟦27⟧⟦28⟧
 Burada duran kadın değildi!⟦29⟧Başkaydı!⟦30⟧⟦31⟧

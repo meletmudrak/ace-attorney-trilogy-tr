@@ -10,7 +10,7 @@ Hadi aramaya başlayalım!⟦16⟧
 Suladım zaten...⟦6⟧...Sulama kabı...⟦7⟧ Neredesin,⟦8⟧ Sulama Kabı Bey...?⟦9⟧(Pearls oyalanacak bir şey bulamayınca iyice geriliyor...)⟦10⟧(Umarım Charley, Pearls Tayfunu'na dayanır...)⟦11⟧
 @@ 2
 ⟦1⟧Kocaman, zor hukuk kitapları sıra sıra dizili.⟦2⟧
-Benimle alay ediyorlar.⟦3⟧Ah!⟦4⟧ Bu kitaplardan birine mi bakacaktınız,⟦5⟧ Bay Nick!?⟦6⟧H-Hangisi!?⟦7⟧ Hangisi lazım!?⟦8⟧⟦9⟧...⟦10⟧Şey ...⟦11⟧ O zor kitapları okuyamıyorum...⟦12⟧ boyum da yetişmiyor...⟦13⟧⟦14⟧⟦15⟧⟦16⟧S-Sorun değil,⟦17⟧ Pearls.⟦18⟧ Sahiden.⟦19⟧⟦20⟧
+Benimle alay ediyorlar.⟦3⟧Ah!⟦4⟧ Bu kitaplardan birine mi bakacaktınız,⟦5⟧ Bay Nick!?⟦6⟧H-Hangisi!?⟦7⟧ Hangisi lazım!?⟦8⟧⟦9⟧...⟦10⟧Şey ...⟦11⟧ O zor kitapları okuyamıyorum...⟦12⟧ boyum da yetişmiyor...⟦13⟧⟦14⟧⟦15⟧⟦16⟧S-Sorun değil,⟦17⟧ Pearls.⟦18⟧ Gerçekten.⟦19⟧⟦20⟧
 @@ 3
 ⟦1⟧Pencerenin hemen dışında kocaman bir bina var.⟦2⟧Gatewater Otel,⟦3⟧ birinci
 sınıf,⟦4⟧ lüks bir otel.⟦5⟧Aslında cinayet,⟦6⟧ şehir merkezinde yeni açılan⟦7⟧Gatewater Imperial Otel'de işlendi.⟦8⟧...Bu imparatorluk daha ne kadar büyüyecek...?⟦9⟧
@@ -23,11 +23,11 @@ biraz daha temizledim!⟦6⟧...Uyuyamadığım için...⟦7⟧
 ⟦1⟧Psiko-Kilit çıkmadığına göre⟦2⟧Bay Engarde masum, ona güvenebiliriz.⟦3⟧Bunu bilmek içimi çok rahatlatıyor.⟦4⟧Dün geceden beri çok endişeliydim,⟦5⟧ hep düşündüm durdum...⟦6⟧"Ya gerçek katil oysa...?⟦7⟧
 O zaman ne olacak...?"⟦8⟧
 @@ 7
-⟦1⟧Baksana Pearls,⟦2⟧ sana bir şey sormak istiyorum.⟦3⟧⟦4⟧Tamam,⟦5⟧ nedir?⟦6⟧Maya'yla aramızda ne var diye niye bu kadar merak ediyorsun?⟦7⟧Yani,⟦8⟧ onunla aramızda bir şey yok ki--⟦9⟧Ne!?⟦10⟧
+⟦1⟧Baksana Pearls,⟦2⟧ sana bir şey sormak istiyorum.⟦3⟧⟦4⟧Tamam,⟦5⟧ nedir?⟦6⟧Maya'yla aramızda ne var diye neden bu kadar merak ediyorsun?⟦7⟧Yani,⟦8⟧ onunla aramızda bir şey yok ki--⟦9⟧Ne!?⟦10⟧
 N-Ne diyorsunuz!?⟦11⟧⟦12⟧A-Ama ben sanmıştım ki...⟦13⟧ Siz ve Usta Maya...⟦14⟧⟦15⟧B-Bunca zaman yanılmış mıyım!?⟦16⟧ Olamaz...!⟦17⟧⟦18⟧⟦19⟧(Aaaah!⟦20⟧ Şaka yapmıyormuş!⟦21⟧
 Pearls cidden Maya'yla benim...)⟦22⟧⟦23⟧(...Keşke hiç sormasaydım...)⟦24⟧Bay Nick!⟦25⟧ Yapmayın!⟦26⟧ Duygularınızı benden saklamayın!⟦27⟧(Ay!⟦28⟧ Bana tokat attı!!)⟦29⟧
 @@ 8
-⟦1⟧O, avukatların Kutsal Hazinesi,⟦2⟧ değil mi?⟦3⟧Galiba?⟦4⟧Bence gizemli bir gücü var,⟦5⟧ benim Magatama'm gibi.⟦6⟧(Öyle sanmasının bir zararı yok...)⟦7⟧⟦8⟧⟦9⟧
+⟦1⟧O, avukatların Kutsal Hazinesi,⟦2⟧ değil mi?⟦3⟧Sanırım?⟦4⟧Bence gizemli bir gücü var,⟦5⟧ benim Magatama'm gibi.⟦6⟧(Öyle sanmasının bir zararı yok...)⟦7⟧⟦8⟧⟦9⟧
 @@ 9
 ⟦1⟧Şey,⟦2⟧ bu dünyada daha anlamadığım o kadar çok şey var ki.⟦3⟧...Daha yeterince eğitim almadım.⟦4⟧⟦5⟧Yok,⟦6⟧ sorun değil.⟦7⟧ Benim de aklıma bir şey gelmiyor...⟦8⟧⟦9⟧Özür dilerim.⟦10⟧
 Çok özür dilerim!⟦11⟧
@@ -61,7 +61,7 @@ koşturuyordu,⟦8⟧ yani evet.⟦9⟧Gösteriden sonraki basın toplantısı i
 @@ 18
 ⟦1⟧Kurban Bay Juan Corrida'yla aranız...⟦2⟧⟦3⟧⟦4⟧Onun bununla ilgisi yok,⟦5⟧ abi.⟦6⟧O suratla benim yaşımda olduğu hiç belli olmuyordu.⟦7⟧⟦8⟧⟦9⟧Bir de "Coşturan Ninja" filmi çekecekti.⟦10⟧ Tutmayacağını herkes biliyordu.⟦11⟧Sonunda yine Nikel Samuray kazandı,⟦12⟧ di mi?⟦13⟧Evet.⟦14⟧
 Büyük Ödül'ü silip
-süpürdüm.⟦15⟧Kazanan benim.⟦16⟧ Onu niye öldüreyim ki?⟦17⟧Tam tersi olmalıydı,⟦18⟧ di mi abi?⟦19⟧⟦20⟧
+süpürdüm.⟦15⟧Kazanan benim.⟦16⟧ Onu neden öldüreyim ki?⟦17⟧Tam tersi olmalıydı,⟦18⟧ di mi abi?⟦19⟧⟦20⟧
 @@ 19
 ⟦1⟧Abi,⟦2⟧ para harcamayı severim, tamam,⟦3⟧ama her gördüğümü de almam.⟦4⟧(İyi,⟦5⟧ çünkü zaten satılık değil!)⟦6⟧
 @@ 20
@@ -69,7 +69,7 @@ süpürdüm.⟦15⟧Kazanan benim.⟦16⟧ Onu niye öldüreyim ki?⟦17⟧Tam t
 toplantısından hiç haberim
 yok.⟦4⟧O işleri menajerime bırakırım.⟦5⟧(...Bu adamdan laf almak balık tutmaktan zor...)⟦6⟧
 @@ 21
-⟦1⟧O telsizi niye yanında taşıyorsun ki?⟦2⟧⟦3⟧Hep soracaktım.⟦4⟧Niye her dediğini yapıyorsun?⟦5⟧Hani sana gelen mesajları,⟦6⟧ abi.⟦7⟧⟦8⟧(Bir daha düşününce,⟦9⟧ Maya'nın kaçırılmasıyla ilgisi yoktur herhalde.)⟦10⟧...O bir sır.⟦11⟧Tamam,⟦12⟧ neyse,⟦13⟧ abi.⟦14⟧
+⟦1⟧O telsizi neden yanında taşıyorsun ki?⟦2⟧⟦3⟧Hep soracaktım.⟦4⟧Neden her dediğini yapıyorsun?⟦5⟧Hani sana gelen mesajları,⟦6⟧ abi.⟦7⟧⟦8⟧(Bir daha düşününce,⟦9⟧ Maya'nın kaçırılmasıyla ilgisi yoktur herhalde.)⟦10⟧...O bir sır.⟦11⟧Tamam,⟦12⟧ neyse,⟦13⟧ abi.⟦14⟧
 @@ 22
 ⟦1⟧Bu habere ne diyorsunuz...?⟦2⟧...⟦3⟧
 Hıh.⟦4⟧Juan'la olan işini diyorsan,⟦5⟧bence biraz dikkatsiz davrandı...⟦6⟧...⟦7⟧Bu kadar mı?⟦8⟧...Bu kadar.⟦9⟧
@@ -118,7 +118,7 @@ Beni sıkıştırma,⟦38⟧ evlat!⟦39⟧Iii...⟦40⟧ Bay Nick?⟦41⟧Ben..
 ⟦1⟧Gösteri ve basın toplantısı için koyulmuş sandalyeler.⟦2⟧Ama artık ikisi de olmayacak.⟦3⟧
 @@ 34
 ⟦1⟧Canım Hammer'ım bir yıl önce
-o korkunç cinayette öldü.⟦2⟧Kalbimi yine *güm güm* attıran bir yıldız bulmuştum ki...⟦3⟧...Ne diyeceğimi bilemedim.⟦4⟧Söylesene,⟦5⟧ sevdiğim her yıldız niye nalları dikiyor?⟦6⟧Iii...⟦7⟧Ağzından çıkanı kulağın duysun!⟦8⟧ Kimse Juan'ıma laf edemez!⟦9⟧Ama ben bir şey demedim ki.⟦10⟧Hem o kadının tek kelimesine inanmıyorum!⟦11⟧⟦12⟧Ha?⟦13⟧
+o korkunç cinayette öldü.⟦2⟧Kalbimi yine *güm güm* attıran bir yıldız bulmuştum ki...⟦3⟧...Ne diyeceğimi bilemedim.⟦4⟧Söylesene,⟦5⟧ sevdiğim her yıldız neden nalları dikiyor?⟦6⟧Iii...⟦7⟧Ağzından çıkanı kulağın duysun!⟦8⟧ Kimse Juan'ıma laf edemez!⟦9⟧Ama ben bir şey demedim ki.⟦10⟧Hem o kadının tek kelimesine inanmıyorum!⟦11⟧⟦12⟧Ha?⟦13⟧
 Hangi kadın?⟦14⟧Şu afro saçlı,⟦15⟧ kötü şiveli, sinir bozucu taşralı kız.⟦16⟧O ne biçim konuşma öyle?⟦17⟧ Bir de hiç susmuyor!⟦18⟧⟦19⟧Şimdiki kadınlar "edep" nedir bilmiyor.⟦20⟧⟦21⟧⟦22⟧Ben gençken öyle güzeldim ki kır çiçekleri bile kızarırdı.⟦23⟧⟦24⟧⟦25⟧Ama yine de çiçek kuruturdum,⟦26⟧ yıldızlara bakardım,⟦27⟧ aşk şiirleri yazardım...⟦28⟧⟦29⟧...Pearls?⟦30⟧ Susadın mı?⟦31⟧Iii,⟦32⟧ biraz.⟦33⟧Tamam.⟦34⟧ Sana meyve suyu
 falan alayım.⟦35⟧Ç-Çok teşekkür ederim.⟦36⟧⟦37⟧Hey!⟦38⟧ Beni dinliyor musun sen!?⟦39⟧ Ah şimdiki gençler!⟦40⟧(Demek Bayan Oldbag her şeyi
 Lotta'dan duymuş...)⟦41⟧
@@ -153,7 +153,7 @@ Magazin dergisi...)⟦53⟧⟦54⟧Haftaya mı...⟦55⟧ Yani daha kimsenin bil
 @@ 40
 ⟦1⟧Senin gibi serserilere
 söyleyecek bir şeyim yok!⟦2⟧(Of...⟦3⟧ Midye gibi kapandı...)⟦4⟧Lütfen!⟦5⟧
-Ne olursa olsun işimize yarar!⟦6⟧O zaman vücut ölçülerimi söyleyeyim mi?⟦7⟧⟦8⟧...Şey... Yok,⟦9⟧ kalsın... Sahiden.⟦10⟧Sizi hiç sevmiyor,⟦11⟧ değil mi Bay Nick?⟦12⟧Biliyorum,⟦13⟧ biliyorum...⟦14⟧
+Ne olursa olsun işimize yarar!⟦6⟧O zaman vücut ölçülerimi söyleyeyim mi?⟦7⟧⟦8⟧...Şey... Yok,⟦9⟧ kalsın... Gerçekten.⟦10⟧Sizi hiç sevmiyor,⟦11⟧ değil mi Bay Nick?⟦12⟧Biliyorum,⟦13⟧ biliyorum...⟦14⟧
 @@ 41
 ⟦1⟧
 
@@ -208,7 +208,7 @@ Karşı!"⟦23⟧Ama!⟦24⟧ Cesur kahramanımız 3. Dövüş'ten önceki gece 
 Ya Prenses Misola!?⟦42⟧⟦43⟧Her pazar sabah 8'de.⟦44⟧Şey...⟦45⟧ Hangisini izlesem...?⟦46⟧
 Hmm...⟦47⟧(Bu kadar ciddiye alacağını hiç düşünmezdim!)⟦48⟧
 @@ 55
-⟦1⟧Bana şu "dedikodu"yu anlatır mısınız?⟦2⟧Ah,⟦3⟧ demek SİZ de meraklısınız!⟦4⟧ Biliyordum!⟦5⟧Evet.⟦6⟧Ben de ünlü dedikodularına bayılırım.⟦7⟧S-Sahi mi...⟦8⟧ Siz de mi...?⟦9⟧⟦10⟧⟦11⟧Evet.⟦12⟧
+⟦1⟧Bana şu "dedikodu"yu anlatır mısınız?⟦2⟧Ah,⟦3⟧ demek SİZ de meraklısınız!⟦4⟧ Biliyordum!⟦5⟧Evet.⟦6⟧Ben de ünlü dedikodularına bayılırım.⟦7⟧G-Gerçekten mi...⟦8⟧ Siz de mi...?⟦9⟧⟦10⟧⟦11⟧Evet.⟦12⟧
 Al, şuna bak!⟦13⟧(Bayan Oldbag'in okuyacağı türden bir magazin dergisi...)⟦14⟧Bakalım ne yazıyor...⟦15⟧ "Coşturan Gece Yarısı Buluşması mı!?"⟦16⟧⟦17⟧⟦18⟧"...yıldızların gizemli ve güzel menajeri⟦19⟧⟦20⟧ Bayan A. A.⟦21⟧
 ile!"⟦22⟧...⟦23⟧ A-Anladınız,⟦24⟧ değil mi?⟦25⟧⟦26⟧Neyi...?⟦27⟧Bilmiyormuş gibi yapmayın,⟦28⟧ Bay Wright!⟦29⟧Juan Corrida'nın menajeri yoktu.⟦30⟧Yani baş harfleri A. A. olan bir menajer dersek...⟦31⟧...⟦32⟧
 ⟦33⟧Adrian Andrews⟦34⟧...?⟦35⟧E-Evet,⟦36⟧ aynen öyle!⟦37⟧ Bomba gibi haber!!⟦38⟧⟦39⟧⟦40⟧(Ama...⟦41⟧ Biraz tuhaf.⟦42⟧
@@ -227,7 +227,7 @@ Adam kaçırma...⟦3⟧Bunu size veren kişi nasıl biriydi, hatırlıyor musun
 ⟦6⟧Ve...⟦7⟧Hiç şüphelenmedim, çünkü sıradan bir yaşlı amcaya benziyordu...⟦8⟧(Yaşlı bir amca demek ...)⟦9⟧⟦10⟧⟦11⟧
 @@ 59
 ⟦1⟧O gitar kılıfı...⟦2⟧
-Juan'ın...⟦3⟧Bu kılıfı daha önce görmüşsünüz galiba?⟦4⟧Artık çok meşhur.⟦5⟧
+Juan'ın...⟦3⟧Bu kılıfı daha önce görmüşsünüz sanırım?⟦4⟧Artık çok meşhur.⟦5⟧
 İçinde O parlak kırmızı gitar var ya.⟦6⟧(Parlak kırmızı gitar...⟦7⟧
 Coşturan Ninja'nın simgesi.)⟦8⟧Ama gitar o kadar önemliyse ödül törenine nasıl getirmez?⟦9⟧⟦10⟧(Biraz tuhaf.)⟦11⟧
 @@ 60
@@ -364,4 +364,4 @@ bi baktım,⟦7⟧ içinden bir dolar çıktı!⟦8⟧ Piyango vurmuş gibi oldu
 @@ 90
 ⟦1⟧
 
-⟦2⟧-- Bomba Haber --⟦3⟧Lotta,⟦4⟧ lütfen sorularıma cevap ver.⟦5⟧Cinayet gecesi niye kurbanın odasının önünde dolanıyordun?⟦6⟧⟦7⟧Dedim ya,⟦8⟧ haberim için!⟦9⟧⟦10⟧Ben de o "haberin" ayrıntılarını soruyorum.⟦11⟧O-Onu sana söyleyemem.⟦12⟧⟦13⟧Ben ekmeğimi bundan yiyom...⟦14⟧⟦15⟧Peki o zaman.⟦16⟧ Haber peşinde, sevimsiz bir magazin fotoğrafçısı...⟦17⟧Bence sen düpedüz bir⟦18⟧⟦19⟧ skandalın⟦20⟧ peşindeydin.⟦21⟧Grr!⟦22⟧
+⟦2⟧-- Bomba Haber --⟦3⟧Lotta,⟦4⟧ lütfen sorularıma cevap ver.⟦5⟧Cinayet gecesi neden kurbanın odasının önünde dolanıyordun?⟦6⟧⟦7⟧Dedim ya,⟦8⟧ haberim için!⟦9⟧⟦10⟧Ben de o "haberin" ayrıntılarını soruyorum.⟦11⟧O-Onu sana söyleyemem.⟦12⟧⟦13⟧Ben ekmeğimi bundan yiyom...⟦14⟧⟦15⟧Peki o zaman.⟦16⟧ Haber peşinde, sevimsiz bir magazin fotoğrafçısı...⟦17⟧Bence sen düpedüz bir⟦18⟧⟦19⟧ skandalın⟦20⟧ peşindeydin.⟦21⟧Grr!⟦22⟧

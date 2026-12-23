@@ -13,14 +13,14 @@ bilmiyordum.⟦41⟧(Bu sevgi seli bittiyse artık araştırmaya başlasak mı..
 ⟦4⟧Bakalım...⟦5⟧*BİİP⟦6⟧ BİİP⟦7⟧ BİİİİP⟦8⟧İİİİP!!*⟦9⟧Hey!⟦10⟧ Kes şunu!⟦11⟧
 Basma ona!⟦12⟧Ha ha ha!⟦13⟧ Çok komikti.⟦14⟧ Dedektif Gumshoe öyle bir zıpladı ki!⟦15⟧O düğme ne ki?⟦16⟧O bir⟦17⟧ acil durum zili⟦18⟧!⟦19⟧
 Panelin üstünde yazıyor ya!⟦20⟧Aa,⟦21⟧ doğru!⟦22⟧
-Yazıyormuş!⟦23⟧Nick,⟦24⟧ sana kaç kere önce talimatı oku dedim!?⟦25⟧Bu alarm bodrumdaki güvenlik odasına bağlı.⟦26⟧ Güvenliği çağırmak için.⟦27⟧...Sahi mi?⟦28⟧ O halde suç⟦29⟧⟦30⟧ gecesi⟦31⟧...⟦32⟧Aa!⟦33⟧ Yani CEO saldırıya uğrayınca...
+Yazıyormuş!⟦23⟧Nick,⟦24⟧ sana kaç kere önce talimatı oku dedim!?⟦25⟧Bu alarm bodrumdaki güvenlik odasına bağlı.⟦26⟧ Güvenliği çağırmak için.⟦27⟧...Gerçekten mi?⟦28⟧ O halde suç⟦29⟧⟦30⟧ gecesi⟦31⟧...⟦32⟧Aa!⟦33⟧ Yani CEO saldırıya uğrayınca...
 ⟦34⟧...zile basmış olabilir mi...?⟦35⟧Evet,⟦36⟧ ben de öyle düşünüp aşağıda sordum...⟦37⟧⟦38⟧...ama o gece zil hiç çalmamış.⟦39⟧Zilin⟦40⟧⟦41⟧ üstünde de hiç parmak izi⟦42⟧ yoktu.⟦43⟧Bu arada kurban Bay Bullard eldiven takmıyordu.⟦44⟧ Haberin olsun.⟦45⟧⟦46⟧⟦47⟧⟦48⟧(Hmm...⟦49⟧ Galiba gidip o
 görevliyle bu⟦50⟧ acil durum
 zilini⟦51⟧ konuşmalıyız.)⟦52⟧Acil Durum Zili Mahkeme
 Kaydı'na eklendi.⟦53⟧
 @@ 114
 ⟦1⟧Vay!⟦2⟧
-Bu kasa inanılmaz...⟦3⟧Buna dört tane Pearly sığar.⟦4⟧Üstünde de bir sürü zımbırtı var.⟦5⟧Acayip bir şey sahiden.⟦6⟧
+Bu kasa inanılmaz...⟦3⟧Buna dört tane Pearly sığar.⟦4⟧Üstünde de bir sürü zımbırtı var.⟦5⟧Acayip bir şey gerçekten.⟦6⟧
 Hareket sensörü,⟦7⟧ ısı sensörü, ağırlık sensörü...⟦8⟧Hey,⟦9⟧ Nick.⟦10⟧ Hadi!⟦11⟧⟦12⟧
 Açıp bakalım!
 ⟦13⟧Kasa açarsam haydutluk yoluna ilk adımı atmış olmaz mıyım?⟦14⟧⟦15⟧
@@ -54,7 +54,7 @@ Bilgi dolu!⟦18⟧Ne!?⟦19⟧ Ne tür bilgi?⟦20⟧Yöntemleri, olay yerleri,
 "Emanon'un Gözyaşı...⟦33⟧ 100.000 $"⟦34⟧...Mask☆DeMasque'ın çaldığı bütün hazinelerin listesi galiba.⟦35⟧Yani "100.000 $" çalınan şeyin değeri mi?⟦36⟧...Bilmem,⟦37⟧ bana biraz düşük geldi.⟦38⟧(Bu listeyi gizlice kopyalayayım.)⟦39⟧Kane'in Listesi Mahkeme
 Kaydı'na eklendi.⟦40⟧
 @@ 119
-⟦1⟧Kitaplıkla tekerlekli dolap karışımı bir şey bunlar.⟦2⟧...Iıııh!⟦3⟧ Bu iki rafın arasına giremiyorum!⟦4⟧⟦5⟧⟦6⟧Kendini zorlama.⟦7⟧ Raflar özel bir panelle açılıyor galiba.⟦8⟧⟦9⟧Demek teker teker açılıyor,⟦10⟧ ha?⟦11⟧ İçleri deste deste dosya dolu.⟦12⟧Evet,⟦13⟧ aldıkları güvenlik işlerinin dosyaları.⟦14⟧Geceleri okumak için ideal.⟦15⟧
+⟦1⟧Kitaplıkla tekerlekli dolap karışımı bir şey bunlar.⟦2⟧...Iıııh!⟦3⟧ Bu iki rafın arasına giremiyorum!⟦4⟧⟦5⟧⟦6⟧Kendini zorlama.⟦7⟧ Raflar özel bir panelle açılıyor sanırım.⟦8⟧⟦9⟧Demek teker teker açılıyor,⟦10⟧ ha?⟦11⟧ İçleri deste deste dosya dolu.⟦12⟧Evet,⟦13⟧ aldıkları güvenlik işlerinin dosyaları.⟦14⟧Geceleri okumak için ideal.⟦15⟧
 ...Uykusuzluk çekiyorsan.⟦16⟧Ben biraz daha heyecanlı bir şey umuyordum...⟦17⟧
 UFO falan mesela.⟦18⟧
 @@ 120
@@ -118,7 +118,7 @@ dostum...⟦17⟧Ah...⟦18⟧⟦19⟧
 Zavallı Magatama'm...
 ⟦20⟧
 @@ 128
-⟦1⟧Mask☆DeMasque niye kırık dökük bir çömleğin peşine düşer, hâlâ anlamış değilim...⟦2⟧*ters bakış*⟦3⟧Şey,⟦4⟧ yani bu zarif aile yadigarının...⟦5⟧⟦6⟧Haklısın.⟦7⟧ Niye böyle beş para etmez bir hurdanın peşine...⟦8⟧*ters bakış*⟦9⟧Ben,⟦10⟧ şey...⟦11⟧ Beş para etmez derken iyi anlamda.⟦12⟧ Yani bu herif için bir ilk...⟦13⟧⟦14⟧(Adrian, Atmey'i güvenlik için daha kartvizit gelmeden tutmuştu...)⟦15⟧(Bunun olanlarla bir ilgisi var mı acaba...?)⟦16⟧
+⟦1⟧Mask☆DeMasque neden kırık dökük bir çömleğin peşine düşer, hâlâ anlamış değilim...⟦2⟧*ters bakış*⟦3⟧Şey,⟦4⟧ yani bu zarif aile yadigarının...⟦5⟧⟦6⟧Haklısın.⟦7⟧ Neden böyle beş para etmez bir hurdanın peşine...⟦8⟧*ters bakış*⟦9⟧Ben,⟦10⟧ şey...⟦11⟧ Beş para etmez derken iyi anlamda.⟦12⟧ Yani bu herif için bir ilk...⟦13⟧⟦14⟧(Adrian, Atmey'i güvenlik için daha kartvizit gelmeden tutmuştu...)⟦15⟧(Bunun olanlarla bir ilgisi var mı acaba...?)⟦16⟧
 @@ 129
 ⟦1⟧Yani Dedektif Atmey'in kafasına arkadan vuran olmamış mı?⟦2⟧Aynen.⟦3⟧
 Çünkü gerçek hırsız oydu!⟦4⟧Bayıltılmış gibi
@@ -133,7 +133,7 @@ tersine çevirdim.)⟦10⟧(Bu kayıp takının altından başka bir şey daha m
 ⟦1⟧Şu şantaj mektubu...⟦2⟧Evet,⟦3⟧ ben de epey
 kafa yordum,⟦4⟧ dostum.⟦5⟧Kane Bullard, Ron DeLite'a niye şantaj yapsın ki...?⟦6⟧Şey,⟦7⟧ Bay DeLite eskiden
 KB Güvenlik'te çalışıyordu,⟦8⟧
-değil mi?⟦9⟧Ama niye ayrıldı acaba?⟦10⟧Nick,⟦11⟧ işte bu!⟦12⟧
+değil mi?⟦9⟧Ama neden ayrıldı acaba?⟦10⟧Nick,⟦11⟧ işte bu!⟦12⟧
 Belki de ona şantaj yapılmasının sebebi budur!⟦13⟧Şey...⟦14⟧ Şu an tam da onu araştırıyorum.⟦15⟧Aa...⟦16⟧ Peki.⟦17⟧
 @@ 132
 ⟦1⟧Bu, Ron DeLite'ın cinayet
@@ -145,7 +145,7 @@ olduğunun kanıtı.⟦2⟧(Cüzdanı...⟦3⟧ bir de bu anahtar kart,⟦4⟧ h
 Gösterme ona.⟦11⟧Bize kızabilir.⟦12⟧Ee?⟦13⟧ Ne fısıldaşıyorsunuz siz?⟦14⟧Şey...⟦15⟧⟦16⟧
 Yok bir şey.⟦17⟧ Cüzdanım sadece.⟦18⟧⟦19⟧Epey kalın cüzdanın varmış,⟦20⟧ dostum.⟦21⟧...Şimdi iyice merak ettim, göster bakayım.⟦22⟧
 @@ 134
-⟦1⟧Bu ilk soygunuydu,⟦2⟧ onu hafife aldım galiba.⟦3⟧Yakalayacağıma emindim,⟦4⟧ dikkatsiz davrandım, tanığın bilgilerini kaybettim.⟦5⟧⟦6⟧Tanık⟦7⟧ derken bu fotoğraftaki güvenlik görevlisi mi?⟦8⟧⟦9⟧Evet,⟦10⟧ dedektifle birlikte Mask☆DeMasque'ı yakalamaya çalıştılar...⟦11⟧Ama yine de kaçtı,⟦12⟧ ha?⟦13⟧⟦14⟧O görevli...⟦15⟧Tuhaf, onu son günlerde bir yerde gördüm gibi geliyor.⟦16⟧
+⟦1⟧Bu ilk soygunuydu,⟦2⟧ onu hafife aldım sanırım.⟦3⟧Yakalayacağıma emindim,⟦4⟧ dikkatsiz davrandım, tanığın bilgilerini kaybettim.⟦5⟧⟦6⟧Tanık⟦7⟧ derken bu fotoğraftaki güvenlik görevlisi mi?⟦8⟧⟦9⟧Evet,⟦10⟧ dedektifle birlikte Mask☆DeMasque'ı yakalamaya çalıştılar...⟦11⟧Ama yine de kaçtı,⟦12⟧ ha?⟦13⟧⟦14⟧O görevli...⟦15⟧Tuhaf, onu son günlerde bir yerde gördüm gibi geliyor.⟦16⟧
 @@ 135
 ⟦1⟧Dedektif Gumshoe...⟦2⟧
 Şuna bir baksan...⟦3⟧Kusura bakma...⟦4⟧ İnanması zor ama beynimin de bir sınırı var.⟦5⟧⟦6⟧İki kulağım,⟦7⟧ iki gözüm var ama beynim bir tane.⟦8⟧(Gözlerini de kulaklarını da görüyorum...)⟦9⟧(...ama beyin kısmından pek emin değilim...)⟦10⟧Hey,⟦11⟧ Nick,⟦12⟧ söyleyeceğin bir şey varsa çıkar ağzındaki baklayı.⟦13⟧⟦14⟧
@@ -155,11 +155,11 @@ Hiç lazım olmuyor.⟦6⟧(Haksız sayılmaz...)⟦7⟧
 @@ 137
 ⟦1⟧Yüzüne o kadar alıştım ki artık,⟦2⟧ biliyor musun?⟦3⟧Şimdi düşünüyorum da bu davanın asıl mağduru sensin,⟦4⟧ değil mi?⟦5⟧⟦6⟧Ama nedense seni mağdur olarak görmek zor,⟦7⟧ dostum.⟦8⟧⟦9⟧Tabii ki mağdur
 benim!⟦10⟧ O bizim en
-değerli hazinemizdi!⟦11⟧Ha ha.⟦12⟧ Biliyor musun,⟦13⟧ dostum...⟦14⟧Seni niye mağdur olarak göremediğimi anladım galiba.⟦15⟧⟦16⟧
+değerli hazinemizdi!⟦11⟧Ha ha.⟦12⟧ Biliyor musun,⟦13⟧ dostum...⟦14⟧Seni neden mağdur olarak göremediğimi anladım galiba.⟦15⟧⟦16⟧
 @@ 138
 ⟦1⟧Biliyorum, biraz pejmürde görünüyorum.⟦2⟧Ama aslında eskisinden çok daha "dedektif gibiyim".⟦3⟧⟦4⟧Sahi mi?⟦5⟧ Neyin mesela?⟦6⟧...Paltomun rengi mesela.⟦7⟧Aa!⟦8⟧ Haklısın!⟦9⟧(Evet de peki ya paltonun içindeki...?)⟦10⟧⟦11⟧
 @@ 139
-⟦1⟧Bu herifte bir bit yeniği olduğunu baştan beri biliyordum!⟦2⟧Haklı da çıktım!⟦3⟧ DeMasque, kılık değiştirmiş "As Dedektif"miş meğer!⟦4⟧Sahiden öyle mi düşünmüştün?⟦5⟧Ha?⟦6⟧ Tabii ki!⟦7⟧⟦8⟧
+⟦1⟧Bu herifte bir bit yeniği olduğunu baştan beri biliyordum!⟦2⟧Haklı da çıktım!⟦3⟧ DeMasque, kılık değiştirmiş "As Dedektif"miş meğer!⟦4⟧Cidden öyle mi düşünmüştün?⟦5⟧Ha?⟦6⟧ Tabii ki!⟦7⟧⟦8⟧
 Hakikat bu!⟦9⟧Böyle herifler eninde sonunda gerçek yüzünü gösterir...⟦10⟧⟦11⟧Evet,⟦12⟧ bugün onun gerçek yüzünü biraz fazla gördük bence...⟦13⟧Evet...⟦14⟧ Bak o konuda haklısın.⟦15⟧⟦16⟧⟦17⟧
 @@ 140
 ⟦1⟧Ona biraz acıyorum.⟦2⟧
@@ -195,7 +195,7 @@ Gündüz randevusuna da varım.⟦27⟧ Hiç sorun değil!⟦28⟧Hayır,⟦29�
 gelmedik.⟦30⟧ Bullard cinayetini
 araştırıyoruz.⟦31⟧...Ha?⟦32⟧⟦33⟧
 Aa evet!⟦34⟧ Doğru ya!⟦35⟧
-Sen avukattın,⟦36⟧ değil mi?⟦37⟧(Bu adam umutsuz vaka.)⟦38⟧Bak,⟦39⟧ konu cinayetse bende sana göre⟦40⟧⟦41⟧ sağlam bilgi⟦42⟧ var!⟦43⟧Sahi mi!?⟦44⟧
+Sen avukattın,⟦36⟧ değil mi?⟦37⟧(Bu adam umutsuz vaka.)⟦38⟧Bak,⟦39⟧ konu cinayetse bende sana göre⟦40⟧⟦41⟧ sağlam bilgi⟦42⟧ var!⟦43⟧Cidden mi!?⟦44⟧
 Neymiş!?⟦45⟧Hmm...⟦46⟧⟦47⟧
 Tatlı Maya'mla paylaşırım,⟦48⟧ sorun yok.⟦49⟧Ama Nick'e gelince iş
 değişir!⟦50⟧Ama Larry,⟦51⟧ siz okul arkadaşı değil misiniz...⟦52⟧O o zamandı, bu bu zaman.⟦53⟧
@@ -225,7 +225,7 @@ O senin ceketin,⟦4⟧ değil mi?⟦5⟧Aynen.⟦6⟧Şey...⟦7⟧ Onu bir kol
 Ya sen,⟦29⟧ Nick?⟦30⟧⟦31⟧⟦32⟧⟦33⟧Evet ama başka bir sebepten...⟦34⟧⟦35⟧
 @@ 150
 ⟦1⟧Orası ortağımın yeri.⟦2⟧Senin...⟦3⟧ ortağın mı?⟦4⟧Ben öyle diyorum yani.⟦5⟧ Aslında amirim.⟦6⟧
-...Biraz tuhaf bir ihtiyar.⟦7⟧⟦8⟧⟦9⟧Şey...⟦10⟧ Makinenin her yerine çay dökülmüş,⟦11⟧ haberin olsun!⟦12⟧Aa,⟦13⟧ boş ver.⟦14⟧Daha geçen gün ben de benimkine çikolatalı süt döktüm.⟦15⟧⟦16⟧Hâlâ çalışıyor,⟦17⟧ az çok.⟦18⟧ Sağlam yapıyorlar bunları galiba.⟦19⟧⟦20⟧
+...Biraz tuhaf bir ihtiyar.⟦7⟧⟦8⟧⟦9⟧Şey...⟦10⟧ Makinenin her yerine çay dökülmüş,⟦11⟧ haberin olsun!⟦12⟧Aa,⟦13⟧ boş ver.⟦14⟧Daha geçen gün ben de benimkine çikolatalı süt döktüm.⟦15⟧⟦16⟧Hâlâ çalışıyor,⟦17⟧ az çok.⟦18⟧ Sağlam yapıyorlar bunları herhalde.⟦19⟧⟦20⟧
 @@ 151
 ⟦1⟧Orası da benim yerim.⟦2⟧
 Havalı,⟦3⟧ ha?⟦4⟧Ekranlardan gözümü ayırmam, haberleşmek için de o mikrofonu kullanırım.⟦5⟧Şu aletlere bak.⟦6⟧
@@ -250,7 +250,7 @@ Tamam mı?⟦29⟧(Onun da Psiko-Kilitlerini kırmam gerekecek galiba.)⟦30⟧
 ⟦2⟧...Bay Nick...⟦3⟧...Kendinizi daha fazla zorlarsanız ruhunuz parçalanır...⟦4⟧⟦5⟧...Lütfen sakinleşin,⟦6⟧ düşüncelerinizi toparlayın,⟦7⟧ sonra tekrar deneyin...⟦8⟧(Ih!⟦9⟧ Çok fazla
 hata yaptım!)⟦10⟧
 @@ 156
-⟦1⟧Larry,⟦2⟧ bana cinayet gecesini anlat.⟦3⟧Off,⟦4⟧ abi.⟦5⟧ Niye bundan bahsediyoruz şimdi?⟦6⟧O-Onun yerine bu gece ne yapacağımızı konuşsak,⟦7⟧ Maya!?⟦8⟧⟦9⟧(Of...⟦10⟧ Bu Psiko-Kilitleri kıramazsam hiçbir yere varamam...)⟦11⟧⟦12⟧(İşi başlatmak için galiba
+⟦1⟧Larry,⟦2⟧ bana cinayet gecesini anlat.⟦3⟧Off,⟦4⟧ abi.⟦5⟧ Niye bundan bahsediyoruz şimdi?⟦6⟧O-Onun yerine bu gece ne yapacağımızı konuşsak,⟦7⟧ Maya!?⟦8⟧⟦9⟧(Of...⟦10⟧ Bu Psiko-Kilitleri kıramazsam hiçbir yere varamam...)⟦11⟧⟦12⟧(İşi başlatmak için herhalde
 ⟦13⟧Maya'nın Magatama'sını⟦14⟧
 göstermem lazım...)⟦15⟧
 @@ 157
@@ -276,7 +276,7 @@ Bazen gözlerim yerinden fırlayacak sanıyorum!⟦18⟧Aa...⟦19⟧Şüpheli b
 @@ 159
 ⟦1⟧Şey,⟦2⟧ az önce yanlışlıkla zile bastım...⟦3⟧Evet,⟦4⟧ duydum.⟦5⟧
 Senmişsin,⟦6⟧ ha?⟦7⟧Sen güvenlik görevlisi değil misin?⟦8⟧
-CEO'nun odasına niye gelmedin!?⟦9⟧⟦10⟧Burası bodrumun 3.⟦11⟧ katı.⟦12⟧ CEO'nun odası 1. katta...⟦13⟧Ben de, şey...⟦14⟧ bekle gör politikası izledim.⟦15⟧⟦16⟧Hem orada bir polis dedektifi vardı,⟦17⟧ değil mi!?⟦18⟧ Gerek görmedim!⟦19⟧⟦20⟧(Dünyanın en tembel insanı ödülüne oynuyor sanki...)⟦21⟧Şey...⟦22⟧ Cinayet gecesine dönelim,⟦23⟧ olur mu?⟦24⟧O gece zilin çalmadığı
+CEO'nun odasına neden gelmedin!?⟦9⟧⟦10⟧Burası bodrumun 3.⟦11⟧ katı.⟦12⟧ CEO'nun odası 1. katta...⟦13⟧Ben de, şey...⟦14⟧ bekle gör politikası izledim.⟦15⟧⟦16⟧Hem orada bir polis dedektifi vardı,⟦17⟧ değil mi!?⟦18⟧ Gerek görmedim!⟦19⟧⟦20⟧(Dünyanın en tembel insanı ödülüne oynuyor sanki...)⟦21⟧Şey...⟦22⟧ Cinayet gecesine dönelim,⟦23⟧ olur mu?⟦24⟧O gece zilin çalmadığı
 doğru mu?⟦25⟧Kaydı vardır,⟦26⟧ değil mi?⟦27⟧ Bakmışsındır,⟦28⟧ değil mi?⟦29⟧Tabii ki baktım!⟦30⟧
 Hata yapmama da imkan yok!⟦31⟧Benim için bir kez daha bakar mısın?⟦32⟧
 Ne olur?⟦33⟧Of,⟦34⟧ peki...⟦35⟧ Sana hayır diyemiyorum,⟦36⟧ Maya.⟦37⟧Ne dersin,⟦38⟧ Nick?⟦39⟧Doğrudur herhalde...⟦40⟧⟦41⟧
@@ -318,7 +318,7 @@ cüzdan bu!
 ⟦3⟧İşten kaytarıp suratına
 yumruk yemeye gittiğinde
 bulmuştun,⟦4⟧ değil mi?⟦5⟧...Ben "suratıma yumruk yemek için işten kaytarmadım".⟦6⟧Keşke işimde daha sorumlu davransaydım...⟦7⟧Katili ekranda görebilirdim, işim buydu sonuçta...⟦8⟧Larry...⟦9⟧⟦10⟧
-Sahiden üzülüyorsun,⟦11⟧ değil mi?⟦12⟧Evet,⟦13⟧ şey...⟦14⟧Belki de böylesi hayırlı oldu.⟦15⟧
+Cidden üzülüyorsun,⟦11⟧ değil mi?⟦12⟧Evet,⟦13⟧ şey...⟦14⟧Belki de böylesi hayırlı oldu.⟦15⟧
 ...Dessie'yle beni yakınlaştırdı galiba.⟦16⟧Hani derler ya,⟦17⟧
 "Her işte bir
 hayır vardır".⟦18⟧"Bardağın dolu tarafına bakacaksın".⟦19⟧
@@ -340,7 +340,7 @@ Anlat bize!⟦22⟧Peki...⟦23⟧ Olur.⟦24⟧⟦25⟧
 Ama ağzınız açık kalacak!⟦26⟧
 @@ 168
 ⟦1⟧Sayenizde yaşadığım hayatı sorguladım...⟦2⟧Ama tek sorun şu,⟦3⟧ bu kadar sorgularsak...⟦4⟧⟦5⟧Aşka ne zaman vakit kalacak?⟦6⟧⟦7⟧
-Açıkçası sorgulamak bence biraz abartılıyor.⟦8⟧⟦9⟧⟦10⟧N-Neler saçmalıyorsun,⟦11⟧ Larry!?⟦12⟧⟦13⟧Hem zil kaydıyla ilgili yeni bir bilgin var mı sahiden?⟦14⟧⟦15⟧Ha?⟦16⟧ Kayıt mı?⟦17⟧ Aa,⟦18⟧ yok...⟦19⟧
+Açıkçası sorgulamak bence biraz abartılıyor.⟦8⟧⟦9⟧⟦10⟧N-Neler saçmalıyorsun,⟦11⟧ Larry!?⟦12⟧⟦13⟧Hem zil kaydıyla ilgili yeni bir bilgin var mı gerçekten?⟦14⟧⟦15⟧Ha?⟦16⟧ Kayıt mı?⟦17⟧ Aa,⟦18⟧ yok...⟦19⟧
 Hiçbir şey yok.⟦20⟧(Bu adam hayatı kapkara bir halı parçası kadar sorguluyor...)⟦21⟧
 @@ 169
 ⟦1⟧Şey...⟦2⟧ Size ne kadar yardım etmek istediğimi biliyorsun ama...⟦3⟧⟦4⟧Buna ne diyeceğimi gerçekten bilmiyorum.⟦5⟧⟦6⟧...⟦7⟧Ne oldu,⟦8⟧ Nick?⟦9⟧Öyle... ne bileyim...⟦10⟧

@@ -1,6 +1,6 @@
 @@ 216
 ⟦1⟧Az önce...⟦2⟧ büyük bir ameliyat dediniz?⟦3⟧Hmm?⟦4⟧ Bayan Ini'nin ameliyatını mı diyorsunuz?⟦5⟧E⟦6⟧-Evet...⟦7⟧ Bayan Ini'nin.⟦8⟧O...⟦9⟧ Ah,⟦10⟧ ne kazaydı ama.⟦11⟧Hmm,⟦12⟧ evet...⟦13⟧ Bütün yüzü yanık ekmek gibi olmuştu.⟦14⟧
-Çok kötüydü.⟦15⟧ Çok kötü.⟦16⟧Sahiden o kadar kötü müydü...?⟦17⟧Hmm,⟦18⟧ Bayan Ini'nin üstünde fotoğrafı olması büyük şanstı.⟦19⟧Yüzünü o fotoğrafa bakıp yeniden yapmışlar...⟦20⟧ Hmm...⟦21⟧Fotoğraf mı...?⟦22⟧O kız,⟦23⟧ şey, şeyi vardı...⟦24⟧ Ehliyetini yeni almış.⟦25⟧⟦26⟧Üstünde ehliyet fotoğrafı varmış yani, hmm,⟦27⟧ evet...⟦28⟧Ah.⟦29⟧Şey,⟦30⟧ ben de o fotoğrafı aldım.⟦31⟧ Hatıra kalsın diye,⟦32⟧ evet...⟦33⟧ Eh,⟦34⟧ daha çok...⟦35⟧ Yürüttüm...⟦36⟧⟦37⟧(Şey,⟦38⟧ etik ihlali...?⟦39⟧
+Çok kötüydü.⟦15⟧ Çok kötü.⟦16⟧Gerçekten o kadar kötü müydü...?⟦17⟧Hmm,⟦18⟧ Bayan Ini'nin üstünde fotoğrafı olması büyük şanstı.⟦19⟧Yüzünü o fotoğrafa bakıp yeniden yapmışlar...⟦20⟧ Hmm...⟦21⟧Fotoğraf mı...?⟦22⟧O kız,⟦23⟧ şey, şeyi vardı...⟦24⟧ Ehliyetini yeni almış.⟦25⟧⟦26⟧Üstünde ehliyet fotoğrafı varmış yani, hmm,⟦27⟧ evet...⟦28⟧Ah.⟦29⟧Şey,⟦30⟧ ben de o fotoğrafı aldım.⟦31⟧ Hatıra kalsın diye,⟦32⟧ evet...⟦33⟧ Eh,⟦34⟧ daha çok...⟦35⟧ Yürüttüm...⟦36⟧⟦37⟧(Şey,⟦38⟧ etik ihlali...?⟦39⟧
 ...Ah,⟦40⟧ dur...)⟦41⟧Ne var?⟦42⟧ Onun gibi güzel bir kızın bir sürü fotoğrafı vardır zaten...⟦43⟧⟦44⟧Şey...⟦45⟧ Elbette...⟦46⟧Bu bir hazine.⟦47⟧
 Benim hazinem...⟦48⟧
 Kıymetlimisss...⟦49⟧Ehliyetin kendisi ne oldu?⟦50⟧Kim bilir.⟦51⟧ Sormadım.⟦52⟧ Arabayla birlikte yanmıştır herhalde. Hmm,⟦53⟧ evet.⟦54⟧⟦55⟧Ehliyet Fotoğrafı Mahkeme
@@ -53,7 +53,7 @@ bir kerecik...⟦11⟧Yarın onu bana getirin.⟦12⟧
 Hmm...⟦13⟧ Bizzat ilgilenirim,⟦14⟧ söz veriyorum.⟦15⟧(N-Nerede sanıyor bu adam kendini!?⟦16⟧ Burası sağlık kurumu!!)⟦17⟧
 @@ 226
 ⟦1⟧Bu kişi hakkında...⟦2⟧Hmm...⟦3⟧ Hmm...⟦4⟧ Sanki...⟦5⟧
-Sanki...⟦6⟧ Bir yerlerde...⟦7⟧Onu daha önce bir yerde gördüm galiba...⟦8⟧ Hmm...⟦9⟧ Hmm...⟦10⟧⟦11⟧Neyse,⟦12⟧ yarın muayeneye gelince nasılsa yine tanışırız...⟦13⟧⟦14⟧(...İnanamıyorum...)⟦15⟧
+Sanki...⟦6⟧ Bir yerlerde...⟦7⟧Onu daha önce bir yerde gördüm sanırım...⟦8⟧ Hmm...⟦9⟧ Hmm...⟦10⟧⟦11⟧Neyse,⟦12⟧ yarın muayeneye gelince nasılsa yine tanışırız...⟦13⟧⟦14⟧(...İnanamıyorum...)⟦15⟧
 @@ 227
 ⟦1⟧Ah,⟦2⟧ bu benim. Hmm,⟦3⟧ evet...⟦4⟧ Benim perçemim...⟦5⟧ Ne güzel. Zekamı ortaya çıkarıyor...⟦6⟧Siz de deneyin.⟦7⟧
 Kendi icadım, yeni saç modelim...⟦8⟧...Ah,⟦9⟧ yok. Ben almayayım...⟦10⟧
@@ -80,7 +80,7 @@ Zaten bakmam. Hmm...⟦11⟧(Sahte doktor olarak bile sınıfta kaldın...)⟦12
 ⟦2⟧...Bay Nick...⟦3⟧...Kendinizi daha fazla zorlarsanız ruhunuz parçalanır...⟦4⟧⟦5⟧...Lütfen sakinleşin,⟦6⟧ aklınızı toparlayın ve yeniden deneyin...⟦7⟧⟦8⟧(Ahh!⟦9⟧ Çok fazla hata yaptım!)⟦10⟧
 @@ 233
 ⟦1⟧...Aklıma takılan bir şey var.⟦2⟧Bu cinayeti öyle sıradan biri işleyemez.⟦3⟧Fey Köşkü'nü de köyü de çok iyi bilmesi gerekir.⟦4⟧...Ama Morgan'ın mazereti var...⟦5⟧Evet,⟦6⟧ o yüzden nasıl yapıldığını bir türlü çözemiyorum.⟦7⟧Ini Miney'nin bir şekilde
-işin içinde olduğunu varsayabiliriz...⟦8⟧Ama büyük bir sorunumuz var.⟦9⟧⟦10⟧...⟦11⟧ Sorun mu?⟦12⟧ Neymiş?⟦13⟧Elimizde bir⟦14⟧ sebep⟦15⟧ yok.⟦16⟧Morgan, Dr. Grey'i niye öldürmek istesin?⟦17⟧ Buna niye mecbur kalsın?⟦18⟧Ini'yle işbirliği yaptığından da emin değiliz.⟦19⟧⟦20⟧...⟦21⟧(Demek Mia da bilmiyor...)⟦22⟧⟦23⟧Hmm...⟦24⟧ O zaman geriye tek bir ihtimal kalıyor...⟦25⟧⟦26⟧Ha!?⟦27⟧Bir düşün,⟦28⟧ Phoenix.⟦29⟧Teyzem niye böyle bir şey yapsın?⟦30⟧Hem de niye bu kadar sinsice?⟦31⟧Şey...⟦32⟧ çünkü...?⟦33⟧Annem ...⟦34⟧ Bunun anahtarı annemde.⟦35⟧⟦36⟧Anne mi?⟦37⟧ Kimin annesi?⟦38⟧
+işin içinde olduğunu varsayabiliriz...⟦8⟧Ama büyük bir sorunumuz var.⟦9⟧⟦10⟧...⟦11⟧ Sorun mu?⟦12⟧ Neymiş?⟦13⟧Elimizde bir⟦14⟧ sebep⟦15⟧ yok.⟦16⟧Morgan, Dr. Grey'i neden öldürmek istesin?⟦17⟧ Buna neden mecbur kalsın?⟦18⟧Ini'yle işbirliği yaptığından da emin değiliz.⟦19⟧⟦20⟧...⟦21⟧(Demek Mia da bilmiyor...)⟦22⟧⟦23⟧Hmm...⟦24⟧ O zaman geriye tek bir ihtimal kalıyor...⟦25⟧⟦26⟧Ha!?⟦27⟧Bir düşün,⟦28⟧ Phoenix.⟦29⟧Teyzem niye böyle bir şey yapsın?⟦30⟧Hem de neden bu kadar sinsice?⟦31⟧Şey...⟦32⟧ çünkü...?⟦33⟧Annem ...⟦34⟧ Bunun anahtarı annemde.⟦35⟧⟦36⟧Anne mi?⟦37⟧ Kimin annesi?⟦38⟧
 Benimki mi?⟦39⟧Saçmalama.⟦40⟧
 Benimki tabii ki!⟦41⟧ Misty Fey.⟦42⟧⟦43⟧⟦44⟧(Mia'yla Maya'nın annesi mi?⟦45⟧
 Neden şimdi onu açtı...?)⟦46⟧Pekala...⟦47⟧Toplayabileceğimiz her şeyi topladık galiba.⟦48⟧Geriye yarın kazanmak kaldı!⟦49⟧ O zaman her şey ortaya çıkacak.⟦50⟧E⟦51⟧-Evet,⟦52⟧ Şef!⟦53⟧

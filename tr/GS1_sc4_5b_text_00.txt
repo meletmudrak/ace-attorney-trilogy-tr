@@ -6,7 +6,7 @@ Bölge Mahkemesi
 istemedim...⟦5⟧Hıh.⟦6⟧
 ⟦7⟧Boş ver.⟦8⟧Bu benim sorunum,
 seninki değil.⟦9⟧Umarım ⟦10⟧bir şeyi bölmüyorumdur
-dostlar.⟦11⟧...⟦12⟧...⟦13⟧Ah⟦14⟧... ⟦15⟧Bölmüşüm galiba.⟦16⟧
+dostlar.⟦11⟧...⟦12⟧...⟦13⟧Ah⟦14⟧... ⟦15⟧Bölmüşüm herhalde.⟦16⟧
 ⟦17⟧Sonra gelirim.⟦18⟧Dur! ⟦19⟧Dedektif Gumshoe!⟦20⟧
 ⟦21⟧Ne var?⟦22⟧Sende de ne yüz var, dostum!⟦23⟧
 Görev saatinde dedektifi
@@ -169,7 +169,7 @@ itiraf etti elbette...)⟦2⟧(ama gerçeğin tamamı
 bu olamaz.)⟦3⟧(Gant'ı bir şekilde olaya bağlamalıyım!)⟦4⟧
 @@ 11
 ⟦1⟧Hatırlıyorum da...⟦2⟧ o gün Emniyet'te bir tören
-yapılıyordu...⟦3⟧Evet, doğru.⟦4⟧⟦5⟧ İşkoliğim ben galiba...⟦6⟧Ödülünü aldıktan sonra Neil
+yapılıyordu...⟦3⟧Evet, doğru.⟦4⟧⟦5⟧ İşkoliğim ben herhalde...⟦6⟧Ödülünü aldıktan sonra Neil
 de pek hevesliydi.⟦7⟧Darke da bundan ürküp öyle kaçtı herhalde.⟦8⟧Odada ⟦9⟧sanık Lana Skye de
 bulunuyor muydu?⟦10⟧Pek hatırlamıyorum...⟦11⟧En azından Darke kaçarken
 orada değildi.⟦12⟧
@@ -207,7 +207,7 @@ işine yaramaz, Bay Wright.⟦8⟧!⟦9⟧Bakacaksan bile...⟦10⟧Mahkeme Kayd
 daha iyi olur.⟦11⟧Worthy, Worthy...⟦12⟧
 Hep aynı tatlı dil.⟦13⟧(Ama hangi kanıt Gant'ı sahtecilikle bağlar...?)⟦14⟧
 @@ 16
-⟦1⟧Sahiden sahtecilikle ilginiz yoksa...⟦2⟧o halde ⟦3⟧bunu⟦4⟧ nasıl ⟦5⟧açıklarsınız?⟦6⟧N-Ne bu!?⟦7⟧ Üstündeki de ne...⟦8⟧⟦9⟧
+⟦1⟧Gerçekten sahtecilikle ilginiz yoksa...⟦2⟧o halde ⟦3⟧bunu⟦4⟧ nasıl ⟦5⟧açıklarsınız?⟦6⟧N-Ne bu!?⟦7⟧ Üstündeki de ne...⟦8⟧⟦9⟧
 el izi mi?⟦10⟧Müdür Gant!⟦11⟧ Lütfen açıklayın!⟦12⟧⟦13⟧.⟦14⟧.⟦15⟧.⟦16⟧Bilmem.
 ⟦17⟧Sen söyle bakalım, evlat.⟦18⟧Ha?⟦19⟧Sevgili Wrighto.⟦20⟧Bilmiyor musun ⟦21⟧Kanıt Kanunu'nun ikinci
 kuralını?⟦22⟧(Ay-Ay,⟦23⟧ yine mi bu.⟦24⟧⟦25⟧
@@ -215,7 +215,7 @@ Kanıt Kanunu...)⟦26⟧"Kural 2: Kayıtsız kanıt
 sunulacaksa davayla ilgili
 olmalıdır."⟦27⟧Söyle bakalım, o bez parçası
 bu davayla nasıl ilgili?⟦28⟧Anlaşılan...⟦29⟧
-⟦30⟧savunma hazırlıksızmış.⟦31⟧(Bu kanıt için daha erken galiba.)⟦32⟧Çok özür dilerim, Müdür Bey.⟦33⟧Savunmaya bir şans daha
+⟦30⟧savunma hazırlıksızmış.⟦31⟧(Bu kanıt için daha erken herhalde.)⟦32⟧Çok özür dilerim, Müdür Bey.⟦33⟧Savunmaya bir şans daha
 verir misiniz?⟦34⟧Peki, tamam.⟦35⟧ Sadece bu
 seferlik.⟦36⟧ Ama sırf sen istedin
 diye, Udgey.⟦37⟧Teşekkürler.⟦38⟧ Savunmanın çok
@@ -350,7 +350,7 @@ değil...⟦8⟧ama sonuçta Bay Marshall'ın
 talihsiz ölümünden sorumlu
 olan kişi...⟦9⟧Ema Skye'dı.⟦10⟧...⟦11⟧Hı?⟦12⟧ Şimdi anladın mı?⟦13⟧
 @@ 35
-⟦1⟧Sahi mi, Müdür Gant?⟦2⟧En azından bütün bundan
+⟦1⟧Gerçekten mi, Müdür Gant?⟦2⟧En azından bütün bundan
 elde ettiğiniz çok büyük bir
 fayda var.⟦3⟧Öyle mi?⟦4⟧ ⟦5⟧Haberim yoktu.⟦6⟧
 ⟦7⟧Nedir bu "fayda"?⟦8⟧Tabii ki şu anki makamınız --⟦9⟧
@@ -535,12 +535,12 @@ S-Sen yapmadın...!⟦66⟧⟦67⟧⟦68⟧...⟦69⟧Cinayet büyük ihtimalle 
 bir öfkeyle işlendi, çünkü aklı
 başında hiç kimse⟦70⟧cinayet işlemek için Emniyet'i
 seçmez.⟦71⟧Cinayetten sonra siz
-⟦72⟧Savcılık'taki Lana'yı aradınız.⟦73⟧Niye?⟦74⟧⟦75⟧
+⟦72⟧Savcılık'taki Lana'yı aradınız.⟦73⟧Neden?⟦74⟧⟦75⟧
 Tabii ki Dedektif Goodman'ın cesedinden kurtulmak için.⟦76⟧Unutuyorsunuz Bay Wright,⟦77⟧
 ⟦78⟧kurbanın cesedi Savcılık'ın
 otoparkında bulundu.⟦79⟧Onu oraya nasıl ⟦80⟧taşımış?⟦81⟧Ben bütün gün Emniyet'teydim,
 biliyorsun.⟦82⟧Ve herkes Lana'nın törenden sonra
-Savcılık'ta kaldığını biliyor.⟦83⟧Benden başka herkes, galiba...⟦84⟧Yine de siz Emniyet Müdürüsünüz.⟦85⟧Elinizde koca bir polis
+Savcılık'ta kaldığını biliyor.⟦83⟧Benden başka herkes, herhalde...⟦84⟧Yine de siz Emniyet Müdürüsünüz.⟦85⟧Elinizde koca bir polis
 ⟦86⟧gücü var.⟦87⟧Ha, yani bir memura emretmiş
 olduğumu mu sanıyorsun?⟦88⟧"Hey, sen.⟦89⟧ Şu ⟦90⟧cesedi
 Savcılığa götür."⟦91⟧ Sanmıyorum...⟦92⟧Müdür Gant.⟦93⟧
@@ -582,7 +582,7 @@ taşındı!⟦10⟧Yani ben... ⟦11⟧ben...⟦12⟧
 ⟦13⟧Ben ⟦14⟧kurbanın ⟦15⟧cesedini taşıdım mı!?⟦16⟧Kesinlikle öyle.⟦17⟧Ama dur!⟦18⟧
 ⟦19⟧Siz de biliyorsunuz...⟦20⟧Planlamıyordum geri dönmeyi odama...⟦21⟧⟦22⟧o gün tören bittikten
 sonra.⟦23⟧Ama döndünüz!⟦24⟧⟦25⟧
-Söyleyin, niye?⟦26⟧...⟦27⟧ A-AAAHHH...!⟦28⟧⟦29⟧⟦30⟧⟦31⟧⟦32⟧⟦33⟧⟦34⟧Bana...⟦35⟧ git dediler.⟦36⟧⟦37⟧
+Söyleyin, neden?⟦26⟧...⟦27⟧ A-AAAHHH...!⟦28⟧⟦29⟧⟦30⟧⟦31⟧⟦32⟧⟦33⟧⟦34⟧Bana...⟦35⟧ git dediler.⟦36⟧⟦37⟧
 Diyen de Müdür Gant.⟦38⟧Bana onu burada, Savcılık'ta
 tutmamı istediğini söyledi.⟦39⟧Her neyse, bıçaklama günü
 bunu buraya geri getirdim.⟦40⟧Yani görüyorsunuz...⟦41⟧Savcılık'a götürdüğünüz şey
@@ -592,7 +592,7 @@ duran!⟦45⟧
 ⟦1⟧Dedektif Goodman'ın cesedi...⟦2⟧
 ⟦3⟧Bay Edgeworth'un arabasının
 bagajında taşındı!⟦4⟧Evet.⟦5⟧⟦6⟧
-Tabii başka bir açıklamanız yoksa, Müdür Bey?⟦7⟧Yoksa niye Bay Edgeworth'tan kapanmış bir davanın kanıtını taşımasını isteyesiniz?⟦8⟧...⟦9⟧Tek makul açıklama şu:⟦10⟧cesedi suç ortağınıza
+Tabii başka bir açıklamanız yoksa, Müdür Bey?⟦7⟧Yoksa neden Bay Edgeworth'tan kapanmış bir davanın kanıtını taşımasını isteyesiniz?⟦8⟧...⟦9⟧Tek makul açıklama şu:⟦10⟧cesedi suç ortağınıza
 taşımak...⟦11⟧Ba⟦12⟧yan Lan⟦13⟧a Skye'a!⟦14⟧Düzen!⟦15⟧ Düzen!⟦16⟧ Düzen!⟦17⟧
 ⟦18⟧Burada neler oluyor!?⟦19⟧Savunmanın akıl almaz
 suçlamalarına ⟦20⟧cevap
@@ -601,7 +601,7 @@ vermeye hiç yer yok mu!?⟦21⟧Şunu bir hatırlayın: ⟦22⟧Bayan Starr'ın
 üzere bagaja tıkıldığı bir
 fotoğraf değildi.⟦24⟧Tam ⟦25⟧tersiydi...⟦26⟧Bu, ⟦27⟧ cesedin ⟦28⟧bagajdan ⟦29⟧çıkarılışının⟦30⟧ fotoğrafı!⟦31⟧Müdür Gant!⟦32⟧⟦33⟧
 Lütfen,⟦34⟧ bir şey söyleyin!⟦35⟧⟦36⟧Vaktiniz...⟦37⟧⟦38⟧
-doldu galiba.⟦39⟧"Vaktim doldu" mu?⟦40⟧Kusura bakma Wrighto ama bundan sonra Genel Savcı'yla yemeğe gideceğim.⟦41⟧⟦42⟧Erken kuş menüsüne
+doldu herhalde.⟦39⟧"Vaktim doldu" mu?⟦40⟧Kusura bakma Wrighto ama bundan sonra Genel Savcı'yla yemeğe gideceğim.⟦41⟧⟦42⟧Erken kuş menüsüne
 yetişeceksek yola çıkmamız
 gerek.⟦43⟧A-Ama...⟦44⟧ Çapraz sorgu henüz bitmedi!⟦45⟧⟦46⟧⟦47⟧Hatırlıyor musun ⟦48⟧sana daha önce
 ne söylediğimi?⟦49⟧Bir emniyet müdürünün...⟦50⟧

@@ -2,7 +2,7 @@
 ⟦1⟧
 ⟦2⟧23 Şubat
 Tutukevi
-Ziyaretçi Odası⟦3⟧Bayan Skye sorguda galiba...⟦4⟧Umarım dedektifler ona
+Ziyaretçi Odası⟦3⟧Bayan Skye sorguda sanırım...⟦4⟧Umarım dedektifler ona
 bağırmıyordur...⟦5⟧"Onu aynı anda ⟦6⟧iki yerde
 nasıl öldürdün!"⟦7⟧Hayal edebiliyor musun?⟦8⟧Buna nasıl cevap versin ki!⟦9⟧(Bir dakika...)⟦10⟧(Bay Gant, Emniyet'teki
 cinayetin şüphelisini
@@ -21,7 +21,7 @@ Ziyaretçi Odası⟦3⟧Yine de,⟦4⟧ içim biraz
 rahatladı.⟦5⟧
 Biraz.⟦6⟧Yani, Dedektif Goodman'ı
 bıçaklayan kişiyi
-yakaladılar, değil mi?⟦7⟧Ee, evet, galiba öyle.⟦8⟧(Şimdi bu konuya fazla
+yakaladılar, değil mi?⟦7⟧Ee, evet, herhalde öyle.⟦8⟧(Şimdi bu konuya fazla
 girmesem iyi olur.⟦9⟧ Sadece
 kafalar karışır.)⟦10⟧*VİİİİİİİİNG*⟦11⟧İİİ⟦12⟧İİİ⟦13⟧İİİİ⟦14⟧İN*⟦15⟧N-Ne oldu!?⟦16⟧⟦17⟧Efendim!⟦18⟧ Ben de onu diyorum!⟦19⟧
 Ben, ⟦20⟧fail mi?⟦21⟧Ben-Ben-Ben derim ki,⟦22⟧ ben-ben-ben mağdurdum efendim!⟦23⟧ Ben böyle derim!⟦24⟧⟦25⟧⟦26⟧⟦27⟧Ah, ıı, şey. 
@@ -190,7 +190,7 @@ bakmanıza gerek yok.⟦17⟧(Hmm... Bıçağa aşırı tepki
 veriyor ama herhalde
 çok şey yaşadı.)⟦18⟧
 @@ 75
-⟦1⟧Hey!⟦2⟧ Bu sende niye var? Bu...⟦3⟧O günden... Savcılıkta
+⟦1⟧Hey!⟦2⟧ Bu sende neden var? Bu...⟦3⟧O günden... Savcılıkta
 çekilmiş.⟦4⟧Dedektif Goodman'ın cesedinin
 bagajda bulunduğu gün...⟦5⟧Yani ⟦6⟧bu demek ki...⟦7⟧Bu⟦8⟧ demek ki ben ⟦9⟧özgür bir adamım!⟦10⟧
 ⟦11⟧Ma⟦12⟧su⟦13⟧mu⟦14⟧m!⟦15⟧Bu bir rüyaysa efendim...⟦16⟧O zaman um⟦17⟧arım hiç⟦18⟧ uyan⟦19⟧mam!⟦20⟧(Bu bir rüyaysa ⟦21⟧hemen
@@ -207,7 +207,7 @@ cesaret lazım...⟦7⟧
 ⟦2⟧23 Şubat Başsavcılık 1202 Numaralı Oda⟦3⟧Bu yer dünkü kadar şık.⟦4⟧Ve eminim yarın da aynı
 şıklıkta olacak, Ema.⟦5⟧Bu arada, ⟦6⟧
 ⟦7⟧Edgeworth burada değil.⟦8⟧Eminim ⟦9⟧önemli
-soruşturmalara gitmiştir!⟦10⟧Umarım öyledir.⟦11⟧...?⟦12⟧(Tekrar gelmemiz gerekecek galiba.)⟦13⟧
+soruşturmalara gitmiştir!⟦10⟧Umarım öyledir.⟦11⟧...?⟦12⟧(Tekrar gelmemiz gerekecek herhalde.)⟦13⟧
 @@ 78
 ⟦1⟧Vay!⟦2⟧Ne manzara!⟦3⟧ 12. katta oda sahibi olmak güzel olmalı.⟦4⟧İnsan kendini... önemli hissediyordur herhalde.⟦5⟧Bu arada...⟦6⟧Bu pencereden atlayacak
 olsan, çarpma anındaki
@@ -279,7 +279,7 @@ bir hikâyesi vardır eminim!⟦7⟧Belki yaramazlık yapıp...⟦8⟧
 ⟦9⟧fotoğrafını çekerim!⟦10⟧(Bu konuda fazla
 heyecanlanıyor.)⟦11⟧
 @@ 86
-⟦1⟧Bu kadar prestijli bir ödül kazanmış.⟦2⟧ Niye öylece kanepede bırakmış?⟦3⟧Evet, bu şeyi koca Çelik
+⟦1⟧Bu kadar prestijli bir ödül kazanmış.⟦2⟧ Neden öylece kanepede bırakmış?⟦3⟧Evet, bu şeyi koca Çelik
 Samuray'dan daha çok
 göstermek isterdi insan.⟦4⟧Gerçi Edgeworth hep böyleydi.⟦5⟧Öyle mi?⟦6⟧ Hey, bunu not
 etmeliyim.⟦7⟧ Çocukken nasıl
@@ -319,7 +319,7 @@ Bu işine yarayabilir.⟦21⟧Alü⟦22⟧minyum tozu, parmak
 ⟦23⟧izi ⟦24⟧almak için⟦25⟧!⟦26⟧Daha iyi yapışması için
 kimyasal işlem görmüş.⟦27⟧B-Benim için mi?⟦28⟧ Emin misiniz?⟦29⟧ Biz "düşman"ız,⟦30⟧⟦31⟧ biliyorsun.⟦32⟧Bugünkü soruşturmada
 söz hakkım yok...⟦33⟧ ne
-istersen yap.⟦34⟧Edgeworth... Ben sahiden--⟦35⟧Teşekküre gerek yok. S-senin için yapmadım~⟦36⟧Al, tozunu ve ilgili herkesin
+istersen yap.⟦34⟧Edgeworth... Ben gerçekten--⟦35⟧Teşekküre gerek yok. S-senin için yapmadım~ S-senin için yapmadım~⟦36⟧Al, tozunu ve ilgili herkesin
 parmak izi dosyalarını.⟦37⟧Ben, şey,⟦38⟧ te-teşekkürler!⟦39⟧⟦40⟧
 (Bunları Dedektif Gumshoe'ya da versen!?)⟦41⟧Parmak İzi Seti ve parmak
 izi dosyası alındı.⟦42⟧Pekala,⟦43⟧ hadi gidelim!⟦44⟧⟦45⟧
@@ -458,7 +458,7 @@ dolaplarına,⟦14⟧ çöp kutularına,⟦15⟧ çantalarına,⟦16⟧
 ceket ceplerine,⟦17⟧ şapkalarına baktık⟦18⟧.⟦19⟧.⟦20⟧koltuk minderinin altına,⟦21⟧ monitörün
 arkasına,⟦22⟧ hatta
 ⟦23⟧kişisel kahve makinesine...⟦24⟧Anlıyorum.⟦25⟧ Eğer bir şey
-çıkarsa hemen beni ara, tamam mı?⟦26⟧E-E-E-Evet efendim!!!⟦27⟧ Yeri bir daha tarayacağız efendim!⟦28⟧⟦29⟧⟦30⟧⟦31⟧⟦32⟧(Dedektifler Şefi biraz telaşlı galiba...)⟦33⟧Ah hah!⟦34⟧ Wrighto, delikanlı!⟦35⟧
+çıkarsa hemen beni ara, tamam mı?⟦26⟧E-E-E-Evet efendim!!!⟦27⟧ Yeri bir daha tarayacağız efendim!⟦28⟧⟦29⟧⟦30⟧⟦31⟧⟦32⟧(Dedektifler Şefi biraz telaşlı herhalde...)⟦33⟧Ah hah!⟦34⟧ Wrighto, delikanlı!⟦35⟧
 Nasılsın?⟦36⟧ Çok yüzüyor musun?⟦37⟧Oh ho ho, Müdür Gant!⟦38⟧⟦39⟧
 Göreve hazırım efendim!⟦40⟧Ona niye selam veriyorsunuz, Bay Wright!?⟦41⟧
 @@ 102

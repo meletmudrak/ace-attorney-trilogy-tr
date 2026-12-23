@@ -13,7 +13,7 @@ anladım.⟦24⟧(Demek⟦25⟧ yapayalnızdı⟦26⟧...?)⟦27⟧Senin için �
 savcısın.⟦36⟧Şey...⟦37⟧Ben...⟦38⟧ Seni sevmiyorum.⟦39⟧⟦40⟧
 Kırbacın olmasa sen de küçük bir kızsın!⟦41⟧...!⟦42⟧Usta Maya hiçbir kötülük yapmadı ama sen ona çok kötü davrandın!⟦43⟧ Seni hiç affetmeyeceğim!⟦44⟧⟦45⟧⟦46⟧Ben...⟦47⟧ Ben...⟦48⟧
 ⟦49⟧...!⟦50⟧(Pearls'ün lafları ona dokundu galiba...)⟦51⟧...⟦52⟧...⟦53⟧...⟦54⟧...⟦55⟧Ayyyyy!⟦56⟧⟦57⟧
-Bana niye vuruyorsun!?⟦58⟧
+Bana neden vuruyorsun!?⟦58⟧
 Ben bir şey demedim ki!⟦59⟧Demene gerek yok.⟦60⟧
 Dudağındaki o gülümseme seni ele verdi!⟦61⟧N-Neyse...⟦62⟧ Pearls...?⟦63⟧⟦64⟧Sen Maya'nın yanında
 değil miydin?⟦65⟧
@@ -35,9 +35,9 @@ Delireceğim!⟦19⟧Aaaah!⟦20⟧Bir derdin mi var,⟦21⟧ Pasaklı?⟦22⟧L
 Az kalsın unutuyordum.⟦44⟧Şu küçük kapıdan geçemezsiniz,⟦45⟧ tamam mı?⟦46⟧Şey...⟦47⟧ Üstünde "⟦48⟧Girilmez⟦49⟧" yazanı mı diyorsun?⟦50⟧...⟦51⟧Ben...⟦52⟧ şey...⟦53⟧ oraya çoktan sızdım galiba!⟦54⟧(Uyanıklık mı yapıyor ne...?)⟦55⟧Peki arkasında ne var,⟦56⟧ Pasaklı?⟦57⟧Ha?⟦58⟧ Şey işte...⟦59⟧ bahçe gibi bir bahçe.⟦60⟧Bahçe mi?⟦61⟧Evet.⟦62⟧ Neyse,⟦63⟧ orası şu an inceleniyor,⟦64⟧ uzak durun!⟦65⟧Emretmiyorum,⟦66⟧ rica
 ediyorum,⟦67⟧ dostum!⟦68⟧ Anladın mı?⟦69⟧(Bunun tam tersi denmez mi genelde?)⟦70⟧Hadi,⟦71⟧ sonra görüşürüz!⟦72⟧Eee...⟦73⟧ O bahçeye geçelim mi,⟦74⟧ Phoenix Wright?⟦75⟧(Tabii!⟦76⟧ Başka ne yapacağız?)⟦77⟧(Gumshoe neyi yıkayıp çıkarmayı düşünüyordu, çok merak ettim!)⟦78⟧
 @@ 82
-⟦1⟧Buradan Dusky Köprüsü görünüyor.⟦2⟧ Epey uzun bir köprü,⟦3⟧ değil mi?⟦4⟧20 metre falandır bence.⟦5⟧Uçurum iple, telle geçilmeyecek kadar geniş galiba,⟦6⟧ ha?⟦7⟧Demek ki cinayet gecesinden beri uçurumu iki yönde de geçen olmadı.⟦8⟧⟦9⟧Basit ama sağlam bir çıkarım,⟦10⟧ değil mi,⟦11⟧ Phoenix Wright?⟦12⟧⟦13⟧
+⟦1⟧Buradan Dusky Köprüsü görünüyor.⟦2⟧ Epey uzun bir köprü,⟦3⟧ değil mi?⟦4⟧20 metre falandır bence.⟦5⟧Uçurum iple, telle geçilmeyecek kadar geniş herhalde,⟦6⟧ ha?⟦7⟧Demek ki cinayet gecesinden beri uçurumu iki yönde de geçen olmadı.⟦8⟧⟦9⟧Basit ama sağlam bir çıkarım,⟦10⟧ değil mi,⟦11⟧ Phoenix Wright?⟦12⟧⟦13⟧
 @@ 83
-⟦1⟧Phoenix Wright!⟦2⟧Ne!?⟦3⟧ Hem şu adımla soyadımla seslenmeyi bırakır mısın?⟦4⟧Burası bir zamanlar işlek bir liman mıydı?⟦5⟧Liman mı...?⟦6⟧Evet.⟦7⟧ Şu metal kanca,⟦8⟧ teknelerin bağlandığı bir baba.⟦9⟧Ha,⟦10⟧ o mu.⟦11⟧ Köprüyü tutan tellerden biri ona bağlıydı.⟦12⟧Köprü yanınca bunun teli kopmuş galiba.⟦13⟧(Yani,⟦14⟧ ta burada liman olacak hali yok...)⟦15⟧Bana ukalalık etme,⟦16⟧ Phoenix Wright!⟦17⟧Ama bir şey demedim ki!⟦18⟧
+⟦1⟧Phoenix Wright!⟦2⟧Ne!?⟦3⟧ Hem şu adımla soyadımla seslenmeyi bırakır mısın?⟦4⟧Burası bir zamanlar işlek bir liman mıydı?⟦5⟧Liman mı...?⟦6⟧Evet.⟦7⟧ Şu metal kanca,⟦8⟧ teknelerin bağlandığı bir baba.⟦9⟧Ha,⟦10⟧ o mu.⟦11⟧ Köprüyü tutan tellerden biri ona bağlıydı.⟦12⟧Köprü yanınca bunun teli kopmuş sanırım.⟦13⟧(Yani,⟦14⟧ ta burada liman olacak hali yok...)⟦15⟧Bana ukalalık etme,⟦16⟧ Phoenix Wright!⟦17⟧Ama bir şey demedim ki!⟦18⟧
 @@ 84
 ⟦1⟧Yol boyunca dizilmiş şu Buda heykellerine bak.⟦2⟧Phoenix Wright...⟦3⟧Başrahibenin bu kadar kardeşi mi var sence?⟦4⟧...⟦5⟧Bir dahaki sefere kendisine sorsana.⟦6⟧...Biliyor musun?⟦7⟧
 Soracağım sanırım.⟦8⟧(Özel hayatını kurcaladığın için de sana bir tane patlatır herhalde.)⟦9⟧
@@ -69,14 +69,14 @@ Neden sustun?⟦6⟧Maya...⟦7⟧ Burada eğitim yapıyor olmalıydı.⟦8⟧Am
 ⟦13⟧O tuhaf⟦14⟧ kilit⟦15⟧...?)⟦16⟧(İki gün önce orada
 yoktu.)⟦17⟧(Bu odada⟦18⟧ tuhaf bir hava⟦19⟧ var...)⟦20⟧
 @@ 90
-⟦1⟧Nerede kaldın?⟦2⟧Sen bile buraya bundan hızlı gelirsin sanıyordum,⟦3⟧⟦4⟧ Bay Trite.⟦5⟧S-Savcı Godot!⟦6⟧ Burada olduğunuzu bilmiyordum.⟦7⟧⟦8⟧⟦9⟧Savcı mı?⟦10⟧Bugün duruşmaya niye gelmediniz?⟦11⟧⟦12⟧⟦13⟧Ha...!⟦14⟧⟦15⟧
+⟦1⟧Nerede kaldın?⟦2⟧Sen bile buraya bundan hızlı gelirsin sanıyordum,⟦3⟧⟦4⟧ Bay Trite.⟦5⟧S-Savcı Godot!⟦6⟧ Burada olduğunuzu bilmiyordum.⟦7⟧⟦8⟧⟦9⟧Savcı mı?⟦10⟧Bugün duruşmaya neden gelmediniz?⟦11⟧⟦12⟧⟦13⟧Ha...!⟦14⟧⟦15⟧
 Ben de sana aynısını sorabilirim.⟦16⟧Ha?⟦17⟧ Ama ben...⟦18⟧
 ⟦19⟧Üşütmüştüm,⟦20⟧ o yüzden...⟦21⟧Benim nezleden biraz daha önemli bir işim vardı.⟦22⟧Önemini hayatta anlayamayacağın bir iş.⟦23⟧Yeter!⟦24⟧ Seni tarttım, ne mal olduğunu gördüm.⟦25⟧Sen en berbat cinsten bir savcısın.⟦26⟧ Duruşmadan daha önemli ne olabilir?⟦27⟧...⟦28⟧Kim bu vahşi kısrak,⟦29⟧ Trite?⟦30⟧Bu Bayan von Karma.⟦31⟧ Bugün siz yokken savcılığı o yaptı.⟦32⟧Ha...!⟦33⟧⟦34⟧
 O zaman sana bir borcum var demek.⟦35⟧⟦36⟧ Artık gidebilirsin,⟦37⟧ prenses.⟦38⟧⟦39⟧
 Dizginleri büyükler alıyor.⟦40⟧Sen kendini ne
 sanıyorsun!?⟦41⟧ Bu dava benim...⟦42⟧Hey,⟦43⟧ Tay.⟦44⟧ Haddini bil,⟦45⟧ kes sesini.⟦46⟧
 Senin gibi kadınlara tahammülüm yok.⟦47⟧Bunu bir kere söyleyeceğim,⟦48⟧ Leydi von Kırbaçberg.⟦49⟧⟦50⟧
-Evine dön!⟦51⟧...⟦52⟧Phoeeenix⟦53⟧ Wriiight!⟦54⟧B-Bana niye vuruyorsun!?⟦55⟧⟦56⟧Ha...!⟦57⟧⟦58⟧
+Evine dön!⟦51⟧...⟦52⟧Phoeeenix⟦53⟧ Wriiight!⟦54⟧B-Bana neden vuruyorsun!?⟦55⟧⟦56⟧Ha...!⟦57⟧⟦58⟧
 Sana o kadar kırbaç az bile,⟦59⟧ Trite.⟦60⟧N⟦61⟧-Ne!?⟦62⟧Hâlâ anlamadın,⟦63⟧ değil mi?⟦64⟧Öyle bir şey başlattın ki bir daha asla geri alamazsın, farkında bile değilsin.⟦65⟧(Bugün Godot'da bir
 farklılık var...)⟦66⟧(O maskenin ardında çok güçlü bir şey hissediyorum.)⟦67⟧⟦68⟧(⟦69⟧Öfke⟦70⟧ mi?⟦71⟧
 Yoksa...)⟦72⟧(⟦73⟧Keder⟦74⟧ mi?)⟦75⟧
@@ -88,7 +88,7 @@ eminsiniz?
 Hiç şüphem yok.⟦11⟧Kutsal Mağara'da bir yerde.⟦12⟧ Başka bir yerde olamaz.⟦13⟧...⟦14⟧Dua etmeye başla bence.
 ⟦15⟧O arkadaşın sanığı bir an önce getirsin diye dua et.⟦16⟧(Edgeworth mü?)⟦17⟧Beni iyi dinle,⟦18⟧ Trite.⟦19⟧
 Gitmeden sana tek bir şey söyleyeceğim.⟦20⟧Seni asla kabul etmem.⟦21⟧
-Asla.⟦22⟧...!⟦23⟧Arkadaşlarını daha dikkatli seç,⟦24⟧ Phoenix Wright.⟦25⟧Herkes öyle diyor.⟦26⟧(Başka seçeneğim yok galiba...)⟦27⟧(Şimdilik elimden geleni yapayım.)⟦28⟧
+Asla.⟦22⟧...!⟦23⟧Arkadaşlarını daha dikkatli seç,⟦24⟧ Phoenix Wright.⟦25⟧Herkes öyle diyor.⟦26⟧(Başka seçeneğim yok herhalde...)⟦27⟧(Şimdilik elimden geleni yapayım.)⟦28⟧
 @@ 92
 ⟦1⟧Sence şu sarımsı poster ne,⟦2⟧ Phoenix Wright?⟦3⟧⟦4⟧O poster değil,⟦5⟧ parşömen.⟦6⟧⟦7⟧
 Üstünde bir kadın resmi var, aslında o...⟦8⟧...⟦9⟧Kadın mı?⟦10⟧ Ben burada kadın falan görmüyorum.⟦11⟧(Bu odanın havası geçen seferkinden farklı.)⟦12⟧(Hayır...⟦13⟧ Havası değil,⟦14⟧ kokusu farklı!)⟦15⟧⟦16⟧Bu et sosu!⟦17⟧...⟦18⟧Ne oldu?⟦19⟧Bu parşömen...⟦20⟧ Her yeri⟦21⟧ et sosu⟦22⟧ olmuş!⟦23⟧Ah.⟦24⟧ Evet.⟦25⟧ Mis gibi yemek kokuyor.⟦26⟧Ama et sosu bir sostur.⟦27⟧
@@ -120,7 +120,7 @@ Kesinlikle!⟦15⟧
 ⟦1⟧Önemli bir işiniz varmış, o yüzden mahkemeye gelmemişsiniz,⟦2⟧ ha?⟦3⟧Neydi o iş?
 ⟦4⟧...⟦5⟧Sana bir kere söylemiştim ama hatırlamıyorsun belki.⟦6⟧⟦7⟧Cehennemin dibinden döndüm ben...⟦8⟧Seninle savaşmak için.
 ⟦9⟧Bak,⟦10⟧ Trite...⟦11⟧ Ben çoğu insanın bilmediği bir şey yaşadım.⟦12⟧ Ölümü.⟦13⟧Siz...⟦14⟧ öldünüz mü?⟦15⟧Tabii Cehennem'den iade edilmek zahmetli iş.⟦16⟧⟦17⟧Bütün iç organların tek tek yenilenmesi, ayarlanması...⟦18⟧Eh...⟦19⟧ Modern tıp sayesinde hepimiz uzun uzun yaşıyoruz işte.⟦20⟧Benim gibi biri bile.⟦21⟧Yani...⟦22⟧ O taktığınız maske...?⟦23⟧⟦24⟧⟦25⟧Bu çirkin alet mi?⟦26⟧ Moda diye takmıyorum,⟦27⟧ gözü açılmamış dostum.⟦28⟧Bu olmadan o şaşkın suratını göremem.⟦29⟧⟦30⟧Ben...⟦31⟧ Bilmiyordum...⟦32⟧Gözlerim epey berbat.⟦33⟧Kafamda bu koca gözlük varken bile her şeyi göremiyorum.⟦34⟧⟦35⟧Yine de bu hurdası çıkmış bedeni düzenli bakımla idare ediyorum.⟦36⟧⟦37⟧Üzgünüm,⟦38⟧ ama...⟦39⟧...ölümü yaşadım dediniz. Nasıl olur?⟦40⟧ Ne oldu ki...?⟦41⟧⟦42⟧...⟦43⟧⟦44⟧
-Niye ona sormuyorsun?⟦45⟧Ha?⟦46⟧
+Neden ona sormuyorsun?⟦45⟧Ha?⟦46⟧
 ⟦47⟧B⟦48⟧-Bana mı!?⟦49⟧Evet,⟦50⟧ Trite.⟦51⟧ Sen.⟦52⟧⟦53⟧
 Çok iyi bilmen lazım.⟦54⟧Hayatımın ne zaman bittiğini biliyorsun...⟦55⟧⟦56⟧
 Kimin bitirdiğini de.⟦57⟧E-Eee,⟦58⟧ Phoenix Wright!⟦59⟧ Biliyor musun!?⟦60⟧⟦61⟧⟦62⟧N-Neden bahsettiğini bilmiyorum...⟦63⟧⟦64⟧(Gerçi...⟦65⟧
@@ -131,7 +131,7 @@ Doğrusunu söylemek gerekirse...)⟦66⟧(Hafızamın bir köşesinde bir şey 
 istediniz?⟦6⟧...⟦7⟧İç Tapınak, Dusky Köprüsü'nün bu yanı, ıssız bir ada gibi.⟦8⟧(Rahibe Bikini de öyle demişti.)⟦9⟧⟦10⟧Merak ettim,⟦11⟧ Trite...⟦12⟧Polis bugün burada ne yapıyor, biliyor musun?⟦13⟧...Nasıl yani?⟦14⟧Arıyorlar...⟦15⟧Kaybolan bir çömezin izini arıyor.⟦16⟧K⟦17⟧-⟦18⟧Kayıp⟦19⟧ mı?⟦20⟧Arama ekibinin başıyım,⟦21⟧ o yüzden sana kesin söylüyorum...⟦22⟧Maya Fey⟦23⟧ Dusky Köprüsü'nün⟦24⟧ bu yanında değil.⟦25⟧Ha?⟦26⟧A-Ama bu imkansız!⟦27⟧ O gece buraya geldi...⟦28⟧⟦29⟧⟦30⟧Bir daha söylemem.⟦31⟧⟦32⟧
 Burada olma ihtimali sıfır.⟦33⟧Tek bir yer hariç tabii,⟦34⟧ çok özel bir yer...
 ⟦35⟧(Bir yer mi?⟦36⟧ Neresi o?)⟦37⟧Kutsal⟦38⟧ Mağara⟦39⟧.⟦40⟧ Şu an tam girişindeyiz.⟦41⟧Arama ekibinin bakmadığı bir tek orası kaldı.⟦42⟧(Demek mağaraya daha bakmamışlar...)⟦43⟧⟦44⟧Yalnız içerisi sık sık sıfırın altına düşer,⟦45⟧ haberin olsun.⟦46⟧İçeride olsa bile...
-⟦47⟧...sağ bulunma ihtimali çok düşük.⟦48⟧H⟦49⟧-Hayır!⟦50⟧Yani Maya Fey'i ölüme sen gönderdin,⟦51⟧ Trite!⟦52⟧⟦53⟧Seni aptal!⟦54⟧Madem öyle,⟦55⟧ neden şu an içeride bir arama ekibi yok!?⟦56⟧⟦57⟧Gözünde at gözlüğü var galiba,⟦58⟧ at sırtındaki meleğim.⟦59⟧ Şu koca⟦60⟧ kilidi⟦61⟧, zincirleri görmüyor musun?⟦62⟧Bu bir⟦63⟧ hileli kilit⟦64⟧.⟦65⟧ Açmak için hazırlık yapıyorum.⟦66⟧Eee,⟦67⟧ Trite?⟦68⟧Bir kadın daha senin yüzünden ölüyor.⟦69⟧⟦70⟧"⟦71⟧Bir kadın daha⟦72⟧" mı!?⟦73⟧⟦74⟧
+⟦47⟧...sağ bulunma ihtimali çok düşük.⟦48⟧H⟦49⟧-Hayır!⟦50⟧Yani Maya Fey'i ölüme sen gönderdin,⟦51⟧ Trite!⟦52⟧⟦53⟧Seni aptal!⟦54⟧Madem öyle,⟦55⟧ neden şu an içeride bir arama ekibi yok!?⟦56⟧⟦57⟧Gözünde at gözlüğü var sanırım,⟦58⟧ at sırtındaki meleğim.⟦59⟧ Şu koca⟦60⟧ kilidi⟦61⟧, zincirleri görmüyor musun?⟦62⟧Bu bir⟦63⟧ hileli kilit⟦64⟧.⟦65⟧ Açmak için hazırlık yapıyorum.⟦66⟧Eee,⟦67⟧ Trite?⟦68⟧Bir kadın daha senin yüzünden ölüyor.⟦69⟧⟦70⟧"⟦71⟧Bir kadın daha⟦72⟧" mı!?⟦73⟧⟦74⟧
 Neden bahsediyorsunuz?⟦75⟧Unuttum deme sakın...?⟦76⟧Daha iki yıl önceydi...⟦77⟧⟦78⟧...o talihsiz kadın senin yüzünden öldü.⟦79⟧(Benim yüzümden mi...?)⟦80⟧Kimdi, biliyor musun?⟦81⟧⟦82⟧
 Maya Fey'in ablası!⟦83⟧⟦84⟧
 Evet!⟦85⟧ Mia Fey!⟦86⟧M⟦87⟧-Mia mı!?⟦88⟧Onu sen öldürdün!⟦89⟧H-Hayır,⟦90⟧ öyle olmadı!⟦91⟧⟦92⟧
@@ -222,7 +222,7 @@ Phoenix Wright.⟦30⟧Olaydan beri buraya kimse⟦31⟧⟦32⟧ ulaşamıyordu�
 ⟦1⟧O adamda "Maceranı Kendin Seç" kitaplarından bile çok gizem var,⟦2⟧ dostum.⟦3⟧Evet,⟦4⟧ biliyorum.⟦5⟧
 İnan, çok iyi biliyorum.⟦6⟧Duruşmayı öyle ektiğine
 inanamıyorum,⟦7⟧ hem de izin
-bile almadan.⟦8⟧Normal bir şirkette olsa kesin kovulurdu.⟦9⟧(Hmm...⟦10⟧ Savcılığın bu kadar gevşek olduğunu hiç bilmezdim...)⟦11⟧Yanlış anlama, Phoenix Wright.⟦12⟧ Daha da önemlisi...⟦13⟧⟦14⟧Polisin o adamın sağlık durumundan haberi yok. Sana tuhaf gelmedi mi?⟦15⟧Tabii Cehennem'den iade edilmek zahmetli iş.⟦16⟧⟦17⟧Bütün iç organların tek tek yenilenmesi, ayarlanması...⟦18⟧Eh...⟦19⟧ Modern tıp sayesinde hepimiz uzun uzun yaşıyoruz işte.⟦20⟧Benim gibi biri bile.⟦21⟧Evet.⟦22⟧ Bunu niye herkesten saklıyor?⟦23⟧Bir soru daha var...⟦24⟧Neden bir tek sana söyledi?⟦25⟧(Evet.⟦26⟧ Niye söyledi?)⟦27⟧
+bile almadan.⟦8⟧Normal bir şirkette olsa kesin kovulurdu.⟦9⟧(Hmm...⟦10⟧ Savcılığın bu kadar gevşek olduğunu hiç bilmezdim...)⟦11⟧Yanlış anlama, Phoenix Wright.⟦12⟧ Daha da önemlisi...⟦13⟧⟦14⟧Polisin o adamın sağlık durumundan haberi yok. Sana tuhaf gelmedi mi?⟦15⟧Tabii Cehennem'den iade edilmek zahmetli iş.⟦16⟧⟦17⟧Bütün iç organların tek tek yenilenmesi, ayarlanması...⟦18⟧Eh...⟦19⟧ Modern tıp sayesinde hepimiz uzun uzun yaşıyoruz işte.⟦20⟧Benim gibi biri bile.⟦21⟧Evet.⟦22⟧ Bunu neden herkesten saklıyor?⟦23⟧Bir soru daha var...⟦24⟧Neden bir tek sana söyledi?⟦25⟧(Evet.⟦26⟧ Niye söyledi?)⟦27⟧
 @@ 114
 ⟦1⟧Bir keresinde beni çapraz sorguya çekmişti.⟦2⟧⟦3⟧Evet.⟦4⟧ O bizdik.⟦5⟧ Devlerin kapışması.⟦6⟧Tanığa karşı avukat!⟦7⟧
 Kurnaz taktiklerin, numaraların savaşı.⟦8⟧(Ama tanığın numara yapmaması lazım...)⟦9⟧Yok oluşuna inanamıyorum...⟦10⟧
@@ -233,7 +233,7 @@ Bir tek orası kaldı.⟦5⟧⟦6⟧Orası çok soğukmuş diyorlar.⟦7⟧ Onu 
 ⟦13⟧...Ha?⟦14⟧Çoktan işin başındayız!⟦15⟧ Bilgisayar bile bu kadar hızlı olamaz.⟦16⟧Bay Godot her şeyi hemen ayarladı.⟦17⟧ O adam işini şakaya almıyor.⟦18⟧G⟦19⟧-Godot mu?⟦20⟧Evet.⟦21⟧ Mahkemeye gelmeyen, kahve tiryakisi gizemli adam.⟦22⟧Doğrusu onunla ilgili fikrim tamamen değişti,⟦23⟧ dostum.⟦24⟧⟦25⟧
 @@ 116
 ⟦1⟧Hey,⟦2⟧ sana bir şey diyeyim mi,⟦3⟧ dostum?⟦4⟧
-Hadi,⟦5⟧ merak ettin, biliyorum!⟦6⟧Maggey bana yeni palto alacakmış!⟦7⟧Sahi mi?⟦8⟧ Bu harika!⟦9⟧Evet.⟦10⟧ Son davada ona yardım ettim ya, teşekkür etmek istiyor galiba!⟦11⟧Yani...
+Hadi,⟦5⟧ merak ettin, biliyorum!⟦6⟧Maggey bana yeni palto alacakmış!⟦7⟧Gerçekten mi?⟦8⟧ Bu harika!⟦9⟧Evet.⟦10⟧ Son davada ona yardım ettim ya, teşekkür etmek istiyor galiba!⟦11⟧Yani...
 ⟦12⟧Şu leş gibi,⟦13⟧ ter kokan paçavrayı nihayet atabilirim!⟦14⟧⟦15⟧⟦16⟧Yani,⟦17⟧ o paltonun senin için hiç mi özel bir anlamı yok...?⟦18⟧Bir de onu sana Almanya'dan postalamak için o kadar uğraştım...⟦19⟧...⟦20⟧Ah,⟦21⟧ şey,⟦22⟧ emekli olunca ona çok iyi bakacağım,⟦23⟧ efendim.⟦24⟧
 @@ 117
 ⟦1⟧Kız cinayet gecesinden beri burada mahsur kalmış.⟦2⟧⟦3⟧Sana Maya'yla ilgili bir şey söyledi mi?⟦4⟧Bana söylemedi...
@@ -259,7 +259,7 @@ Phoenix Wright!⟦13⟧(Niye bütün savcılar beni diri diri yakmak istiyor...?
 ⟦6⟧Vay!⟦7⟧ Ne güzellik,⟦8⟧ ha?⟦9⟧Gaarrr!⟦10⟧O uzun sessizlik de neydi,⟦11⟧ Pasaklı!?⟦12⟧⟦13⟧...⟦14⟧ ...⟦15⟧ ...⟦16⟧ ...⟦17⟧⟦18⟧
 Broşu da çok güzelmiş.⟦19⟧⟦20⟧Gaarrr!⟦21⟧(Gumshoe iltifat etmeyi Franziska'nın kırbacından hızlı öğrenmeli.)⟦22⟧
 @@ 123
-⟦1⟧Bay Edgeworth'u bir yıla yakındır görmüyorum.⟦2⟧ Ne uzun zaman!⟦3⟧Yurt dışına niye taşındı, biliyor musun?⟦4⟧Bilmem.⟦5⟧ Havalı görünmek için herhalde.⟦6⟧Ha?⟦7⟧Yurt dışında araştırma yaptım demenin bir ağırlığı var.⟦8⟧⟦9⟧Ben de Paris'teki görevimi bir bitireyim,⟦10⟧ bana Mösyö Gumchaussure diyeceksiniz.⟦11⟧⟦12⟧...⟦13⟧İnsanlar Edgeworth'u hiç anlamıyor,⟦14⟧ değil mi?⟦15⟧Kendisiyle ilgili hiçbir şey anlatmıyor, suç onda.⟦16⟧
+⟦1⟧Bay Edgeworth'u bir yıla yakındır görmüyorum.⟦2⟧ Ne uzun zaman!⟦3⟧Yurt dışına neden taşındı, biliyor musun?⟦4⟧Bilmem.⟦5⟧ Havalı görünmek için herhalde.⟦6⟧Ha?⟦7⟧Yurt dışında araştırma yaptım demenin bir ağırlığı var.⟦8⟧⟦9⟧Ben de Paris'teki görevimi bir bitireyim,⟦10⟧ bana Mösyö Gumchaussure diyeceksiniz.⟦11⟧⟦12⟧...⟦13⟧İnsanlar Edgeworth'u hiç anlamıyor,⟦14⟧ değil mi?⟦15⟧Kendisiyle ilgili hiçbir şey anlatmıyor, suç onda.⟦16⟧
 @@ 124
 ⟦1⟧Hey,⟦2⟧ bak.⟦3⟧ Avukat rozetim.⟦4⟧Ha ha.⟦5⟧ İyiydi,⟦6⟧ dostum.⟦7⟧
 Şu küçük rozetinle beni hep güldürüyorsun.⟦8⟧Ama gerçek erkek...⟦9⟧
@@ -282,7 +282,7 @@ O kadar çok yiyorum ki paltom bile--⟦10⟧Aaah!⟦11⟧Et sosuyla ilgili boş
 @@ 130
 ⟦1⟧Olay yerinin bu fotoğrafına ne diyorsun...?⟦2⟧⟦3⟧Çok ürkütücü...⟦4⟧ Katilin kafadan sorunu var, tek diyeceğim bu.⟦5⟧Ama o Shichishito denen şey cinayet silahı bile değilmiş.⟦6⟧⟦7⟧O zaman biri onu niye kurbana öyle saplasın?⟦8⟧⟦9⟧(İşte çözmemiz gereken bilmece bu...)⟦10⟧
 @@ 131
-⟦1⟧Bugün mahkeme sirk gibiydi.⟦2⟧Hep şu küçük çizim yüzünden.⟦3⟧Kendimi tekrarlamak istemem ama...⟦4⟧...arkadaşlarını daha dikkatli seç,⟦5⟧ Phoenix Wright.⟦6⟧Tamam,⟦7⟧ Larry biraz uçuk, biliyorum...⟦8⟧...ama Iris'e sahiden yardım etmek istiyor.⟦9⟧ Eminim.⟦10⟧Bunu boşuna ortaya çıkarmadı.⟦11⟧Sen içten lokum gibi yumuşacıksın.⟦12⟧⟦13⟧
+⟦1⟧Bugün mahkeme sirk gibiydi.⟦2⟧Hep şu küçük çizim yüzünden.⟦3⟧Kendimi tekrarlamak istemem ama...⟦4⟧...arkadaşlarını daha dikkatli seç,⟦5⟧ Phoenix Wright.⟦6⟧Tamam,⟦7⟧ Larry biraz uçuk, biliyorum...⟦8⟧...ama Iris'e gerçekten yardım etmek istiyor.⟦9⟧ Eminim.⟦10⟧Bunu boşuna ortaya çıkarmadı.⟦11⟧Sen içten lokum gibi yumuşacıksın.⟦12⟧⟦13⟧
 İkiniz de öylesiniz.⟦14⟧
 @@ 132
 ⟦1⟧Bu, Dusky Köprüsü'nün orada bulundu,⟦2⟧ değil mi?⟦3⟧O ressam herif öyle

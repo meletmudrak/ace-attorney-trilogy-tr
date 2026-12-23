@@ -110,7 +110,7 @@ vurup güveninizi boşa
 ⟦1⟧Müşterinizle aranızdaki
 güven mi...?⟦2⟧Hizmetimi hızlı ve eksiksiz sunarım.⟦3⟧Karşılığında müşterilerim de benim ve kimliğim konusunda ağzı sıkı olur,⟦4⟧ buna güvenirim.⟦5⟧Suikastçının da müşterinin de yerine getirmesi gereken rolü ve görevleri vardır.⟦6⟧Kusura bakmayın,⟦7⟧ az önce söylediğiniz bir şey aklıma takıldı.⟦8⟧Müşteriniz "kuralları çiğnemiş", öyle dediniz...⟦9⟧Başkasına iftira atan, insanların en kötüsüdür.⟦10⟧O yüzden mi ona ihanet edebiliyorsunuz?⟦11⟧Rolünü anlamayan bir müşteriyle aramda güven olmaz.⟦12⟧(Şansıma bak...⟦13⟧ Vicdanlı suikastçı.⟦14⟧
 Kimin aklına gelirdi...?)⟦15⟧Evet,⟦16⟧ millet.⟦17⟧⟦18⟧
-Ne demek istediğimi anlıyor musunuz?⟦19⟧(Bu dava gittikçe güzelleşiyor!)⟦20⟧Anlamıyorsanız maalesef devam edemeyiz...⟦21⟧⟦22⟧Herkes anladı bence.⟦23⟧ Sahiden.⟦24⟧⟦25⟧O hâlde...⟦26⟧Artık istediğiniz bilgiyi vermeye hazırım.⟦27⟧Güvene her şeyden çok önem verdiğinizi çok iyi anladık.⟦28⟧ Hazırız bence.⟦29⟧...Mükemmel.⟦30⟧
+Ne demek istediğimi anlıyor musunuz?⟦19⟧(Bu dava gittikçe güzelleşiyor!)⟦20⟧Anlamıyorsanız maalesef devam edemeyiz...⟦21⟧⟦22⟧Herkes anladı bence.⟦23⟧ Gerçekten.⟦24⟧⟦25⟧O hâlde...⟦26⟧Artık istediğiniz bilgiyi vermeye hazırım.⟦27⟧Güvene her şeyden çok önem verdiğinizi çok iyi anladık.⟦28⟧ Hazırız bence.⟦29⟧...Mükemmel.⟦30⟧
 @@ 35
 ⟦1⟧Bu bana biraz tuhaf geldi...⟦2⟧Yani,⟦3⟧ bize müşterinizin
 adını söylemek üzeresiniz.⟦4⟧Bu onun için çok kötü olmaz mı?⟦5⟧Benim için fark etmez.⟦6⟧Bu müşteri zaten⟦7⟧
@@ -214,11 +214,11 @@ Hizmetinizden yararlanmayacağım!⟦12⟧ ASLA!⟦13⟧...⟦14⟧(Niye herkes 
 Daha odaya girmeden önce biliyordu.⟦4⟧Müşterilerim her an ne olup bittiğini tam olarak bilir.⟦5⟧(Acaba bu sahiden
 doğru mu...)⟦6⟧Tuhaf...⟦7⟧...?⟦8⟧
 @@ 53
-⟦1⟧Sizce müşteriniz bunu niye yaptı?⟦2⟧"Niye" derken neyi kastediyorsunuz?⟦3⟧Yani olay yerini kurcalamak epey riskli.⟦4⟧⟦5⟧Hem cinayet ısmarlayan biri niye kalkıp olay yerine gitsin ki?⟦6⟧Hmm,⟦7⟧ bu doğru.⟦8⟧Herhalde Bay Engarde'a tuzak kurmak için.⟦9⟧Öyleyse niye bunu da sizden istemedi...?⟦10⟧⟦11⟧Ne yazık ki o olmaz.⟦12⟧⟦13⟧Ha?⟦14⟧Benim işim öldürmek.⟦15⟧ O kadar.⟦16⟧ Bir de kartvizitimi bırakmak,⟦17⟧ tabii.⟦18⟧Kartvizit, müşterilerim suçlanmasın diyedir.⟦19⟧
+⟦1⟧Sizce müşteriniz bunu neden yaptı?⟦2⟧"Niye" derken neyi kastediyorsunuz?⟦3⟧Yani olay yerini kurcalamak epey riskli.⟦4⟧⟦5⟧Hem cinayet ısmarlayan biri neden kalkıp olay yerine gitsin ki?⟦6⟧Hmm,⟦7⟧ bu doğru.⟦8⟧Herhalde Bay Engarde'a tuzak kurmak için.⟦9⟧Öyleyse neden bunu da sizden istemedi...?⟦10⟧⟦11⟧Ne yazık ki o olmaz.⟦12⟧⟦13⟧Ha?⟦14⟧Benim işim öldürmek.⟦15⟧ O kadar.⟦16⟧ Bir de kartvizitimi bırakmak,⟦17⟧ tabii.⟦18⟧Kartvizit, müşterilerim suçlanmasın diyedir.⟦19⟧
 Onları korumak görevimdir.⟦20⟧Hmm...⟦21⟧İntikam için olsa bile suçu başkasına yıkmak...⟦22⟧⟦23⟧
 @@ 54
 ⟦1⟧İfadeniz bu kadar mı?⟦2⟧Evet.⟦3⟧ Bir daha da kürsüye çağrılmam umarım...⟦4⟧"Bir daha" mı ...?⟦5⟧ Yani devam etmeyi mi düşünüyorsunuz?⟦6⟧⟦7⟧Mecburum.⟦8⟧ Yerime geçecek,⟦9⟧ dördüncü De Killer olacak birini daha bulamadım.⟦10⟧Aslında ...⟦11⟧ yeni bir hayata ne dersiniz,⟦12⟧ Sayın Avukat...?⟦13⟧Efendim?⟦14⟧Ah,⟦15⟧ yok yok yok!⟦16⟧ Ben böyle iyiyim!⟦17⟧
-Sahiden!⟦18⟧...⟦19⟧
+Gerçekten!⟦18⟧...⟦19⟧
 ⟦20⟧Gerçekten mi...?⟦21⟧(Acaba Yargıç şimdi beni nasıl biri sanıyor...)⟦22⟧
 @@ 55
 ⟦1⟧İfade verdiğiniz için çok teşekkür ederiz,⟦2⟧ Bay de Killer.⟦3⟧Bu tavır da ne demek oluyor?⟦4⟧Adrian Andrews kurbanın odasına girdiğinde⟦5⟧
@@ -248,17 +248,17 @@ Peki,⟦93⟧ Bay Wright,⟦94⟧ çapraz sorgunuz lütfen.⟦95⟧⟦96⟧
 ⟦1⟧Bir hafta önce mi?⟦2⟧ Emin
 misiniz?⟦3⟧Evet,⟦4⟧ gayet eminim.⟦5⟧Tabii benim de yapmam gereken hazırlıklar vardı...⟦6⟧⟦7⟧⟦8⟧Ancak yetiştirebildim.⟦9⟧Hizmetimi istediğinizde bunu aklınızda tutun lütfen,⟦10⟧ Sayın Avukat.⟦11⟧⟦12⟧Lütfen...⟦13⟧ yeter...⟦14⟧Neyse,⟦15⟧ bu seferki müşterim kesin bir tarih ve saat vermişti.⟦16⟧(Kesin bir tarih ve saat mi...?)⟦17⟧
 @@ 67
-⟦1⟧Niye özellikle o gece diye sordunuz mu?⟦2⟧Hayır.⟦3⟧Müşterimin bütün şartlarını yerine getirmeye çalışırım.⟦4⟧Ama sebebine gelince,⟦5⟧ sadece tahminde bulunabilirim.⟦6⟧(Şüpheleriniz,⟦7⟧ ha?)⟦8⟧
+⟦1⟧Neden özellikle o gece diye sordunuz mu?⟦2⟧Hayır.⟦3⟧Müşterimin bütün şartlarını yerine getirmeye çalışırım.⟦4⟧Ama sebebine gelince,⟦5⟧ sadece tahminde bulunabilirim.⟦6⟧(Şüpheleriniz,⟦7⟧ ha?)⟦8⟧
 ⟦9⟧
 @@ 68
-⟦1⟧Neymiş bu "tahmininiz"?⟦2⟧ Müşteriniz niye o geceyi istedi...?⟦3⟧Eminim hepsi⟦4⟧ ayı içindi.⟦5⟧⟦6⟧Ayı mı...?⟦7⟧Müşterim bana ondan söz etti.⟦8⟧"Juan Corrida'nın odasında⟦9⟧ ayı şeklinde bir biblo olacak, eminim."⟦10⟧⟦11⟧"Onu benim için almanı istiyorum."⟦12⟧(Şu ayı bulmacasından bahsediyor herhalde...)⟦13⟧O biblonun içinde bir⟦14⟧
+⟦1⟧Neymiş bu "tahmininiz"?⟦2⟧ Müşteriniz neden o geceyi istedi...?⟦3⟧Eminim hepsi⟦4⟧ ayı içindi.⟦5⟧⟦6⟧Ayı mı...?⟦7⟧Müşterim bana ondan söz etti.⟦8⟧"Juan Corrida'nın odasında⟦9⟧ ayı şeklinde bir biblo olacak, eminim."⟦10⟧⟦11⟧"Onu benim için almanı istiyorum."⟦12⟧(Şu ayı bulmacasından bahsediyor herhalde...)⟦13⟧O biblonun içinde bir⟦14⟧
 intihar notu⟦15⟧ vardı.⟦16⟧Tabii kurban onu otel odasına da getirmişti.⟦17⟧⟦18⟧Sonuçta basın toplantısında notu herkese açıklayacaktı.⟦19⟧⟦20⟧Doğru.⟦21⟧İşi o gece yapmasaydım⟦22⟧o ayı biblosunun nerede
 olduğunu bilemezdim...⟦23⟧(Anlıyorum...)⟦24⟧Peki,⟦25⟧ Bay Wright?⟦26⟧
 Az önceki ifade önemli miydi?⟦27⟧
 ⟦28⟧
 @@ 69
 ⟦1⟧Az önceki ifade bir şeyi ortaya çıkardı.⟦2⟧Ve o da şu...⟦3⟧"Müşteri" ayı biblosunun
-sırrını biliyordu!⟦4⟧...⟦5⟧...⟦6⟧Ha ...?⟦7⟧ Niye herkes bu kadar sessiz...?⟦8⟧⟦9⟧⟦10⟧Bay Wright.⟦11⟧ Onu hepimiz zaten biliyorduk sanırım.⟦12⟧Ö⟦13⟧-Ha,⟦14⟧ sahi mi?⟦15⟧Tanık,⟦16⟧ lütfen ifadenize
+sırrını biliyordu!⟦4⟧...⟦5⟧...⟦6⟧Ha ...?⟦7⟧ Neden herkes bu kadar sessiz...?⟦8⟧⟦9⟧⟦10⟧Bay Wright.⟦11⟧ Onu hepimiz zaten biliyorduk sanırım.⟦12⟧Ö⟦13⟧-Ha,⟦14⟧ gerçekten mi?⟦15⟧Tanık,⟦16⟧ lütfen ifadenize
 devam edin.⟦17⟧
 @@ 70
 ⟦1⟧(De Killer'ın dediği akla yatkın ama...)⟦2⟧⟦3⟧(Sonuçta sadece onun tahmini...)⟦4⟧⟦5⟧Hayır,⟦6⟧ Sayın Yargıç.⟦7⟧ Bence
@@ -283,11 +283,11 @@ burada kime yardım etmeye
 çalışıyorum...?)⟦19⟧Sakin ol,⟦20⟧ Phoenix.⟦21⟧⟦22⟧
 İyice düşün, rahatla.⟦23⟧Pekala,⟦24⟧ tanık lütfen devam etsin.⟦25⟧
 @@ 77
-⟦1⟧Müşterileriyle niye görüştüğü önemli değil.⟦2⟧ Ben onu sormadım zaten.⟦3⟧Tanık,⟦4⟧ lütfen sorularımı geçiştirmeyin!⟦5⟧N⟦6⟧-Ne demek istiyorsunuz?⟦7⟧Sorum şuydu: "Adrian Andrews'la sahiden yüz yüze görüştünüz mü?"⟦8⟧Söyledim ya,⟦9⟧ Bay Wright.⟦10⟧ Görüştüm.⟦11⟧O beyefendiye ancak yüz yüze konuşunca güvenmeye başladım.⟦12⟧İşte o zaman dedim ki:⟦13⟧ "Bu kişi güvenilir bir müşteri."⟦14⟧Hmm...⟦15⟧ Yüz yüze konuşmak başkadır derler, doğruymuş.⟦16⟧Peki,⟦17⟧ Bay Wright?⟦18⟧
+⟦1⟧Müşterileriyle neden görüştüğü önemli değil.⟦2⟧ Ben onu sormadım zaten.⟦3⟧Tanık,⟦4⟧ lütfen sorularımı geçiştirmeyin!⟦5⟧N⟦6⟧-Ne demek istiyorsunuz?⟦7⟧Sorum şuydu: "Adrian Andrews'la sahiden yüz yüze görüştünüz mü?"⟦8⟧Söyledim ya,⟦9⟧ Bay Wright.⟦10⟧ Görüştüm.⟦11⟧O beyefendiye ancak yüz yüze konuşunca güvenmeye başladım.⟦12⟧İşte o zaman dedim ki:⟦13⟧ "Bu kişi güvenilir bir müşteri."⟦14⟧Hmm...⟦15⟧ Yüz yüze konuşmak başkadır derler, doğruymuş.⟦16⟧Peki,⟦17⟧ Bay Wright?⟦18⟧
 Az önceki ifade önemli miydi?⟦19⟧
 ⟦20⟧
 @@ 78
-⟦1⟧(Az önce yanlış duymadıysam...)⟦2⟧(Onu yakaladım galiba.)⟦3⟧Sayın Yargıç.⟦4⟧ Bence az önceki söz son derece önemliydi.⟦5⟧Ha?⟦6⟧ Gerçekten mi?⟦7⟧Öyleyse...⟦8⟧Tanık,⟦9⟧ lütfen az önce dediğinizi ifadenize ekleyin.⟦10⟧Pekâlâ.⟦11⟧
+⟦1⟧(Az önce yanlış duymadıysam...)⟦2⟧(Onu yakaladım sanırım.)⟦3⟧Sayın Yargıç.⟦4⟧ Bence az önceki söz son derece önemliydi.⟦5⟧Ha?⟦6⟧ Gerçekten mi?⟦7⟧Öyleyse...⟦8⟧Tanık,⟦9⟧ lütfen az önce dediğinizi ifadenize ekleyin.⟦10⟧Pekâlâ.⟦11⟧
 @@ 79
 ⟦1⟧(Bir şey vardı, o kadar emindim ki ...⟦2⟧ ama ne olduğunu çıkaramıyorum...)⟦3⟧Hmm,⟦4⟧ demek o kadar da
 önemli değilmiş.⟦5⟧Pekâlâ.⟦6⟧Phoenix.⟦7⟧E⟦8⟧-Efendim?⟦9⟧Az önce ne duydun?⟦10⟧Şey...⟦11⟧Kulaklarını aç da dikkat et,⟦12⟧ Phoenix.⟦13⟧ Söylediklerini kaçırıyorsun!⟦14⟧(Şey...⟦15⟧ Bir şey mi kaçırdım acaba...?)⟦16⟧Tanık,⟦17⟧ lütfen ifadenize devam

@@ -10,12 +10,12 @@ gerektiriyor; böylece etkin⟦12⟧düğümlerdeki veri iletimi
 kaynak koda göre⟦13⟧ doğru
 paketlenebiliyor.⟦14⟧...Elbette.⟦15⟧Durum maalesef böyle.⟦16⟧
 Siz iyi insanlar hepsini anladınız mı?⟦17⟧⟦18⟧Zerre kadar anlamadım!⟦19⟧
-Neydi o abuk sabuk laflar?⟦20⟧Aynen programcımın açıkladığı gibi.⟦21⟧(Yanlış kanıtı seçtim galiba.)⟦22⟧Glen'in çok arkadaşı vardı,⟦23⟧
+Neydi o abuk sabuk laflar?⟦20⟧Aynen programcımın açıkladığı gibi.⟦21⟧(Yanlış kanıtı seçtim sanırım.)⟦22⟧Glen'in çok arkadaşı vardı,⟦23⟧
 Bay Wright.⟦24⟧
 @@ 84
 ⟦1⟧Furio Tigre,⟦2⟧ nam-ı diğer "Kaplan",⟦3⟧ "Tender Lender" diye bir tefeci bürosunun patronu.⟦4⟧Bay Elg öldürüldüğü gün
 bu adamla
-buluşmuş.⟦5⟧Bir tefeci onunla borcundan başka ne konuşur!⟦6⟧⟦7⟧⟦8⟧Hayııır⟦9⟧ııır!⟦10⟧Glen'in kumar yüzünden epey borcu vardı, doğru.⟦11⟧Yaklaşık 100.000 dolar,⟦12⟧ galiba.⟦13⟧(⟦14⟧100.000 dolar mı⟦15⟧?⟦16⟧ Ah!)⟦17⟧Ama piyangoyu kazanmış diye duydum,⟦18⟧ borcunu ödemiştir herhalde.⟦19⟧(Keşke o şansın birazı Maggey'ye de uğrasaydı.)⟦20⟧Tamam...⟦21⟧...Demek adamın şansı döndü, piyango ona çıktı.⟦22⟧Ya kazanmasaydı?⟦23⟧Peki kazanmasaydı ne yapacaktı?
+buluşmuş.⟦5⟧Bir tefeci onunla borcundan başka ne konuşur!⟦6⟧⟦7⟧⟦8⟧Hayııır⟦9⟧ııır!⟦10⟧Glen'in kumar yüzünden epey borcu vardı, doğru.⟦11⟧Yaklaşık 100.000 dolar,⟦12⟧ herhalde.⟦13⟧(⟦14⟧100.000 dolar mı⟦15⟧?⟦16⟧ Ah!)⟦17⟧Ama piyangoyu kazanmış diye duydum,⟦18⟧ borcunu ödemiştir herhalde.⟦19⟧(Keşke o şansın birazı Maggey'ye de uğrasaydı.)⟦20⟧Tamam...⟦21⟧...Demek adamın şansı döndü, piyango ona çıktı.⟦22⟧Ya kazanmasaydı?⟦23⟧Peki kazanmasaydı ne yapacaktı?
 ⟦24⟧Şey...⟦25⟧
 Bunu söylemek kolay değil ama...⟦26⟧⟦27⟧Borcunu yetenekleriyle ödeyeceğini söyledi.⟦28⟧"⟦29⟧Yeteneklerini⟦30⟧" mi?⟦31⟧Herhalde⟦32⟧ programlamayı⟦33⟧ kastediyordu.⟦34⟧H-Hangi bilgisayar programı 100.000 dolar eder ki!?⟦35⟧⟦36⟧...⟦37⟧Siz iyi insanlar artık gitseniz de ben işime dönsem.⟦38⟧
 @@ 85

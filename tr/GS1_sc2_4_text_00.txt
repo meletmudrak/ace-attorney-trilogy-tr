@@ -2,7 +2,7 @@
 ⟦1⟧
 ⟦2⟧19 Ekim, 15:27
 Wright & Co. Hukuk Bürosu⟦3⟧Ramak kalmıştı,⟦4⟧
-değil mi, Mia?⟦5⟧Sahi mi? Yazık,⟦6⟧ kaçırdığım için üzgünüm.⟦7⟧⟦8⟧?⟦9⟧M-⟦10⟧Maya!⟦11⟧Eee,⟦12⟧ ne oldu?⟦13⟧Kimin yaptığını biliyorum galiba.⟦14⟧Şimdi tek eksiğim bir sebep...⟦15⟧
+değil mi, Mia?⟦5⟧Cidden mi? Yazık,⟦6⟧ kaçırdığım için üzgünüm.⟦7⟧⟦8⟧?⟦9⟧M-⟦10⟧Maya!⟦11⟧Eee,⟦12⟧ ne oldu?⟦13⟧Kimin yaptığını biliyorum sanırım.⟦14⟧Şimdi tek eksiğim bir sebep...⟦15⟧
 ve kanıt.⟦16⟧Vay!⟦17⟧ Aferin, Nick!⟦18⟧"İlk duruşma" sistemine
 göre yarın elimizdeki
 son gün.⟦19⟧"İlk duruşma"...?⟦20⟧
@@ -24,14 +24,14 @@ vaktimiz yok!⟦26⟧
 ⟦1⟧Mia'nın sevdiği eski bir
 filmin afişi.⟦2⟧Ben de izlesem mi diyordum.⟦3⟧Sonra fark ettim, afişte filmin adı yazmıyor.⟦4⟧
 @@ 6
-⟦1⟧Anlamıyorum, Maya.⟦2⟧Bay Hammer niye Çelik Samuray kostümünü çalsın?⟦3⟧Ne!?⟦4⟧ Yani ⟦5⟧Bay Hammer
+⟦1⟧Anlamıyorum, Maya.⟦2⟧Bay Hammer neden Çelik Samuray kostümünü çalsın?⟦3⟧Ne!?⟦4⟧ Yani ⟦5⟧Bay Hammer
 kostümü giyiyordu⟦6⟧ demek!?⟦7⟧Evet!⟦8⟧A-Ama Bay Hammer⟦9⟧⟦10⟧ kurbandı⟦11⟧, Nick!⟦12⟧Niye onu çalmak için uğraşsın ki?⟦13⟧Bulmamız gereken de bu.⟦14⟧
 @@ 7
 ⟦1⟧Yönetmenin ifadesinde
 ne oldu?⟦2⟧Yapımcı ve yönetmenin
 ikisinin de karavanda
 olduğu çok açık.⟦3⟧Hmm...⟦4⟧Yani katil
-onlardan biri olmalı!⟦5⟧Sahi mi!?⟦6⟧ Niye?⟦7⟧Çünkü asıl cinayet yeri
+onlardan biri olmalı!⟦5⟧Cidden mi!?⟦6⟧ Niye?⟦7⟧Çünkü asıl cinayet yeri
 ⟦8⟧İkinci Stüdyo⟦9⟧... o karavanın
 olduğu yer!⟦10⟧Ne⟦11⟧eee⟦12⟧e!?⟦13⟧(Hmm... Maya hep bu kadar
 heyecanlı mıydı?)⟦14⟧
@@ -61,7 +61,7 @@ olduğunu kim tahmin ederdi!)⟦2⟧(Ama niye çalmış?⟦3⟧
 Çözmem gereken bu.)⟦4⟧...?⟦5⟧
 @@ 12
 ⟦1⟧Keşke benim de bir Samuray Mızrağım olsaydı!⟦2⟧Düşünsene, canım
-istediği kadar dürterdim!⟦3⟧Ben mi!?⟦4⟧ Niye ben!?⟦5⟧
+istediği kadar dürterdim!⟦3⟧Ben mi!?⟦4⟧ Neden ben!?⟦5⟧
 @@ 13
 ⟦1⟧Üzgünüm, bunun bunu
 çözmemize nasıl yardımcı
@@ -157,7 +157,7 @@ bile yiyebiliriz bence.⟦14⟧...⟦15⟧Yersen ölürsün.⟦16⟧Oh!⟦17⟧ 
 @@ 25
 ⟦1⟧Stüdyoların ana girişi.⟦2⟧Dışarıda nöbet tutan bir polis vardır herhalde.⟦3⟧
 @@ 26
-⟦1⟧Stüdyonun minibüsü galiba.⟦2⟧Film ekipmanı taşıyorlardır bununla.⟦3⟧
+⟦1⟧Stüdyonun minibüsü sanırım.⟦2⟧Film ekipmanı taşıyorlardır bununla.⟦3⟧
 @@ 27
 ⟦1⟧Güvenlik kulübesi.⟦2⟧Bayan Oldbag abur cubura bayılıyor anlaşılan. Masada bir dağ kadar var.⟦3⟧Güvenlik kameralarını çalıştıran bilgisayarı görüyorum.⟦4⟧
 @@ 28
@@ -174,7 +174,7 @@ musunuz?⟦7⟧Kusura bakma, stüdyodakiler onu konuşmamı istemiyor.⟦8⟧
 @@ 31
 ⟦1⟧Peki yönetmen Sal Manella?⟦2⟧Sal?⟦3⟧ Yumuşak--paspas.
 Vasquez ne derse onu
-yapar.⟦4⟧Ona çöp gibi davranıyor ama galiba hoşuna gidiyor.⟦5⟧Ha?⟦6⟧ Niye biri çöp gibi davranılmaktan hoşlansın?⟦7⟧Hiç mantıklı değil,
+yapar.⟦4⟧Ona çöp gibi davranıyor ama herhalde hoşuna gidiyor.⟦5⟧Ha?⟦6⟧ Niye biri çöp gibi davranılmaktan hoşlansın?⟦7⟧Hiç mantıklı değil,
 değil mi, Nick?⟦8⟧Şey...⟦9⟧
 ⟦10⟧Hayır, hayır değil, Maya.⟦11⟧
 @@ 32
@@ -323,7 +323,7 @@ aa⟦14⟧aa⟦15⟧aa⟦16⟧aaaah!⟦17⟧Hayır ⟦18⟧hayır hayır!⟦19�
 Do⟦20⟧kun⟦21⟧ma!⟦22⟧Ii⟦23⟧ii⟦24⟧k!⟦25⟧Ah, pardon, dostum.⟦26⟧Seni korkutmak
 istemedim.⟦27⟧K-Korkutmak istemedin mi...?⟦28⟧ Neredeyse kalp krizi geçiriyordum!⟦29⟧⟦30⟧⟦31⟧He he.⟦32⟧
 Bazen biraz dramatik
-olabiliyorum...⟦33⟧İçimdeki oyuncu bu galiba...⟦34⟧("Dramatik" ha...)⟦35⟧Ehem.⟦36⟧Neyse, şu masadaki
+olabiliyorum...⟦33⟧İçimdeki oyuncu bu herhalde...⟦34⟧("Dramatik" ha...)⟦35⟧Ehem.⟦36⟧Neyse, şu masadaki
 tabağı incelemeye geldim.⟦37⟧Dur, uyku hapı mı
 arıyorsun?⟦38⟧Evet, dostum.⟦39⟧ Onun izlerini.⟦40⟧
 @@ 53
@@ -454,7 +454,7 @@ birkaç sıradan takım elbise
 var.⟦2⟧Bunlar kendi kıyafetleri
 olmalı.⟦3⟧
 @@ 76
-⟦1⟧Kilitli.⟦2⟧Pencereyi pek açmıyor galiba.⟦3⟧Dışı da biraz tozlu.⟦4⟧
+⟦1⟧Kilitli.⟦2⟧Pencereyi pek açmıyor herhalde.⟦3⟧Dışı da biraz tozlu.⟦4⟧
 @@ 77
 ⟦1⟧Masanın üzerinde bir
 atıştırmalık kutusu var.⟦2⟧ Bunları çalışanlara
@@ -478,7 +478,7 @@ toplamadım.⟦4⟧
 ⟦1⟧Size Bay Hammer'ı soracaktım...⟦2⟧Evet?⟦3⟧Cinayet günü İkinci
 Stüdyo'ya gitmiş.⟦4⟧Ha?⟦5⟧ Birinci Stüdyo'ya
 gittiğini sanıyordum?⟦6⟧Çelik Samuray kostümünü
-de çalmış!⟦7⟧Ne!?⟦8⟧Bay Hammer niye böyle bir şey yapsın?⟦9⟧...⟦10⟧Ah...⟦11⟧O halde söylenti doğru
+de çalmış!⟦7⟧Ne!?⟦8⟧Bay Hammer neden böyle bir şey yapsın?⟦9⟧...⟦10⟧Ah...⟦11⟧O halde söylenti doğru
 olmalı.⟦12⟧Hangi söylenti?⟦13⟧Şey.⟦14⟧ O yapımcı Bayan
 Vasquez'in Hammer üzerinde
 bir tür hakimiyeti varmış.⟦15⟧Elinde onunla ilgili bir
@@ -524,7 +524,7 @@ değiştirecekmiş.⟦7⟧Artık çocuk programı
 yapmayacaklar.⟦8⟧N-Ne!?⟦9⟧ Niye!?⟦10⟧⟦11⟧⟦12⟧Bilmiyorum.⟦13⟧Üzücü ama Global Stüdyoları
 böyle karar verdi.⟦14⟧
 @@ 86
-⟦1⟧Niye artık çocuk programı yapmayacaklar?⟦2⟧Stüdyonun büyükleri artık
+⟦1⟧Neden artık çocuk programı yapmayacaklar?⟦2⟧Stüdyonun büyükleri artık
 Çelik Samuray'ı
 istemiyor.⟦3⟧Olanların hepsini
 unutmak istiyorlar.⟦4⟧Sessizlik istiyorlar,
@@ -559,7 +559,7 @@ unutmak istiyorlar.⟦5⟧Her şeyin sessiz kalmasını
 istiyorlar.⟦6⟧
 @@ 91
 ⟦1⟧Yani bu fotoğraf baştan beri
-Bay Hammer'dı demek?⟦2⟧Öyle görünüyor.⟦3⟧Bay Hammer niye böyle bir şey yapsın?⟦4⟧
+Bay Hammer'dı demek?⟦2⟧Öyle görünüyor.⟦3⟧Bay Hammer neden böyle bir şey yapsın?⟦4⟧
 @@ 92
 ⟦1⟧O ne?⟦2⟧Boş bir uyku hapı
 şişesi.⟦3⟧Üzerinde Bay Hammer'ın
@@ -600,7 +600,7 @@ imiş.⟦3⟧
 @@ 100
 ⟦1⟧Bu güvenlik kamerası kapıdan
 geçen herkesin fotoğrafını
-çekiyor.⟦2⟧Bugün kapalı galiba.⟦3⟧
+çekiyor.⟦2⟧Bugün kapalı sanırım.⟦3⟧
 @@ 101
 ⟦1⟧Çok yoruldum.⟦2⟧
 Şuraya biraz oturayım.⟦3⟧İşte bu yüzden hiç yaşlanmak istemiyorum.⟦4⟧H-Hey!⟦5⟧ Ben daha gencim!⟦6⟧⟦7⟧ Yoruldum sadece!⟦8⟧⟦9⟧Nick, "Ben daha gencim" demeye başladıysan işin bitmiş demektir.⟦10⟧(Ama... ama ben daha gencim!)⟦11⟧
@@ -640,10 +640,10 @@ boyanmış.⟦4⟧Demek Cody'nin fotoğrafındaki
 numara bu.⟦5⟧Düşün ki o fotoğrafı
 getirmeseydi...⟦6⟧Henüz gözyaşlarına boğulma.⟦7⟧
 @@ 108
-⟦1⟧Çöp yakma fırını. Yeni koymuşlar galiba.⟦2⟧Şimdiden is bağlamış.⟦3⟧
+⟦1⟧Çöp yakma fırını. Yeni koymuşlar herhalde.⟦2⟧Şimdiden is bağlamış.⟦3⟧
 Pek temizlemiyorlar demek.⟦4⟧
 @@ 109
-⟦1⟧Set yapımında kullanılan malzemeler galiba.⟦2⟧Epeydir burada duruyorlar.⟦3⟧Hurdalıktan farkı yok.⟦4⟧
+⟦1⟧Set yapımında kullanılan malzemeler sanırım.⟦2⟧Epeydir burada duruyorlar.⟦3⟧Hurdalıktan farkı yok.⟦4⟧
 @@ 110
 ⟦1⟧Yakından bakınca bu karavan epeydir burada gibi.⟦2⟧Film seti için getirilmiş olamaz bence.⟦3⟧
 @@ 111
@@ -706,7 +706,7 @@ yapmışlar.⟦2⟧Her yere kağıtlarla karton bardaklar saçılmış.⟦3⟧
 ⟦1⟧Cam buzlu.⟦2⟧
 Dışarısı görünmüyor.⟦3⟧Ekim ayındayız, gün ışığı soluyor, kış geliyor.⟦4⟧
 @@ 126
-⟦1⟧Çelik Samuray gösterisi için bir set tasarlıyorlar galiba.⟦2⟧Setin maliyeti yazıyor...⟦3⟧O setlere bu kadar para mı veriyorlar, inanamıyorum!⟦4⟧
+⟦1⟧Çelik Samuray gösterisi için bir set tasarlıyorlar sanırım.⟦2⟧Setin maliyeti yazıyor...⟦3⟧O setlere bu kadar para mı veriyorlar, inanamıyorum!⟦4⟧
 @@ 127
 ⟦1⟧Hıh.⟦2⟧ Geldiniz.⟦3⟧Peki, az önce ne
 konuşuyordunuz?⟦4⟧(...!⟦5⟧⟦6⟧
@@ -743,8 +743,8 @@ sizin elinizdeki.⟦62⟧Verin onu bana.⟦63⟧ Hemen.⟦64⟧N-Ne?⟦65⟧ Bu 
 iyilerdir...⟦78⟧
 çeşitli şeyleri.⟦79⟧Ne dersiniz...?⟦80⟧
 Siz de silinmek ister misiniz?⟦81⟧N-⟦82⟧ne!?⟦83⟧Duruşma yarın bitiyor, değil mi?⟦84⟧Ne kadar talihsiz.⟦85⟧Onu kaçıracak olmanız
-ne yazık!⟦86⟧...⟦87⟧Nedenini söyleyin.⟦88⟧Bu fotoğrafı niye bu kadar çok istiyorsunuz?⟦89⟧Bu ⟦90⟧Bay Hammer'ın
-"kozu"⟦91⟧... değil mi?⟦92⟧Niye⟦93⟧ Dee Vasquez⟦94⟧ ona bu kadar önem versin ki?⟦95⟧.⟦96⟧.⟦97⟧.⟦98⟧Gideceğiniz yerde bunu
+ne yazık!⟦86⟧...⟦87⟧Nedenini söyleyin.⟦88⟧Bu fotoğrafı neden bu kadar çok istiyorsunuz?⟦89⟧Bu ⟦90⟧Bay Hammer'ın
+"kozu"⟦91⟧... değil mi?⟦92⟧Neden⟦93⟧ Dee Vasquez⟦94⟧ ona bu kadar önem versin ki?⟦95⟧.⟦96⟧.⟦97⟧.⟦98⟧Gideceğiniz yerde bunu
 düşünmek için bolca
 vaktiniz olacak eminim.⟦99⟧Elveda, dostlar.⟦100⟧Çocuklar, silin gitsin.⟦101⟧Ha⟦102⟧yı⟦103⟧ıı⟦104⟧ııı⟦105⟧ıı⟦106⟧ııır!⟦107⟧
 Dur orada!⟦108⟧Her ⟦109⟧şeyi ⟦110⟧duydum,⟦111⟧ dostum!⟦112⟧Dee Vasquez!⟦113⟧Benimle emniyete

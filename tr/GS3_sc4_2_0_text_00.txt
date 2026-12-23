@@ -16,7 +16,7 @@ O şartlarda epey iyiydin.⟦50⟧Henüz düze çıkmış değiliz. Hmph~
 ⟦51⟧Yarın asıl⟦52⟧ cinayet silahı⟦53⟧ tartışılacak.⟦54⟧Evet...⟦55⟧Öldürücü darbe Shichishito'yla vurulmamış sonuçta.⟦56⟧⟦57⟧Demek ortalıkta bilmediğimiz bir kılıç daha var...⟦58⟧⟦59⟧⟦60⟧(⟦61⟧Bir kılıç daha⟦62⟧,⟦63⟧ ha...)⟦64⟧Sen hiç merak etme,⟦65⟧ dostum!⟦66⟧⟦67⟧O cinayet silahını kendim bulacağım,⟦68⟧ bulamazsam paltomu yerim!⟦69⟧⟦70⟧⟦71⟧...Tekrar sağ ol,⟦72⟧ Edgeworth.⟦73⟧
 Bundan sonrası bende.⟦74⟧Heh...⟦75⟧⟦76⟧
 En iyisi bu herhalde.⟦77⟧Ben de eski karakola bir uğrayayım diyordum.⟦78⟧⟦79⟧Araştırmak istediğim
-bir şey var...⟦80⟧Neymiş o...?⟦81⟧Müvekkilimizin geçmişi tabii.⟦82⟧⟦83⟧⟦84⟧Iris'i mi diyorsunuz,⟦85⟧ efendim...?⟦86⟧İçimde onunla daha önce tanıştık gibi bir his var.⟦87⟧...⟦88⟧Öyle ya da değil,⟦89⟧⟦90⟧ sadece emin olmak istiyorum.⟦91⟧Bunu senden öğrenemeyeceğime göre...⟦92⟧Üzgünüm,⟦93⟧ Edgeworth...⟦94⟧Hoşça kal, Wright.⟦95⟧ ...Kendine iyi bak.⟦96⟧⟦97⟧Ben de gideyim artık.⟦98⟧⟦99⟧Niye?⟦100⟧
+bir şey var...⟦80⟧Neymiş o...?⟦81⟧Müvekkilimizin geçmişi tabii.⟦82⟧⟦83⟧⟦84⟧Iris'i mi diyorsunuz,⟦85⟧ efendim...?⟦86⟧İçimde onunla daha önce tanıştık gibi bir his var.⟦87⟧...⟦88⟧Öyle ya da değil,⟦89⟧⟦90⟧ sadece emin olmak istiyorum.⟦91⟧Bunu senden öğrenemeyeceğime göre...⟦92⟧Üzgünüm,⟦93⟧ Edgeworth...⟦94⟧Hoşça kal, Wright.⟦95⟧ ...Kendine iyi bak.⟦96⟧⟦97⟧Ben de gideyim artık.⟦98⟧⟦99⟧Neden?⟦100⟧
 Bir yerde işin mi var?⟦101⟧Evet,⟦102⟧ şu köprüye el atmam lazım,⟦103⟧ dostum.⟦104⟧Karşıya geçebilelim diye bir düzenek kuruyorum.⟦105⟧(Ah!⟦106⟧ Doğru ya!⟦107⟧ Maya hâlâ
 İç Tapınak'ta
 mahsur...)⟦108⟧Ama sen hiç merak etme,⟦109⟧ dostum!⟦110⟧Hazır olur olmaz ilk sana haber vereceğim.⟦111⟧⟦112⟧Te-Teşekkürler,⟦113⟧ Gumshoe!⟦114⟧ *öhö* *öhö*⟦115⟧⟦116⟧⟦117⟧⟦118⟧*öhö*⟦119⟧
@@ -35,7 +35,7 @@ Belki de lanetli.⟦4⟧⟦5⟧
 @@ 4
 ⟦1⟧Ana Bina'nın aksi yönüne giden dar bir patika var.⟦2⟧Biri zahmet edip tabelaya "Cennet Köşkü'ne gider" yazmış.⟦3⟧
 @@ 5
-⟦1⟧Şu karşıki uçurum 20 metre falan var galiba.⟦2⟧Ama buradan İç Tapınak
+⟦1⟧Şu karşıki uçurum 20 metre falan var herhalde.⟦2⟧Ama buradan İç Tapınak
 görünmüyor.⟦3⟧Umarım Maya iyidir...⟦4⟧
 @@ 6
 ⟦1⟧
@@ -60,7 +60,7 @@ Gitti işte...)⟦71⟧Hıh.⟦72⟧ Bir yılda hiç mi değişmez insan, Phoeni
 ⟦2⟧Von Karma Malikanesi'nin ana kapısının yanında kedi kapısı gibi kalır.⟦3⟧⟦4⟧Üstündeki karla çok şirin duruyor,⟦5⟧ sence de öyle değil mi?⟦6⟧Bu mu kar?⟦7⟧ Güldürme beni.⟦8⟧ Benim memleketimde buna serpinti derler.⟦9⟧...⟦10⟧Nasılsa gidip göremem diye uydurup durma!⟦11⟧
 @@ 8
 ⟦1⟧Bu şey cinayet gecesi ne için kullanıldı, bilmek isterdim.⟦2⟧Hah!⟦3⟧ Hâlâ küçük düşünüyorsun,⟦4⟧ Phoenix Wright.⟦5⟧
-Belki de hiç düşünmüyorsun.⟦6⟧⟦7⟧İşte bu yüzden beni asla yenemeyeceksin!⟦8⟧⟦9⟧⟦10⟧⟦11⟧Hevesini kırmak istemem ama sana hiç yenilmedim diye hatırlıyorum.⟦12⟧⟦13⟧Şu işi son bir kere hesaplaşıp kökünden halledelim!⟦14⟧(Onu yendiğim davaları hafızasından silmiş galiba...)⟦15⟧
+Belki de hiç düşünmüyorsun.⟦6⟧⟦7⟧İşte bu yüzden beni asla yenemeyeceksin!⟦8⟧⟦9⟧⟦10⟧⟦11⟧Hevesini kırmak istemem ama sana hiç yenilmedim diye hatırlıyorum.⟦12⟧⟦13⟧Şu işi son bir kere hesaplaşıp kökünden halledelim!⟦14⟧(Onu yendiğim davaları hafızasından silmiş herhalde...)⟦15⟧
 @@ 9
 ⟦1⟧Şirin,⟦2⟧ küçük bir çan
 kulesi.⟦3⟧O gece Iris yatma çanını çalarken böyle korkunç bir şey olacağı hiç aklıma gelmezdi...⟦4⟧...hiç düşünmezdim.⟦5⟧
@@ -111,7 +111,7 @@ Maya'nın kurtarılması,⟦54⟧
 ⟦73⟧Hatırlattığın için.⟦74⟧
 @@ 16
 ⟦1⟧(Hemen İç Tapınak'a
-gidip...)⟦2⟧...Wright!⟦3⟧Aah!⟦4⟧ Se-Senin burada ne işin var?⟦5⟧⟦6⟧Ggh...⟦7⟧N-Nasıl yaptım bunu...?⟦8⟧⟦9⟧...⟦10⟧Ağzını açıp konuşmazsan ne dediğini nasıl anlayalım!⟦11⟧Ayyyyy!⟦12⟧Hey!⟦13⟧ Kırbacı niye ben yiyorum!?⟦14⟧G⟦15⟧-Gitti...⟦16⟧(O⟦17⟧-Olamaz...!)⟦18⟧Sanık...⟦19⟧ Iris...⟦20⟧⟦21⟧
+gidip...)⟦2⟧...Wright!⟦3⟧Aah!⟦4⟧ Se-Senin burada ne işin var?⟦5⟧⟦6⟧Ggh...⟦7⟧N-Nasıl yaptım bunu...?⟦8⟧⟦9⟧...⟦10⟧Ağzını açıp konuşmazsan ne dediğini nasıl anlayalım!⟦11⟧Ayyyyy!⟦12⟧Hey!⟦13⟧ Kırbacı neden ben yiyorum!?⟦14⟧G⟦15⟧-Gitti...⟦16⟧(O⟦17⟧-Olamaz...!)⟦18⟧Sanık...⟦19⟧ Iris...⟦20⟧⟦21⟧
 O...⟦22⟧ yok...⟦23⟧Nereye gitti?⟦24⟧Kaçtı...⟦25⟧
 ⟦26⟧Firar etti!⟦27⟧NE!?⟦28⟧Yani...⟦29⟧ az önce...⟦30⟧
 o sırada mı...⟦31⟧...⟦32⟧(Edgeworth'un tek zayıf noktasını görmek zor değil.)⟦33⟧(⟦34⟧Deprem korkusu⟦35⟧...)⟦36⟧Sanığı tek başıma götürmemem gerekirdi!⟦37⟧⟦38⟧Yer sallanmaya başlayınca gözlerim karardı,⟦39⟧ sonra...⟦40⟧...aptal gibi bayılmışım!⟦41⟧O olay⟦42⟧...⟦43⟧ hâlâ peşini
@@ -144,7 +144,7 @@ Hmm...)⟦32⟧İç Tapınak'ta bir çömez mahsur kaldı...⟦33⟧...o zavall�
 @@ 18
 ⟦1⟧Sunakta gülünç derecede büyük bir Magatama var.⟦2⟧Bendeki minicik Magatama'yla bile Psiko-Kilitleri görüyorsam...⟦3⟧...bu canavarda ne güç vardır, düşünemiyorum bile!⟦4⟧
 @@ 19
-⟦1⟧Bir sunak.⟦2⟧ Biraz eski ama biri ona iyi bakıyor.⟦3⟧⟦4⟧Sunak demişken,⟦5⟧ geçen yıl Kurain Köyü'nde de böyle bir tane görmüştüm.⟦6⟧Demek ruhsal güçle sahiden bir ilgileri varmış.⟦7⟧
+⟦1⟧Bir sunak.⟦2⟧ Biraz eski ama biri ona iyi bakıyor.⟦3⟧⟦4⟧Sunak demişken,⟦5⟧ geçen yıl Kurain Köyü'nde de böyle bir tane görmüştüm.⟦6⟧Demek ruhsal güçle gerçekten bir ilgileri varmış.⟦7⟧
 @@ 20
 ⟦1⟧Bu sürgülü kapılardaki yazılar kesin ruh çağırma talimatıdır...⟦2⟧Ezberleyelim diye tuvalet duvarlarına formül yazardık ya, onun gibi.⟦3⟧Gerçi sınavda tuvalete gidemiyorduk...⟦4⟧ Hem ben bu duvarları okuyamıyorum.⟦5⟧
 @@ 21
@@ -163,18 +163,18 @@ Her şey kontrolün altında galiba!⟦53⟧⟦54⟧Ben sizin tarafınızdayım.
 Acıyor ama!⟦63⟧⟦64⟧Sus!⟦65⟧Soruşturmanda sana ben,⟦66⟧ Franziska von Karma,⟦67⟧ bizzat rehberlik edeceğim.⟦68⟧Yani peşimden geleceksin!⟦69⟧(...Cidden peşime takılmayacak,⟦70⟧ değil mi...?)⟦71⟧⟦72⟧⟦73⟧
 @@ 24
 ⟦1⟧Yaşlanıyorum galiba...⟦2⟧Kendime olan güvenimi iyice kaybettim galiba.⟦3⟧Bugünkü duruşmayı mı diyorsunuz?⟦4⟧Bana inanıyorsun,⟦5⟧ değil mi?⟦6⟧⟦7⟧
-Ben yalancı değilim!⟦8⟧ Hayatta yalan söylemem!⟦9⟧Ne gördüğümü biliyorum!⟦10⟧ O gece Iris'in o kılıcı Usta Elise'ten çektiğini gördüm...⟦11⟧Eminim! Yani,⟦12⟧⟦13⟧ bu sabaha kadar emindim...⟦14⟧⟦15⟧(Hiç Psiko-Kilit yok,⟦16⟧⟦17⟧ demek doğru söylüyor.)⟦18⟧Şey...⟦19⟧ Peki birden niye bu kadar şüpheye düştünüz?⟦20⟧Benden sonra ifade veren şu ressam var ya?⟦21⟧Iris'in uçtuğunu gördüm!⟦22⟧
+Ben yalancı değilim!⟦8⟧ Hayatta yalan söylemem!⟦9⟧Ne gördüğümü biliyorum!⟦10⟧ O gece Iris'in o kılıcı Usta Elise'ten çektiğini gördüm...⟦11⟧Eminim! Yani,⟦12⟧⟦13⟧ bu sabaha kadar emindim...⟦14⟧⟦15⟧(Hiç Psiko-Kilit yok,⟦16⟧⟦17⟧ demek doğru söylüyor.)⟦18⟧Şey...⟦19⟧ Peki birden neden bu kadar şüpheye düştünüz?⟦20⟧Benden sonra ifade veren şu ressam var ya?⟦21⟧Iris'in uçtuğunu gördüm!⟦22⟧
 ⟦23⟧Beyaz başlığı dalgalanıyordu!⟦24⟧Az daha ben de uçacaktım.⟦25⟧O adam öyle imkansız bir şeyi öyle bir hararetle anlattı ki...⟦26⟧...kürsüde ben de onun gibi miydim acaba demeye başladım.⟦27⟧O adamı çok ciddiye almayın.⟦28⟧Ressam ama ortaya bir tek bela çıkarıyor...⟦29⟧ başka bir şey değil.⟦30⟧⟦31⟧(Hem Bikini hem Larry doğru söylüyorsa...)⟦32⟧(...bunun tek bir anlamı olabilir.⟦33⟧ İkisi de⟦34⟧ gördüm sandığı şeyi görmedi⟦35⟧.)⟦36⟧
 @@ 25
 ⟦1⟧Olay gecesi İç Tapınak'ta Iris'le karşılaştınız.⟦2⟧⟦3⟧
 Doğru mu?⟦4⟧⟦5⟧Doğru.⟦6⟧ Iris'ti, eminim.⟦7⟧(Ama Iris, Hazakura Tapınağı'ndaki odamdaydım diyor.)⟦8⟧O gece buraya dönmeyecektim, biliyordum...⟦9⟧Döndüğünüz için de Maya İç Tapınak'ta tek başına mahsur kaldı.⟦10⟧⟦11⟧Ihh...⟦12⟧⟦13⟧
 Çok özür dilerim.⟦14⟧Orada bir cereyan olur ki sorma.⟦15⟧
 Hele kışın.⟦16⟧(Eminim öyledir.⟦17⟧ Eğitim Salonu her an yıkılacak gibi duruyor.)⟦18⟧Bu arada Eagle Dağı'nda deprem eskiden beri çok olur.⟦19⟧⟦20⟧D⟦21⟧-⟦22⟧Deprem⟦23⟧ mi...?⟦24⟧Evet.⟦25⟧ Bir daha büyük bir deprem olursa Eğitim Salonu yerle bir olur, şaşmam.⟦26⟧(Maya'yı oradan çıkarmamız lazım...⟦27⟧ hemen!)⟦28⟧Yine de.⟦29⟧ Endişelenecek bir şey yok...⟦30⟧Dusky Köprüsü'nün öbür tarafı ada gibidir, kimse gidip gelemez.⟦31⟧Ada⟦32⟧ gibi⟦33⟧ mi?⟦34⟧
-Nasıl yani?⟦35⟧Şey,⟦36⟧ köprünün o tarafında İç Tapınak'tan başka bir şey yok.⟦37⟧Orada kimse yaşamaz,⟦38⟧ dört bir yanı da ya nehir ya orman.⟦39⟧An⟦40⟧-Anlıyorum...⟦41⟧Yani suçlu o tarafa kaçtıysa kapana kısılmıştır.⟦42⟧Köprü kapalı kaldıkça da orada kalmak zorunda.⟦43⟧⟦44⟧...⟦45⟧Yani Maya orada bir katille mahsur kalmış olabilir,⟦46⟧ kaçacak yeri de yok!⟦47⟧⟦48⟧⟦49⟧⟦50⟧⟦51⟧⟦52⟧Eyvah! Evet,⟦53⟧ galiba öyle!⟦54⟧⟦55⟧(Ihh...⟦56⟧ Lütfen,⟦57⟧ Gumshoe!⟦58⟧
+Nasıl yani?⟦35⟧Şey,⟦36⟧ köprünün o tarafında İç Tapınak'tan başka bir şey yok.⟦37⟧Orada kimse yaşamaz,⟦38⟧ dört bir yanı da ya nehir ya orman.⟦39⟧An⟦40⟧-Anlıyorum...⟦41⟧Yani suçlu o tarafa kaçtıysa kapana kısılmıştır.⟦42⟧Köprü kapalı kaldıkça da orada kalmak zorunda.⟦43⟧⟦44⟧...⟦45⟧Yani Maya orada bir katille mahsur kalmış olabilir,⟦46⟧ kaçacak yeri de yok!⟦47⟧⟦48⟧⟦49⟧⟦50⟧⟦51⟧⟦52⟧Eyvah! Evet,⟦53⟧ herhalde öyle!⟦54⟧⟦55⟧(Ihh...⟦56⟧ Lütfen,⟦57⟧ Gumshoe!⟦58⟧
 Çabuk hallet şu köprüyü!)⟦59⟧
 @@ 26
-⟦1⟧...Merak ettiğim birkaç şey var,⟦2⟧ sakıncası yoksa sorabilir miyim?⟦3⟧Ya?⟦4⟧ Soruşturma için ölçülerim falan mı lazım?⟦5⟧Hayır,⟦6⟧ hayır,⟦7⟧ hayır!⟦8⟧Kurbanla,⟦9⟧ yani Bayan Elise Deauxnim'le ilgili biraz daha bilgi istiyorum.⟦10⟧...⟦11⟧Maalesef bel ölçüsünü bilmiyorum.⟦12⟧ Göğsünü de bilmiyorum.⟦13⟧Hayır,⟦14⟧ hayır.⟦15⟧ Böyle bir yere niye kalmaya geldiğini merak ediyorum.⟦16⟧Yani,⟦17⟧ ruhsal eğitim için gelmediğini bize kendisi söyledi.⟦18⟧Aman, aman...⟦19⟧ Sanki burası bir döküntüymüş gibi konuşuyorsun,⟦20⟧ Bay Wright.⟦21⟧İlla bilmek istiyorsan Usta Elise buraya Eagle Dağı'nın güzelliğini görmeye geldi.⟦22⟧⟦23⟧İşte.⟦24⟧ Yine dediniz...⟦25⟧
-Rahibe Bikini...⟦26⟧Fark ettim,⟦27⟧ Bayan Deauxnim'e hep "⟦28⟧Usta⟦29⟧ Elise" diyorsunuz.⟦30⟧...Ya!?⟦31⟧Evet.⟦32⟧ Peki niye?⟦33⟧ Sonuçta buraya çömez olarak gelmedi...⟦34⟧⟦35⟧⟦36⟧B-Biz bütün misafirlerimize "Usta" deriz.⟦37⟧ Daha gerçekçi oluyor.⟦38⟧⟦39⟧H-Hem zaten...⟦40⟧ O benden büyük.⟦41⟧⟦42⟧
+⟦1⟧...Merak ettiğim birkaç şey var,⟦2⟧ sakıncası yoksa sorabilir miyim?⟦3⟧Ya?⟦4⟧ Soruşturma için ölçülerim falan mı lazım?⟦5⟧Hayır,⟦6⟧ hayır,⟦7⟧ hayır!⟦8⟧Kurbanla,⟦9⟧ yani Bayan Elise Deauxnim'le ilgili biraz daha bilgi istiyorum.⟦10⟧...⟦11⟧Maalesef bel ölçüsünü bilmiyorum.⟦12⟧ Göğsünü de bilmiyorum.⟦13⟧Hayır,⟦14⟧ hayır.⟦15⟧ Böyle bir yere neden kalmaya geldiğini merak ediyorum.⟦16⟧Yani,⟦17⟧ ruhsal eğitim için gelmediğini bize kendisi söyledi.⟦18⟧Aman, aman...⟦19⟧ Sanki burası bir döküntüymüş gibi konuşuyorsun,⟦20⟧ Bay Wright.⟦21⟧İlla bilmek istiyorsan Usta Elise buraya Eagle Dağı'nın güzelliğini görmeye geldi.⟦22⟧⟦23⟧İşte.⟦24⟧ Yine dediniz...⟦25⟧
+Rahibe Bikini...⟦26⟧Fark ettim,⟦27⟧ Bayan Deauxnim'e hep "⟦28⟧Usta⟦29⟧ Elise" diyorsunuz.⟦30⟧...Ya!?⟦31⟧Evet.⟦32⟧ Peki neden?⟦33⟧ Sonuçta buraya çömez olarak gelmedi...⟦34⟧⟦35⟧⟦36⟧B-Biz bütün misafirlerimize "Usta" deriz.⟦37⟧ Daha gerçekçi oluyor.⟦38⟧⟦39⟧H-Hem zaten...⟦40⟧ O benden büyük.⟦41⟧⟦42⟧
 Büyüklere saygı göstermek lazım.⟦43⟧⟦44⟧⟦45⟧Nereden biliyorsunuz?⟦46⟧⟦47⟧
 Sizden büyük olduğuna nasıl emin olabiliyorsunuz?⟦48⟧...⟦49⟧(Hmm...)⟦50⟧(Demek Bayan Elise Deauxnim sıradan bir misafir değilmiş...)⟦51⟧(Bir de Pearls var...)⟦52⟧(Cinayet akşamı Bayan Deauxnim'in yanındaydı,⟦53⟧ şimdi de ortada yok.)⟦54⟧⟦55⟧(Hepsi birbirine bağlı olmalı...)⟦56⟧
 @@ 27
@@ -182,7 +182,7 @@ Sizden büyük olduğuna nasıl emin olabiliyorsunuz?⟦48⟧...⟦49⟧(Hmm...)
 biriydi?⟦4⟧Yani,⟦5⟧ eğitim için gelmediği halde ona "⟦6⟧Usta⟦7⟧ Elise" diyorsunuz.⟦8⟧...⟦9⟧Hazakura Tapınağı'yla bilmediğim özel bir bağı mı var?⟦10⟧Çok özür dilerim ama...⟦11⟧ bunu konuşamam.⟦12⟧⟦13⟧⟦14⟧...⟦15⟧
 ⟦16⟧(Hmm...)⟦17⟧(İçime kötü bir his çöktü...)⟦18⟧(Gerçeği öğrenmek için bu Psiko-Kilitleri kırmam gerekecek.)⟦19⟧
 @@ 28
-⟦1⟧P-Pearls niye bu işe karışmak zorundaydı ki!?⟦2⟧⟦3⟧Lütfen,⟦4⟧ Bay Wright!⟦5⟧⟦6⟧
+⟦1⟧P-Pearls neden bu işe karışmak zorundaydı ki!?⟦2⟧⟦3⟧Lütfen,⟦4⟧ Bay Wright!⟦5⟧⟦6⟧
 Endişelisin,⟦7⟧ biliyorum ama kendini topla biraz!⟦8⟧(Of be...⟦9⟧ Başım nasıl zonkluyor,⟦10⟧ ölüyorum!)⟦11⟧⟦12⟧Pearls...⟦13⟧ Cinayet gecesi Bayan Deauxnim'in yanındaydı,⟦14⟧ hatırlıyor musunuz?⟦15⟧Evet ama...⟦16⟧ Benim de bir tapınağım var.⟦17⟧ Eğitime hazırlanıyordum...⟦18⟧⟦19⟧⟦20⟧Yemekten sonra yavrucağı bir kere bile görmedim.⟦21⟧(Cinayet...⟦22⟧ O masum gözlerinin önünde işlenmedi,⟦23⟧ değil mi...?)⟦24⟧Dedektife göre evine de dönmemiş.⟦25⟧⟦26⟧⟦27⟧(Hadi ama!⟦28⟧ Sakin ol!⟦29⟧⟦30⟧
 Pearls'ün olabileceği⟦31⟧ tek bir yer⟦32⟧ kaldı!)⟦33⟧(Orada olmak zorunda!)
 ⟦34⟧(Hadi, Gumshoe!⟦35⟧⟦36⟧
@@ -221,7 +221,7 @@ Vay,⟦4⟧ vay,⟦5⟧ vay...⟦6⟧
 Bak sen neler bulmuşsun!⟦7⟧Bu, Kurain Ruh Çağırma
 Tekniği'nin Ustası,⟦8⟧
 Usta⟦9⟧ Misty Fey⟦10⟧!⟦11⟧(Demek bu kadın Maya'nın annesi...)⟦12⟧⟦13⟧Usta Misty kaybolalı neredeyse 20 yıl oldu.⟦14⟧Bayrağı kızına devretmek istiyormuş.⟦15⟧⟦16⟧Kızına mı?⟦17⟧ Kızının kim
-olduğunu bilmiyor musunuz?⟦18⟧Eh,⟦19⟧ ben de Fey ailesinin yan kolundanım.⟦20⟧Ama ana aileyle ilgili böyle şeyleri ben bile bilemem...⟦21⟧(Hmm,⟦22⟧ Bikini, Maya'nın Fey ailesindeki yerini bilmiyor galiba...)⟦23⟧
+olduğunu bilmiyor musunuz?⟦18⟧Eh,⟦19⟧ ben de Fey ailesinin yan kolundanım.⟦20⟧Ama ana aileyle ilgili böyle şeyleri ben bile bilemem...⟦21⟧(Hmm,⟦22⟧ Bikini, Maya'nın Fey ailesindeki yerini bilmiyor herhalde...)⟦23⟧
 @@ 39
 ⟦1⟧Vay,⟦2⟧ vay,⟦3⟧ vay!⟦4⟧
 Bu bir İblis Kovan Başlık!⟦5⟧Kötü ruhlar çömezleri çok kolay ele geçirir.⟦6⟧⟦7⟧Korunmak için hep bunlardan takarız.⟦8⟧Iris bunu bana cinayet gecesi
@@ -237,7 +237,7 @@ verdi.⟦9⟧Ama sonra ben gidip nehre düştüm, böyle ateşlendim...⟦10⟧B
 Dünyanın sonu gelmiş sanki.⟦3⟧Hayra alamet değil,⟦4⟧
 orası kesin.⟦5⟧Böyle bir karalamaya bir de sanat diyorlar, yüzsüzlüğe bak!⟦6⟧Ha?⟦7⟧Bugünlerde sanat bu kadar kolaysa ben de pop yıldızı olurum!⟦8⟧⟦9⟧⟦10⟧⟦11⟧Şey,⟦12⟧ tabii.⟦13⟧ Peki resimdekilere ne diyorsunuz?⟦14⟧ Sizce ne anlama geliyor?⟦15⟧...⟦16⟧Kesin dünyanın sonu gelmiş.⟦17⟧
 @@ 44
-⟦1⟧Bu kristal küre...⟦2⟧İblis Kovan Başlık'tan değil ama aynı işe yarıyordur herhalde.⟦3⟧⟦4⟧Başlıktan değilse demek sahiden Bayan Deauxnim'in asasından.⟦5⟧⟦6⟧Üstündeki kana bakın.⟦7⟧
+⟦1⟧Bu kristal küre...⟦2⟧İblis Kovan Başlık'tan değil ama aynı işe yarıyordur herhalde.⟦3⟧⟦4⟧Başlıktan değilse demek gerçekten Bayan Deauxnim'in asasından.⟦5⟧⟦6⟧Üstündeki kana bakın.⟦7⟧
 ⟦8⟧Ah,⟦9⟧ zavallı Usta Elise...⟦10⟧
 @@ 45
 ⟦1⟧Şunu merak ediyordum da...⟦2⟧Hmm...⟦3⟧
@@ -257,7 +257,7 @@ Onunla hiç konuşturmadılar beni.⟦31⟧Ah, ah.⟦32⟧ Hepsi benim suçum.�
 Bunda utanacak bir şey yok.⟦41⟧İfadenizin boşa gitmemesini de biz sağlayacağız!⟦42⟧...⟦43⟧Ama başka hiç kimse bunu demiyor.⟦44⟧⟦45⟧...
 ⟦46⟧...⟦47⟧...⟦48⟧Mavi Takımlı Bey sana katılmıyor galiba.⟦49⟧⟦50⟧Ha?⟦51⟧ Ben mi?⟦52⟧...Ak!⟦53⟧*dik dik bakış*⟦54⟧A-Ah,⟦55⟧ evet!⟦56⟧ Harikaydınız,⟦57⟧ Rahibe Bikini.⟦58⟧ ...Muhteşemdiniz!⟦59⟧⟦60⟧⟦61⟧*burun çekme* Bana bunu bir tek siz ikiniz söylediniiiz!⟦62⟧⟦63⟧⟦64⟧⟦65⟧⟦66⟧⟦67⟧(Cadalozun birine yalakalık etmiş gibi hissediyorum.)⟦68⟧Bir derdin mi var,⟦69⟧
 Phoenix Wright?⟦70⟧(Evet,⟦71⟧ öyle dürüstçe ifade vermesi cesurcaydı.)⟦72⟧(Ama hâlâ bir şey sakladığını
-biliyorum.)⟦73⟧(Şu Psiko-Kilitlerini kırma vakti geldi galiba...)⟦74⟧
+biliyorum.)⟦73⟧(Şu Psiko-Kilitlerini kırma vakti geldi sanırım...)⟦74⟧
 @@ 47
 ⟦1⟧...N⟦2⟧-⟦3⟧Ne oldu⟦4⟧?⟦5⟧Şey...⟦6⟧...⟦7⟧Ne⟦8⟧-Neler oluyor?⟦9⟧(O⟦10⟧-Olamaz...)⟦11⟧D⟦12⟧-Deprem!⟦13⟧Aaaaaaaah!⟦14⟧Eyvah!⟦15⟧⟦16⟧
 İç Tapınak!⟦17⟧ Böyle bir sarsıntı...⟦18⟧İç Tapınak mı?⟦19⟧Eğitim Salonu'ndaki Kutsal Mağara!⟦20⟧ Çökebilir!⟦21⟧NE⟦22⟧-NE!?⟦23⟧MAYA!!!⟦24⟧Ga...⟦25⟧
@@ -273,7 +273,7 @@ Hadi, koşun!⟦41⟧Yaralananlar olabilir.⟦42⟧⟦43⟧
 Az kalsın bayılıyordum!⟦4⟧⟦5⟧17 yıl önce kaybolduğundan beri kimse onu görmemişti çünkü.⟦6⟧Bu tılsımın önemi ne,⟦7⟧
 Rahibe?⟦8⟧Kurain Tılsımı mı?⟦9⟧
 Kurain Ustası'nın
-simgesidir.⟦10⟧Sahibi onu ölene kadar yanından ayırmamalıdır.⟦11⟧Ölene dek mi...?⟦12⟧Demek Elise Deauxnim sahiden Maya'nın annesiymiş...⟦13⟧⟦14⟧...⟦15⟧O, Misty Fey'di.⟦16⟧ Kurain Ruh Çağırma Tekniği'nin Ustası.⟦17⟧(...Gerçek nihayet ortaya çıkıyor.⟦18⟧ Biraz yol alıyoruz galiba...)⟦19⟧Söyleyin,⟦20⟧ Rahibe...⟦21⟧17 yıl sonra ortaya çıkmak için neden şimdiyi seçti...?⟦22⟧⟦23⟧Çünkü bir şey oldu, onu⟦24⟧ saklandığı yerden⟦25⟧ çıkardı.⟦26⟧
+simgesidir.⟦10⟧Sahibi onu ölene kadar yanından ayırmamalıdır.⟦11⟧Ölene dek mi...?⟦12⟧Demek Elise Deauxnim gerçekten Maya'nın annesiymiş...⟦13⟧⟦14⟧...⟦15⟧O, Misty Fey'di.⟦16⟧ Kurain Ruh Çağırma Tekniği'nin Ustası.⟦17⟧(...Gerçek nihayet ortaya çıkıyor.⟦18⟧ Biraz yol alıyoruz galiba...)⟦19⟧Söyleyin,⟦20⟧ Rahibe...⟦21⟧17 yıl sonra ortaya çıkmak için neden şimdiyi seçti...?⟦22⟧⟦23⟧Çünkü bir şey oldu, onu⟦24⟧ saklandığı yerden⟦25⟧ çıkardı.⟦26⟧
 @@ 49
 ⟦1⟧Şey,⟦2⟧ şuna bir bakar mısınız,⟦3⟧ Rahibe Bikini?⟦4⟧Aaaah!⟦5⟧Parşömenimiz!⟦6⟧ Kıymetli parşömenimiz!⟦7⟧ Ne yaptın sen ona!?⟦8⟧Hayır,⟦9⟧ hayır!⟦10⟧ Ben yapma--⟦11⟧Hey,⟦12⟧ Bayan von Karma!⟦13⟧⟦14⟧
 Çıkar şu kırbacını da ona bir ders ver!⟦15⟧⟦16⟧⟦17⟧⟦18⟧Memnuniyetle,⟦19⟧ Rahibe.⟦20⟧Yaramaz çocuk!⟦21⟧ Sana bir ders lazım,⟦22⟧ Phoenix Wright!⟦23⟧(Aaaaah!!⟦24⟧
@@ -295,7 +295,7 @@ Sadece bir yazar...⟦18⟧ resimli kitap yazarı.⟦19⟧
 @@ 53
 ⟦1⟧Evet,⟦2⟧ Rahibe Bikini!?⟦3⟧
 Buna ne diyorsunuz?⟦4⟧Tabii ya!⟦5⟧
-Bu niye daha önce aklıma gelmedi ki.⟦6⟧Kalbin.⟦7⟧ Kirli!⟦8⟧⟦9⟧
+Bu neden daha önce aklıma gelmedi ki.⟦6⟧Kalbin.⟦7⟧ Kirli!⟦8⟧⟦9⟧
 Kötülükle, safsatayla dolu.⟦10⟧Ha?⟦11⟧Böyle tuhaf fikirler o yüzden hep aklına geliyor.⟦12⟧Senin durumundaki bir adama Usta Elise'in kitabını öneririm:⟦13⟧ "Sihirli Şişe".⟦14⟧⟦15⟧("Sihirli Şişe" mi...?⟦16⟧
 Umarım çocuk kilidi
 yoktur...)⟦17⟧Çok iyi bir yazardı, çok iyi bir çizerdi...⟦18⟧ O kadar!⟦19⟧⟦20⟧
@@ -342,7 +342,7 @@ olabilir mi...?⟦7⟧
 ⟦1⟧
 ⟦2⟧9 Şubat
 Cennet Köşkü⟦3⟧...⟦4⟧⟦5⟧
-(Kimse yok galiba...)⟦6⟧Larryyy!⟦7⟧...⟦8⟧Lauriiice!⟦9⟧...⟦10⟧(Burada saklanıyordur diye emindim...)⟦11⟧(Sonra bir daha gelirim.)⟦12⟧
+(Kimse yok sanırım...)⟦6⟧Larryyy!⟦7⟧...⟦8⟧Lauriiice!⟦9⟧...⟦10⟧(Burada saklanıyordur diye emindim...)⟦11⟧(Sonra bir daha gelirim.)⟦12⟧
 @@ 66
 ⟦1⟧Saman çatıda epey kar birikmiş.⟦2⟧Sanki başka bir dünya...⟦3⟧ Masaldan çıkmış gibi.⟦4⟧
 ...Yani,⟦5⟧ çatı kısmı.⟦6⟧Tabelada⟦7⟧

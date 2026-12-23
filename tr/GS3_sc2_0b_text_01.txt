@@ -67,11 +67,11 @@ düşününce...⟦2⟧...Kum havuzunda oynamanın nesini bu kadar severdim acab
 ⟦1⟧Demin iş ilanı dergisini burada bulmuştum.⟦2⟧Benim gibi birinin öyle bir dergiyle gezmesi pek hoş durmuyor.⟦3⟧Soruşturma bitince onu ihtiyara geri vereyim.⟦4⟧
 @@ 187
 ⟦1⟧O restoranın müdavimi
-misiniz,⟦2⟧ efendim?⟦3⟧...⟦4⟧O kadar sevmiyorsanız niye oraya gidip duruyorsunuz?⟦5⟧⟦6⟧...⟦7⟧Beyefendi?⟦8⟧Buradasınız demek,⟦9⟧ pis güvercinler! Yem mi?⟦10⟧ Ha-ha!⟦11⟧⟦12⟧
+misiniz,⟦2⟧ efendim?⟦3⟧...⟦4⟧O kadar sevmiyorsanız neden oraya gidip duruyorsunuz?⟦5⟧⟦6⟧...⟦7⟧Beyefendi?⟦8⟧Buradasınız demek,⟦9⟧ pis güvercinler! Yem mi?⟦10⟧ Ha-ha!⟦11⟧⟦12⟧
 Alın bakalım!⟦13⟧⟦14⟧(Biliyordum...)⟦15⟧(Bu ihtiyar bir şey saklıyor.⟦16⟧
 Ama ne?)⟦17⟧
 @@ 188
-⟦1⟧Nefret ettiğiniz belli olan bir restorana niye bu kadar sık gidiyorsunuz,⟦2⟧ efendim?⟦3⟧Alın bakalım,⟦4⟧ güvercinler!⟦5⟧⟦6⟧
+⟦1⟧Nefret ettiğiniz belli olan bir restorana neden bu kadar sık gidiyorsunuz,⟦2⟧ efendim?⟦3⟧Alın bakalım,⟦4⟧ güvercinler!⟦5⟧⟦6⟧
 Bu yemler nasılmış!⟦7⟧(Olmayacak.⟦8⟧ Psiko-Kilitlerini kırmam lazım.)
 ⟦9⟧(Ne saklıyor, bir türlü çözemiyorum.)⟦10⟧(Altı üstü niye o restorana gittiğini soruyorum.)⟦11⟧⟦12⟧
 @@ 189
@@ -79,8 +79,8 @@ Bu yemler nasılmış!⟦7⟧(Olmayacak.⟦8⟧ Psiko-Kilitlerini kırmam lazım
 için gidiyordum.⟦6⟧Tamam,⟦7⟧ ben pis,⟦8⟧ kötü,⟦9⟧ günahkar, ihtiyar bir şeytanım!⟦10⟧Yok,⟦11⟧ yok...⟦12⟧
 Öyle demek istemedim...⟦13⟧Her seferinde o berbat javaccino'dan bile içiyorum.⟦14⟧ 8 dolara!⟦15⟧Hepsi o servis yapan kız
 yüzünden!⟦16⟧ Cezalandır beni!⟦17⟧
-Hapse at!⟦18⟧Ben sahiden bunun için gelmedim.⟦19⟧⟦20⟧Sen de aynı olacaksın!⟦21⟧
-20 yıl sonra nasıl bir şey olduğunu anlarsın!⟦22⟧Benim gibi bir ihtiyar olmak ne acıymış, göreceksin!⟦23⟧Yok,⟦24⟧ sahiden.⟦25⟧
+Hapse at!⟦18⟧Ben gerçekten bunun için gelmedim.⟦19⟧⟦20⟧Sen de aynı olacaksın!⟦21⟧
+20 yıl sonra nasıl bir şey olduğunu anlarsın!⟦22⟧Benim gibi bir ihtiyar olmak ne acıymış, göreceksin!⟦23⟧Yok,⟦24⟧ gerçekten.⟦25⟧
 Bakın,⟦26⟧ beyefendi...⟦27⟧Bana öyle deyip durma!
 ⟦28⟧Benim bir adım var,⟦29⟧ evlat!⟦30⟧
 Biraz saygı, hım!?⟦31⟧ Ben Victor Kudo'yum.⟦32⟧⟦33⟧Ö-Özür dilerim...⟦34⟧ Bay Kudo.⟦35⟧⟦36⟧Siz gençler her şeyi bildiğinizi sanırsınız,⟦37⟧ değil mi?⟦38⟧ Tek kelime daha etmem!⟦39⟧⟦40⟧Sana başka hiçbir şey söylemem!⟦41⟧(Bu adam olay sırasında
@@ -99,7 +99,7 @@ yolu olmalı⟦22⟧...)⟦23⟧
 @@ 193
 ⟦1⟧
 
-⟦2⟧-- Tres Bien Müdavimi --⟦3⟧Artık bana gerçeği söyleyin.⟦4⟧Bu kadar sevmediğiniz bir restorana niye gidip duruyorsunuz?⟦5⟧Belli değil mi!?⟦6⟧İnsan restorana niye gider?⟦7⟧ Yemek için!⟦8⟧Yemek için mi?⟦9⟧⟦10⟧
+⟦2⟧-- Tres Bien Müdavimi --⟦3⟧Artık bana gerçeği söyleyin.⟦4⟧Bu kadar sevmediğiniz bir restorana neden gidip duruyorsunuz?⟦5⟧Belli değil mi!?⟦6⟧İnsan restorana neden gider?⟦7⟧ Yemek için!⟦8⟧Yemek için mi?⟦9⟧⟦10⟧
 Gerçekten hepsi bu mu?⟦11⟧N-Ne demek istiyorsun!?⟦12⟧⟦13⟧
 @@ 194
 ⟦1⟧Bence siz oraya yemek için falan gitmiyorsunuz.⟦2⟧Seni küstah velet!⟦3⟧
@@ -108,7 +108,7 @@ Kanıtın ne!?⟦5⟧Oraya ne siz ne de dünyada başka biri yemekleri için gid
 @@ 195
 ⟦1⟧Eee?⟦2⟧Al bakalım!⟦3⟧Ah!⟦4⟧Yüz karası!⟦5⟧ Salak!⟦6⟧ Kalın kafalı!⟦7⟧⟦8⟧
 Ahmak!⟦9⟧ Sana ancak bu güvercin yemi yakışır!⟦10⟧⟦11⟧Ay!⟦12⟧⟦13⟧
-(Kanıt o değilmiş galiba!)⟦14⟧B⟦15⟧-Bakın...⟦16⟧
+(Kanıt o değilmiş herhalde!)⟦14⟧B⟦15⟧-Bakın...⟦16⟧
 @@ 196
 ⟦1⟧Kanıt yemeğin tadında saklı.⟦2⟧⟦3⟧
 Yani öğle menüsünde.⟦4⟧⟦5⟧İşte o İkiz-T menü!⟦6⟧Tres Bien'in yemekleri
@@ -125,9 +125,9 @@ Zenginin zenginiyim!⟦15⟧⟦16⟧İnanmıyorum.⟦17⟧
 Yalan söylüyorsunuz.⟦18⟧
 @@ 199
 ⟦1⟧Bu sizin,⟦2⟧ değil mi?
-⟦3⟧Dergim!⟦4⟧Zengin bir emekli niye iş arasın?⟦5⟧⟦6⟧⟦7⟧⟦8⟧B-B-Ben...⟦9⟧ Ahh!⟦10⟧ Ne olmuş yani!?⟦11⟧⟦12⟧⟦13⟧⟦14⟧İş arıyordum işte!⟦15⟧
+⟦3⟧Dergim!⟦4⟧Zengin bir emekli neden iş arasın?⟦5⟧⟦6⟧⟦7⟧⟦8⟧B-B-Ben...⟦9⟧ Ahh!⟦10⟧ Ne olmuş yani!?⟦11⟧⟦12⟧⟦13⟧⟦14⟧İş arıyordum işte!⟦15⟧
 Bu aralar çok alışveriş yapıyorum.⟦16⟧ Harçlık lazım.⟦17⟧Öyle mi?⟦18⟧O restorana yemek için gitmiyorum.⟦19⟧ Javaccino için gidiyorum.⟦20⟧Hı hı...⟦21⟧ Kapuçino demek istiyorsunuz herhalde.⟦22⟧ Orada kapuçino kaç para peki?⟦23⟧⟦24⟧Sekiz dolar.⟦25⟧(O çekirdekler altından olsa bari!)⟦26⟧Senin derdin ne?⟦27⟧
-Fakir adam bulaşık suyu içsin diyorsun,⟦28⟧ öyle mi?⟦29⟧ Ha!?⟦30⟧H-Hayır.⟦31⟧ Öyle demedim.⟦32⟧⟦33⟧Oranın kahvesi sahiden o kadar güzel mi diye merak ettim...⟦34⟧Yok,⟦35⟧ değil.⟦36⟧⟦37⟧
+Fakir adam bulaşık suyu içsin diyorsun,⟦28⟧ öyle mi?⟦29⟧ Ha!?⟦30⟧H-Hayır.⟦31⟧ Öyle demedim.⟦32⟧⟦33⟧Oranın kahvesi gerçekten o kadar güzel mi diye merak ettim...⟦34⟧Yok,⟦35⟧ değil.⟦36⟧⟦37⟧
 Ama...⟦38⟧
 @@ 200
 ⟦1⟧Neyse ne!⟦2⟧ Evet!⟦3⟧⟦4⟧
@@ -144,7 +144,7 @@ arkasında bulduğum bir
 gazete.⟦4⟧Ee?⟦5⟧ Ne olmuş?⟦6⟧Oradaki tek gazete buydu.⟦7⟧⟦8⟧
 Üstelik⟦9⟧ bir ay⟦10⟧dan eski!⟦11⟧N⟦12⟧-Ne!?⟦13⟧Anlıyor musunuz?⟦14⟧ O restorana gazete gelmiyor.⟦15⟧Bunu da bir müşteri orada unutmuş, o kadar!⟦16⟧Ah⟦17⟧...⟦18⟧ Aaaaaargh!⟦19⟧
 @@ 203
-⟦1⟧Söyleyin,⟦2⟧ gerçeği saklamakta niye bu kadar inat ediyorsunuz?⟦3⟧H-Hiçbir şey saklamıyorum!⟦4⟧⟦5⟧(Şu adamı ıstırabından kurtarayım artık.)⟦6⟧Bakın...⟦7⟧Tres Bien'e bu kadar sık gitmenizin asıl sebebi...⟦8⟧
+⟦1⟧Söyleyin,⟦2⟧ gerçeği saklamakta neden bu kadar inat ediyorsunuz?⟦3⟧H-Hiçbir şey saklamıyorum!⟦4⟧⟦5⟧(Şu adamı ıstırabından kurtarayım artık.)⟦6⟧Bakın...⟦7⟧Tres Bien'e bu kadar sık gitmenizin asıl sebebi...⟦8⟧
 @@ 204
 ⟦1⟧Ee?⟦2⟧Ah ha ha!⟦3⟧⟦4⟧
 Bilemedin,⟦5⟧ bilemedin!⟦6⟧Eyvah.⟦7⟧ Kafayı yedi.
@@ -153,7 +153,7 @@ Bilemedin,⟦5⟧ bilemedin!⟦6⟧Eyvah.⟦7⟧ Kafayı yedi.
 değil,⟦13⟧ gazete
 de değil...)⟦14⟧(Başka ne olabilir?)⟦15⟧
 @@ 205
-⟦1⟧B-Bana niye o kızı soruyorsun?⟦2⟧⟦3⟧⟦4⟧O, Tres Bien'deki garson.⟦5⟧Ah!⟦6⟧O halde bu sırrın cevabı...⟦7⟧⟦8⟧...yani bir ihtiyarın berbat bir restoranda niye pahalı kahve içtiğinin cevabı...⟦9⟧...cevabı⟦10⟧ garsondur!⟦11⟧Ah!⟦12⟧A-Ama ben o yüzü tanımıyorum ki!⟦13⟧⟦14⟧Herhalde bu konuda doğru söylüyorsunuz.⟦15⟧Çünkü siz kızın yüzüne bakmıyordunuz...⟦16⟧Onun⟦17⟧ kıyafetine!⟦18⟧*yutkunma*⟦19⟧Öyle,⟦20⟧ değil mi?⟦21⟧O restorana garsonun üniforması için gidip duruyorsunuz!⟦22⟧Aklınız fikriniz o üniformada,⟦23⟧ değil mi?⟦24⟧Ih...⟦25⟧ ıh...⟦26⟧⟦27⟧
+⟦1⟧B-Bana neden o kızı soruyorsun?⟦2⟧⟦3⟧⟦4⟧O, Tres Bien'deki garson.⟦5⟧Ah!⟦6⟧O halde bu sırrın cevabı...⟦7⟧⟦8⟧...yani bir ihtiyarın berbat bir restoranda neden pahalı kahve içtiğinin cevabı...⟦9⟧...cevabı⟦10⟧ garsondur!⟦11⟧Ah!⟦12⟧A-Ama ben o yüzü tanımıyorum ki!⟦13⟧⟦14⟧Herhalde bu konuda doğru söylüyorsunuz.⟦15⟧Çünkü siz kızın yüzüne bakmıyordunuz...⟦16⟧Onun⟦17⟧ kıyafetine!⟦18⟧*yutkunma*⟦19⟧Öyle,⟦20⟧ değil mi?⟦21⟧O restorana garsonun üniforması için gidip duruyorsunuz!⟦22⟧Aklınız fikriniz o üniformada,⟦23⟧ değil mi?⟦24⟧Ih...⟦25⟧ ıh...⟦26⟧⟦27⟧
 D-Dayanamıyorum...⟦28⟧⟦29⟧O garson sizin için...⟦30⟧⟦31⟧Yeter!⟦32⟧ Lütfen!⟦33⟧
 Daha fazla dayanamam!⟦34⟧Şu lafı söyleme!⟦35⟧ "Garson" deyip durma!⟦36⟧ Kes,⟦37⟧ kes,⟦38⟧ kes artık!⟦39⟧⟦40⟧
 @@ 206
@@ -178,10 +178,10 @@ Benim için bile.⟦7⟧Tuhaf görünüşlü bir çocuktu.
 ⟦8⟧Kız ona javaccino'yu götürdü.⟦9⟧⟦10⟧Peki...⟦11⟧ müşteri yalnız mıydı?⟦12⟧Tabii!⟦13⟧⟦14⟧
 Masada ondan başka kimse yoktu.⟦15⟧Sonra javaccino'sundan bir yudum aldı...⟦16⟧⟦17⟧Ve?⟦18⟧"Vaaaargh!" gibi bir şey dedi,⟦19⟧⟦20⟧ sonra da yığıldı.⟦21⟧ Öldü.⟦22⟧⟦23⟧Ay,⟦24⟧ ne korkunç!⟦25⟧Ne güzel dinliyorsun!⟦26⟧⟦27⟧Sana her şeyi anlatırım.⟦28⟧
 Ne istersen!⟦29⟧⟦30⟧
-Hi hi hi.⟦31⟧(Artık doğru söylüyor gibi.)⟦32⟧(Ama Bay Kudo da o⟦33⟧ öbür adamı⟦34⟧ görmemiş galiba.)⟦35⟧⟦36⟧
+Hi hi hi.⟦31⟧(Artık doğru söylüyor gibi.)⟦32⟧(Ama Bay Kudo da o⟦33⟧ öbür adamı⟦34⟧ görmemiş herhalde.)⟦35⟧⟦36⟧
 @@ 208
 ⟦1⟧Tres Bien'in yemeklerini
-beğeniyor musunuz?⟦2⟧Elbette!⟦3⟧ Ben epey görgülü bir adamım.⟦4⟧⟦5⟧Bir zamanlar genç bir iş adamıydım,⟦6⟧ biliyor musun?⟦7⟧Londra'da gazino açtım!⟦8⟧Sahi mi?⟦9⟧ Ne ilginç!⟦10⟧O restoranda yemek yerken Fransa günlerim aklıma geliyor.⟦11⟧⟦12⟧⟦13⟧Ne hoş bir hikaye.⟦14⟧(Londra İngiltere'de,⟦15⟧
+beğeniyor musunuz?⟦2⟧Elbette!⟦3⟧ Ben epey görgülü bir adamım.⟦4⟧⟦5⟧Bir zamanlar genç bir iş adamıydım,⟦6⟧ biliyor musun?⟦7⟧Londra'da gazino açtım!⟦8⟧Gerçekten mi?⟦9⟧ Ne ilginç!⟦10⟧O restoranda yemek yerken Fransa günlerim aklıma geliyor.⟦11⟧⟦12⟧⟦13⟧Ne hoş bir hikaye.⟦14⟧(Londra İngiltere'de,⟦15⟧
 Fransa'da değil!)⟦16⟧Ah,⟦17⟧ evet!⟦18⟧ Fransa harikadır.⟦19⟧
 Bir ara sana şehri gezdireyim!⟦20⟧D-Dayanamıyorum!⟦21⟧ Bu kadarı fazla!⟦22⟧
 İstiyorum...⟦23⟧ Fransa!⟦24⟧⟦25⟧⟦26⟧Ha ha ha!⟦27⟧(Mia adama gülüyor, inanamıyorum...⟦28⟧ *of*)⟦29⟧
@@ -189,7 +189,7 @@ Bir ara sana şehri gezdireyim!⟦20⟧D-Dayanamıyorum!⟦21⟧ Bu kadarı fazl
 ⟦1⟧Tres Bien'e sık
 gidiyorsunuz,⟦2⟧ değil mi?⟦3⟧Tabii ki!⟦4⟧
 ⟦5⟧Yani,⟦6⟧ evet.⟦7⟧Gelip seni orada görmek isterim.⟦8⟧⟦9⟧
-He he he.⟦10⟧Sahi mi?⟦11⟧ Ah,⟦12⟧ beni şımartıyorsunuz!⟦13⟧Patronum da sizi ağırlamaktan çok memnun olur,⟦14⟧ eminim.⟦15⟧O şefe dikkat et,⟦16⟧⟦17⟧ güzelim!⟦18⟧Şefe mi?⟦19⟧
+He he he.⟦10⟧Gerçekten mi?⟦11⟧ Ah,⟦12⟧ beni şımartıyorsunuz!⟦13⟧Patronum da sizi ağırlamaktan çok memnun olur,⟦14⟧ eminim.⟦15⟧O şefe dikkat et,⟦16⟧⟦17⟧ güzelim!⟦18⟧Şefe mi?⟦19⟧
 Bay Armstrong'a mı?⟦20⟧Aynen.⟦21⟧
 Adam⟦22⟧ sabıkalı⟦23⟧.⟦24⟧S...⟦25⟧⟦26⟧ Sabıkalı⟦27⟧ mı!?
 ⟦28⟧
@@ -207,6 +207,6 @@ Bir keresinde bu yüzden tutuklandı.⟦22⟧O sırada ben de oradaydım,⟦23�
 bir haiku yazayım.⟦27⟧Haiku mu?⟦28⟧Japon şiiri.⟦29⟧ O şefle ilgili ne varsa anlatır.⟦30⟧Victor'un Notu Mahkeme
 Kaydı'na eklendi.⟦31⟧Bir daha bir şeyini çalarsa bana söyle!⟦32⟧⟦33⟧Çok pahalı değilse yenisini ben alırım!⟦34⟧⟦35⟧⟦36⟧(Zavallı adam.⟦37⟧ Mia için ne yapacağını şaşırdı.)⟦38⟧Pekala,⟦39⟧ Phoenix.⟦40⟧Benim elimden gelen bu kadar.⟦41⟧Sağ ol,⟦42⟧ Mia.⟦43⟧Senin sayende çok önemli şeyler öğrendik.⟦44⟧Aşk olsun!⟦45⟧ Maya beni böyle bir şey için çağırdı, inanamıyorum!⟦46⟧
 @@ 214
-⟦1⟧Siz o restoranın müdavimisiniz,⟦2⟧ değil mi?⟦3⟧⟦4⟧...⟦5⟧Hep oradan şikayet ediyorsunuz,⟦6⟧ niye gidiyorsunuz o zaman?⟦7⟧...⟦8⟧Beyefendi?⟦9⟧Buradasınız demek,⟦10⟧ pis güvercinler! Yem mi?⟦11⟧ Ha-ha!⟦12⟧⟦13⟧
+⟦1⟧Siz o restoranın müdavimisiniz,⟦2⟧ değil mi?⟦3⟧⟦4⟧...⟦5⟧Hep oradan şikayet ediyorsunuz,⟦6⟧ neden gidiyorsunuz o zaman?⟦7⟧...⟦8⟧Beyefendi?⟦9⟧Buradasınız demek,⟦10⟧ pis güvercinler! Yem mi?⟦11⟧ Ha-ha!⟦12⟧⟦13⟧
 Alın bakalım!⟦14⟧⟦15⟧(Bu adamda bir gariplik
 var...)⟦16⟧(Ama bir şey saklıyorsa Psiko-Kilit görmem lazım.)⟦17⟧⟦18⟧Ha,⟦19⟧ dur...⟦20⟧(Magatama şu an bende değil ki...)⟦21⟧⟦22⟧⟦23⟧(Bu ihtiyardan laf almak için önce onu bulmam lazım.)⟦24⟧

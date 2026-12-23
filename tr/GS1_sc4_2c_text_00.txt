@@ -50,7 +50,7 @@ gücün var.⟦11⟧
 @@ 118
 ⟦1⟧Kanıt odası şu kapının
 ardında.⟦2⟧Hadi içeri girelim!⟦3⟧
-⟦4⟧.⟦5⟧..⟦6⟧Açılmıyor.⟦7⟧Açık olur mu sandın?⟦8⟧(İçeri girmek için önce birinin iznini almamız gerek galiba...)⟦9⟧
+⟦4⟧.⟦5⟧..⟦6⟧Açılmıyor.⟦7⟧Açık olur mu sandın?⟦8⟧(İçeri girmek için önce birinin iznini almamız gerek sanırım...)⟦9⟧
 @@ 119
 ⟦1⟧Kanıt odası şu kapının
 ardında.⟦2⟧Üstelik Emniyet Müdürü
@@ -204,7 +204,7 @@ olanlar bunlar.)⟦11⟧Bir şey olmazsa kasetler
 birkaç saatte bir
 otomatik silinir.⟦12⟧Memur Meekins ile Dedektif
 Goodman o kasetlerden
-birinde var mıdır?⟦13⟧Olabilir galiba.⟦14⟧(Güvenlik görevlisi sensin bir de "galiba" mı diyorsun!?)⟦15⟧Bir şey daha.⟦16⟧Kanıt odasına girerken...⟦17⟧ ⟦18⟧Elinde bir ⟦19⟧kimlik kartı⟦20⟧ olmalı.⟦21⟧(İşte kapının yanındaki
+birinde var mıdır?⟦13⟧Olabilir herhalde.⟦14⟧(Güvenlik görevlisi sensin bir de "galiba" mı diyorsun!?)⟦15⟧Bir şey daha.⟦16⟧Kanıt odasına girerken...⟦17⟧ ⟦18⟧Elinde bir ⟦19⟧kimlik kartı⟦20⟧ olmalı.⟦21⟧(İşte kapının yanındaki
 kart okuyucu bunun için.)⟦22⟧Kart okuyucu geçen her
 ⟦23⟧kimlik kartının kaydını
 tutar.⟦24⟧(Demek bu kimlik kartı
@@ -364,7 +364,7 @@ ben değilim!⟦5⟧
 @@ 148
 ⟦1⟧Burası kanıtlarla
 dolu...⟦2⟧ hayallerle
-dolu.⟦3⟧Hayaldi, düştü, orasını bilmem.⟦4⟧Mmph!⟦5⟧Açılmıyor.⟦6⟧Açılır mı sandın sahiden?⟦7⟧Hey dostum, buranın
+dolu.⟦3⟧Hayaldi, düştü, orasını bilmem.⟦4⟧Mmph!⟦5⟧Açılmıyor.⟦6⟧Açılır mı sandın gerçekten?⟦7⟧Hey dostum, buranın
 güvenliği son teknoloji!⟦8⟧
 @@ 150
 ⟦1⟧Hacimli bir tür ekipman
@@ -385,7 +385,7 @@ kapağına göre ⟦20⟧yargılayamazsın!⟦21⟧
 @@ 151
 ⟦1⟧Bir hurda yığını
 ezik halde yatıyor,⟦2⟧ yıpranmış, terk edilmiş!⟦3⟧Biraz abartmıyor musun?⟦4⟧Bir olta...⟦5⟧⟦6⟧
-bir de metal dedektörü galiba.⟦7⟧⟦8⟧
+bir de metal dedektörü herhalde.⟦7⟧⟦8⟧
 Şu ne, bilmiyorum.⟦9⟧Bize solgun bir bakış fırlatıp
 "tozumuzu al!" diye
 bağırıyorlar.⟦10⟧Hurda sadece hurda
@@ -428,7 +428,7 @@ ilk kez gördüm!⟦3⟧Hep hayalimdi kalabalığı
 yara yara gelip şeridin
 üstünden geçmek!⟦4⟧Onunla bu kadar çabuk
 tekrar karşılaşmak biraz
-ürkütücü!⟦5⟧(Biraz abartıyorsun galiba...)⟦6⟧
+ürkütücü!⟦5⟧(Biraz abartıyorsun herhalde...)⟦6⟧
 @@ 160
 ⟦1⟧Vay, biri çok büyük bir şey
 kırmış olmalı ki bu kadar
@@ -444,7 +444,7 @@ kaybetmeyelim.)⟦2⟧Sonra bakabiliriz.⟦3⟧
 @@ 162
 ⟦1⟧Bu parçaları birleştirsen
 bir çömlek olur.⟦2⟧Beni rahatsız eden iki
-şey var.⟦3⟧Bir: bazı parçalar niye eksik?⟦4⟧İki: sence de
+şey var.⟦3⟧Bir: bazı parçalar neden eksik?⟦4⟧İki: sence de
 ⟦5⟧biraz dengesiz değil mi!?⟦6⟧Kırılmasına şaşmamalı!⟦7⟧Bir dahaki sefere çömlek
 yapınca bunu aklımda
 tutacağım.⟦8⟧
@@ -558,7 +558,7 @@ gün aldığı "Savcılar Kralı"
 ödülü!⟦3⟧Ödül töreninde miydin,
 Dedektif Gumshoe?⟦4⟧Tabii ki dostum!⟦5⟧
 Ben de çalışkanlık ödülü
-aldım.⟦6⟧Ah...⟦7⟧ ⟦8⟧tebrikler.⟦9⟧Merak ediyorum, ödül niye bir kalkan?⟦10⟧Ve...⟦11⟧ niye kırık?⟦12⟧Oh, bunun bir sebebi var.⟦13⟧Şey...⟦14⟧
+aldım.⟦6⟧Ah...⟦7⟧ ⟦8⟧tebrikler.⟦9⟧Merak ediyorum, ödül niye bir kalkan?⟦10⟧Ve...⟦11⟧ neden kırık?⟦12⟧Oh, bunun bir sebebi var.⟦13⟧Şey...⟦14⟧
 ⟦15⟧Sonra anlatırım.⟦16⟧(Anlaşılan unutmuş.)⟦17⟧
 @@ 174
 ⟦1⟧Bayan Starr'ın çektiği
@@ -576,7 +576,7 @@ giyiyordu?)⟦12⟧
 anlaşılır, dostum.⟦4⟧Sanat...?⟦5⟧Ödül töreni günü gururla
 dans ediyordu...⟦6⟧Ama törenden sonra bir sürü
 insan gelip gidiyordu...⟦7⟧Bu yüzden Mavi Porsuk'u
-bir süreliğine kaldırdılar!⟦8⟧Sahi mi?⟦9⟧ Niye?⟦10⟧Şey, "utanç verici" falan
+bir süreliğine kaldırdılar!⟦8⟧Gerçekten mi?⟦9⟧ Neden?⟦10⟧Şey, "utanç verici" falan
 olduğunu söylediler.⟦11⟧"Utanç verici"!⟦12⟧
 ⟦13⟧Gece gündüz emek verdim...⟦14⟧(Dedektif Gumshoe'ya üzülüyorum...⟦15⟧ ama niye kaldırdıklarını anlıyorum.)⟦16⟧
 @@ 176
@@ -604,7 +604,7 @@ Edgeworth şaşırmıştır.⟦5⟧SL-9 bağlantısı yüzünden mi?⟦6⟧İki 
 Edgeworth'un ilk büyük
 davasıydı, biliyorsun.⟦7⟧Dünya ilk kez Edgeworth'un
 korkulması gereken biri
-olduğunu o zaman öğrendi!⟦8⟧Ama o davanın kanıtı niye şimdi ortaya çıksın?⟦9⟧Bitmemiş galiba, dostum.⟦10⟧O davada belki bazı
+olduğunu o zaman öğrendi!⟦8⟧Ama o davanın kanıtı neden şimdi ortaya çıksın?⟦9⟧Bitmemiş galiba, dostum.⟦10⟧O davada belki bazı
 çözülmemiş meseleler
 kalmıştır...⟦11⟧
 @@ 179
@@ -628,7 +628,7 @@ yerine koyabildiğimiz kadar
 koyalım!⟦5⟧(Hmm...⟦6⟧ belki sonra
 bir daha denerim.)⟦7⟧
 @@ 182
-⟦1⟧H-⟦2⟧ha?⟦3⟧Başardık galiba.⟦4⟧⟦5⟧
+⟦1⟧H-⟦2⟧ha?⟦3⟧Başardık sanırım.⟦4⟧⟦5⟧
 Ama bazı parçalar eksik.⟦6⟧Evet, ben de iki dakikada
 o kadarını yapmıştım!⟦7⟧
 ⟦8⟧Asıl mesele bitirmek!⟦9⟧Bazı parçalar çalınmış mı?⟦10⟧Bence en baştan eksiklerdi.⟦11⟧Yine de...⟦12⟧Pek sağlam bir çömlek
@@ -705,7 +705,7 @@ mumları üflediğini düşün.
 alabilir ama...)⟦28⟧Sorun yok!⟦29⟧ Burnuna falan
 kaçmaz.⟦30⟧Tozu kalın kalın dök,
 fazlasını üfle!⟦31⟧Parmak izi almanın
-temelleri bunlar, Bay Wright!⟦32⟧(Bir denesem iyi olur galiba...)⟦33⟧
+temelleri bunlar, Bay Wright!⟦32⟧(Bir denesem iyi olur herhalde...)⟦33⟧
 @@ 189
 ⟦1⟧(Öbür parmak izlerine de bakayım.)⟦2⟧Tamam, başka bir parmağa
 geçelim!⟦3⟧
@@ -718,7 +718,7 @@ yok galiba.⟦15⟧Şansımız yok mu...?⟦16⟧Bu el izini bırakan kişi
 ⟦17⟧eldiven⟦18⟧ takmış olmalı.⟦19⟧...⟦20⟧Burada vakit kaybettiğimizi
 söyleme sakın!⟦21⟧Hey, sakin ol.⟦22⟧ Bilimsel
 araştırmalarda bazen
-böyle olur.⟦23⟧Ama...⟦24⟧ yazık oldu.⟦25⟧Madem buradayız, niye diğer izlere de bakmıyoruz?⟦26⟧Diğer izler mi...?⟦27⟧Kapı kapağına tekrar
+böyle olur.⟦23⟧Ama...⟦24⟧ yazık oldu.⟦25⟧Madem buradayız, neden diğer izlere de bakmıyoruz?⟦26⟧Diğer izler mi...?⟦27⟧Kapı kapağına tekrar
 dikkatlice bakınca...⟦28⟧kanlı el izinin dışında
 da parmak izleri var gibi.⟦29⟧Bakalım
 ⟦30⟧net bir iz⟦31⟧ bulabilecek miyiz!⟦32⟧(Hmm...⟦33⟧ kanın dışındaki
@@ -728,7 +728,7 @@ parmak izleri...)⟦34⟧
 kamaştırıyor!⟦7⟧K-Kamaştırıyor mu...?⟦8⟧⟦9⟧Neyse, bu izi bulmak
 epey emek istedi.⟦10⟧Hemen eşleştirelim!⟦11⟧Yani daha bitmedi mi?
 ⟦12⟧Bu epey uzun bir iş...⟦13⟧Şey, bir parmak izi bulup...⟦14⟧sahibini bilmemenin anlamı
-yok, değil mi?⟦15⟧(Haklı galiba...)⟦16⟧Bay Edgeworth'tan aldığımız
+yok, değil mi?⟦15⟧(Haklı sanırım...)⟦16⟧Bay Edgeworth'tan aldığımız
 parmak izi verilerine bak...⟦17⟧ve sence bu izleri
 ⟦18⟧bırakan kişiyi göster!⟦19⟧Ha?⟦20⟧ ⟦21⟧Kimin olduğunu nereden
 bileyim?⟦22⟧Bayağı iyi bir tahmin
@@ -791,7 +791,7 @@ Mahkeme Kaydı'na eklendi.⟦12⟧B-Bu bir tesadüf olmalı!⟦13⟧ Onun suçla
 ve parmak izleri aynı
 yerde.⟦22⟧Ah...⟦23⟧ Ah!!!⟦24⟧(Yani ⟦25⟧Jake Marshall'ın
 parmak izleri⟦26⟧...⟦27⟧
-⟦28⟧silinmiş bir kan lekesinin üstünde!)⟦29⟧Ama Memur Marshall niye...⟦30⟧Sonunda soruşturmamız
+⟦28⟧silinmiş bir kan lekesinin üstünde!)⟦29⟧Ama Memur Marshall neden...⟦30⟧Sonunda soruşturmamız
 sonuç vermeye başlamış
 gibi!⟦31⟧...⟦32⟧!⟦33⟧Galiba buna "⟦34⟧⟦35⟧kesin kanıt⟦36⟧" derler!⟦37⟧Ben...⟦38⟧ Buna ⟦39⟧inanamıyorum!⟦40⟧
 

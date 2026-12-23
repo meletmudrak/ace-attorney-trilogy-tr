@@ -77,7 +77,7 @@ senin işin değil mi...?⟦4⟧Nick!⟦5⟧ Hadi ama!⟦6⟧⟦7⟧
 Bunu kanıtlamak kolay!⟦8⟧O çantaya bakmıştık ya,⟦9⟧ unuttun mu?⟦10⟧⟦11⟧Haklısın.⟦12⟧⟦13⟧
 Baktığımı hatırlıyorum.⟦14⟧İçindeki her neyse sert ve yuvarlaktı...⟦15⟧ Pürüzsüzdü de.⟦16⟧⟦17⟧⟦18⟧Evet!⟦19⟧ Urnaydı işte!⟦20⟧ Kesin urnaydı!⟦21⟧Ama...⟦22⟧ Onu⟦23⟧ kendi gözlerimle⟦24⟧ hiç görmedim.⟦25⟧...?⟦26⟧Tam bakacakken Atmey
 içeri girdi...⟦27⟧Yani⟦28⟧ içindeki urna⟦29⟧ olsa bile,⟦30⟧ ben⟦31⟧ buna⟦32⟧ tanıklık edemem.⟦33⟧Ay!⟦34⟧ Haklısın!!⟦35⟧Ha...!⟦36⟧⟦37⟧
-Senin hakkında yanılmışım galiba,⟦38⟧ Bay Trite.⟦39⟧Yalanlarla dolup taşan bu şehirde hâlâ titreyen bir hakikat mumu varmış.⟦40⟧⟦41⟧Nickyciğim...!⟦42⟧(Eh,⟦43⟧ urnayı aslında⟦44⟧ hiç
+Senin hakkında yanılmışım sanırım,⟦38⟧ Bay Trite.⟦39⟧Yalanlarla dolup taşan bu şehirde hâlâ titreyen bir hakikat mumu varmış.⟦40⟧⟦41⟧Nickyciğim...!⟦42⟧(Eh,⟦43⟧ urnayı aslında⟦44⟧ hiç
 görmediğim
 doğru⟦45⟧...)⟦46⟧(Ama belki yine de⟦47⟧ başka bir
 açıdan⟦48⟧ tanıklık edebilirim!)
@@ -112,7 +112,7 @@ tavsiye vereyim.⟦2⟧Oyunu, sonuna kadar soğukkanlı kalan kazanır.⟦3⟧Be
 konup dedektifin bürosuna
 dün⟦14⟧ götürüldü⟦15⟧.)⟦16⟧(Yani göstermem gereken kişi...)⟦17⟧(...dün Atmey Dedektiflik
 Bürosu'nda⟦18⟧ urnada izini
-bırakan kişi⟦19⟧!)⟦20⟧Bu tanıma uyan biri var mı sahiden sizce?⟦21⟧
+bırakan kişi⟦19⟧!)⟦20⟧Bu tanıma uyan biri var mı cidden sizce?⟦21⟧
 ⟦22⟧
 @@ 72
 ⟦1⟧Eee,⟦2⟧ Bay Wright?⟦3⟧

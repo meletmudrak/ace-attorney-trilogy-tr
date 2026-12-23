@@ -199,7 +199,7 @@ görmemiştim...⟦2⟧
 @@ 52
 ⟦1⟧Kabzasına kadar saplı kılıcın kolayca çıktığı anı gördüm.⟦2⟧
 @@ 54
-⟦1⟧O sırada...⟦2⟧ kurban kanıyor muydu?⟦3⟧Şey...⟦4⟧ Bunları görünce çok sarsıldım tabii...⟦5⟧⟦6⟧O yüzden tam emin değilim...⟦7⟧Ama kan görmedim galiba.⟦8⟧ O anda değil.⟦9⟧...Görmediğinize eminim.
+⟦1⟧O sırada...⟦2⟧ kurban kanıyor muydu?⟦3⟧Şey...⟦4⟧ Bunları görünce çok sarsıldım tabii...⟦5⟧⟦6⟧O yüzden tam emin değilim...⟦7⟧Ama kan görmedim sanırım.⟦8⟧ O anda değil.⟦9⟧...Görmediğinize eminim.
 ⟦10⟧Silah yarayı tıkıyordu.⟦11⟧Neyse...⟦12⟧ Çok önemli bir şeyi netleştirelim.⟦13⟧Kurbanın bıçaklandığı anı gerçekten gördünüz mü!?⟦14⟧⟦15⟧⟦16⟧
 @@ 55
 ⟦1⟧...İyi düşünün. Bu çok

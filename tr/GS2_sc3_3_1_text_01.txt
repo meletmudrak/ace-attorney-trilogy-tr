@@ -42,7 +42,7 @@ göstereceğim.⟦5⟧Emin misin,⟦6⟧ Phoenix?⟦7⟧Tanığın,⟦8⟧ Bay C
 Maalesef elimde kanıt yok.⟦5⟧⟦6⟧Hmm,⟦7⟧ anlıyorum.⟦8⟧Demek bu sorunuz da vakit kaybıymış.⟦9⟧Ne yazık ki,⟦10⟧ Sayın Yargıç,⟦11⟧
 bu iş Wright'ından çoktan çıktı. (İng. right and wrong: doğru ve yanlış)⟦12⟧
 @@ 98
-⟦1⟧Peki bazı müşterilerle niye görüşemiyordunuz?⟦2⟧Son zamanlarda daha çok iş geliyor.⟦3⟧⟦4⟧Her müşteriyle tek tek görüşsem güzel iş fırsatlarını kaçırırım.⟦5⟧⟦6⟧Güzel iş fırsatları mı?⟦7⟧Üstelik devir değişti.⟦8⟧⟦9⟧Artık bilgi ve bilgisayar
+⟦1⟧Peki bazı müşterilerle neden görüşemiyordunuz?⟦2⟧Son zamanlarda daha çok iş geliyor.⟦3⟧⟦4⟧Her müşteriyle tek tek görüşsem güzel iş fırsatlarını kaçırırım.⟦5⟧⟦6⟧Güzel iş fırsatları mı?⟦7⟧Üstelik devir değişti.⟦8⟧⟦9⟧Artık bilgi ve bilgisayar
 çağındayız,⟦10⟧
 öyle değil mi?⟦11⟧Ben de çağa ayak uydurdum,⟦12⟧ artık elektronik posta ile iş alıyorum.⟦13⟧Elektronik posta mı?⟦14⟧ Onu yalıtımlı özel bir zarfla mı göndermek lazım?⟦15⟧Ah,⟦16⟧ kusura bakmayın.⟦17⟧Kısaltmalardan nefret ederim.⟦18⟧Elektronik posta dediğim, halk arasında "e-posta" denen şey.⟦19⟧...⟦20⟧
 ⟦21⟧E-posta mı...?⟦22⟧(Taklit yarışması olsa Yargıç papağanı bile geçer...)⟦23⟧⟦24⟧⟦25⟧*öhöm*⟦26⟧Neyse,⟦27⟧ demek bu işi müşterinizle görüşmeden aldınız ve...?⟦28⟧⟦29⟧
@@ -237,7 +237,7 @@ görmedim.⟦39⟧De Killer sözünün eridir,⟦40⟧ onu söz verdiği gibi se
 @@ 129
 ⟦1⟧...⟦2⟧Eh,⟦3⟧ siz ne dersiniz,⟦4⟧
 Bay Edgeworth...?⟦5⟧Ii⟦6⟧...⟦7⟧ Iıı...⟦8⟧Bu kanıtı o tanığa göstermenin ...⟦9⟧ bir anlamı var bence.⟦10⟧⟦11⟧...⟦12⟧Mübaşir!⟦13⟧ Lütfen az önceki
-telsizi getirin!⟦14⟧(İşte bu!⟦15⟧ Onu ikna ettim galiba!)⟦16⟧Maya ...⟦17⟧ O iyi,⟦18⟧ değil mi!?⟦19⟧⟦20⟧Size bu duruşmayı bir an önce bitirin dememiş miydim?⟦21⟧Doğru anladıysam bana bir kanıt göstermek istiyorsunuz?⟦22⟧⟦23⟧⟦24⟧Evet.⟦25⟧ Bir tane yeter.⟦26⟧Elimde bir video kaseti var.⟦27⟧
+telsizi getirin!⟦14⟧(İşte bu!⟦15⟧ Onu ikna ettim sanırım!)⟦16⟧Maya ...⟦17⟧ O iyi,⟦18⟧ değil mi!?⟦19⟧⟦20⟧Size bu duruşmayı bir an önce bitirin dememiş miydim?⟦21⟧Doğru anladıysam bana bir kanıt göstermek istiyorsunuz?⟦22⟧⟦23⟧⟦24⟧Evet.⟦25⟧ Bir tane yeter.⟦26⟧Elimde bir video kaseti var.⟦27⟧
 Saklandığınız yerde bulundu.⟦28⟧...⟦29⟧Bunu geri almaya çalışırken üç memuru yaralamışsınız.⟦30⟧Bu çok üzücü oldu.⟦31⟧Ama bu,⟦32⟧ müşterimin emriydi.⟦33⟧O video kasetini korumamı istemişti.⟦34⟧(Tahmin etmiştim...)⟦35⟧Maalesef bunu başaramadım.⟦36⟧Bu kasette ne olduğunu biliyor musunuz?⟦37⟧Müşterim onu izlemeyeceksin diye beni sıkı sıkı tembihledi.⟦38⟧O yüzden hiç bilmiyorum.⟦39⟧Aslında bu kasette siz varsınız.⟦40⟧⟦41⟧Ben mi?⟦42⟧Olay yerine gizlice video kamera yerleştirilmişti.⟦43⟧⟦44⟧Hareketleriniz⟦45⟧
 kaydediliyordu⟦46⟧.⟦47⟧N⟦48⟧-Ne!?⟦49⟧Bu doğru mu!?⟦50⟧
 Bay Wright!?⟦51⟧Kim ...⟦52⟧ Oraya kim kamera koydu...!?⟦53⟧⟦54⟧Eh,⟦55⟧ olay yerine kamera

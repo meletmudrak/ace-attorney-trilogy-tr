@@ -20,7 +20,7 @@ En son biz mi gidelim!?⟦106⟧⟦107⟧Evet,⟦108⟧ Bay Nick!⟦109⟧
 En son biz mi gidelim!?⟦110⟧(Ne suçum var benim...?⟦111⟧
 Gösteriye daha 20 dakika var...)⟦112⟧
 @@ 2
-⟦1⟧Ödül sonrası gösteri başlıyor galiba.⟦2⟧İşte bu!⟦3⟧ Çok heyecanlıyım!⟦4⟧Bugün özel hareketini gösterir mi acaba?⟦5⟧
+⟦1⟧Ödül sonrası gösteri başlıyor herhalde.⟦2⟧İşte bu!⟦3⟧ Çok heyecanlıyım!⟦4⟧Bugün özel hareketini gösterir mi acaba?⟦5⟧
 "Nikel Samuray Eritmesi!"⟦6⟧Ben daha çok basın toplantısını merak ediyorum.⟦7⟧⟦8⟧Nikel Samuray'ın gösteriden sonraki "büyük itirafı" mı?⟦9⟧Ne diyecek peki?⟦10⟧
 Bilmiyor musunuz,⟦11⟧ Bay Powers?⟦12⟧Şey,⟦13⟧ ben artık Çelik Samuray değilim,⟦14⟧ o yüzden hiç bilmiyorum.⟦15⟧⟦16⟧Pöh.⟦17⟧Ü⟦18⟧-Üzgünüm.⟦19⟧Ha,⟦20⟧ basın toplantısına siz de mi gideceksiniz?⟦21⟧Evet,⟦22⟧ tabii ki!⟦23⟧Alın o zaman,⟦24⟧ bu biletlerle içeri girersiniz.⟦25⟧⟦26⟧Basın Toplantısı Bileti
 Mahkeme Kaydı'na eklendi.⟦27⟧Çok teşekkürler.⟦28⟧
@@ -168,7 +168,7 @@ Ben bile tanıyorum!⟦9⟧⟦10⟧(Evet,⟦11⟧ yüzünü ben bile tanıyorum.
 Buna izin veremeyiz,⟦37⟧ anlıyor musun?⟦38⟧⟦39⟧"İzin veremeyiz" mi?⟦40⟧⟦41⟧
 (Bu ne demek acaba...)⟦42⟧⟦43⟧
 @@ 36
-⟦1⟧B-Bay Engarde niye tutuklandı?⟦2⟧⟦3⟧Kusura bakma dostum,⟦4⟧ bunu söyleyemem.⟦5⟧Soruşturma daha yeni başladı,⟦6⟧ dışarı bilgi sızmasın.⟦7⟧(Bir "Samuray" kahramanının daha başı dertte...)⟦8⟧Şey...⟦9⟧ Bay Nick...⟦10⟧
+⟦1⟧B-Bay Engarde neden tutuklandı?⟦2⟧⟦3⟧Kusura bakma dostum,⟦4⟧ bunu söyleyemem.⟦5⟧Soruşturma daha yeni başladı,⟦6⟧ dışarı bilgi sızmasın.⟦7⟧(Bir "Samuray" kahramanının daha başı dertte...)⟦8⟧Şey...⟦9⟧ Bay Nick...⟦10⟧
 Usta Maya bunu duysa...⟦11⟧Evet,⟦12⟧ biliyorum.⟦13⟧ Bu davayı bana aldırırdı ...⟦14⟧ Biliyorum...⟦15⟧⟦16⟧
 @@ 37
 ⟦1⟧Şuna bir bakar mısın?⟦2⟧Bak,⟦3⟧ dostum...
@@ -184,7 +184,7 @@ tutuklandı,⟦11⟧ dostum.⟦12⟧...⟦13⟧Juan Corrida'yı öldürme
 ⟦1⟧O kız "Bu Aralar Çok Gördüklerim" listemde üç numara.⟦2⟧Öyle mi?⟦3⟧⟦4⟧
 Bir numara kim peki...?⟦5⟧Bir de soruyor musun?⟦6⟧
 SENSİN,⟦7⟧ dostum!⟦8⟧Y-Ya...⟦9⟧ Peki iki numara?⟦10⟧⟦11⟧Maya Fey.⟦12⟧
-...Ama bu sefer ortalıkta yok galiba.⟦13⟧Bu kadar iyi arkadaş olmak ne güzel,⟦14⟧ değil mi Bay Nick?⟦15⟧(Gumshoe'nun listesi pek arkadaş listesi değil gibi...)⟦16⟧⟦17⟧
+...Ama bu sefer ortalıkta yok herhalde.⟦13⟧Bu kadar iyi arkadaş olmak ne güzel,⟦14⟧ değil mi Bay Nick?⟦15⟧(Gumshoe'nun listesi pek arkadaş listesi değil gibi...)⟦16⟧⟦17⟧
 @@ 41
 ⟦1⟧İyi görünüyorum!⟦2⟧
 Kilo verdim galiba,⟦3⟧ dostum!⟦4⟧Sana öyle geliyor.⟦5⟧Hüsnükuruntu,⟦6⟧ ha?⟦7⟧...⟦8⟧O zaman bana biraz kilo verdim gibi geliyor!⟦9⟧⟦10⟧(Bir gün gerçeklerle yüzleşse keşke...)⟦11⟧Bu aralar hazır erişte diyetindeyim,⟦12⟧ dostum!⟦13⟧⟦14⟧
@@ -199,10 +199,10 @@ Yani tam olarak...⟦13⟧
 ⟦1⟧
 20 Mart
 Gatewater Otel
-Otel Lobisi⟦2⟧Hmm...⟦3⟧ Ancak lüks bir otelin böyle koca,⟦4⟧ gösterişli bir lobisi olur.⟦5⟧Ödül sonrası gösteriyi şurada yapacaklar galiba.⟦6⟧⟦7⟧Küçük bir sahne kurmuşlar.⟦8⟧⟦9⟧Oo ...⟦10⟧ Özel "Samuray Gücü"mü kullanmaya hazırım.⟦11⟧⟦12⟧(Maya kavgaya hazır gibi...)⟦13⟧Lütfen dikkat,⟦14⟧
+Otel Lobisi⟦2⟧Hmm...⟦3⟧ Ancak lüks bir otelin böyle koca,⟦4⟧ gösterişli bir lobisi olur.⟦5⟧Ödül sonrası gösteriyi şurada yapacaklar herhalde.⟦6⟧⟦7⟧Küçük bir sahne kurmuşlar.⟦8⟧⟦9⟧Oo ...⟦10⟧ Özel "Samuray Gücü"mü kullanmaya hazırım.⟦11⟧⟦12⟧(Maya kavgaya hazır gibi...)⟦13⟧Lütfen dikkat,⟦14⟧
 lütfen dikkat.⟦15⟧Nikel Samuray'ın ödül sonrası sahne gösterisi⟦16⟧
 beklenmedik bir durum nedeniyle bu gece yapılmayacaktır.⟦17⟧NEEE!?⟦18⟧
-⟦19⟧NEDEN⟦20⟧NNN!?⟦21⟧Of!⟦22⟧ Beni niye çimdikliyorsun!⟦23⟧ İnanmıyorsan kendini çimdikle!⟦24⟧Lütfen yardımcı olun.⟦25⟧Bulunduğunuz yerden ayrılmayın.⟦26⟧...Bunu⟦27⟧ polis rica ediyor.⟦28⟧⟦29⟧...!⟦30⟧P-Polis mi?⟦31⟧ Polis mi dedi?⟦32⟧⟦33⟧İ-İsterseniz gidip ne olduğuna bakayım mı?⟦34⟧⟦35⟧Şey,⟦36⟧ durun,⟦37⟧ ben de geleyim...⟦38⟧Kıpırdamayın!⟦39⟧Siz ikiniz!⟦40⟧
+⟦19⟧NEDEN⟦20⟧NNN!?⟦21⟧Of!⟦22⟧ Beni neden çimdikliyorsun!⟦23⟧ İnanmıyorsan kendini çimdikle!⟦24⟧Lütfen yardımcı olun.⟦25⟧Bulunduğunuz yerden ayrılmayın.⟦26⟧...Bunu⟦27⟧ polis rica ediyor.⟦28⟧⟦29⟧...!⟦30⟧P-Polis mi?⟦31⟧ Polis mi dedi?⟦32⟧⟦33⟧İ-İsterseniz gidip ne olduğuna bakayım mı?⟦34⟧⟦35⟧Şey,⟦36⟧ durun,⟦37⟧ ben de geleyim...⟦38⟧Kıpırdamayın!⟦39⟧Siz ikiniz!⟦40⟧
 Anonsu duymadınız mı!?⟦41⟧Kıpırdamayın dediler ya!⟦42⟧O-O ses...⟦43⟧ Bu sesi bir yerden tanıyorum...⟦44⟧⟦45⟧Şimdiki gençler!⟦46⟧ Biri konuşurken dinlemeye tenezzül bile etmiyorlar!⟦47⟧Daha geçen gün de aynısı
 oldu!⟦48⟧ Küçük bir köprü
 vardı,⟦49⟧tabelada "Dikkat,⟦50⟧ Köprü Kapalı!" yazıyordu.⟦51⟧ Derken sümüklü bir velet⟦52⟧geldi.⟦53⟧ Köprü kapalı, tehlikeli dedim.⟦54⟧ Dinler⟦55⟧mi!?⟦56⟧ Dinlemez tabii!⟦57⟧ Dikkat ederim, köprünün⟦58⟧açık yerinden geçerim dedi,⟦59⟧ "kapalı" yeri tehlikeliymiş ya!⟦60⟧
@@ -226,7 +226,7 @@ biliyordum,⟦36⟧ Nick!⟦37⟧Doğru.⟦38⟧Usta Maya için ateşin üstünd
 Hadi gidelim!⟦44⟧ Sen de gel,⟦45⟧ Pearly.⟦46⟧Yaşasın!⟦47⟧
 Ben de geliyorum!⟦48⟧ Ben de!⟦49⟧
 @@ 46
-⟦1⟧Bu kameraları sahne gösterisini çekmek için kurmuşlar.⟦2⟧Ama herkes nereye gitti,⟦3⟧ kameralarını böyle bırakıp...⟦4⟧(Büyük bir şey oldu galiba...)⟦5⟧
+⟦1⟧Bu kameraları sahne gösterisini çekmek için kurmuşlar.⟦2⟧Ama herkes nereye gitti,⟦3⟧ kameralarını böyle bırakıp...⟦4⟧(Büyük bir şey oldu sanırım...)⟦5⟧
 @@ 47
 ⟦1⟧Vay,⟦2⟧ ikinci katta lüks bir restoran var!⟦3⟧HALA mı yemek
 istiyorsun?⟦4⟧Eh,⟦5⟧ buraya kadar gelmişken,⟦6⟧ değil mi?⟦7⟧(Bana "buraya kadar gelmişken" numarası yapma...)⟦8⟧Ne güzel bir konak.⟦9⟧Siz her gün böyle güzel bir dünyada mı yaşıyorsunuz,⟦10⟧ Bay Nick?⟦11⟧Yok,⟦12⟧ ben de böyle bir yere ilk kez geliyorum.⟦13⟧⟦14⟧
@@ -239,7 +239,7 @@ istiyorsun?⟦4⟧Eh,⟦5⟧ buraya kadar gelmişken,⟦6⟧ değil mi?⟦7⟧(B
 işinize ne oldu...?⟦4⟧Ha,⟦5⟧ orası mı?⟦6⟧ "O" olaydan beri adam çıkarıyorlar.⟦7⟧⟦8⟧⟦9⟧Güvenliği azaltınca bana da yol verdiler.⟦10⟧⟦11⟧Hangi olay?⟦12⟧
 Ne yaptınız?⟦13⟧Ben bir şey yapmadım,⟦14⟧
 velet!⟦15⟧Hatırlamıyor musun?⟦16⟧
-Bir yıl önceki olay...⟦17⟧Hani tanık kürsüsüne çıkıp ifade vermiştim.⟦18⟧E-Evet...⟦19⟧Ve sen!⟦20⟧ Kalbi genç kız gibi narin olan beni⟦21⟧ sıkıştıran sen değil miydin!?⟦22⟧ Şey...⟦23⟧ Hatırlamıyorum.⟦24⟧ İfade verince patronları kızdırdım galiba.⟦25⟧...⟦26⟧⟦27⟧
+Bir yıl önceki olay...⟦17⟧Hani tanık kürsüsüne çıkıp ifade vermiştim.⟦18⟧E-Evet...⟦19⟧Ve sen!⟦20⟧ Kalbi genç kız gibi narin olan beni⟦21⟧ sıkıştıran sen değil miydin!?⟦22⟧ Şey...⟦23⟧ Hatırlamıyorum.⟦24⟧ İfade verince patronları kızdırdım sanırım.⟦25⟧...⟦26⟧⟦27⟧
 Evet,⟦28⟧ kesin öyle!⟦29⟧⟦30⟧
 Hepsi senin suçun!⟦31⟧B⟦32⟧-Benim mi!?⟦33⟧Kovulunca ilk önce koruma olayım dedim.⟦34⟧⟦35⟧Siz mi?⟦36⟧ Koruma mı?⟦37⟧Arkadaşına!⟦38⟧ Şu ateşli,⟦39⟧ kırmızı ceketli, fırfırlı yakışıklıya.⟦40⟧B-Bay Edgeworth mu?⟦41⟧Ama...⟦42⟧Öyle bir düzen benim için fazlasıyla zahmetli olurdu.⟦43⟧Bana bunu dedi.⟦44⟧Ben bunu hak edecek ne
 yaptım!?⟦45⟧*tak-tak-tak-tak-tak...*⟦46⟧
@@ -250,7 +250,7 @@ Peki,⟦4⟧ ne oldu burada?⟦5⟧Ayrıntıları bilmiyorum,⟦6⟧ama yine o "
 ⟦1⟧Bayan Oldbag,⟦2⟧ burada ne yapıyorsunuz?⟦3⟧Global Stüdyoları'ndaki
 işinize ne oldu...?⟦4⟧Ha,⟦5⟧ orası mı?⟦6⟧ "O" olaydan beri adam çıkarıyorlar.⟦7⟧⟦8⟧⟦9⟧Güvenliği azaltınca bana da yol verdiler.⟦10⟧⟦11⟧Şey,⟦12⟧ çok... "a-yıp"...⟦13⟧ bir şey yaptınız herhalde...⟦14⟧⟦15⟧"Ayıp mı!?"⟦16⟧
 Ben asla öyle bir şey yapmam!⟦17⟧Hatırlamıyor musun?⟦18⟧
-Bir yıl önceki olay...⟦19⟧Hani tanık kürsüsüne çıkıp ifade vermiştim.⟦20⟧E-Evet...⟦21⟧Ve sen!⟦22⟧ Kalbi genç kız gibi narin olan beni⟦23⟧ sıkıştıran sen değil miydin!?⟦24⟧ Şey...⟦25⟧ Hatırlamıyorum.⟦26⟧ İfade verince patronları kızdırdım galiba.⟦27⟧...⟦28⟧⟦29⟧
+Bir yıl önceki olay...⟦19⟧Hani tanık kürsüsüne çıkıp ifade vermiştim.⟦20⟧E-Evet...⟦21⟧Ve sen!⟦22⟧ Kalbi genç kız gibi narin olan beni⟦23⟧ sıkıştıran sen değil miydin!?⟦24⟧ Şey...⟦25⟧ Hatırlamıyorum.⟦26⟧ İfade verince patronları kızdırdım sanırım.⟦27⟧...⟦28⟧⟦29⟧
 Evet,⟦30⟧ kesin öyle!⟦31⟧⟦32⟧
 Hepsi senin suçun!⟦33⟧B⟦34⟧-Benim mi!?⟦35⟧Kovulunca ilk önce koruma olayım dedim.⟦36⟧⟦37⟧"Ko...ruma" mı?⟦38⟧Arkadaşına!⟦39⟧ Şu ateşli,⟦40⟧ kırmızı ceketli, fırfırlı yakışıklıya.⟦41⟧(Edgeworth'ten bahsetmiyor,⟦42⟧ değil mi...?)⟦43⟧Ama...⟦44⟧Öyle bir düzen benim için fazlasıyla zahmetli olurdu.⟦45⟧Bana bunu dedi.⟦46⟧Ben bunu hak edecek ne
 yaptım!?⟦47⟧*tak-tak-tak-tak-tak...*⟦48⟧
@@ -302,7 +302,7 @@ Neden?⟦126⟧O kimseyi öldürmedi.⟦127⟧
 Buna kefilim.⟦128⟧
 Ama...⟦129⟧A-Ama mı!?⟦130⟧ Ama ne!?⟦131⟧⟦132⟧Ama birileri cinayeti onun üstüne yıkıyor.⟦133⟧⟦134⟧Suçu üstüne atmak için tuzak kuran çok zeki biri...⟦135⟧...⟦136⟧(İstediğini yaparsam sözünü tutar mı!?)⟦137⟧⟦138⟧Bana inanıp inanmamak elbette size kalmış.⟦139⟧⟦140⟧⟦141⟧Ama bir şeye inanabilirsiniz.⟦142⟧⟦143⟧Çok değerli "⟦144⟧⟦145⟧eşyanız " şu anda benim elimde.⟦146⟧⟦147⟧⟦148⟧Mmngnhhh ...⟦149⟧ İmdaaat!...⟦150⟧ Nngmph ...⟦151⟧
 NIIIICK!⟦152⟧⟦153⟧⟦154⟧Ma⟦155⟧ya⟦156⟧!⟦157⟧İki gününüz var.⟦158⟧Tabii ki bu gece polis onu sorgulayacak.⟦159⟧⟦160⟧Ama duruşma iki gün sonra.⟦161⟧O duruşmada beraat kararını alacaksınız.⟦162⟧⟦163⟧Unutmayın,⟦164⟧⟦165⟧ tek şansınız var. Tek şans, Sayın Avukat.⟦166⟧⟦167⟧⟦168⟧⟦169⟧T-Tek mi...!?⟦170⟧⟦171⟧
-T-Tek duruşmada beraat mi istiyorsun!?⟦172⟧⟦173⟧Evet,⟦174⟧ aynen.⟦175⟧ Sizi seçmekle hata etmedim galiba.⟦176⟧
+T-Tek duruşmada beraat mi istiyorsun!?⟦172⟧⟦173⟧Evet,⟦174⟧ aynen.⟦175⟧ Sizi seçmekle hata etmedim sanırım.⟦176⟧
 Beni hayal kırıklığına uğratmayın.⟦177⟧Aah!⟦178⟧Ha,⟦179⟧ evet.⟦180⟧ Madem adam kaçırdım,⟦181⟧⟦182⟧şunu söylemeden olmaz:⟦183⟧"Sakın aynasızları arayayım deme!" ... Hmm,⟦184⟧ pek olmadı ama anladınız.⟦185⟧⟦186⟧⟦187⟧⟦188⟧K-Kahretsin!⟦189⟧ Kim...⟦190⟧⟦191⟧Sen kimsin be!?⟦192⟧Peki,⟦193⟧ o kadarını
 söyleyeyim.⟦194⟧Benim adım...⟦195⟧...De Killer.⟦196⟧
 
@@ -319,7 +319,7 @@ dönerim!⟦235⟧Tamam!⟦236⟧ Siz gelene kadar Pearl'e ben bakarım!⟦237�
 ⟦3⟧FİDYEEEEEEEEEEEEE Mİ!?⟦4⟧Şşş!⟦5⟧
 Bağırma!⟦6⟧...Fidye, Matt Engarde'ın beraat etmesi.⟦7⟧Dur, yani Maya'ya karşılık "beraat",⟦8⟧ öyle mi...?⟦9⟧⟦10⟧O zaman⟦11⟧ katil⟦12⟧ kesin Matt Engarde,⟦13⟧ dostum!⟦14⟧⟦15⟧
 Hiç şüphe yok!⟦16⟧Ama adam Bay Engarde'ın
-masum olduğunu söyledi...⟦17⟧Adam KAÇIRMIŞ birine mi inanıyorsun,⟦18⟧ dostum!?⟦19⟧(Haklı galiba ...⟦20⟧ Engarde sahiden masumsa niye adam kaçırsın?)⟦21⟧⟦22⟧⟦23⟧Üstelik durmadan yeni kanıt buluyoruz.⟦24⟧⟦25⟧Ha?⟦26⟧Adli tıp ekibi bayram ediyor.⟦27⟧Şey...⟦28⟧Ama tuhaf.⟦29⟧ O kadar çok kanıt var ki insan şüpheleniyor.⟦30⟧Çok mu fazla kanıt var?⟦31⟧⟦32⟧
+masum olduğunu söyledi...⟦17⟧Adam KAÇIRMIŞ birine mi inanıyorsun,⟦18⟧ dostum!?⟦19⟧(Haklı herhalde ...⟦20⟧ Engarde sahiden masumsa niye adam kaçırsın?)⟦21⟧⟦22⟧⟦23⟧Üstelik durmadan yeni kanıt buluyoruz.⟦24⟧⟦25⟧Ha?⟦26⟧Adli tıp ekibi bayram ediyor.⟦27⟧Şey...⟦28⟧Ama tuhaf.⟦29⟧ O kadar çok kanıt var ki insan şüpheleniyor.⟦30⟧Çok mu fazla kanıt var?⟦31⟧⟦32⟧
 Öyle şey olur mu?⟦33⟧(Zaten o adam Engarde'a "⟦34⟧⟦35⟧tuzak " kurulduğunu söylememiş miydi?)⟦36⟧⟦37⟧Neyse,⟦38⟧ bu gece buradan çıkamazsın,⟦39⟧ dostum.⟦40⟧Sakin ol, soruşturmaya yardım et.⟦41⟧
 Kendi araştırmana yarın başlarsın.⟦42⟧...T-Tamam...⟦43⟧⟦44⟧⟦45⟧
 (Başka yolu yok mu...?)⟦46⟧O adamı da kızdırmamaya dikkat etmeliyiz.⟦47⟧Haklısın...⟦48⟧

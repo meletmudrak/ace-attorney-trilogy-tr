@@ -8,13 +8,13 @@ Bölge Mahkemesi
 ⟦15⟧Ha?⟦16⟧ Aa,⟦17⟧ şey...⟦18⟧⟦19⟧
 Evet.⟦20⟧ Tabii ki.⟦21⟧Gördüm!⟦22⟧ Gözlerinizde bir an o şüpheyi gördüm!⟦23⟧Y-Yok!⟦24⟧ O şüphe değildi.⟦25⟧⟦26⟧
 O,⟦27⟧ şey...⟦28⟧
-azimdi!⟦29⟧⟦30⟧Niye size inanamıyorum...?⟦31⟧Vakit geldi sayılır,⟦32⟧ Maggey.⟦33⟧ Artık yerine geçsen iyi olur.⟦34⟧Anlaşıldı.⟦35⟧ Beni yarı
+azimdi!⟦29⟧⟦30⟧Neden size inanamıyorum...?⟦31⟧Vakit geldi sayılır,⟦32⟧ Maggey.⟦33⟧ Artık yerine geçsen iyi olur.⟦34⟧Anlaşıldı.⟦35⟧ Beni yarı
 yolda bırakmayın,⟦36⟧ Bay
 Wright.⟦37⟧ Size
 güveniyorum!⟦38⟧Hey,⟦39⟧ dostum!⟦40⟧Hey,⟦41⟧ Dedektif Gumshoe...⟦42⟧Maggey'yi germeyi bırak!⟦43⟧
 Buna ihtiyacı yok kızın!⟦44⟧G-Gergin olduğunu nereden bildin...?⟦45⟧⟦46⟧Kapının aralığından bakıyordum.⟦47⟧Aa...⟦48⟧Davayı şimdiden kaybetmiş gibisin.⟦49⟧ Biraz kendine güven,⟦50⟧ dostum!⟦51⟧Al,⟦52⟧ belki bu işine yarar.⟦53⟧Ha!?⟦54⟧ Aromaterapiye sen de mi başladın yoksa?⟦55⟧⟦56⟧Hayatta olmaz, dostum!⟦57⟧
 Bunu hatırlamıyorum deme sakın.⟦58⟧⟦59⟧⟦60⟧(Hmm...⟦61⟧ Düşününce bu pek o aromaterapi şişelerine benzemiyor...)⟦62⟧⟦63⟧Birkaç gün önce⟦64⟧ Tres Bien'in mutfağından⟦65⟧ çıkan küçük şişe bu.⟦66⟧Vay!⟦67⟧ Küçük şişelere bak!⟦68⟧Aa!⟦69⟧ Aromaterapi yağları!⟦70⟧
-O kadar çok ki yerlere taşmış...⟦71⟧⟦72⟧Hey,⟦73⟧ bir dakika...⟦74⟧Öbürlerinden farklı bir şişe var.⟦75⟧Vay, sahiden.⟦76⟧⟦77⟧
+O kadar çok ki yerlere taşmış...⟦71⟧⟦72⟧Hey,⟦73⟧ bir dakika...⟦74⟧Öbürlerinden farklı bir şişe var.⟦75⟧Vay, gerçekten.⟦76⟧⟦77⟧
 Üstelik etiketi de yok.⟦78⟧Bir de...⟦79⟧
 *koklar* Hiç kokmuyor.⟦80⟧Laboratuvardan tahlil sonuçları nihayet geldi.⟦81⟧Eee!?⟦82⟧ Neymiş?⟦83⟧
 ⟦84⟧Zehir mi?⟦85⟧Maalesef değil,⟦86⟧ dostum.
@@ -65,8 +65,8 @@ Daha derine inelim!⟦12⟧
 @@ 8
 ⟦1⟧Peki o iki müşteri kimdi?⟦2⟧⟦3⟧Mais,⟦4⟧ belli.⟦5⟧ La ölen genç adam...⟦6⟧...bir de la öteki,⟦7⟧ pek genç olmayan adam.⟦8⟧⟦9⟧Hmm...⟦10⟧ Dünkü tanığı kastediyorsunuz herhalde,⟦11⟧ değil mi?⟦12⟧(Peki Maggey'nin masada gördüğü⟦13⟧ öteki adam⟦14⟧ ne olacak?)⟦15⟧(Bay Armstrong'un ondan bahsedeceği yok galiba...)⟦16⟧Onu ortaya atmadan önce sağlam bir kanıt lazım,⟦17⟧ değil mi...?⟦18⟧Şimdilik başka bir yol deneyeyim.⟦19⟧
 @@ 9
-⟦1⟧Art deco deneyi mi?⟦2⟧ Bunu niye ilk defa bugün duyuyorum?⟦3⟧La iç dekorasyon dilini pek bilmiyorsunuz galiba,⟦4⟧ mösyö?⟦5⟧Lafı değiştirmeyin!⟦6⟧
-Bunu mahkemeye daha önce niye söylemediniz!?⟦7⟧⟦8⟧Ama söyledim ya.⟦9⟧ Az önce!⟦10⟧Öhöm!⟦11⟧
+⟦1⟧Art deco deneyi mi?⟦2⟧ Bunu neden ilk defa bugün duyuyorum?⟦3⟧La iç dekorasyon dilini pek bilmiyorsunuz galiba,⟦4⟧ mösyö?⟦5⟧Lafı değiştirmeyin!⟦6⟧
+Bunu mahkemeye daha önce neden söylemediniz!?⟦7⟧⟦8⟧Ama söyledim ya.⟦9⟧ Az önce!⟦10⟧Öhöm!⟦11⟧
 Affedersiniz,⟦12⟧ Bay Armstrong.⟦13⟧Bu "deco" dediğiniz...⟦14⟧⟦15⟧
 "Dekont" gibi bir şey mi?⟦16⟧Hayır,⟦17⟧ hayır!⟦18⟧ Art deco bir tasarım üslubu!⟦19⟧ ...Sayın Yargıç.⟦20⟧⟦21⟧İç dekorasyondan bahsediyor.⟦22⟧ Duvar,⟦23⟧ tavan,⟦24⟧ halı,⟦25⟧ öyle şeyler.⟦26⟧Ah,⟦27⟧ evet.⟦28⟧ Tabii.⟦29⟧
 ⟦30⟧Şu "deco".⟦31⟧Restoranıma daha "la kadınsı" bir hava vermek istiyordum.⟦32⟧La dekoru çok cesur bir şekilde yenileyecektim.⟦33⟧
@@ -80,7 +80,7 @@ Aynayı biraz daha sorsam mı, sormasam mı?)⟦21⟧
 @@ 11
 ⟦1⟧(Bu kadar büyük bir şey hakkında yalan söyleyemez.)⟦2⟧(Restoranda bir yerlerde olmalıydı.)⟦3⟧...⟦4⟧Hmm...⟦5⟧ Demek dünkü tanık kurbanı aynadan görmüş...⟦6⟧
 @@ 12
-⟦1⟧Restoranda sahiden o kadar büyük bir ayna olsa biri fark ederdi!⟦2⟧⟦3⟧Ama ne Bay Kudo'nun ne Maggey Byrde'ün ifadesinde aynanın lafı geçiyor!⟦4⟧A⟦5⟧-Ama...⟦6⟧Sormadın ki,⟦7⟧ Trite.⟦8⟧ İşi baştan savma yaptıysan suç senin.⟦9⟧Ne!?⟦10⟧Olaydan bir gün önce Tres Bien'e bir ayna teslim edilmiş.⟦11⟧G⟦12⟧-Gerçekten mi?⟦13⟧Bay Armstrong'un dediği gibi,⟦14⟧ dekoru değiştiriyormuş.⟦15⟧Sonunda aynayı da hiç kullanmamış.⟦16⟧⟦17⟧(Bir türlü oturmuyor bu iş.)⟦18⟧(Tres Bien'e bir ayna teslim
+⟦1⟧Restoranda gerçekten o kadar büyük bir ayna olsa biri fark ederdi!⟦2⟧⟦3⟧Ama ne Bay Kudo'nun ne Maggey Byrde'ün ifadesinde aynanın lafı geçiyor!⟦4⟧A⟦5⟧-Ama...⟦6⟧Sormadın ki,⟦7⟧ Trite.⟦8⟧ İşi baştan savma yaptıysan suç senin.⟦9⟧Ne!?⟦10⟧Olaydan bir gün önce Tres Bien'e bir ayna teslim edilmiş.⟦11⟧G⟦12⟧-Gerçekten mi?⟦13⟧Bay Armstrong'un dediği gibi,⟦14⟧ dekoru değiştiriyormuş.⟦15⟧Sonunda aynayı da hiç kullanmamış.⟦16⟧⟦17⟧(Bir türlü oturmuyor bu iş.)⟦18⟧(Tres Bien'e bir ayna teslim
 edilmiş olsa bile...)⟦19⟧(...bu,⟦20⟧ cinayet günü⟦21⟧ restoranın⟦22⟧ içinde olduğunu⟦23⟧ kanıtlamaz.)⟦24⟧Ha...!⟦25⟧⟦26⟧
 Birinden şüphe edeceksen,⟦27⟧ Trite,⟦28⟧ aynaya bak.⟦29⟧Karşında yeterince şüpheli birini bulursun!⟦30⟧Hmm...⟦31⟧ Demek dünkü tanık kurbanı aynadan görmüş...⟦32⟧
 @@ 13
@@ -104,7 +104,7 @@ Yoksa...?)⟦26⟧⟦27⟧Ha...!⟦28⟧
 takmıştı,⟦9⟧ gözlüğünün⟦10⟧ yeşil
 camı neredeyse⟦11⟧.⟦12⟧Hiç şüphem yok!⟦13⟧ Yanılıyorsam
 beni hapse atın!⟦14⟧ Onun
-⟦15⟧sol kulağıydı⟦16⟧,⟦17⟧ kesinlikle!⟦18⟧Yani,⟦19⟧ özetlersek...⟦20⟧...hem HMD hem kulaklık kurbanın⟦21⟧⟦22⟧ sol tarafındaymış⟦23⟧.⟦24⟧Şimdi,⟦25⟧ Bay Kudo bunları aynadan gördüyse...⟦26⟧...demek ki ikisi de aslında kurbanın⟦27⟧⟦28⟧⟦29⟧⟦30⟧ sağ tarafındaydı⟦31⟧.⟦32⟧Exactement!⟦33⟧ Gördünüz mü,⟦34⟧ mösyö?⟦35⟧ Düşününce o kadar da zor değil,⟦36⟧ non?⟦37⟧⟦38⟧Ne yazık ki tam burada gerçeklerle koca bir çelişkiye tosluyoruz!⟦39⟧⟦40⟧Bay Kudo her şeyi sahiden aynadan gördüyse...⟦41⟧...HMD niye kafasının yanlış tarafında!?⟦42⟧⟦43⟧⟦44⟧⟦45⟧⟦46⟧Sessizlik!⟦47⟧ Sessizlik!⟦48⟧
+⟦15⟧sol kulağıydı⟦16⟧,⟦17⟧ kesinlikle!⟦18⟧Yani,⟦19⟧ özetlersek...⟦20⟧...hem HMD hem kulaklık kurbanın⟦21⟧⟦22⟧ sol tarafındaymış⟦23⟧.⟦24⟧Şimdi,⟦25⟧ Bay Kudo bunları aynadan gördüyse...⟦26⟧...demek ki ikisi de aslında kurbanın⟦27⟧⟦28⟧⟦29⟧⟦30⟧ sağ tarafındaydı⟦31⟧.⟦32⟧Exactement!⟦33⟧ Gördünüz mü,⟦34⟧ mösyö?⟦35⟧ Düşününce o kadar da zor değil,⟦36⟧ non?⟦37⟧⟦38⟧Ne yazık ki tam burada gerçeklerle koca bir çelişkiye tosluyoruz!⟦39⟧⟦40⟧Bay Kudo her şeyi gerçekten aynadan gördüyse...⟦41⟧...HMD neden kafasının yanlış tarafında!?⟦42⟧⟦43⟧⟦44⟧⟦45⟧⟦46⟧Sessizlik!⟦47⟧ Sessizlik!⟦48⟧
 ⟦49⟧...Bay Wright haklı!⟦50⟧Tanık kurbanı gerçekten aynadan gördüyse...⟦51⟧...o zaman göz ekranının kurbanın⟦52⟧ sağ gözünde⟦53⟧ olması gerekirdi.⟦54⟧...Ne acı.⟦55⟧Trite,⟦56⟧ bu acılıktan sen de
 tatmalısın.⟦57⟧ Seni
 anında sakinleştirir.⟦58⟧Ş-Şu an kahvenizden mi bahsediyoruz...⟦59⟧ yoksa bambaşka bir şeyden mi...?⟦60⟧⟦61⟧Tanığın kafası nasıl çalışıyor,⟦62⟧⟦63⟧ anlamıyorsun.
@@ -113,7 +113,7 @@ anında sakinleştirir.⟦58⟧Ş-Şu an kahvenizden mi bahsediyoruz...⟦59⟧ 
 İhtiyar yine yapmış yapacağını!⟦84⟧Bay Elg'in HMD'si ihtiyarı çok etkilemiş.⟦85⟧"Kulaklığını da gördüm, o yeni icat çeşm-i camını da!"⟦86⟧"Ha,⟦87⟧ evet!⟦88⟧ İkisi de sol kulağındaydı!⟦89⟧ Duydun mu?⟦90⟧⟦91⟧
 Sol kulağında!"⟦92⟧Ha...!⟦93⟧
 ⟦94⟧Eee,⟦95⟧ Trite?⟦96⟧Ih...⟦97⟧⟦98⟧
-(Gördüğüm en kötü ama en iyi Kudo taklidi...)⟦99⟧⟦100⟧Vay!⟦101⟧ Bir an sahiden Yemci Dede sandım!⟦102⟧
+(Gördüğüm en kötü ama en iyi Kudo taklidi...)⟦99⟧⟦100⟧Vay!⟦101⟧ Bir an cidden Yemci Dede sandım!⟦102⟧
 Godot iyiymiş!⟦103⟧Yeter!⟦104⟧Dünkü tanığın pek çok şeyi düşünmeden söylediğine katılıyorum.⟦105⟧Şansına küs,⟦106⟧ Nick.⟦107⟧ "Çıban" sandığın çelişki "sivilce" çıktı.⟦108⟧Bir avuç yem aynayı yenemez,⟦109⟧ ayna yalan da söylemez.⟦110⟧Peki...⟦111⟧ İhtiyar tam olarak neye bakıyordu?⟦112⟧Anlat bakalım,⟦113⟧ Bay Armstrong.⟦114⟧Hadi,⟦115⟧ mahkemeye anlat.⟦116⟧⟦117⟧
 Kulağımız sende.⟦118⟧Oui.⟦119⟧ Anlatayım.⟦120⟧⟦121⟧
 Lütfen la restoranın krokisine bakın.⟦122⟧⟦123⟧
@@ -146,7 +146,7 @@ la aynayı kaldırdım.⟦2⟧
 kaldı...⟦13⟧ Bir şekilde...)⟦14⟧
 @@ 26
 ⟦1⟧Bir daha anlatın bakalım.⟦2⟧ Ayna buradaydı,⟦3⟧⟦4⟧ doğru mu?⟦5⟧⟦6⟧Oui.⟦7⟧Oui mi?⟦8⟧
-Sahi mi!?⟦9⟧Yerinizde olsam oraya ayna koymazdım!⟦10⟧ Yolu tıkar!⟦11⟧⟦12⟧Diyene bak,⟦13⟧ Trite.
+Gerçekten mi!?⟦9⟧Yerinizde olsam oraya ayna koymazdım!⟦10⟧ Yolu tıkar!⟦11⟧⟦12⟧Diyene bak,⟦13⟧ Trite.
 ⟦14⟧Ha?⟦15⟧Önümü tıkıyorsun,⟦16⟧ başka şeyleri de.⟦17⟧Ama,⟦18⟧ ama,⟦19⟧ ama!⟦20⟧⟦21⟧
 Benim yerim burası...!⟦22⟧Tres Bien'in "cazibesi", insana tek müşteri kendisiymiş hissini vermesi.⟦23⟧Oraya bir süreliğine ayna koymak kimseye "engel" olmaz.⟦24⟧Senin aksine...⟦25⟧ Trite.
 ⟦26⟧Dedim ya, mösyö,⟦27⟧ la ayna oradaydı,⟦28⟧ restoranın tam ortasında.⟦29⟧⟦30⟧
@@ -154,7 +154,7 @@ Benim yerim burası...!⟦22⟧Tres Bien'in "cazibesi", insana tek müşteri ken
 ⟦1⟧Peki tam olarak neresi orası!?⟦2⟧Ooh la la!⟦3⟧ Bana nasıl da eğiliyorsunuz!⟦4⟧⟦5⟧⟦6⟧Genç oğlanlar hep bana kapılır!⟦7⟧ Belki sizi biraz daha merakta bırakırım!⟦8⟧Bay Armstrong!⟦9⟧ Bildiğinizi hemen mahkemeye anlatın!⟦10⟧Yaşlıları da çekerim,⟦11⟧ yakışıklı!⟦12⟧ Size de biraz naz yapayım mı!?⟦13⟧⟦14⟧⟦15⟧⟦16⟧Nnngh...⟦17⟧Benim çok ateşli bir sevgilim var,⟦18⟧ sen daha çok beklersin.⟦19⟧Sevgilisinin teni mokalı krema gibidir, kapuçino da kokuyordur kesin.⟦20⟧Bien. Söylüyorum...⟦21⟧
 Tek bir koltuktan görebilirsiniz...⟦22⟧
 @@ 28
-⟦1⟧Peki kurban niye sadece o koltuktan görünüyor?⟦2⟧Mais,⟦3⟧ mösyö.⟦4⟧ Çok açık,⟦5⟧ non?⟦6⟧ La krokiye bakarsanız anlarsınız.⟦7⟧La kurban la aynada böyle görünürdü.⟦8⟧Yanındaki la masada otursanız her şeyi görürdünüz,⟦9⟧ non?⟦10⟧⟦11⟧Demek Yemci Dede o gün o koltuktaydı...⟦12⟧...zehirlenme
+⟦1⟧Peki kurban neden sadece o koltuktan görünüyor?⟦2⟧Mais,⟦3⟧ mösyö.⟦4⟧ Çok açık,⟦5⟧ non?⟦6⟧ La krokiye bakarsanız anlarsınız.⟦7⟧La kurban la aynada böyle görünürdü.⟦8⟧Yanındaki la masada otursanız her şeyi görürdünüz,⟦9⟧ non?⟦10⟧⟦11⟧Demek Yemci Dede o gün o koltuktaydı...⟦12⟧...zehirlenme
 olduğunda.⟦13⟧(İhtiyar kurbanın⟦14⟧ yanındaki masada⟦15⟧ mı oturuyordu?)⟦16⟧(Bu bana niye tuhaf geliyor...?)⟦17⟧
 @@ 29
 ⟦1⟧Aynayı Bay Kudo polisi aramaya gidince mi kaldırdınız?⟦2⟧Oui.⟦3⟧ Exactement.⟦4⟧
@@ -197,7 +197,7 @@ Gaaaaaaaah!⟦49⟧⟦50⟧⟦51⟧⟦52⟧Eee,⟦53⟧ tanık?⟦54⟧ Ne diyec
 Geri dönüşü yoktur.⟦66⟧Ayna yoktu diyorsan,⟦67⟧⟦68⟧ Trite...⟦69⟧...o zaman bu sorun artık senin sorunun.⟦70⟧İhtiyarın gördüğünü nasıl
 açıklıyorsun?⟦71⟧(Bunu cevaplarsam gerçeğe bir adım daha yaklaşacağım!⟦72⟧
 Hissediyorum!)⟦73⟧⟦74⟧...İyi misin?⟦75⟧
-Bu çelişkiyi sahiden çözebilir misin,⟦76⟧ Nick?⟦77⟧Çelişki⟦78⟧ bir tane değil ki⟦79⟧,⟦80⟧ Maya.⟦81⟧Nasıl yani?
+Bu çelişkiyi cidden çözebilir misin,⟦76⟧ Nick?⟦77⟧Çelişki⟦78⟧ bir tane değil ki⟦79⟧,⟦80⟧ Maya.⟦81⟧Nasıl yani?
 ⟦82⟧Maggey ne demişti, hatırlasana.
 ⟦83⟧"Kurbanın masasında⟦84⟧ bir adam⟦85⟧ daha vardı."⟦86⟧Bir de "kurbanın masasında⟦87⟧⟦88⟧ bir demo CD⟦89⟧ vardı."⟦90⟧Hepsi Bay Kudo'nun ifadesine ters.⟦91⟧(Bu davada niye hiçbir şeyin birbirini tutmadığını galiba biliyorum.)⟦92⟧⟦93⟧⟦94⟧Eee,⟦95⟧ Bay Wright?⟦96⟧
 Cevabınızı duyalım.⟦97⟧
@@ -217,8 +217,8 @@ Müvekkilinizi suçlu ilan edeyim mi?⟦12⟧Bulabildiğin en iyi cevap bu mu,�
 ⟦1⟧Bence meseleye yanlış yerden bakıyoruz.⟦2⟧ Aslında doktor yanıldı.⟦3⟧Ne?⟦4⟧Evet.⟦5⟧ Doktor kulakları karıştırdı!⟦6⟧Dün bir otopsi raporu görmüştük,⟦7⟧ yanılmıyorsam.⟦8⟧Kurbanın sol kulak zarı patlaktı,⟦9⟧ içinde de ilaç vardı!⟦10⟧⟦11⟧Asıl sizin kulak zarınız patlak sanırım,⟦12⟧ Bay Wright.⟦13⟧İnsanların kafasıyla oynamanın sırası değil,⟦14⟧ Nick!⟦15⟧
 @@ 43
 ⟦1⟧Bu dava baştan aşağı çelişki dolu.⟦2⟧Ama hepsini açıklayan çok basit bir cevap var.⟦3⟧⟦4⟧N⟦5⟧-Neymiş o?⟦6⟧Bay Kudo'nun⟦7⟧ gördüğü⟦8⟧ olayla kurbanın başına gelen⟦9⟧⟦10⟧ olay⟦11⟧...⟦12⟧...tamamen⟦13⟧ iki ayrı⟦14⟧ olaydı!⟦15⟧Ne!?⟦16⟧Evet!⟦17⟧ Bay Kudo'nun gördüğü "⟦18⟧kurban⟦19⟧"⟦20⟧ Bay Glen Elg⟦21⟧ değildi!⟦22⟧Onun⟦23⟧ yerine geçmiş⟦24⟧ bir sahtekardı,⟦25⟧ bir taklitçiydi!⟦26⟧⟦27⟧⟦28⟧Sahtekarın sol kulak zarında da bir şey yoktu tabii.⟦29⟧⟦30⟧⟦31⟧O yüzden kulaklığı yanlışlıkla sol kulağına taktı!⟦32⟧Fiy⟦33⟧uuuu⟦34⟧uuv!⟦35⟧Sessizlik!⟦36⟧ Salonda sessizlik!⟦37⟧⟦38⟧
-Sakin olun,⟦39⟧ yoksa salonu boşalttırırım!⟦40⟧Kes sesini,⟦41⟧ dede!⟦42⟧ Sen niye çıkmıyorsun salondan,⟦43⟧ ha?⟦44⟧SEN NE DEDİN!?⟦45⟧Trite...⟦46⟧ Bay Kudo'nun gördüğü bir⟦47⟧ tezgah⟦48⟧ mıydı diyorsun?⟦49⟧Evet.⟦50⟧Biri Glen Elg'in yerine geçip zehirlenme sahnesini baştan oynadı.⟦51⟧Tek amacı da Bay Victor Kudo'yu "tanık" yapmaktı!⟦52⟧⟦53⟧⟦54⟧⟦55⟧Kendine gel,⟦56⟧ Trite!⟦57⟧ Kim
-niye böyle bir şey yapsın?⟦58⟧Açık değil mi?⟦59⟧Bay Kudo ifadesinde en çok şunda ısrar etti...⟦60⟧Hizmetçi kız ona javaccino getirdi...⟦61⟧⟦62⟧
+Sakin olun,⟦39⟧ yoksa salonu boşalttırırım!⟦40⟧Kes sesini,⟦41⟧ dede!⟦42⟧ Sen neden çıkmıyorsun salondan,⟦43⟧ ha?⟦44⟧SEN NE DEDİN!?⟦45⟧Trite...⟦46⟧ Bay Kudo'nun gördüğü bir⟦47⟧ tezgah⟦48⟧ mıydı diyorsun?⟦49⟧Evet.⟦50⟧Biri Glen Elg'in yerine geçip zehirlenme sahnesini baştan oynadı.⟦51⟧Tek amacı da Bay Victor Kudo'yu "tanık" yapmaktı!⟦52⟧⟦53⟧⟦54⟧⟦55⟧Kendine gel,⟦56⟧ Trite!⟦57⟧ Kim
+neden böyle bir şey yapsın?⟦58⟧Açık değil mi?⟦59⟧Bay Kudo ifadesinde en çok şunda ısrar etti...⟦60⟧Hizmetçi kız ona javaccino getirdi...⟦61⟧⟦62⟧
 Ama içine bir şey attı!⟦63⟧İşte o hizmetçi kız, tam⟦64⟧
 şurada sanık sandalyesinde.⟦65⟧
 Onu⟦66⟧ gayet iyi hatırlıyorum!⟦67⟧İ-İnanması çok zor ama...⟦68⟧⟦69⟧⟦70⟧Bay Kudo'ya bu sahte zehirlenmeyi göstermelerinin tek bir sebebi vardı!⟦71⟧⟦72⟧"Maggey Byrde'ü"⟦73⟧⟦74⟧kahveyi zehirlerken göstermek⟦75⟧⟦76⟧⟦77⟧!⟦78⟧Yani ihtiyarın gördüğü garson da mı⟦79⟧ sahteydi⟦80⟧ diyorsunuz?⟦81⟧O sırada restoranda başka müşteri yoktu,⟦82⟧ doğru ama...⟦83⟧...aşçı oradaydı!⟦84⟧ Neler olduğunu fark ederdi.⟦85⟧D-Doğru!⟦86⟧ Eee,⟦87⟧⟦88⟧ tanık?⟦89⟧⟦90⟧Restoranınızda gerçekten böyle bir tiyatro oynandıysa...⟦91⟧...sizin haberiniz olurdu,⟦92⟧ değil mi!?⟦93⟧Ooh la la...⟦94⟧ Bu benim için çok zor...⟦95⟧⟦96⟧⟦97⟧Hayır,⟦98⟧ gayet kolay.⟦99⟧⟦100⟧
@@ -293,7 +293,7 @@ yapıyordunuz?⟦2⟧Müşteri olmayınca bol vaktiniz olmuştur.⟦3⟧⟦4⟧B
 ⟦7⟧Efendim?⟦8⟧ Nasıl yani?⟦9⟧Bir yanda la ünlü aşçı Jean Armstrong,⟦10⟧⟦11⟧ bir yanda la dertli şair Claurice Armstrong.⟦12⟧⟦13⟧⟦14⟧C-C-Claurice mi...?⟦15⟧⟦16⟧⟦17⟧Oui,⟦18⟧ şiir yazıyordum.⟦19⟧ Yarım milyon dolar borcu olan bir aşçının öfkeli hikayesi...⟦20⟧...la piyangodan yarım milyon kazanan bir adama yemek pişiriyor!⟦21⟧⟦22⟧Adı "Pourquoi".⟦23⟧ Yani "Neden".⟦24⟧ La mahkemeye okuyayım mı?⟦25⟧⟦26⟧⟦27⟧Lütfen okumayın...⟦28⟧
 @@ 66
 ⟦1⟧Yani olay olur olmaz polisi mi aradınız?⟦2⟧La ihtiyara la ankesörlü telefondan aratsın dedim.⟦3⟧Kendi dediğine göre,⟦4⟧ Trite...
-⟦5⟧...bu "sahte kurban" ihtiyar görsün diye oynuyordu.⟦6⟧⟦7⟧Yani...⟦8⟧...Olay bir kere olduktan sonra o fırsat da kalmaz.⟦9⟧⟦10⟧Gerçekten de.⟦11⟧Bien.⟦12⟧ La şüphe bulutları dağıldı galiba,⟦13⟧ n'est-ce pas?⟦14⟧...⟦15⟧
+⟦5⟧...bu "sahte kurban" ihtiyar görsün diye oynuyordu.⟦6⟧⟦7⟧Yani...⟦8⟧...Olay bir kere olduktan sonra o fırsat da kalmaz.⟦9⟧⟦10⟧Gerçekten de.⟦11⟧Bien.⟦12⟧ La şüphe bulutları dağıldı herhalde,⟦13⟧ n'est-ce pas?⟦14⟧...⟦15⟧
 @@ 67
 ⟦1⟧Saatten kesin emin misiniz?
 ⟦2⟧İyice düşündüm,⟦3⟧ 2'yi biraz geçiyordu, eminim.⟦4⟧

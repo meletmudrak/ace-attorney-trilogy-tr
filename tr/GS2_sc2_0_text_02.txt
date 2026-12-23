@@ -16,10 +16,10 @@ yazıyor ama...)⟦7⟧(Etrafa bakınca "Galactica Sirki" sanırsın...)⟦8⟧�
 Keçeli kalemim var!⟦12⟧Yok!⟦13⟧ Yok!⟦14⟧ Gerek yok!⟦15⟧
 @@ 158
 ⟦1⟧Burası gişe. Sirk biletleri burada satılıyor.⟦2⟧Program da satıyorlar.⟦3⟧
-Geçen sefer almayı unutmuştum.⟦4⟧Şimdi al o zaman.⟦5⟧Hmm...⟦6⟧ Güzel fikir.⟦7⟧Aa...⟦8⟧ Cüzdanımı unutmuşum galiba.⟦9⟧...⟦10⟧Benim almamı istiyorsan açık açık söyle.⟦11⟧⟦12⟧Sana öyle bir şey yapar mıyım,⟦13⟧ Nick...⟦14⟧
+Geçen sefer almayı unutmuştum.⟦4⟧Şimdi al o zaman.⟦5⟧Hmm...⟦6⟧ Güzel fikir.⟦7⟧Aa...⟦8⟧ Cüzdanımı unutmuşum herhalde.⟦9⟧...⟦10⟧Benim almamı istiyorsan açık açık söyle.⟦11⟧⟦12⟧Sana öyle bir şey yapar mıyım,⟦13⟧ Nick...⟦14⟧
 @@ 159
 ⟦1⟧Hmm...⟦2⟧
-Bu kapı lojmana açılıyor galiba.⟦3⟧"Personel Dışında Giriş Yasaktır"⟦4⟧Kimse girmiyorsa "Giriş Yasak" yazmanın ne anlamı var?⟦5⟧Zen bilmecesi gibi,⟦6⟧ değil mi Nick?⟦7⟧(Bunu cevaplamaya değmez bile...)⟦8⟧Bahse girerim yıldızların hepsi o lojmanda kalıyordur.⟦9⟧
+Bu kapı lojmana açılıyor herhalde.⟦3⟧"Personel Dışında Giriş Yasaktır"⟦4⟧Kimse girmiyorsa "Giriş Yasak" yazmanın ne anlamı var?⟦5⟧Zen bilmecesi gibi,⟦6⟧ değil mi Nick?⟦7⟧(Bunu cevaplamaya değmez bile...)⟦8⟧Bahse girerim yıldızların hepsi o lojmanda kalıyordur.⟦9⟧
 @@ 160
 ⟦1⟧Burası büfe.⟦2⟧ Sosisli,⟦3⟧ hamburger,⟦4⟧ içecek...⟦5⟧ Bir de...⟦6⟧Şekerle patlamış mısır ...⟦7⟧ Kar helvası bile var!!⟦8⟧⟦9⟧⟦10⟧(Kışın ortasında kar helvası mı yenir?)⟦11⟧Nick...⟦12⟧
 Kar helvası alalım mı?⟦13⟧Etrafına bak...⟦14⟧ Her yer kar dolu zaten!⟦15⟧YAŞASIN!!⟦16⟧⟦17⟧
@@ -66,7 +66,7 @@ bak...⟦2⟧Gösterileri bu afişle tanıtıyorlar herhalde.⟦3⟧En iyisi afi
 Akıl durduran kanunlar!⟦8⟧
 'Vay be' diyeceksiniz!"⟦9⟧Ya da "Durun!⟦10⟧ Bu ölüm kalım davasını sakın kaçırmayın!"⟦11⟧⟦12⟧Bu sloganlarla büromuz Titanik'ten hızlı batar...⟦13⟧⟦14⟧
 @@ 171
-⟦1⟧Her yer kirli tabak dolu...⟦2⟧Dün gece temizleyecek hal kalmamıştır herhalde.⟦3⟧Dağınıklığa hiç dayanamam, biliyorsun Nick!⟦4⟧Burayı onlar için biz temizleyelim bence!⟦5⟧N-Niye biz temizliyormuşuz...!?⟦6⟧⟦7⟧Bir,⟦8⟧ kirli kafeteryadan nefret ederim. İki,⟦9⟧ bir numara tekrar etmeye değer.⟦10⟧⟦11⟧A-Ama...⟦12⟧ Burası olay yeri!⟦13⟧⟦14⟧Temizleyemeyiz!⟦15⟧ Kanıtları korumamız lazım!!⟦16⟧Ahh...⟦17⟧⟦18⟧
+⟦1⟧Her yer kirli tabak dolu...⟦2⟧Dün gece temizleyecek hal kalmamıştır herhalde.⟦3⟧Dağınıklığa hiç dayanamam, biliyorsun Nick!⟦4⟧Burayı onlar için biz temizleyelim bence!⟦5⟧N-Neden biz temizliyormuşuz...!?⟦6⟧⟦7⟧Bir,⟦8⟧ kirli kafeteryadan nefret ederim. İki,⟦9⟧ bir numara tekrar etmeye değer.⟦10⟧⟦11⟧A-Ama...⟦12⟧ Burası olay yeri!⟦13⟧⟦14⟧Temizleyemeyiz!⟦15⟧ Kanıtları korumamız lazım!!⟦16⟧Ahh...⟦17⟧⟦18⟧
 Kirli kafeteryadan ne kadar nefret ederim, biliyorsun!!⟦19⟧(Ben de kirli kafeteryayı temizlemekten en az o kadar nefret ederim!)⟦20⟧
 @@ 172
 ⟦1⟧Her şey cinayet gecesi nasılsa öyle kalmış.⟦2⟧Bulaşıklar da pek umurlarında değil anlaşılan.⟦3⟧⟦4⟧Hmm...⟦5⟧
@@ -82,14 +82,14 @@ Mesela...⟦15⟧ "Katilden mesaj var!"⟦16⟧⟦17⟧⟦18⟧Boş ver Maya...�
 @@ 175
 ⟦1⟧Tuhaf...⟦2⟧ Bir tek bu masanın üstü boş.⟦3⟧Bak...⟦4⟧ Üstünde Max yazıyor.⟦5⟧ VIP masası galiba.⟦6⟧VIP masası için küçük değil mi?⟦7⟧ On çeşit yemek sığmaz buna.⟦8⟧Olsun,⟦9⟧ hamburger sığar ya!⟦10⟧⟦11⟧
 @@ 176
-⟦1⟧"Kafeteryamızı Temiz Tutun!"⟦2⟧Bu yazıyı kimse okumamış galiba.⟦3⟧⟦4⟧Belki daha açık yazmalılar...⟦5⟧
+⟦1⟧"Kafeteryamızı Temiz Tutun!"⟦2⟧Bu yazıyı kimse okumamış herhalde.⟦3⟧⟦4⟧Belki daha açık yazmalılar...⟦5⟧
 "Temizle ya da öl!"⟦6⟧O zaman kesin temizlerler!⟦7⟧⟦8⟧
 @@ 177
 ⟦1⟧Mutfak burada.⟦2⟧Yemeği sırayla yapıyorlarmış.⟦3⟧ Burada nöbet listesi var.⟦4⟧Bu kadar kişiye yemek yapmayı denemek isterdim.⟦5⟧Maya'nın Öldüren Hamburgeri...⟦6⟧⟦7⟧
 Sen de yerdin,⟦8⟧ değil mi?⟦9⟧
 @@ 178
 ⟦1⟧Vay!⟦2⟧ Şu ışıklar kocaman!⟦3⟧Işıkları çok severim!!⟦4⟧Spot ışığının altına her çıktığımda herkes beni alkışlıyor!⟦5⟧⟦6⟧Çok tatlısın da ondan!⟦7⟧Yok...⟦8⟧ Ben tatlı değilim.⟦9⟧
-Asıl sen tatlısın!⟦10⟧Ben mi!?⟦11⟧Bence senden harika bir kahraman olur!⟦12⟧⟦13⟧Sahi mi!?⟦14⟧ Öyle mi diyorsun!?⟦15⟧Nick! Duydun mu!?⟦16⟧
+Asıl sen tatlısın!⟦10⟧Ben mi!?⟦11⟧Bence senden harika bir kahraman olur!⟦12⟧⟦13⟧Cidden mi!?⟦14⟧ Öyle mi diyorsun!?⟦15⟧Nick! Duydun mu!?⟦16⟧
 Ben!⟦17⟧! Kahraman!!⟦18⟧
 Peki ya Nick,⟦19⟧ Regina?⟦20⟧...⟦21⟧
 ⟦22⟧Hmm...⟦23⟧
@@ -150,7 +150,7 @@ Muhteşem!⟦4⟧Ayakkabıyı boş ver!⟦5⟧ Şu muz kabuğuna bak!⟦6⟧O Mo
 Ama hepsi kırık.⟦8⟧Çalışırken biraz fazla mı coştu acaba?⟦9⟧(O adamın ne yapacağı belli olmaz.⟦10⟧
 Belki bu da şakadır?)⟦11⟧
 @@ 198
-⟦1⟧Moe çok okuyor galiba.⟦2⟧ Bir sürü kalın kitabı var.⟦3⟧"Aptallar İçin Palyaçoluk",⟦4⟧
+⟦1⟧Moe çok okuyor sanırım.⟦2⟧ Bir sürü kalın kitabı var.⟦3⟧"Aptallar İçin Palyaçoluk",⟦4⟧
 "Şaka Sana",⟦5⟧"Uşaklarına İyi Davran",⟦6⟧ bir de klasik: "Komik Şakalar Komiktir."⟦7⟧Vay.⟦8⟧ Moe çok çalışkanmış.⟦9⟧"Şaka Sana"...⟦10⟧ Ha?⟦11⟧
 @@ 199
 ⟦1⟧Tavana bak...⟦2⟧
@@ -162,7 +162,7 @@ Burada sıra sıra havuç var!⟦3⟧Ne tuhaf.⟦4⟧ Havuçlar çeşit çeşit.
 @@ 201
 ⟦1⟧Moe'nun harika bir pijama koleksiyonu var...⟦2⟧ Yatağın üstüne özenle serilmiş.⟦3⟧Ne?⟦4⟧ Pijama mı bunlar?⟦5⟧Palyaço kılığında mı yatıyor yani?⟦6⟧ Iyy...⟦7⟧
 @@ 202
-⟦1⟧Palyaço kostümleri böyle dizilince...⟦2⟧ Seni bilmem ama benim tüylerim ürperdi.⟦3⟧⟦4⟧Şu koleksiyona bak!⟦5⟧ İnanılmaz!⟦6⟧Dünyanın dört bir yanından palyaço kostümleri toplamış galiba.⟦7⟧Ah!⟦8⟧ Az kalsın unutuyordum!⟦9⟧Ne var şimdi?⟦10⟧⟦11⟧
+⟦1⟧Palyaço kostümleri böyle dizilince...⟦2⟧ Seni bilmem ama benim tüylerim ürperdi.⟦3⟧⟦4⟧Şu koleksiyona bak!⟦5⟧ İnanılmaz!⟦6⟧Dünyanın dört bir yanından palyaço kostümleri toplamış herhalde.⟦7⟧Ah!⟦8⟧ Az kalsın unutuyordum!⟦9⟧Ne var şimdi?⟦10⟧⟦11⟧
 (Umarım denememi istemez!)⟦12⟧Ben de kendi kostüm koleksiyonumu yapacaktım!⟦13⟧Adı "Dünya Medyum Kıyafetleri" olacak...⟦14⟧ Büromuzda sergileriz!⟦15⟧BİZİM büromuz mu!?⟦16⟧
 Faturaları ödemeye başla,⟦17⟧ o zaman bizim dersin.⟦18⟧
 @@ 203
@@ -175,7 +175,7 @@ Muz kabuğu mu?⟦3⟧
 ⟦22⟧VAY!⟦23⟧ *kay*⟦24⟧
 ⟦25⟧ ⟦26⟧ ⟦27⟧VAY! *kay*
 VAY! *kay*
-⟦28⟧VAY!⟦29⟧ *kay*⟦30⟧ ⟦31⟧ ⟦32⟧Vay.⟦33⟧ Adam sahiden usta,⟦34⟧ değil mi Nick!?⟦35⟧ Onun düşüşü benimkinden bambaşka!⟦36⟧⟦37⟧
+⟦28⟧VAY!⟦29⟧ *kay*⟦30⟧ ⟦31⟧ ⟦32⟧Vay.⟦33⟧ Adam cidden usta,⟦34⟧ değil mi Nick!?⟦35⟧ Onun düşüşü benimkinden bambaşka!⟦36⟧⟦37⟧
 @@ 205
 ⟦1⟧Biz palyaçolar işimizi ciddiye alırız.⟦2⟧Gece gündüz sanatımı geliştiririm,⟦3⟧ hem de en son soytarı teknolojisiyle.⟦4⟧Tek tekerlekli bisiklet.⟦5⟧ Trambolin.⟦6⟧
 Denge topu.⟦7⟧ Akordeon.⟦8⟧Bunların hepsini epey hırpalamışsınız ama...⟦9⟧Şey...⟦10⟧ Gösterimin teması şudur da...⟦11⟧"Komik bir şişko kaç farklı şekilde düşebilir?"⟦12⟧Neyi kırdığım umurumda değil,⟦13⟧ yeter ki popomun üstüne düşeyim!!⟦14⟧Aha!⟦15⟧ Aha!⟦16⟧ Aha!⟦17⟧ Aha!⟦18⟧ Aha!⟦19⟧ Aha!⟦20⟧
@@ -189,7 +189,7 @@ ve Onarımı"...⟦6⟧Çok satan "Jean-Luc de Laduc
 ile Sinir Bozucu Fransız
 Pierrotlar Rehberi"ni saymıyorum...⟦7⟧Şey...⟦8⟧ Ama bunların hepsi biraz temel kitaplar gibi...⟦9⟧Belki her ihtimale karşı hazırlıklı olmak istiyordur?⟦10⟧Aynen!⟦11⟧ Ben çok yönlü bir palyaço olmak istiyorum!⟦12⟧(Keşke bir de "Nasıl Komik Olunur"u alsaymış...)⟦13⟧
 @@ 207
-⟦1⟧Tavanda delik var...⟦2⟧ Tavanda niye delik var?⟦3⟧Şey...⟦4⟧ Ii...⟦5⟧Zıp zıp çubuğuna biniyordum,⟦6⟧ işi birazcık abarttım galiba...⟦7⟧"Birazcık abarttım" mı...?⟦8⟧Ne diyeyim,⟦9⟧ gençlikte insan bazen ipin ucunu kaçırıyor...⟦10⟧Ha?⟦11⟧
+⟦1⟧Tavanda delik var...⟦2⟧ Tavanda niye delik var?⟦3⟧Şey...⟦4⟧ Ii...⟦5⟧Zıp zıp çubuğuna biniyordum,⟦6⟧ işi birazcık abarttım sanırım...⟦7⟧"Birazcık abarttım" mı...?⟦8⟧Ne diyeyim,⟦9⟧ gençlikte insan bazen ipin ucunu kaçırıyor...⟦10⟧Ha?⟦11⟧
 @@ 208
 ⟦1⟧Havuç benim simgelerimden biri.⟦2⟧Evet!⟦3⟧ Gösteride gördüm!⟦4⟧Sopasız havuç yöntemine inanırım.⟦5⟧ Havucu öne koyarsın,⟦6⟧teşvik olsun diye.⟦7⟧ Asıl mesele o gün hangi tadı istediğini bilmek...⟦8⟧Aynen!⟦9⟧ Demek beni can kulağıyla dinlemişsin!?⟦10⟧⟦11⟧Biliyor musun,⟦12⟧ o havuçlardan her gün 5 tane yerim.⟦13⟧O kadar yiyince arada tadını değiştirmek lazım.⟦14⟧⟦15⟧(Hiçbir şey anlamadım,⟦16⟧ anlamak da istemiyorum.)⟦17⟧
 @@ 209
@@ -207,7 +207,7 @@ Bu halter yeni model!⟦14⟧Abartma Maya.⟦15⟧
 Sonra kas yığını olursun.⟦16⟧
 @@ 213
 ⟦1⟧Hey...⟦2⟧ Potanın filesi yırtılmış.⟦3⟧Money her şeyi kırıyor herhalde...⟦4⟧
-Sert çocuk.⟦5⟧Şey...⟦6⟧ Bir maymun sahiden basket oynar mı ki?⟦7⟧⟦8⟧⟦9⟧Oynar herhalde...⟦10⟧
+Sert çocuk.⟦5⟧Şey...⟦6⟧ Bir maymun gerçekten basket oynar mı ki?⟦7⟧⟦8⟧⟦9⟧Oynar herhalde...⟦10⟧
 Maymunlar hep havada zaten.⟦11⟧...⟦12⟧Şaka yapıyorsun, değil mi?⟦13⟧⟦14⟧
 O maymunda basketbolcu tipi mi var sence?⟦15⟧Tabii ki.⟦16⟧ O maymun smacı affetmez.⟦17⟧(O kuyrukla oynamak hile sayılır ama...)⟦18⟧⟦19⟧
 @@ 214

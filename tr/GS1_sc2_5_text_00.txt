@@ -115,7 +115,7 @@ masada yemiş.⟦22⟧Oysa tabaklarda kemik
 kalmamış!⟦23⟧Tabaklar bomboştu!⟦24⟧!⟦25⟧Bayan Vasquez?⟦26⟧Söyleyin bakalım, bir insan
 nasıl kemikli biftek yer...⟦27⟧ve kemiği bırakmaz?⟦28⟧
 @@ 15
-⟦1⟧Nasıl yendiğini biliyorum galiba!⟦2⟧
+⟦1⟧Nasıl yendiğini biliyorum sanırım!⟦2⟧
 
 ⟦3⟧
 @@ 16
@@ -488,7 +488,7 @@ Tam bir sessizlik.⟦4⟧Powers sonunda ortaya
 ⟦21⟧.⟦22⟧.⟦23⟧.⟦24⟧Sessizlik.⟦25⟧Hey...⟦26⟧ Hey,⟦27⟧ Nick.⟦28⟧Niye herkes bu kadar sessiz?⟦29⟧Biri ortamı şenlendirecek
 bir şey yapmalı!⟦30⟧
 @@ 64
-⟦1⟧(Oldbag...⟦2⟧ güvenlik görevlisi.)⟦3⟧Güvenlik görevlisi niye Powers'ın yaptığını düşündü?⟦4⟧Onu stüdyoya doğru
+⟦1⟧(Oldbag...⟦2⟧ güvenlik görevlisi.)⟦3⟧Güvenlik görevlisi neden Powers'ın yaptığını düşündü?⟦4⟧Onu stüdyoya doğru
 giderken gördüğü için
 öyle demiş.⟦5⟧(Doğru...⟦6⟧ Çelik Samuray.)⟦7⟧
 ⟦8⟧
@@ -497,9 +497,9 @@ giderken gördüğü için
 yalnızca güvenlik görevlisinin
 sözüne dayanarak mı tutukladı?⟦2⟧Belki de hayır.⟦3⟧Anlaşılan dedektife o fotoğrafı da vermiş...⟦4⟧Tabii ben bunları sonradan
 duydum.⟦5⟧(O fotoğraf...⟦6⟧ yani güvenlik
-kamerasının çektiği.)⟦7⟧Konu Hammer olunca kadında akıl kalmaz.⟦8⟧(Hmm.⟦9⟧ Burada işime yarayan bir şey yok galiba.)⟦10⟧
+kamerasının çektiği.)⟦7⟧Konu Hammer olunca kadında akıl kalmaz.⟦8⟧(Hmm.⟦9⟧ Burada işime yarayan bir şey yok sanırım.)⟦10⟧
 @@ 66
-⟦1⟧(Şimdilik geri duracağım galiba.)⟦2⟧(Eminim ona atacağım her
+⟦1⟧(Şimdilik geri duracağım sanırım.)⟦2⟧(Eminim ona atacağım her
 şeyi zaten tahmin etmiştir.)⟦3⟧
 @@ 67
 ⟦1⟧"Karıştırmamalarını istedim" mi?⟦2⟧Evet.⟦3⟧Anlaşılan herkes sorgulanmış.⟦4⟧Ben bu tür şeylerden
@@ -516,11 +516,11 @@ riske girmiş olmalı...)⟦13⟧(Eminim "⟦14⟧profesyonelleri" herkesi ikna 
 notlarınız mı?⟦2⟧Evet, epey değerliler.⟦3⟧ Çalınmaları hiç iyi olmazdı.⟦4⟧Evet, olmazdı herhalde.⟦5⟧
 ⟦6⟧
 @@ 69
-⟦1⟧(Şimdilik geri duracağım galiba.)⟦2⟧(Eminim ona atacağım her
+⟦1⟧(Şimdilik geri duracağım sanırım.)⟦2⟧(Eminim ona atacağım her
 şeyi zaten tahmin etmiştir.)⟦3⟧
 @@ 70
 ⟦1⟧Bir dakika!⟦2⟧Birinci Stüdyo'ya prova için
-geldiğinizi sanıyordum!⟦3⟧Niye senaryonuzu ve notlarınızı getirmediniz!?⟦4⟧Şey, hiçbir şeyi prova
+geldiğinizi sanıyordum!⟦3⟧Neden senaryonuzu ve notlarınızı getirmediniz!?⟦4⟧Şey, hiçbir şeyi prova
 edemeyeceğimiz
 izlenimindeydim.⟦5⟧Neden?⟦6⟧Sonuçta bir cinayet olmuştu!⟦7⟧Bundan sonra kim prova
 yapmayı düşünebilir ki!⟦8⟧(Ha, doğru ya...)⟦9⟧Hmm...⟦10⟧Pekala.⟦11⟧ Bayan Vasquez, devam edin lütfen...⟦12⟧Sayın Yargıç!!!⟦13⟧Tanığın son ifa⟦14⟧desine i⟦15⟧tirazım ⟦16⟧var!⟦17⟧(Ha...!?)⟦18⟧Düşünün!⟦19⟧Bayan Vasquez prova olmayacağı
@@ -561,16 +561,16 @@ Samuray'dı!⟦4⟧O, ⟦5⟧yani ⟦6⟧Will P⟦7⟧owers'tı⟦8⟧!⟦9⟧N.
 Kendinizi açıklayın!⟦13⟧Evet, Bay Hammer bu fotoğrafta
 bacağını sürüyor.⟦14⟧Ama ⟦15⟧bunun nedeni, ⟦16⟧Bay Powers'ı⟦17⟧ taklit etmesiydi!⟦18⟧T-Taklit mi...?⟦19⟧⟦20⟧O sabahki provada bir kişi
 yaralandı.⟦21⟧O kişi ⟦22⟧Bay Powers'tı⟦23⟧,
-⟦24⟧Bay ⟦25⟧Hammer⟦26⟧ değildi!⟦27⟧Şimdi,⟦28⟧ niye yaralananın Bay Hammer olduğunu düşündünüz?⟦29⟧⟦30⟧⟦31⟧⟦32⟧...!⟦33⟧Z-Zaten söyledim,⟦34⟧ bana Sal söyledi!⟦35⟧⟦36⟧D-Doğru!⟦37⟧ Yanlış anlamış olmalı.⟦38⟧⟦39⟧⟦40⟧Sanmam.⟦41⟧Bay Manella o sabahki
+⟦24⟧Bay ⟦25⟧Hammer⟦26⟧ değildi!⟦27⟧Şimdi,⟦28⟧ neden yaralananın Bay Hammer olduğunu düşündünüz?⟦29⟧⟦30⟧⟦31⟧⟦32⟧...!⟦33⟧Z-Zaten söyledim,⟦34⟧ bana Sal söyledi!⟦35⟧⟦36⟧D-Doğru!⟦37⟧ Yanlış anlamış olmalı.⟦38⟧⟦39⟧⟦40⟧Sanmam.⟦41⟧Bay Manella o sabahki
 provadaydı.⟦42⟧Yaralananın Bay Powers
 olduğunu bilirdi.⟦43⟧
-Olanı gördü!⟦44⟧Niye size yanlış kişiyi söylesin ki?⟦45⟧
+Olanı gördü!⟦44⟧Neden size yanlış kişiyi söylesin ki?⟦45⟧
 @@ 76
 ⟦1⟧Bayan Vasquez!⟦2⟧
 ⟦3⟧
 @@ 77
 ⟦1⟧Bay Manella'yı yanlış
-duymuş olmalısınız!⟦2⟧O size⟦3⟧ Bay Powers'ın⟦4⟧ yaralandığını söyledi...⟦5⟧Siz⟦6⟧ Bay Hammer'ı⟦7⟧ diyor sandınız!⟦8⟧...⟦9⟧Madem söylediniz...⟦10⟧Evet, haklısınız galiba.⟦11⟧Eminim olan buydu.⟦12⟧Evet!⟦13⟧...⟦14⟧Nick!⟦15⟧Onu sıkıştıracaktın,⟦16⟧ yardım etmeyecektin!⟦17⟧Ah, doğru...⟦18⟧
+duymuş olmalısınız!⟦2⟧O size⟦3⟧ Bay Powers'ın⟦4⟧ yaralandığını söyledi...⟦5⟧Siz⟦6⟧ Bay Hammer'ı⟦7⟧ diyor sandınız!⟦8⟧...⟦9⟧Madem söylediniz...⟦10⟧Evet, haklısınız sanırım.⟦11⟧Eminim olan buydu.⟦12⟧Evet!⟦13⟧...⟦14⟧Nick!⟦15⟧Onu sıkıştıracaktın,⟦16⟧ yardım etmeyecektin!⟦17⟧Ah, doğru...⟦18⟧
 Kendi elimle kendimi
 çürüttüm, değil mi?⟦19⟧Çabuk!⟦20⟧ Baştan başla!⟦21⟧
 @@ 78
@@ -585,7 +585,7 @@ Orada öldürüldü!⟦20⟧Aynen!⟦21⟧Bayan Vasquez!⟦22⟧Onunla karşıla
 ⟦24⟧Siz ⟦25⟧topallayan Çelik Samuray'ı⟦26⟧ gördünüz!⟦27⟧Ve ⟦28⟧Bay Hammer⟦29⟧ o Çelik Samuray
 kostümünün içindeydi!⟦30⟧Bu yüzden kafanız karıştı!⟦31⟧İşte bu y⟦32⟧üzden yaralananın Bay H⟦33⟧ammer olduğunu san⟦34⟧dınız, o sa⟦35⟧bahki provada!⟦36⟧..⟦37⟧.!!⟦38⟧!⟦39⟧Sessizlik!⟦40⟧ Sessizlik!⟦41⟧
 Sessizlik!⟦42⟧Tanık!⟦43⟧Bu iddiayı çürütebilir misiniz?⟦44⟧Hrrmmmm...⟦45⟧ ⟦46⟧hıh!⟦47⟧...⟦48⟧...⟦49⟧(Evet, bakalım bundan nasıl
-sıyrılacaksın, Vasquez!)⟦50⟧...⟦51⟧Pekâlâ!⟦52⟧Size bir sorum var!⟦53⟧(Ah...)⟦54⟧(Gerçek katiller niye hep bu kadar...⟦55⟧ inatçı oluyor?)⟦56⟧Bay Hammer'ın ölmesini ben niye isteyeyim ki?⟦57⟧Evet, kötü günler geçirmişti
+sıyrılacaksın, Vasquez!)⟦50⟧...⟦51⟧Pekâlâ!⟦52⟧Size bir sorum var!⟦53⟧(Ah...)⟦54⟧(Gerçek katiller niye hep bu kadar...⟦55⟧ inatçı oluyor?)⟦56⟧Bay Hammer'ın ölmesini ben neden isteyeyim ki?⟦57⟧Evet, kötü günler geçirmişti
 ama bir yıldızdı!⟦58⟧Ölümünden ⟦59⟧hiçbir kazancım yoktu!⟦60⟧ Hiç!⟦61⟧Hmm...⟦62⟧Evet, bir⟦63⟧ sebep⟦64⟧ lazım.⟦65⟧Kurbanı neden öldürmüş olabilir?⟦66⟧Bir sebebi varsa bile mahkeme bunu bilmiyor.⟦67⟧Savunmanın bu konuda
 söyleyeceği bir şey var mı?⟦68⟧Yani bir sebebi olduğunu kanıtlayabilir misiniz?⟦69⟧
 ⟦70⟧
@@ -597,7 +597,7 @@ olur!⟦3⟧Kaçıp gidecek!⟦4⟧Ama...⟦5⟧ ⟦6⟧ama ne kanıtım olabili
 ⟦1⟧Tamam.⟦2⟧Kanıtım var ve
 size göstereceğim!⟦3⟧
 @@ 81
-⟦1⟧İşte Bayan Vasquez'in bu cinayeti niye işlediğini gösteren kanıt!⟦2⟧
+⟦1⟧İşte Bayan Vasquez'in bu cinayeti neden işlediğini gösteren kanıt!⟦2⟧
 @@ 82
 ⟦1⟧Pss⟦2⟧t, Ma⟦3⟧ya, ba⟦4⟧k.⟦5⟧
 İş⟦6⟧te kan⟦7⟧ıt.⟦8⟧...!⟦9⟧Bunu...⟦10⟧ bana niye gösteriyorsun, Nick?⟦11⟧Ayrıca niye fısıldıyorsun?⟦12⟧Sadece senin üzerinde
@@ -695,16 +695,16 @@ Hı hı.⟦5⟧Sayenizde Çelik Samuray kıyafetini bir kere daha giyebileceğim
 tekrar girmek için
 sabırsızlanıyorum ve...⟦7⟧...?⟦8⟧Bir...⟦9⟧ sorun mu var?⟦10⟧Y-Yok!⟦11⟧ T-Tabii ki yok...⟦12⟧⟦13⟧⟦14⟧⟦15⟧Aah!⟦16⟧N-Nick!⟦17⟧ Edgeworth!⟦18⟧⟦19⟧⟦20⟧...⟦21⟧...⟦22⟧...⟦23⟧Bir şey söyle, Wright.⟦24⟧Sohbet etmekte iyi değilim.⟦25⟧Ha?⟦26⟧N⟦27⟧e?⟦28⟧...⟦29⟧Şey...⟦30⟧ ⟦31⟧Ç⟦32⟧ok y⟦33⟧azık o⟦34⟧ldu,⟦35⟧
 Edg⟦36⟧eworth!⟦37⟧Kutlamak için hiç vakit
-kaybetmiyorsun, değil mi?⟦38⟧Hayır...⟦39⟧ Sahiden teşekkür etmek istiyorum.⟦40⟧Sen girmeseydin Vasquez
+kaybetmiyorsun, değil mi?⟦38⟧Hayır...⟦39⟧ Gerçekten teşekkür etmek istiyorum.⟦40⟧Sen girmeseydin Vasquez
 yırtıp gidecekti.⟦41⟧Ah, şey, memnun oldum.⟦42⟧ Ben Powers.⟦43⟧ *burnunu çeker*⟦44⟧Ah, şey, Edgeworth.⟦45⟧Çalışmalarınızın büyük
-hayranıyım, Bay Powers. Y-yani, eh işte~⟦46⟧(Yalancı!)⟦47⟧...⟦48⟧Wright.⟦49⟧Doğrusu bunca yıl sonra seninle yeniden karşılaşmayı beklemiyordum.⟦50⟧"Yeniden" mi karşılaşmak...?⟦51⟧Ancak.⟦52⟧Geriye bakınca karşılaşmasaydık
+hayranıyım, Bay Powers. Y-yani, eh işte~ Y-yani, eh işte~⟦46⟧(Yalancı!)⟦47⟧...⟦48⟧Wright.⟦49⟧Doğrusu bunca yıl sonra seninle yeniden karşılaşmayı beklemiyordum.⟦50⟧"Yeniden" mi karşılaşmak...?⟦51⟧Ancak.⟦52⟧Geriye bakınca karşılaşmasaydık
 daha iyi olurdu.⟦53⟧Sayende gereksiz...⟦54⟧ duygularla başım dertte. Hmph~⟦55⟧Gereksiz duygular mı?⟦56⟧Evet.⟦57⟧ Huzursuzluk...⟦58⟧ ve belirsizlik.⟦59⟧Onlar biraz gerekli
 değil mi?⟦60⟧Bana yalnızca engel oluyorlar.⟦61⟧Beni dinle,
 Phoenix Wright.⟦62⟧Bir daha asla karşıma
 çıkma.⟦63⟧Sana söylemeye geldiğim
-şey bu. A-aptal~⟦64⟧Şey...⟦65⟧ Bay Wright?⟦66⟧O...⟦67⟧ adam arkadaşınız mıydı?⟦68⟧Ne?⟦69⟧ Arkadaş mı?⟦70⟧
+şey bu. A-aptal~ A-aptal~⟦64⟧Şey...⟦65⟧ Bay Wright?⟦66⟧O...⟦67⟧ adam arkadaşınız mıydı?⟦68⟧Ne?⟦69⟧ Arkadaş mı?⟦70⟧
 ⟦71⟧Hadi canım!⟦72⟧Onlar rakip!⟦73⟧ Rakip!⟦74⟧
-Değil mi, Nick?⟦75⟧Şimdilik öyle...⟦76⟧ galiba.⟦77⟧H⟦78⟧ım⟦79⟧!?⟦80⟧Niye bir şeyi kaçırdığımı hissediyorum?⟦81⟧Hadi, Nick⟦82⟧!⟦83⟧ Söyle⟦84⟧ bana!⟦85⟧
+Değil mi, Nick?⟦75⟧Şimdilik öyle...⟦76⟧ sanırım.⟦77⟧H⟦78⟧ım⟦79⟧!?⟦80⟧Niye bir şeyi kaçırdığımı hissediyorum?⟦81⟧Hadi, Nick⟦82⟧!⟦83⟧ Söyle⟦84⟧ bana!⟦85⟧
 Edgeworth'la aranızdaki
 mesele ne?⟦86⟧Ve böylece perde bir
 davaya daha kapandı...⟦87⟧Beş yıl önceki o kazayı

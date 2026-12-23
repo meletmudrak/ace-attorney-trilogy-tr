@@ -3,7 +3,7 @@
 ⟦2⟧27 Aralık, 14:11
 Wright & Co. Hukuk Bürosu⟦3⟧Bay Edgeworth neden
 bahsediyordu...?⟦4⟧İşlediğim bir suçun...⟦5⟧
-anısı.⟦6⟧Bir cinayet... anısı.⟦7⟧Sence Bay Edgeworth sahiden öldürdü mü...?⟦8⟧...⟦9⟧İnanmıyorum.
+anısı.⟦6⟧Bir cinayet... anısı.⟦7⟧Sence Bay Edgeworth cidden öldürdü mü...?⟦8⟧...⟦9⟧İnanmıyorum.
 Edgeworth olamaz.⟦10⟧Son zamanlarda acı bir anı
 onu rahatsız ediyor...⟦11⟧Ama o asla birinin canını
 almaz! Asla!⟦12⟧Nick...⟦13⟧Hey!⟦14⟧ Herkes nasıl?⟦15⟧Bugün nasıldım ama?⟦16⟧Salonu kendimden
@@ -62,7 +62,7 @@ görünüyordu.⟦24⟧Yani, o gece için doğruyu söylediğinden emin misin?�
 inanacağım.⟦31⟧İkimize mi?⟦32⟧Edgeworth ve... başka kim?
 ⟦33⟧Beni diyorsun, değil mi?⟦34⟧Hayır!⟦35⟧ Beni diyor!⟦36⟧
 ⟦37⟧Değil mi, Nick?⟦38⟧Evet, sen Larry.⟦39⟧Ben... değil mi?⟦40⟧...⟦41⟧A-Ama niye sen,⟦42⟧ Larry!?⟦43⟧⟦44⟧Ha?⟦45⟧Şey, aslında, evet.⟦46⟧
-Niye ben, Nick?⟦47⟧...⟦48⟧Hıh. Yeter artık bu
+Neden ben, Nick?⟦47⟧...⟦48⟧Hıh. Yeter artık bu
 sessiz muamele!⟦49⟧
 @@ 9
 ⟦1⟧Nick...⟦2⟧Bay Edgeworth'a niye bu kadar güveniyorsun?⟦3⟧Yani, son zamanlarda
@@ -167,7 +167,7 @@ hiç değil!⟦21⟧Ben de öyle düşündüm.⟦22⟧Kaç kere onunla iletişim
 geçmeye çalıştım,
 hatırlamıyorum bile...⟦23⟧Hiç cevap vermedi.⟦24⟧Herhalde eski
 arkadaşlarını
-görmek istemedi...⟦25⟧Ama bırakamadım.⟦26⟧Onunla buluşmak, niye bu hale geldiğini öğrenmek istiyordum.⟦27⟧İşte o zaman karar verdim.⟦28⟧.⟦29⟧..⟦30⟧!⟦31⟧Dur... Sakın...?⟦32⟧Bu yüzden mi!?⟦33⟧Bu yüzden mi savunma
+görmek istemedi...⟦25⟧Ama bırakamadım.⟦26⟧Onunla buluşmak, neden bu hale geldiğini öğrenmek istiyordum.⟦27⟧İşte o zaman karar verdim.⟦28⟧.⟦29⟧..⟦30⟧!⟦31⟧Dur... Sakın...?⟦32⟧Bu yüzden mi!?⟦33⟧Bu yüzden mi savunma
 avukatı oldun!?⟦34⟧
 ⟦35⟧Edgeworth'la buluşmak için⟦36⟧!?⟦37⟧Avukat olursam ister istemez karşıma çıkacaktı, biliyordum.⟦38⟧Mahkemede.⟦39⟧...⟦40⟧Edgeworth bana inandı,
 ben de ona inanıyorum.⟦41⟧Acı çekiyor...⟦42⟧
@@ -233,7 +233,7 @@ Edgeworth.⟦33⟧...⟦34⟧Belki de.⟦35⟧
 ⟦1⟧Bu kötü...⟦2⟧Ne yapacağız, Nick?⟦3⟧ Ne yapabiliriz ki!?⟦4⟧Bilmiyorum...⟦5⟧Elimizden bir şey gelmez.⟦6⟧
 İstesek de istemesek de.⟦7⟧DL-6 Olayı'nı iyi bilen başka biri varsa belki...⟦8⟧...!⟦9⟧Var, Nick!⟦10⟧DL-6'yı bilen başka biri var!⟦11⟧
 @@ 22
-⟦1⟧Hey, Edgeworth.⟦2⟧ Sen niye savcı oldun ki?⟦3⟧Eskiden babana hayrandın...⟦4⟧ Savunma avukatı olmak
+⟦1⟧Hey, Edgeworth.⟦2⟧ Sen neden savcı oldun ki?⟦3⟧Eskiden babana hayrandın...⟦4⟧ Savunma avukatı olmak
 istediğini söylemiştin, değil mi?⟦5⟧...⟦6⟧Ben senin gibi gerçeği
 inkâr edemezdim.⟦7⟧Nasıl yani?⟦8⟧Babam elimden alındı,
 sen de benden suçluları
@@ -548,7 +548,7 @@ dava sicilini lekeledi.⟦11⟧Vay.⟦12⟧von Karma için büyük bir
 şok olmalı.⟦13⟧Bundan sonra aylarca ⟦14⟧tatil⟦15⟧
 yaptı, anlarsınız.⟦16⟧Tatil mi...?⟦17⟧Evet, o adam için olağandışı
 bir olay.⟦18⟧Savcılık yaptığı onca yılda
-aldığı ilk ve son tatildi.⟦19⟧Sahi mi!?⟦20⟧ Tatil yapmaz mı!?⟦21⟧⟦22⟧⟦23⟧Yani... denize ya da, şey,
+aldığı ilk ve son tatildi.⟦19⟧Cidden mi!?⟦20⟧ Tatil yapmaz mı!?⟦21⟧⟦22⟧⟦23⟧Yani... denize ya da, şey,
 dağa gitmek gibi?⟦24⟧Avrupa'ya hiç gitmedi mi,
 demeyin!?⟦25⟧Senin tatil anlayışın bir tuhaf, Maya.⟦26⟧Neyse...⟦27⟧İşinden tek ara verdiği zaman
 buydu.⟦28⟧Cezanın onu epey üzdüğüne
@@ -592,7 +592,7 @@ ilgisi olabilir?⟦5⟧Şey, bilmiyorum...⟦6⟧...⟦7⟧Hmm?⟦8⟧
 eminim!⟦17⟧Mahkeme raporlarında sürekli
 görürdüm...⟦18⟧Neeee⟦19⟧eee!?⟦20⟧
 ⟦21⟧Ama...⟦22⟧ bu demek ki...!⟦23⟧Y-Yogi'ye öldürmesini söyleyen kişi...⟦24⟧⟦25⟧Doğru.⟦26⟧
-⟦27⟧Manfred von Karma⟦28⟧'nın bizzat kendisi!⟦29⟧O zaman bu ne demek?⟦30⟧von Karma niye Edgeworth'u suçlamak istesin...?⟦31⟧
+⟦27⟧Manfred von Karma⟦28⟧'nın bizzat kendisi!⟦29⟧O zaman bu ne demek?⟦30⟧von Karma neden Edgeworth'u suçlamak istesin...?⟦31⟧
 @@ 53
 ⟦1⟧Hiç şüphe yok, bu
 von Karma'nın el yazısı.⟦2⟧Yogi, Hammond'ı öldürürken
@@ -600,7 +600,7 @@ von Karma'nın talimatlarına
 uyuyordu.⟦3⟧
 @@ 54
 ⟦1⟧...⟦2⟧Şimdi geriye tek bir soru
-kaldı.⟦3⟧von Karma bunu niye yazdı?⟦4⟧Ve niye şimdi?⟦5⟧
+kaldı.⟦3⟧von Karma bunu neden yazdı?⟦4⟧Ve neden şimdi?⟦5⟧
 @@ 55
 ⟦1⟧Her halükârda, vuranın
 Miles olmaması iyi oldu.⟦2⟧Hem de nasıl!⟦3⟧(Bu cinayete harcanan

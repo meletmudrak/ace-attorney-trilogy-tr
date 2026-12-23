@@ -34,7 +34,7 @@ Pardon.⟦6⟧
 ⟦1⟧
 7 Ocak
 Emniyet Müdürlüğü
-Cinayet Masası⟦2⟧Ana sunucudan duman çıktı!⟦3⟧Basın toplantısı niye hâlâ hazır değil!?⟦4⟧ Müdür Bey geldi bile!⟦5⟧Evet.⟦6⟧ İnternette de sorun var.⟦7⟧⟦8⟧Bilgisayarı kullanmayın dedim size,⟦9⟧ Şef!⟦10⟧Ama internetten video izliyorum!⟦11⟧ Asya dizilerimde geri kaldım!⟦12⟧Beklesin, Şef.⟦13⟧
+Cinayet Masası⟦2⟧Ana sunucudan duman çıktı!⟦3⟧Basın toplantısı neden hâlâ hazır değil!?⟦4⟧ Müdür Bey geldi bile!⟦5⟧Evet.⟦6⟧ İnternette de sorun var.⟦7⟧⟦8⟧Bilgisayarı kullanmayın dedim size,⟦9⟧ Şef!⟦10⟧Ama internetten video izliyorum!⟦11⟧ Asya dizilerimde geri kaldım!⟦12⟧Beklesin, Şef.⟦13⟧
 Şalteri indiriyorum!⟦14⟧⟦15⟧Hayıır!⟦16⟧ Tam da Sum Yung-Gai, oğlunun ateşli sevgilisine açılacaktı!⟦17⟧Vay!⟦18⟧ Ortalık arı kovanı
 gibi.⟦19⟧Bir şey oluyor.⟦20⟧
 Çok büyük bir şey.⟦21⟧Ha!?⟦22⟧ Senin burada ne
@@ -48,7 +48,7 @@ Sahiden mi!?⟦32⟧Ee...⟦33⟧ Şey...⟦34⟧
 Tam olarak değil...⟦35⟧Dert etme,⟦36⟧ dostum.⟦37⟧⟦38⟧Bir şey olur diye düşündüm,⟦39⟧ hazırlıklı geldim.⟦40⟧Hazırlıklı mı?⟦41⟧⟦42⟧
 Nasıl yani...?⟦43⟧Dev boy sefer tası
 yaptım!⟦44⟧Ah...⟦45⟧Bana bir iyilik daha yap da şunu götür,⟦46⟧ ha dostum?⟦47⟧⟦48⟧⟦49⟧(Bu sahiden ağır bir yük...⟦50⟧⟦51⟧
-Hem de her anlamda...)⟦52⟧Bunu götürdüğünde Maggey'nin minik gözleri nasıl parlayacak, görür gibiyim!⟦53⟧...Yine mi sosis,⟦54⟧ Nick?⟦55⟧ N'olur bunları da biz yemeyecekmişiz de...⟦56⟧⟦57⟧Gumshoe'nun sefer tasını Maya'ya verdin.⟦58⟧ Yine.⟦59⟧Daha fazla yiyemem sahiden...⟦60⟧
+Hem de her anlamda...)⟦52⟧Bunu götürdüğünde Maggey'nin minik gözleri nasıl parlayacak, görür gibiyim!⟦53⟧...Yine mi sosis,⟦54⟧ Nick?⟦55⟧ N'olur bunları da biz yemeyecekmişiz de...⟦56⟧⟦57⟧Gumshoe'nun sefer tasını Maya'ya verdin.⟦58⟧ Yine.⟦59⟧Daha fazla yiyemem cidden...⟦60⟧
 @@ 104
 ⟦1⟧Dedektiflerden biri herhalde.⟦2⟧Kendi kendine mırıldanıyor.⟦3⟧"Piller sonsuza dek dayanmaz.⟦4⟧ Eğlenirken unutma...⟦5⟧ yatakta."⟦6⟧Kazanan bu!⟦7⟧ İnsanlar duman dedektörünü düşünsün diye araya bir espri.⟦8⟧...⟦9⟧Yangın güvenliği kampanyasına slogan arıyor herhalde...⟦10⟧...Galiba?⟦11⟧
 ...Ne anlatmaya çalıştığını kendi biliyor mu acaba?⟦12⟧
@@ -65,8 +65,8 @@ Siz ne diyorsunuz,⟦35⟧ Doktor Wright?⟦36⟧(Niye benimle dalga geçiyorlar
 @@ 107
 ⟦1⟧Virüs, bilgisayara girip ona zarar veren bir programdır.⟦2⟧Zarar mı?⟦3⟧ Bilgisayar "güm" diye patlıyor mu yani?⟦4⟧⟦5⟧Yok.⟦6⟧ Zarar dediğim, şey...⟦7⟧ Hepsi bilgisayarın içinde oluyor.⟦8⟧⟦9⟧⟦10⟧⟦11⟧Yani içi "güm" ediyor,⟦12⟧⟦13⟧ değil mi?⟦14⟧Buradaki bilgisayarlarda duran bütün dava dosyalarını düşün...⟦15⟧Virüs onların hepsini silebilir.⟦16⟧ Zarar dediğim bu.⟦17⟧Vay!⟦18⟧ Bu korkunç.⟦19⟧Evet.⟦20⟧ Daha da korkuncu,
 virüsler bulaşıcıdır.⟦21⟧Bulaşıcı mı?⟦22⟧Bilgisayarların çoğu bir ağla birbirine bağlı,⟦23⟧ değil mi?⟦24⟧Virüs ağ üzerinden bir bilgisayardan öbürüne geçebilir.⟦25⟧Böylece gittikçe daha hızlı yayılır.⟦26⟧Hıh.⟦27⟧ Gerçek virüs gibi,⟦28⟧
-ha.⟦29⟧Ama Nick!⟦30⟧ İnsan niye böyle bir program yapsın ki?⟦31⟧⟦32⟧Evet.⟦33⟧ O kadar bilgiyi girmek yıllar sürüyor.⟦34⟧ Niye yok edesin ki,⟦35⟧ dostum?⟦36⟧Yok.⟦37⟧ Kimse kendi bilgisayarına bulaştırmaz.⟦38⟧ Virüsü başkasına yollarlar.⟦39⟧Ne!?⟦40⟧ Bu korkunç!⟦41⟧Ha,⟦42⟧ anladım...⟦43⟧Bay Godot'nun üstüne hapşırıp ona nezleni bulaştırman gibi.⟦44⟧Aynen!⟦45⟧ Hastalanınca da mahkemeye gelemez.⟦46⟧Öyle şeyler yapma, Nick.⟦47⟧
-Ayıp.⟦48⟧⟦49⟧Kim?⟦50⟧ Ne?⟦51⟧ Nerede?⟦52⟧ Laf ne zaman, niye dönüp bana geldi!?⟦53⟧Neyse,⟦54⟧ bilgisayar virüsü bu işte.⟦55⟧ Zarar veren kötü bir program.⟦56⟧Virüslerin hepsinin de bir⟦57⟧ adı⟦58⟧ var,⟦59⟧ değil mi?⟦60⟧Bize bulaşan virüsün adını sanki daha önce bir yerde duydum.⟦61⟧⟦62⟧(O⟦63⟧ virüsün⟦64⟧ adı,⟦65⟧ ha?⟦66⟧⟦67⟧
+ha.⟦29⟧Ama Nick!⟦30⟧ İnsan niye böyle bir program yapsın ki?⟦31⟧⟦32⟧Evet.⟦33⟧ O kadar bilgiyi girmek yıllar sürüyor.⟦34⟧ Neden yok edesin ki,⟦35⟧ dostum?⟦36⟧Yok.⟦37⟧ Kimse kendi bilgisayarına bulaştırmaz.⟦38⟧ Virüsü başkasına yollarlar.⟦39⟧Ne!?⟦40⟧ Bu korkunç!⟦41⟧Ha,⟦42⟧ anladım...⟦43⟧Bay Godot'nun üstüne hapşırıp ona nezleni bulaştırman gibi.⟦44⟧Aynen!⟦45⟧ Hastalanınca da mahkemeye gelemez.⟦46⟧Öyle şeyler yapma, Nick.⟦47⟧
+Ayıp.⟦48⟧⟦49⟧Kim?⟦50⟧ Ne?⟦51⟧ Nerede?⟦52⟧ Laf ne zaman, neden dönüp bana geldi!?⟦53⟧Neyse,⟦54⟧ bilgisayar virüsü bu işte.⟦55⟧ Zarar veren kötü bir program.⟦56⟧Virüslerin hepsinin de bir⟦57⟧ adı⟦58⟧ var,⟦59⟧ değil mi?⟦60⟧Bize bulaşan virüsün adını sanki daha önce bir yerde duydum.⟦61⟧⟦62⟧(O⟦63⟧ virüsün⟦64⟧ adı,⟦65⟧ ha?⟦66⟧⟦67⟧
 Ben de duymuş gibiyim...)⟦68⟧⟦69⟧
 @@ 108
 ⟦1⟧MC Bomber virüsünü bir süredir biliyorduk zaten.⟦2⟧Bir suç çetesi emniyetin tepesindekilere bir sürü şart koştu.⟦3⟧İstedikleri olmazsa virüsü salacaklarını söylediler.⟦4⟧Kimmiş onlar?
@@ -77,7 +77,7 @@ güncellendi.⟦33⟧
 @@ 109
 ⟦1⟧Bak,⟦2⟧ bunu bir kere söyleyeceğim,⟦3⟧ iyi dinle!⟦4⟧E⟦5⟧-Evet!⟦6⟧Ne kadar parasız kalırsan kal,⟦7⟧ böyle bir yerden borç alma,⟦8⟧ duydun mu?⟦9⟧Iı...⟦10⟧ Tamam...?⟦11⟧Paran biterse hazır erişte yer,⟦12⟧ dayanırsın!⟦13⟧Yok,⟦14⟧ borç alacak değiliz,⟦15⟧ Dedektif!⟦16⟧
 Bilgi istiyoruz.⟦17⟧Ha...⟦18⟧ O kadar mı?⟦19⟧
-Dur bakalım...⟦20⟧⟦21⟧Tender Lender, sıradan tefecilerden bile daha karanlık bir yer.⟦22⟧Son zamanlarda başları da derde girmiş galiba.⟦23⟧Bütün alacaklarını zorla toplayıp duruyorlar.⟦24⟧⟦25⟧Sahi mi?⟦26⟧O adamların işine burnunu sokma,⟦27⟧ dostum.⟦28⟧O kadını kızdırırsan çok
+Dur bakalım...⟦20⟧⟦21⟧Tender Lender, sıradan tefecilerden bile daha karanlık bir yer.⟦22⟧Son zamanlarda başları da derde girmiş herhalde.⟦23⟧Bütün alacaklarını zorla toplayıp duruyorlar.⟦24⟧⟦25⟧Sahi mi?⟦26⟧O adamların işine burnunu sokma,⟦27⟧ dostum.⟦28⟧O kadını kızdırırsan çok
 pişman olursun.⟦29⟧Tamam,⟦30⟧ anladım.⟦31⟧
 ⟦32⟧(Hey,⟦33⟧ bir dakika!)⟦34⟧(Ne dedi o!?⟦35⟧⟦36⟧
 "O⟦37⟧ kadın⟦38⟧" mı?)⟦39⟧Bahsettiği kadın kim,⟦40⟧ Nick?⟦41⟧(Bu "⟦42⟧kadın⟦43⟧"ın kim olduğunu öğrensek iyi olur...)⟦44⟧
@@ -88,7 +88,7 @@ mangırları var.⟦15⟧Mangır mı...?⟦16⟧
 Yani?⟦17⟧Şehrin karaborsasındaki paranın neredeyse hepsi onların elinde.⟦18⟧⟦19⟧Karaborsa⟦20⟧,⟦21⟧ ha?⟦22⟧⟦23⟧
 Tender Lender da onların,⟦24⟧ herhalde?⟦25⟧Tabii.⟦26⟧ Bruto Cadaverini'ye kimse kafa tutamaz.⟦27⟧⟦28⟧
 Hiç kimse!⟦29⟧⟦30⟧(İlginç...)⟦31⟧Yani Viola bir mafya babasının torunu mu?⟦32⟧Evet.⟦33⟧ Bruto'nun minik torununu ne kadar sevdiğini herkes bilir.⟦34⟧Kız onun her şeyi.
-⟦35⟧Peki...⟦36⟧Peki niye Tender Lender'da çalışıyor?⟦37⟧Bilmem,⟦38⟧ dostum.
+⟦35⟧Peki...⟦36⟧Peki neden Tender Lender'da çalışıyor?⟦37⟧Bilmem,⟦38⟧ dostum.
 ⟦39⟧Tender Lender'ın patronuyla epey yakınlarmış diye duydum.⟦40⟧Yakın mı?⟦41⟧Maggey'nin davasının dosyalarından birinde okudum.⟦42⟧(Epey önemli bir ipucu bu.)⟦43⟧
 @@ 111
 ⟦1⟧Bunu Maggey'ye vermeyi
@@ -153,10 +153,10 @@ yalama,⟦6⟧ tamam mı,⟦7⟧ Maya?⟦8⟧Niye yalayayım?⟦9⟧
 Kedi miyim ben!⟦10⟧⟦11⟧(Niye gözümün önüne geliyor o zaman?)⟦12⟧
 @@ 123
 ⟦1⟧Bu masa güzel kurulmuş.⟦2⟧
-Tek eksiği müşteri.⟦3⟧Hey,⟦4⟧ Nick.⟦5⟧ Yemci Dede bugün mahkemede böyle bir vazodan mı bahsediyordu?⟦6⟧Sahiden her an devrilecek gibi.⟦7⟧
+Tek eksiği müşteri.⟦3⟧Hey,⟦4⟧ Nick.⟦5⟧ Yemci Dede bugün mahkemede böyle bir vazodan mı bahsediyordu?⟦6⟧Gerçekten her an devrilecek gibi.⟦7⟧
 Kolay da kırılır.⟦8⟧⟦9⟧Bay Armstrong kırılan her vazo için 10.000 dolar alsa...⟦10⟧...borcunu çabucak kapatırdı.⟦11⟧İnsanlara öyle bir hesap çıkarırsan,⟦12⟧ Maya,⟦13⟧ onlar da sana çıkışır!⟦14⟧
 @@ 124
-⟦1⟧Vay!⟦2⟧ Dışarısı bembeyaz, masal gibi.⟦3⟧Sahi mi!?⟦4⟧
+⟦1⟧Vay!⟦2⟧ Dışarısı bembeyaz, masal gibi.⟦3⟧Cidden mi!?⟦4⟧
 Süper!⟦5⟧ Kara bayılırım!⟦6⟧⟦7⟧
 Bakayım!⟦8⟧Ha?⟦9⟧ Beyaz falan değil.⟦10⟧
 Kar bile yağmıyor.⟦11⟧Kandırdım!⟦12⟧
@@ -165,12 +165,12 @@ Kar bile yağmıyor.⟦11⟧Kandırdım!⟦12⟧
 ⟦1⟧Bu restoranda masaların arasında paravan var.⟦2⟧Masaya oturunca sadece sağındaki ve solundaki masaları görüyorsun.⟦3⟧⟦4⟧Vay,⟦5⟧ karşındaki ve arkandaki masa sahiden hiç görünmüyor!⟦6⟧Düşmanının kahvesine zehir atmak için birebir.⟦7⟧
 @@ 126
 ⟦1⟧Bu bir kâbus!⟦2⟧Şimdi Maggey'nin yüzüne
-nasıl bakacağım,⟦3⟧ dostum!?⟦4⟧Onu fena köşeye sıkıştırdın.⟦5⟧⟦6⟧Benim ifademi hep paramparça edersin!⟦7⟧ Niye bir tek bugün etmedin!?⟦8⟧⟦9⟧K-Kusura bakma...⟦10⟧ Bu sefer açığı yoktu ki...⟦11⟧
+nasıl bakacağım,⟦3⟧ dostum!?⟦4⟧Onu fena köşeye sıkıştırdın.⟦5⟧⟦6⟧Benim ifademi hep paramparça edersin!⟦7⟧ Neden bir tek bugün etmedin!?⟦8⟧⟦9⟧K-Kusura bakma...⟦10⟧ Bu sefer açığı yoktu ki...⟦11⟧
 İlk defa!⟦12⟧⟦13⟧Evet,⟦14⟧ ne oldu öyle?⟦15⟧ Senin ifadelerin normalde kevgir gibidir!⟦16⟧⟦17⟧K-Kevgir mi...?⟦18⟧⟦19⟧("Bayat peynir gibi ufalanır" desem daha mı çok hoşuna giderdi?)⟦20⟧⟦21⟧(Zaten bu davanın kararı bir kere verildi.⟦22⟧ Açık kalmamıştır herhalde.)⟦23⟧⟦24⟧Peki...⟦25⟧ Maggey sana bir şey dedi mi?⟦26⟧ Yani,⟦27⟧ benimle ilgili.⟦28⟧Şey...⟦29⟧ Nasıl demişti...?⟦30⟧⟦31⟧Dedektif Gumshoe'ya
 inanamıyorum!⟦32⟧Ondan nefret ediyorum,⟦33⟧ efendim!⟦34⟧ Ciddiyim!⟦35⟧⟦36⟧
 Yüzünü bir daha görmek istemiyorum!⟦37⟧Aşağı yukarı böyle.⟦38⟧Üüü...⟦39⟧⟦40⟧
 Üüüü üüüü üüü!⟦41⟧⟦42⟧⟦43⟧L-Lütfen!⟦44⟧ Dedektif Gumshoe!⟦45⟧ Öyle demek istemedim...⟦46⟧⟦47⟧Niye!?⟦48⟧⟦49⟧
-Bu niye benim başıma geldi!?⟦50⟧⟦51⟧Kafasını duvara vuruyor,⟦52⟧ Nick!⟦53⟧⟦54⟧(Of be...⟦55⟧ Zavallı Gumshoe...)⟦56⟧⟦57⟧
+Bu neden benim başıma geldi!?⟦50⟧⟦51⟧Kafasını duvara vuruyor,⟦52⟧ Nick!⟦53⟧⟦54⟧(Of be...⟦55⟧ Zavallı Gumshoe...)⟦56⟧⟦57⟧
 @@ 127
 ⟦1⟧Eee,⟦2⟧ İkiz-T menüyü beğendin mi?⟦3⟧Hayatımda bir öğle yemeğine bu kadar para vermedim.⟦4⟧Heyecandan ellerim titriyordu.⟦5⟧⟦6⟧Ee?⟦7⟧ Tadı nasıldı!?⟦8⟧Şey...⟦9⟧ 20 papele,⟦10⟧ eh...⟦11⟧⟦12⟧
 Nasıl anlatsam,⟦13⟧ bilmem ki. Şeydi...⟦14⟧ kendine has.⟦15⟧⟦16⟧Narin mi?⟦17⟧Yani beğendin mi!?⟦18⟧⟦19⟧
@@ -195,7 +195,7 @@ Radyoda ne dinlediğini söyle bize.⟦4⟧Söyledim ya.⟦5⟧
 Hah hah hah!
 ⟦16⟧(Önemli olmasa bile saklaması beni daha çok meraklandırıyor!)⟦17⟧⟦18⟧
 @@ 130
-⟦1⟧Genelde şanslıyımdır, bir deneyeyim dedim.⟦2⟧Herkes niye piyangoya taktı böyle...?⟦3⟧Ee?⟦4⟧ Nasıl gitti?⟦5⟧50 sent kazandım!⟦6⟧Yarım papel kazanacağıma hiç kazanmasam daha iyiydi!⟦7⟧⟦8⟧
+⟦1⟧Genelde şanslıyımdır, bir deneyeyim dedim.⟦2⟧Herkes neden piyangoya taktı böyle...?⟦3⟧Ee?⟦4⟧ Nasıl gitti?⟦5⟧50 sent kazandım!⟦6⟧Yarım papel kazanacağıma hiç kazanmasam daha iyiydi!⟦7⟧⟦8⟧
 Çok kızdım!⟦9⟧(Evet,⟦10⟧ o hissi bilirim.)⟦11⟧Bay Elg'inkiyle aynı biletten aldım, bak.⟦12⟧Özel bir radyo programı var, kazanan numaraları orada okuyorlar.⟦13⟧Çekilişi de canlı yapıyorlar!⟦14⟧ Çok heyecanlı, dostum!⟦15⟧Bay Elg öldürüldüğü gün kesin onu dinliyordu.⟦16⟧Evet.⟦17⟧⟦18⟧
 Şimdi saat kaç?⟦19⟧Şey...⟦20⟧ 1.30'u biraz geçiyor.⟦21⟧⟦22⟧⟦23⟧Piyango sonuçları hep aynı saatte mi okunuyor?⟦24⟧Evet.⟦25⟧
 ⟦26⟧Bak,⟦27⟧ bileti alırken bana
@@ -268,7 +268,7 @@ Saklayacak bir şeyi yok.⟦7⟧Bana biraz oyuncak bebek gibi geldi.⟦8⟧Hem i
 ⟦6⟧...⟦7⟧...⟦8⟧Y-Yok!⟦9⟧ O anlamda değil!⟦10⟧ Yani...⟦11⟧⟦12⟧(Açıklamana gerek yok...⟦13⟧
 Cidden...)⟦14⟧
 @@ 145
-⟦1⟧O gerçek mi,⟦2⟧ dostum?⟦3⟧Niye herkes bana bunu soruyor?⟦4⟧Nasıl biri acaba senin bu sahten...⟦5⟧Maggey'yi cinayetten suçlu buldurdu.⟦6⟧ Daha ne olsun?⟦7⟧Adam dayak istiyor belli ki!⟦8⟧Çok düşüncelisiniz,⟦9⟧ Dedektif Gumshoe.⟦10⟧
+⟦1⟧O gerçek mi,⟦2⟧ dostum?⟦3⟧Neden herkes bana bunu soruyor?⟦4⟧Nasıl biri acaba senin bu sahten...⟦5⟧Maggey'yi cinayetten suçlu buldurdu.⟦6⟧ Daha ne olsun?⟦7⟧Adam dayak istiyor belli ki!⟦8⟧Çok düşüncelisiniz,⟦9⟧ Dedektif Gumshoe.⟦10⟧
 Yani Maggey'ye karşı.⟦11⟧⟦12⟧⟦13⟧⟦14⟧
 @@ 146
 ⟦1⟧Ben duruşmada değildim.
@@ -282,7 +282,7 @@ Hatırlamıyorum...⟦16⟧(...Ve bildiğimiz, sevdiğimiz Gumshoe'ya geri dönd
 ⟦1⟧O konuda söyleyecek bir şeyim yok,⟦2⟧ dostum.⟦3⟧...⟦4⟧Kaldır şunu gözümün önünden,⟦5⟧ lütfen.⟦6⟧(Buna 20 dolar verdi diye içi içini yiyor...)⟦7⟧
 @@ 149
 ⟦1⟧Yarım milyon dolarlık,⟦2⟧
-dostum!⟦3⟧Bu...⟦4⟧ şey ...⟦5⟧ yarım milyon tane bir dolar eder!⟦6⟧⟦7⟧(O "şey" niyeydi!?)⟦8⟧Bu işin içinde sahiden bu kadar para mı var?⟦9⟧Ona cevap veremem,⟦10⟧ dostum.⟦11⟧ Dosya önümde yok.⟦12⟧Ama şunu söyleyeyim...⟦13⟧O Armstrong para için her şeyi yapardı.⟦14⟧Çaresizdi,⟦15⟧ anlarsın ya?⟦16⟧Yok,⟦17⟧ anlamam.⟦18⟧ Ama aşağı yukarı durumu anladım.⟦19⟧
+dostum!⟦3⟧Bu...⟦4⟧ şey ...⟦5⟧ yarım milyon tane bir dolar eder!⟦6⟧⟦7⟧(O "şey" niyeydi!?)⟦8⟧Bu işin içinde gerçekten bu kadar para mı var?⟦9⟧Ona cevap veremem,⟦10⟧ dostum.⟦11⟧ Dosya önümde yok.⟦12⟧Ama şunu söyleyeyim...⟦13⟧O Armstrong para için her şeyi yapardı.⟦14⟧Çaresizdi,⟦15⟧ anlarsın ya?⟦16⟧Yok,⟦17⟧ anlamam.⟦18⟧ Ama aşağı yukarı durumu anladım.⟦19⟧
 @@ 150
 ⟦1⟧Mutluluğa tek yön bilet,⟦2⟧ ha?⟦3⟧Glen Elg bu bilet
 yüzünden öldü.⟦4⟧Evet ama yine de mutluluğa tek yön bilet,⟦5⟧ dostum.⟦6⟧⟦7⟧Maggey de onun yüzünden cinayetten suçlu bulundu.⟦8⟧⟦9⟧...⟦10⟧...Lafı Maggey'ye getirince sohbet orada bitiyor.⟦11⟧Evet.⟦12⟧ Adamın yumuşak karnı o,⟦13⟧ basınca canı yanıyor!⟦14⟧
@@ -369,7 +369,7 @@ O kadar çok ki yerlere taşmış...⟦8⟧⟦9⟧Bakalım...⟦10⟧ 1,⟦11⟧
 Hepsi de aynı.⟦17⟧⟦18⟧
 @@ 160
 ⟦1⟧İşte BUNA ayna derim!⟦2⟧Burada süslenip püsleniyor herhalde.⟦3⟧Tuvalet masasında bir kitap var.⟦4⟧⟦5⟧
-"⟦6⟧Claurice Armstrong'dan Uyku Öncesi Okumalar⟦7⟧".⟦8⟧Pulitzer'lik bir şeye benzemiyor,⟦9⟧ değil mi?⟦10⟧Yazdığı şiirleri⟦11⟧ toplamış⟦12⟧ galiba.⟦13⟧Şiir mi?⟦14⟧ Süper!⟦15⟧
+"⟦6⟧Claurice Armstrong'dan Uyku Öncesi Okumalar⟦7⟧".⟦8⟧Pulitzer'lik bir şeye benzemiyor,⟦9⟧ değil mi?⟦10⟧Yazdığı şiirleri⟦11⟧ toplamış⟦12⟧ sanırım.⟦13⟧Şiir mi?⟦14⟧ Süper!⟦15⟧
 Birini okusana!⟦16⟧En iyi Fransız aksanınla...⟦17⟧ coşkuyla!⟦18⟧ Tamam mı?⟦19⟧Tamam,⟦20⟧ şey...⟦21⟧ Al bir tane. Öhöm!⟦22⟧ Adı "⟦23⟧⟦24⟧Printemps⟦25⟧".⟦26⟧"O iki kişi,⟦27⟧ sanki film oyuncusu.⟦28⟧
 Kahveler hâlâ içilmemiş.⟦29⟧ Tatlı sözler çabuk bitti o hüzünlü pazar sabahı.⟦30⟧ Budala kokteyl öyle lezzetli ki.⟦31⟧⟦32⟧ Çayından son yudumu al, ne yapacağımı biliyorum.⟦33⟧ Yalan söylemeliyim sana.⟦34⟧
 Mecburum."⟦35⟧Ha?⟦36⟧ Bu kadar mı!?⟦37⟧Evet.⟦38⟧ Al sana şiir.
@@ -379,5 +379,5 @@ Mecburum."⟦35⟧Ha?⟦36⟧ Bu kadar mı!?⟦37⟧Evet.⟦38⟧ Al sana şiir.
 O tencerede bir şeyler fokurduyor.⟦4⟧Balzamik soslu ıstakoz ve deniz kulağı frikasesidir o.⟦5⟧Dün öğlen yediğim şey değil mi o?⟦6⟧Evet,⟦7⟧ artık beynime kazındı...⟦8⟧..."berbat yemek" denince aklıma hep o gelecek.⟦9⟧(Güzel yapılsa kesin nefis olur.⟦10⟧
 ...Balzamik balzamik!)⟦11⟧
 @@ 162
-⟦1⟧Bu dantel perdeler niye?⟦2⟧Bilmem.⟦3⟧ Ama buraya ev havası veriyor,⟦4⟧ değil mi?⟦5⟧Hmm...⟦6⟧ Dantel perdeler...
+⟦1⟧Bu dantel perdeler neden?⟦2⟧Bilmem.⟦3⟧ Ama buraya ev havası veriyor,⟦4⟧ değil mi?⟦5⟧Hmm...⟦6⟧ Dantel perdeler...
 ⟦7⟧Biliyor musun,⟦8⟧ tencere olsam bunların altındaki rafta seve seve otururdum.⟦9⟧⟦10⟧(Buna ne cevap verilir ki!?)⟦11⟧

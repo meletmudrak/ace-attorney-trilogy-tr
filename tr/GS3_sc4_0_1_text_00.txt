@@ -23,7 +23,7 @@ Maya da...⟦85⟧ Iris'in Bikini'si de...⟦86⟧...Ha?⟦87⟧Bir şey söyles
 değil mi?)⟦122⟧Yalvarıyorum!⟦123⟧⟦124⟧
 Iris'in duruşması yarın başlıyor!⟦125⟧Nick de gidince bir tek sen kaldın!⟦126⟧⟦127⟧⟦128⟧Onu bir tek sen⟦129⟧ temsil⟦130⟧ edebilirsin!⟦131⟧...⟦132⟧⟦133⟧
 Ne dedin sen?⟦134⟧Hani! TEMSİL!⟦135⟧⟦136⟧
-SAVUNMA!⟦137⟧ Ne bekliyordun ki!?⟦138⟧⟦139⟧Seni niye aradım sanıyorsun!?⟦140⟧...Ben savcıyım,⟦141⟧ Larry.⟦142⟧
+SAVUNMA!⟦137⟧ Ne bekliyordun ki!?⟦138⟧⟦139⟧Seni neden aradım sanıyorsun!?⟦140⟧...Ben savcıyım,⟦141⟧ Larry.⟦142⟧
 Savcı.⟦143⟧Ne dediğimi anlıyor musun SEN?⟦144⟧ Savcı dediğin öyle bir hukukçudur ki...⟦145⟧Benimle çocuk gibi konuşma!⟦146⟧ Ben ortaokul mezunuyum!⟦147⟧⟦148⟧Merak etme!⟦149⟧
 Kimseye söylemem, söz!⟦150⟧Ama ben...⟦151⟧Yani,⟦152⟧ kağıttan bir rozet koca mahkemeyi kandırmış diye duydum!⟦153⟧(...Bu ülkenin yargısı nasıl bu hale geldi!?)⟦154⟧⟦155⟧Lütfen,⟦156⟧ Edgey!⟦157⟧Hiç değilse onu dinle...⟦158⟧⟦159⟧
 Iris'i bir dinle!⟦160⟧(Demek Wright bu rozeti
@@ -102,7 +102,7 @@ yürümeyi sevmem.⟦3⟧(Biraz yalpaladı...⟦4⟧ Bu da ne böyle...?)⟦5⟧
 @@ 12
 ⟦1⟧O avukat rozeti mi?
 ⟦2⟧Evet,⟦3⟧ Wright'ın.
-⟦4⟧Sahi mi?⟦5⟧Ben aslında savcıyım.⟦6⟧Ah...!⟦7⟧ O zaman yakanızda niye avukat rozeti var...?⟦8⟧Şey,⟦9⟧ yani...⟦10⟧
+⟦4⟧Sahi mi?⟦5⟧Ben aslında savcıyım.⟦6⟧Ah...!⟦7⟧ O zaman yakanızda neden avukat rozeti var...?⟦8⟧Şey,⟦9⟧ yani...⟦10⟧
 Ben,⟦11⟧ şey...⟦12⟧ Ödünç aldım.⟦13⟧
 @@ 13
 ⟦1⟧...Ben tapınağımızın o dergiye çıkmasını hiç istemedim.⟦2⟧Böyle bir facia yaşanır diye...⟦3⟧ korkuyordum.⟦4⟧O zaman sizinle ilgili yazı yapmalarına neden izin verdiniz?⟦5⟧⟦6⟧Rahibe Bikini istedi...⟦7⟧
@@ -212,7 +212,7 @@ Sesiniz neden öyle titriyor?⟦10⟧Şey...⟦11⟧ Gözleriniz...⟦12⟧
 Bana verilen bu role daha alışamadım.⟦20⟧H-Hayır,⟦21⟧ asıl ben özür dilerim...⟦22⟧ Bu kadar ödlek olduğum için.⟦23⟧⟦24⟧Neyse...⟦25⟧ Bu gizemin cevabını yine de bulacağım.⟦26⟧Ama diyorum ya,⟦27⟧ dün gece sahiden hep odamdaydım.⟦28⟧
 @@ 37
 ⟦1⟧Bunu Ana Bina'da buldum.⟦2⟧
-⟦3⟧Size yazılmış.⟦4⟧Ah...⟦5⟧ O⟦6⟧-O...!⟦7⟧Ee,⟦8⟧ Iris...?⟦9⟧Niye...⟦10⟧ Niye bana öyle ters ters bakıyorsunuz?⟦11⟧Bunu size yazan şantajcıdan korkuyordunuz,⟦12⟧ değil mi!?⟦13⟧⟦14⟧Aaaaah!⟦15⟧(O kilidi kanıt mı kırdı, yoksa bakışlarım mı...?)⟦16⟧(Neyse,⟦17⟧ ne fark eder.)⟦18⟧A-Ama,⟦19⟧ Bay Edgeworth.⟦20⟧⟦21⟧...Evet?⟦22⟧Ben o mektubu biri şaka yapıyor sandım...⟦23⟧⟦24⟧"Şaka" mı?⟦25⟧Şey,⟦26⟧ evet...⟦27⟧Hem bir "sırrım" olsa bile...⟦28⟧⟦29⟧...öğrenmesi beni üzecek kimse yok.⟦30⟧...⟦31⟧Hmm...⟦32⟧ Ben o kadar emin değilim.
+⟦3⟧Size yazılmış.⟦4⟧Ah...⟦5⟧ O⟦6⟧-O...!⟦7⟧Ee,⟦8⟧ Iris...?⟦9⟧Niye...⟦10⟧ Neden bana öyle ters ters bakıyorsunuz?⟦11⟧Bunu size yazan şantajcıdan korkuyordunuz,⟦12⟧ değil mi!?⟦13⟧⟦14⟧Aaaaah!⟦15⟧(O kilidi kanıt mı kırdı, yoksa bakışlarım mı...?)⟦16⟧(Neyse,⟦17⟧ ne fark eder.)⟦18⟧A-Ama,⟦19⟧ Bay Edgeworth.⟦20⟧⟦21⟧...Evet?⟦22⟧Ben o mektubu biri şaka yapıyor sandım...⟦23⟧⟦24⟧"Şaka" mı?⟦25⟧Şey,⟦26⟧ evet...⟦27⟧Hem bir "sırrım" olsa bile...⟦28⟧⟦29⟧...öğrenmesi beni üzecek kimse yok.⟦30⟧...⟦31⟧Hmm...⟦32⟧ Ben o kadar emin değilim.
 ⟦33⟧Rahibe Bikini benim annem
 gibidir.⟦34⟧Ondan hiçbir şey saklamam!⟦35⟧Doğru,⟦36⟧ normalde saklayacak bir şeyiniz olmayabilir.⟦37⟧Ama!⟦38⟧⟦39⟧
 Dün gece farklıydı.
@@ -300,7 +300,7 @@ ona kendin sor! Hmph~⟦27⟧
 ⟦1⟧Bak,⟦2⟧ hiç göstermiyorum ama ben sanatçıyım.⟦3⟧⟦4⟧Işıl ışıl ya da güzel olmayan hiçbir şeye bakmam.⟦5⟧⟦6⟧(...Dönüp bakmadı bile.)⟦7⟧
 @@ 52
 ⟦1⟧İçimde bir his var, bu kız
-bir şey saklıyor...⟦2⟧Olabilir...⟦3⟧ Utangaç kız,⟦4⟧ hemen mahcup oluyor.⟦5⟧...Bununla ilgisi yok bence.⟦6⟧Niye olmasın?⟦7⟧
+bir şey saklıyor...⟦2⟧Olabilir...⟦3⟧ Utangaç kız,⟦4⟧ hemen mahcup oluyor.⟦5⟧...Bununla ilgisi yok bence.⟦6⟧Neden olmasın?⟦7⟧
 Bak,⟦8⟧ ben bu işlerden anlarım.⟦9⟧Hadi Edgey...⟦10⟧ Sen de bir
 zamanlar erkektin!⟦11⟧ Iris gibi
 çok kız var.⟦12⟧ Haklıyım, biliyorsun!⟦13⟧Eh,⟦14⟧ kendini ikna etmişsin, orası kesin!⟦15⟧Abi,⟦16⟧ onun gibi utangaç kızlara bayılıyorum!⟦17⟧ Ç-Çok...⟦18⟧ tatlı!⟦19⟧ Anlıyorsun,⟦20⟧⟦21⟧ değil mi?⟦22⟧(Hâlâ kimseyi dinlemiyor...⟦23⟧ Bazı insanlar hiç değişmiyor.)⟦24⟧⟦25⟧

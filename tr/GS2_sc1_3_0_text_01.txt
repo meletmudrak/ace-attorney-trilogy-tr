@@ -29,7 +29,7 @@ Sen doğru cevabı düşün.⟦12⟧Ne oldu evlat!?⟦13⟧ Hadi,⟦14⟧⟦15�
 ⟦32⟧
 @@ 138
 ⟦1⟧Hmm...⟦2⟧
-Bunu kanıtlamak biraz zor...⟦3⟧...⟦4⟧Şey...⟦5⟧ Bakışınıza göre bir yolu var galiba?⟦6⟧⟦7⟧Mahkeme Kaydı'na bakarsanız görürsünüz.⟦8⟧(Şu Mahkeme Kaydı'na bir bakayım ...⟦9⟧ )⟦10⟧⟦11⟧Peki, o halde.⟦12⟧ Eğer...⟦13⟧B⟦14⟧-Bekleyin lütfen...⟦15⟧Zor dedim,⟦16⟧ imkansız demedim!⟦17⟧O zaman nazlanmayı bırak da çabuk ol!⟦18⟧
+Bunu kanıtlamak biraz zor...⟦3⟧...⟦4⟧Şey...⟦5⟧ Bakışınıza göre bir yolu var herhalde?⟦6⟧⟦7⟧Mahkeme Kaydı'na bakarsanız görürsünüz.⟦8⟧(Şu Mahkeme Kaydı'na bir bakayım ...⟦9⟧ )⟦10⟧⟦11⟧Peki, o halde.⟦12⟧ Eğer...⟦13⟧B⟦14⟧-Bekleyin lütfen...⟦15⟧Zor dedim,⟦16⟧ imkansız demedim!⟦17⟧O zaman nazlanmayı bırak da çabuk ol!⟦18⟧
 @@ 139
 ⟦1⟧Şimdi size cinayet sırasında bu sandığın⟦2⟧⟦3⟧⟦4⟧olay yerinde⟦5⟧ olduğunu kanıtlayacağım!⟦6⟧
 @@ 140
@@ -94,7 +94,7 @@ Haddini bilmelisin.⟦67⟧⟦68⟧Nnghuuurk!⟦69⟧(N-Ne oldu!?⟦70⟧
 Onu kesin yakaladım sanmıştım ...⟦71⟧!)⟦72⟧⟦73⟧Hi hi ...⟦74⟧ Gördünüz mü,⟦75⟧ yani,⟦76⟧ ben ne demiştim!⟦77⟧⟦78⟧⟦79⟧⟦80⟧...?⟦81⟧Umarım rezil olmanın tadını çıkarmışsındır!⟦82⟧Pekala,⟦83⟧ Bayan Ini Miney'nin çapraz sorgusunu bitiriyorum!⟦84⟧Sayın Yargıç.⟦85⟧⟦86⟧
 Lütfen savunmaya bir dakika daha verin.⟦87⟧⟦88⟧Pekâlâ.⟦89⟧Burada kaybedemezsin.⟦90⟧
 Kendine güven,⟦91⟧
-Phoenix!⟦92⟧Mia...⟦93⟧Evet,⟦94⟧ bir cinayet için çok saçma bir plan⟦95⟧⟦96⟧ama ne olursa olsun,⟦97⟧ o kız bu suça hazırlanmıştı.⟦98⟧⟦99⟧S-⟦100⟧Sahi mi?⟦101⟧...⟦102⟧
+Phoenix!⟦92⟧Mia...⟦93⟧Evet,⟦94⟧ bir cinayet için çok saçma bir plan⟦95⟧⟦96⟧ama ne olursa olsun,⟦97⟧ o kız bu suça hazırlanmıştı.⟦98⟧⟦99⟧S-⟦100⟧Gerçekten mi?⟦101⟧...⟦102⟧
 ⟦103⟧Dinle,⟦104⟧ Phoenix.⟦105⟧Her şeyin bir
 sebebi vardır.⟦106⟧Dr. Grey'i öldürmek zorunda kalmasının da bir sebebi var.⟦107⟧Bunu ancak bu şekilde yapabilmesinin sebebi de aynı.⟦108⟧Süre doldu,⟦109⟧ Bay Wright.⟦110⟧Son cevabınız lütfen.⟦111⟧⟦112⟧Bayan Miney'nin sebebi olduğunu kanıtlayabilirim diyorsanız...⟦113⟧⟦114⟧kurbanı neden böyle öldürdü?⟦115⟧
 Söyleyebilir misiniz?⟦116⟧(...Yapabilir miyim...⟦117⟧

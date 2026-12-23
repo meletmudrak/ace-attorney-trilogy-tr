@@ -75,7 +75,7 @@ fark ettiniz!⟦3⟧Bakın Bay Wright, hemen sonuca varmaya gerek yok.⟦4⟧Ded
 "kaçmıyordu".⟦5⟧İfadeyi dinleyin.⟦6⟧(Ne kadar rahat görünüyor!)⟦7⟧(Aslında ikisi de öyle--
 von Karma ve Yanni Yogi!)⟦8⟧
 @@ 8
-⟦1⟧Öyleyse niye gittiniz!?⟦2⟧Tam da nedenini söyleyecek!⟦3⟧Biri konuşurken sessizce
+⟦1⟧Öyleyse neden gittiniz!?⟦2⟧Tam da nedenini söyleyecek!⟦3⟧Biri konuşurken sessizce
 dinlemek bu kadar zor mu!?⟦4⟧(Sessiz otursam Edgeworth
 üç dakikada suçlu
 ilan edilir!)⟦5⟧
@@ -86,7 +86,7 @@ kaliteli kuş yemi
 yiyor.⟦4⟧Onlar da yalnızca şehir
 merkezindeki büyük
 hayvan dükkânında var.⟦5⟧Ama siz ancak bu sabah
-tutuklandınız!⟦6⟧Niye bekçi kulübesine geri dönmediniz?⟦7⟧Şey... yani...⟦8⟧Bir nevi kayboldum, bilirsiniz.⟦9⟧Tanık bazen bir şeyleri
+tutuklandınız!⟦6⟧Neden bekçi kulübesine geri dönmediniz?⟦7⟧Şey... yani...⟦8⟧Bir nevi kayboldum, bilirsiniz.⟦9⟧Tanık bazen bir şeyleri
 hatırlamakta zorlanır.⟦10⟧Polis onu yakaladığında
 kulübeye dönüyordu!⟦11⟧(Evet, tabii!⟦12⟧ Güzel deneme,
 von Karma!⟦13⟧⟦14⟧ Buna kimse
@@ -95,7 +95,7 @@ Demek kaybolmuş!⟦17⟧(Lütfen ama!⟦18⟧ Sayın Yargıç,
 akıllanın artık!)⟦19⟧
 @@ 10
 ⟦1⟧Hafızanızın büyük kısmını
-kaybettiniz, doğru mu?⟦2⟧Şey...⟦3⟧ evet, galiba öyle.⟦4⟧O zaman bu olayla hiçbir ilginiz olmadığını nereden biliyorsunuz!⟦5⟧Ii...⟦6⟧Ya da...⟦7⟧Yoksa hafızamı kaybettim derken yalan mı söylüyorsunuz, ha?⟦8⟧Kim olduğunuzu
+kaybettiniz, doğru mu?⟦2⟧Şey...⟦3⟧ evet, herhalde öyle.⟦4⟧O zaman bu olayla hiçbir ilginiz olmadığını nereden biliyorsunuz!⟦5⟧Ii...⟦6⟧Ya da...⟦7⟧Yoksa hafızamı kaybettim derken yalan mı söylüyorsunuz, ha?⟦8⟧Kim olduğunuzu
 gayet iyi biliyorsunuz!⟦9⟧Tanık kim olduğunu hatırlamıyor, bunu açıkça söyledi.⟦10⟧Yalan söylüyor diyorsanız mahkemeye ⟦11⟧kanıtını⟦12⟧ sunun!⟦13⟧(Grr...)⟦14⟧(O yaşlı adamın kafasının içinde ne döndüğünü nasıl kanıtlayacağım?)⟦15⟧(İmkânsız!)⟦16⟧Hıh!⟦17⟧
 ⟦18⟧Sonunda aklınız başınıza
 geldi, Bay Wright.⟦19⟧Pekala tanık. Devam edin lütfen.⟦20⟧
@@ -265,7 +265,7 @@ bir ilgisi var mı?⟦13⟧
 ⟦14⟧
 @@ 28
 ⟦1⟧Şey, bunun onunla pek
-bir ilgisi yok galiba,
+bir ilgisi yok herhalde,
 hayır.⟦2⟧Hmm...⟦3⟧Lütfen yalnızca konuyla
 ilgili sorular sorun.⟦4⟧Pekala tanık.⟦5⟧ İfadenize devam edin.⟦6⟧
 @@ 29
@@ -341,7 +341,7 @@ kimliğine ne bağlar ki!?⟦8⟧
 ⟦1⟧Doğrusu, gösterecek bir
 şeyiniz olduğunu sanmıyordum.⟦2⟧Şimdi haklı olduğumu görüyorum.⟦3⟧
 Bir kasa şifresi birinin
-kimliğini nasıl açığa çıkarır?⟦4⟧(Eyvah...⟦5⟧ Yanlış şeyi gösterdim galiba.)⟦6⟧Hıh.⟦7⟧ Umarım memnun olmuşsunuzdur,
+kimliğini nasıl açığa çıkarır?⟦4⟧(Eyvah...⟦5⟧ Yanlış şeyi gösterdim sanırım.)⟦6⟧Hıh.⟦7⟧ Umarım memnun olmuşsunuzdur,
 Bay Wright.⟦8⟧Tanık ifadesine
 devam edebilir...⟦9⟧
 @@ 40
@@ -606,7 +606,7 @@ kurşunla öldürülmüş.⟦6⟧Bunda çelişkili olan ne?⟦7⟧(Belki biraz d
 olmalıyım...)⟦8⟧Tekrar, Bay Wright.⟦9⟧
 @@ 67
 ⟦1⟧Çelişki...⟦2⟧
-şuralarda galiba!⟦3⟧...⟦4⟧Bay Wright.⟦5⟧Evet?⟦6⟧Emin değilken gözleriniz
+şuralarda sanırım!⟦3⟧...⟦4⟧Bay Wright.⟦5⟧Evet?⟦6⟧Emin değilken gözleriniz
 bir sağa bir sola kayıyor,
 bunu hep yapıyorsunuz.⟦7⟧Derin bir nefes alıp bir kez daha düşünün.⟦8⟧T-Tamam,⟦9⟧ Sayın Yargıç.⟦10⟧
 @@ 68
@@ -616,7 +616,7 @@ deliği⟦5⟧ var...⟦6⟧Sayın Yargıç!⟦7⟧Miles Edgeworth'un ifadesine
 göre yalnızca ⟦8⟧bir
 silah sesi⟦9⟧ duyuldu!⟦10⟧Ancak,⟦11⟧bu fotoğrafa göre,⟦12⟧ bir değil
 ⟦13⟧iki el silah⟦14⟧ateşlenmiş!⟦15⟧Bir kurşun kurbana, diğeri
-asansör kapısına isabet etmiş.⟦16⟧Öyleyse soruyorum!⟦17⟧Miles Edgeworth niye yalnızca ⟦18⟧⟦19⟧bir silah sesi⟦20⟧ duydu?⟦21⟧Bu fotoğraf ikinci bir atışı gösteriyor gibi.⟦22⟧Ancak asansördeki delik
+asansör kapısına isabet etmiş.⟦16⟧Öyleyse soruyorum!⟦17⟧Miles Edgeworth neden yalnızca ⟦18⟧⟦19⟧bir silah sesi⟦20⟧ duydu?⟦21⟧Bu fotoğraf ikinci bir atışı gösteriyor gibi.⟦22⟧Ancak asansördeki delik
 ne zaman açıldı?⟦23⟧Olaydan önce de orada
 olabilir!⟦24⟧Daha önce oradaysa,⟦25⟧ bu olayla
 ⟦26⟧hiçbir ilgisi⟦27⟧ yoktur!⟦28⟧Ugh...⟦29⟧Bay Wright!⟦30⟧Bu kurşun deliğinin olay
@@ -742,7 +742,7 @@ Lütfen biraz anlayın!)⟦15⟧
 ⟦1⟧(Yargıca fotoğraftaki
 çelişkiyi göster!)⟦2⟧
 @@ 86
-⟦1⟧Burada... galiba.⟦2⟧Kurbanı kastediyorsunuz...⟦3⟧
+⟦1⟧Burada... herhalde.⟦2⟧Kurbanı kastediyorsunuz...⟦3⟧
 ⟦4⟧Gregory Edgeworth'u?⟦5⟧Gregory Edgeworth bir kez
 vuruldu... ve burada
 gördüğümüz gibi öldü.⟦6⟧Bunda garip olan ne?⟦7⟧(Şey... Belki burada daha

@@ -2,7 +2,7 @@
 ⟦1⟧Bayan Andrews'un Matt'e tuzak kurduğuna inanamıyorum...⟦2⟧İkisinin ilişkisi çok tuhaf,⟦3⟧ değil mi?⟦4⟧(Bay Powers da benim kadar habersiz anlaşılan.)⟦5⟧(Gidip ikisiyle de kendim konuşmaktan başka çarem yok galiba.)⟦6⟧
 @@ 197
 ⟦1⟧Hey!⟦2⟧ Bu haber!⟦3⟧
-"Dedikodu Diyarı"ndan mı?⟦4⟧E⟦5⟧-Evet,⟦6⟧ galiba.⟦7⟧Aa,⟦8⟧ siz de mi?⟦9⟧ Ben bu dergiye bayılırım!⟦10⟧Şey ...⟦11⟧ "Siz de mi" derken...?⟦12⟧Ha,⟦13⟧ bir keresinde benim hakkımda da ufak bir şey yazmışlardı!⟦14⟧"Çelik Samuray Gece Yarısı Hesabı Ödemeden Kaçtı."⟦15⟧Hesabı ödemeden mi...?⟦16⟧O sayıdan on tane aldım.⟦17⟧⟦18⟧(ŞU habere dönebilir miyiz artık...?)⟦19⟧⟦20⟧
+"Dedikodu Diyarı"ndan mı?⟦4⟧E⟦5⟧-Evet,⟦6⟧ sanırım.⟦7⟧Aa,⟦8⟧ siz de mi?⟦9⟧ Ben bu dergiye bayılırım!⟦10⟧Şey ...⟦11⟧ "Siz de mi" derken...?⟦12⟧Ha,⟦13⟧ bir keresinde benim hakkımda da ufak bir şey yazmışlardı!⟦14⟧"Çelik Samuray Gece Yarısı Hesabı Ödemeden Kaçtı."⟦15⟧Hesabı ödemeden mi...?⟦16⟧O sayıdan on tane aldım.⟦17⟧⟦18⟧(ŞU habere dönebilir miyiz artık...?)⟦19⟧⟦20⟧
 @@ 198
 ⟦1⟧K⟦2⟧-Kusura bakmayın.⟦3⟧Zahmet edip gösterdiniz, sağ olun⟦4⟧ama kusura bakmayın,⟦5⟧ bununla ilgili hiçbir şey bilmiyorum.⟦6⟧
 @@ 199
@@ -58,8 +58,8 @@ Hem de kendi başına bulmalısın.⟦42⟧
 ⟦7⟧Telsiz!⟦8⟧
 
 ⟦9⟧...*⟦10⟧bip*...⟦11⟧Demin olanlar için özür dilerim.⟦12⟧Söyleyin bakalım,⟦13⟧ Sayın Avukat. Yarın beraat kararını alabilecek misiniz?⟦14⟧...⟦15⟧Vay,⟦16⟧ vay.⟦17⟧ Neyiniz var,⟦18⟧
-Sayın Avukat?⟦19⟧Bu sefer o her zamanki öfkeniz yok.⟦20⟧...Söyleyin. Lütfen.⟦21⟧Bay Engarde için niye Maya'yı rehin tutuyorsunuz?⟦22⟧Niye ...⟦23⟧ O soğukkanlı katil için niye bunu yapıyorsunuz!?⟦24⟧⟦25⟧⟦26⟧Wright...⟦27⟧...⟦28⟧Yanlış anlamayın lütfen.⟦29⟧ O benim müşterim.⟦30⟧Benimle oynama!⟦31⟧
-Suikastçı tutan adam da onun kadar katildir!⟦32⟧...⟦33⟧...Bunu niye yaptığımı soruyordunuz galiba...⟦34⟧...E⟦35⟧-Evet.⟦36⟧Ben buna "⟦37⟧⟦38⟧satış sonrası hizmet " diyorum.⟦39⟧⟦40⟧N -"Satış sonrası hizmet" mi?⟦41⟧ O da ne!?⟦42⟧⟦43⟧Benim adımın bir onuru, bir itibarı var,⟦44⟧ Sayın Avukat.⟦45⟧Yaptığım işten dolayı müşterilerimden şüphelenilmesin diye çok dikkat ederim.⟦46⟧Buna "⟦47⟧müşteri ilişkileri " denir, bir suikastçının görevidir.⟦48⟧⟦49⟧Suikastçının ...⟦50⟧ "görevi" mi...?⟦51⟧⟦52⟧Bu sefer şansımız yaver gitmedi, müşterim şüpheli diye tutuklandı.⟦53⟧Ben de uzman yardımınızı almak için gerekeni yaptım,⟦54⟧ Sayın Avukat.⟦55⟧⟦56⟧Bir de sonuna kadar elinizden geleni yapmanızı garantiye almak için.⟦57⟧A⟦58⟧-Adınız ne!?⟦59⟧Size bir kez söylemiştim ama...⟦60⟧⟦61⟧Söylediniz...⟦62⟧ Ama...⟦63⟧Adım ...⟦64⟧⟦65⟧⟦66⟧
+Sayın Avukat?⟦19⟧Bu sefer o her zamanki öfkeniz yok.⟦20⟧...Söyleyin. Lütfen.⟦21⟧Bay Engarde için neden Maya'yı rehin tutuyorsunuz?⟦22⟧Neden ...⟦23⟧ O soğukkanlı katil için neden bunu yapıyorsunuz!?⟦24⟧⟦25⟧⟦26⟧Wright...⟦27⟧...⟦28⟧Yanlış anlamayın lütfen.⟦29⟧ O benim müşterim.⟦30⟧Benimle oynama!⟦31⟧
+Suikastçı tutan adam da onun kadar katildir!⟦32⟧...⟦33⟧...Bunu neden yaptığımı soruyordunuz galiba...⟦34⟧...E⟦35⟧-Evet.⟦36⟧Ben buna "⟦37⟧⟦38⟧satış sonrası hizmet " diyorum.⟦39⟧⟦40⟧N -"Satış sonrası hizmet" mi?⟦41⟧ O da ne!?⟦42⟧⟦43⟧Benim adımın bir onuru, bir itibarı var,⟦44⟧ Sayın Avukat.⟦45⟧Yaptığım işten dolayı müşterilerimden şüphelenilmesin diye çok dikkat ederim.⟦46⟧Buna "⟦47⟧müşteri ilişkileri " denir, bir suikastçının görevidir.⟦48⟧⟦49⟧Suikastçının ...⟦50⟧ "görevi" mi...?⟦51⟧⟦52⟧Bu sefer şansımız yaver gitmedi, müşterim şüpheli diye tutuklandı.⟦53⟧Ben de uzman yardımınızı almak için gerekeni yaptım,⟦54⟧ Sayın Avukat.⟦55⟧⟦56⟧Bir de sonuna kadar elinizden geleni yapmanızı garantiye almak için.⟦57⟧A⟦58⟧-Adınız ne!?⟦59⟧Size bir kez söylemiştim ama...⟦60⟧⟦61⟧Söylediniz...⟦62⟧ Ama...⟦63⟧Adım ...⟦64⟧⟦65⟧⟦66⟧
 De Killer.⟦67⟧⟦68⟧Shelly de Killer.⟦69⟧S-Shelly de Killer sen misin!?⟦70⟧⟦71⟧Bana karşı pek bir hareket alanınız olmadığını unutmayın lütfen.⟦72⟧Bir De Killer başladığı işi mutlaka bitirir.⟦73⟧⟦74⟧Anlaşmanın size düşen kısmını yerine getirmezseniz...⟦75⟧M⟦76⟧-Maya!⟦77⟧bir suikastçı olarak hanımefendinin uzun, derin bir uykuya dalmasını sağlamak görevim olur.⟦78⟧Aaaaaaaaaaah!⟦79⟧
 Hayııııııır!⟦80⟧Şimdi⟦81⟧ izninizle.⟦82⟧Bu sinyalin izini bana kadar süren olursa epey canım sıkılır.⟦83⟧⟦84⟧...⟦85⟧Miyav.⟦86⟧
 
@@ -81,7 +81,7 @@ Bundan kaçamazsın.⟦27⟧Elinden savaşmaktan başka bir şey gelmez.⟦28⟧
 @@ 213
 ⟦1⟧Sen, Franziska von Karma... Beni köşeye sıkıştırmak için elinizden geleni yaparsınız.⟦2⟧Gerçeğin sizden yana olmadığını bile bile sonuna kadar savaşırsınız.⟦3⟧⟦4⟧⟦5⟧Ama ben sizin gibi değilim.⟦6⟧Yalan bir karar için savaşamam, hele suçlu olduğunu bildiğim bir adam için!⟦7⟧...⟦8⟧Franziska ...⟦9⟧ kendisi için savaşıyor.⟦10⟧⟦11⟧Tek derdi hiç kaybetmemek.⟦12⟧⟦13⟧
 O kadar.⟦14⟧Ee!?⟦15⟧ Senin ondan ne farkın var!?⟦16⟧Bir yıl önce o yüzden kaçmadın mı?⟦17⟧O kıymetli siciline leke sürüldü diye!?⟦18⟧
-Ne kadar küçüksün!⟦19⟧...⟦20⟧Anlıyorum...⟦21⟧Beni neden bu kadar hor gördüğünü şimdi anladım.⟦22⟧Ancak⟦23⟧ yanılıyorsun.⟦24⟧Ne demek...?⟦25⟧O lekesiz sicili elimden aldığında...⟦26⟧⟦27⟧yanlış yolda olduğumu görmeye başladım. Bunu sana borçluyum.⟦28⟧Lekesiz sicil falan, hepsi boşmuş, anladım.⟦29⟧Ne!?⟦30⟧İnanmıyorum.⟦31⟧ Savcılıktan BUNUN için mi ayrıldın yani?⟦32⟧O zaman niye?⟦33⟧ Şimdi niye buradasın?⟦34⟧⟦35⟧⟦36⟧Bunun cevabını ...⟦37⟧
+Ne kadar küçüksün!⟦19⟧...⟦20⟧Anlıyorum...⟦21⟧Beni neden bu kadar hor gördüğünü şimdi anladım.⟦22⟧Ancak⟦23⟧ yanılıyorsun.⟦24⟧Ne demek...?⟦25⟧O lekesiz sicili elimden aldığında...⟦26⟧⟦27⟧yanlış yolda olduğumu görmeye başladım. Bunu sana borçluyum.⟦28⟧Lekesiz sicil falan, hepsi boşmuş, anladım.⟦29⟧Ne!?⟦30⟧İnanmıyorum.⟦31⟧ Savcılıktan BUNUN için mi ayrıldın yani?⟦32⟧O zaman neden?⟦33⟧ Şimdi neden buradasın?⟦34⟧⟦35⟧⟦36⟧Bunun cevabını ...⟦37⟧
 kendin bulacaksın.⟦38⟧Yarın karar okunmadan önce bulacağına inanıyorum.⟦39⟧Ama bulamazsan bu hikayenin sonunu değiştirmeye gücün yetmez.⟦40⟧⟦41⟧
 @@ 214
 ⟦1⟧(Kanıt göstermenin sırası değil...)⟦2⟧
@@ -89,7 +89,7 @@ kendin bulacaksın.⟦38⟧Yarın karar okunmadan önce bulacağına inanıyorum
 ⟦1⟧...⟦2⟧(Her yeri aradık ama kaçmış...)⟦3⟧⟦4⟧Üzgünüm.⟦5⟧Bu sefer elimizden kaçırdık.⟦6⟧Böylece ...⟦7⟧ tek ipucumuzu da kaybettik.⟦8⟧⟦9⟧Hemen pes etme.⟦10⟧
 O küçük kız sana güveniyor.⟦11⟧...⟦12⟧...Evet,⟦13⟧ haklısın.⟦14⟧Yaklaştık,⟦15⟧ hissediyorum.⟦16⟧Bölgeden çıkan bütün yolları tuttuk.⟦17⟧Gerisini bize bırak.⟦18⟧(Maya...)⟦19⟧
 @@ 216
-⟦1⟧Bu, Bayan Inpax'ın resmi galiba...⟦2⟧("Sevgilerle...⟦3⟧ Celeste")⟦4⟧Bayan Inpax mı?⟦5⟧ Yani...?⟦6⟧Evet,⟦7⟧ Bay Corrida'nın eski
+⟦1⟧Bu, Bayan Inpax'ın resmi herhalde...⟦2⟧("Sevgilerle...⟦3⟧ Celeste")⟦4⟧Bayan Inpax mı?⟦5⟧ Yani...?⟦6⟧Evet,⟦7⟧ Bay Corrida'nın eski
 menajeri.⟦8⟧Bayan Inpax'ın resminin Bay Engarde'ın köşkünde ne işi var?⟦9⟧(Hem niye "Sevgilerimle" yazıyor ...?⟦10⟧ Hmm,⟦11⟧ bu bir ipucu olabilir...)⟦12⟧⟦13⟧Celeste'in Fotoğrafı Mahkeme
 Kaydı'na eklendi.⟦14⟧Ah!⟦15⟧Ne oldu,⟦16⟧ Pearls?⟦17⟧L-Lütfen o çerçeveyi bana gösterin!⟦18⟧⟦19⟧(Ha?⟦20⟧ Çerçevede ne var ki?)⟦21⟧Arkasında ...⟦22⟧ Çerçevenin arkasında bir şey yazıyor!⟦23⟧⟦24⟧..."⟦25⟧Maya⟦26⟧"⟦27⟧Usta Maya bu!⟦28⟧⟦29⟧
 Bize mesaj bırakmış!⟦30⟧N⟦31⟧-Ne!?⟦32⟧Geleceğini tahmin etmiştim.⟦33⟧
@@ -105,7 +105,7 @@ Elimizden kaçmış.⟦75⟧...Edgeworth.⟦76⟧Evet?⟦77⟧İpucu olarak bula
 Psiko-Kilidi...)⟦83⟧(Sakladığı sırrı bir öğrenebilsem...)⟦84⟧(o zaman yarın mahkemede bir şansım olur.)⟦85⟧(Bu davayı baştan sona aydınlatmak için bir şans.)⟦86⟧Aklından ne geçtiğini biliyorum sanırım.⟦87⟧ Tutukevini ararım.⟦88⟧Şey⟦89⟧...⟦90⟧ Sağ ol,⟦91⟧ Edgeworth.⟦92⟧Hadi gidelim,⟦93⟧ Pearls.⟦94⟧⟦95⟧
 O son kilidi açma vakti.⟦96⟧
 @@ 217
-⟦1⟧İçeriye pek ışık girmiyor,⟦2⟧ zor görünüyor.⟦3⟧Telle bağlanmış sandıklar, karton kutular var galiba.⟦4⟧
+⟦1⟧İçeriye pek ışık girmiyor,⟦2⟧ zor görünüyor.⟦3⟧Telle bağlanmış sandıklar, karton kutular var herhalde.⟦4⟧
 @@ 218
 ⟦1⟧Vay...⟦2⟧Bu kadar şişeyi bir arada hiç görmemiştim.⟦3⟧Yıldız olunca paran da çok oluyor,⟦4⟧ istediğini alıyorsun demek.⟦5⟧⟦6⟧
 @@ 219
@@ -123,7 +123,7 @@ Kaset yok.⟦24⟧Hayır...⟦25⟧Ama biri bununla bir şey kaydetmiş, orası 
 @@ 222
 ⟦1⟧Bir video oynatıcı, bir de anten.⟦2⟧Casus kameranın olay yerinde çektiği görüntü...⟦3⟧buraya gelip kasete kaydedilmiş.⟦4⟧O kaset elimizde olsa ne çok işimize yarardı...⟦5⟧⟦6⟧
 @@ 223
-⟦1⟧Bu Engarde'ın bilgisayarı.⟦2⟧Maya ...⟦3⟧ Niye bununla yardım istemedin ki?⟦4⟧B⟦5⟧-Bay Nick!⟦6⟧Nerede ...⟦7⟧ Bunun düğmesi nerede!?⟦8⟧⟦9⟧⟦10⟧...⟦11⟧(Ha,⟦12⟧ anladım ...⟦13⟧ Demek o yüzden.⟦14⟧ Düğmesini bulamadı...)⟦15⟧
+⟦1⟧Bu Engarde'ın bilgisayarı.⟦2⟧Maya ...⟦3⟧ Neden bununla yardım istemedin ki?⟦4⟧B⟦5⟧-Bay Nick!⟦6⟧Nerede ...⟦7⟧ Bunun düğmesi nerede!?⟦8⟧⟦9⟧⟦10⟧...⟦11⟧(Ha,⟦12⟧ anladım ...⟦13⟧ Demek o yüzden.⟦14⟧ Düğmesini bulamadı...)⟦15⟧
 @@ 224
 ⟦1⟧Bu büyük kapıda Shoe için
 küçük bir kapı var.⟦2⟧Eminim Maya bunu o kapıdan dışarı itti ... Maya'ydı,⟦3⟧ eminim!⟦4⟧(Bana ne zaman bir kanıt versen hep en önemlisi oluyor.)⟦5⟧⟦6⟧(Bu sefer de öyledir,⟦7⟧ eminim...)⟦8⟧
@@ -181,13 +181,13 @@ Burada küçük bir kedi kapısı var.⟦11⟧Ha,⟦12⟧ Shoe içindir o...⟦1
 ⟦1⟧Şu Engarde...⟦2⟧De Killer'la işlerini burada konuşuyordur herhalde.⟦3⟧Evet...⟦4⟧Shelly de Killer müşteri ilişkilerine her şeyden çok önem verir.⟦5⟧O yüzden müşterileriyle yüz yüze görüşüyordur.⟦6⟧
 @@ 240
 ⟦1⟧Engarde'ın kişisel koleksiyonu.⟦2⟧Kendi dizisine benzeyen dizilerin maskelerini topluyor sanırım.⟦3⟧Matt Engarde'ı ne kadar iyi biliyorsun ...⟦4⟧
-Biraz fazla iyi hatta...⟦5⟧Bu davanın sanığı o.⟦6⟧ Elbette bileceğim.⟦7⟧E-Evet ...⟦8⟧ Mantıklı galiba...⟦9⟧⟦10⟧⟦11⟧
+Biraz fazla iyi hatta...⟦5⟧Bu davanın sanığı o.⟦6⟧ Elbette bileceğim.⟦7⟧E-Evet ...⟦8⟧ Mantıklı sanırım...⟦9⟧⟦10⟧⟦11⟧
 @@ 241
 ⟦1⟧Bu büyük kapının altında
 küçük bir kapı var,⟦2⟧
 Bay Nick.⟦3⟧Kedi içindir.⟦4⟧Ha,⟦5⟧ Shoe'yu diyorsun.⟦6⟧
 @@ 242
-⟦1⟧Arkada bir oda daha var galiba.⟦2⟧Orayı bize bırak.⟦3⟧İnceleme ekibi orada çoktan işe başlamıştır.⟦4⟧
+⟦1⟧Arkada bir oda daha var herhalde.⟦2⟧Orayı bize bırak.⟦3⟧İnceleme ekibi orada çoktan işe başlamıştır.⟦4⟧
 @@ 243
 ⟦1⟧(Daha yeterli kanıtım yok galiba...)⟦2⟧(Yeniden denemeden önce biraz daha ipucu toplamalıyım...)⟦3⟧
 @@ 244

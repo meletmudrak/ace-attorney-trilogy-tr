@@ -14,7 +14,7 @@ değil,⟦49⟧ değil mi?⟦50⟧Şey,⟦51⟧ orası doğru ama...⟦52⟧⟦5
 anlamına gelmez.⟦54⟧(Birine "Tabii,⟦55⟧ siz yapmadınız" dersem alay ediyorumdur ama bu adam...⟦56⟧ Of!)⟦57⟧⟦58⟧Neyse,⟦59⟧ suçumu kabul ediyorum...⟦60⟧O yüzden beni suçlu bulsunlar, bunu sağlayın!⟦61⟧⟦62⟧
 Lüüütfeeen!?⟦63⟧⟦64⟧Aa,⟦65⟧ buradaymışsın Ronnie!⟦66⟧
 ⟦67⟧Bonjour,⟦68⟧ tatlım!⟦69⟧Aa!⟦70⟧ D-Dessie'ciğim!⟦71⟧ B-Bonjour!⟦72⟧⟦73⟧
-...⟦74⟧ Şey,⟦75⟧ aslında...⟦76⟧⟦77⟧⟦78⟧⟦79⟧Böyle bir anda seninle niye Fransızca konuşuyorum,⟦80⟧ onu da bilmiyorum⟦81⟧Her şeyi bana bırak,⟦82⟧ Ronnie!⟦83⟧
+...⟦74⟧ Şey,⟦75⟧ aslında...⟦76⟧⟦77⟧⟦78⟧⟦79⟧Böyle bir anda seninle neden Fransızca konuşuyorum,⟦80⟧ onu da bilmiyorum⟦81⟧Her şeyi bana bırak,⟦82⟧ Ronnie!⟦83⟧
 Yemin ederim seni koruyacağım!⟦84⟧Şey,⟦85⟧ ııı...⟦86⟧ Aaah...⟦87⟧
 Şey...⟦88⟧ Yani...⟦89⟧ Aslında hırsız,⟦90⟧ ııı,⟦91⟧⟦92⟧ benim⟦93⟧⟦94⟧Sana bir şey diyeyim mi,⟦95⟧ Nickyciğim?⟦96⟧Ronnie'm masum, garanti veriyorum!⟦97⟧Suçlu bulunursa sana çok ama çok kızarım!⟦98⟧⟦99⟧⟦100⟧(Bunu söylerken niye gülümsüyorsun peki?)⟦101⟧İzninizle!⟦102⟧ Halletmem gereken işler var!⟦103⟧⟦104⟧⟦105⟧Sana güveniyorum,⟦106⟧
 Nickyciğim!⟦107⟧ Bol şans!⟦108⟧(Doğrusu Ron,⟦109⟧ Mask DeMasque mı değil mi, hiç bilmiyorum.)⟦110⟧(Ama EMİN olduğum bir şey var.)⟦111⟧(Kutsal Urna şu an
@@ -87,7 +87,7 @@ Zvarri mi?⟦16⟧ Alman ismi gibi...⟦17⟧Adı Luke Atmey,⟦18⟧ efendim.�
 Keşke ona öyle aptalca bir isim takmasaydım.⟦21⟧(Hayda?⟦22⟧
 Demek o kadar da ünlü değilmiş...)⟦23⟧Neyse,⟦24⟧ hırsızın son çaldığı şeyi geri aldığı doğru.⟦25⟧...Ha,⟦26⟧ anladım.⟦27⟧⟦28⟧
 Demek uzman sen değilmişsin.⟦29⟧...Ih!⟦30⟧⟦31⟧
-H-Hırsız şu an bile benimle oynuyor galiba!⟦32⟧⟦33⟧⟦34⟧
+H-Hırsız şu an bile benimle oynuyor herhalde!⟦32⟧⟦33⟧⟦34⟧
 @@ 10
 ⟦1⟧(Hırsız konusunda asıl "otorite" öbür dedektif.)⟦2⟧(Buna daha fazla soru sormaya gerek yok...)⟦3⟧
 @@ 11
@@ -100,7 +100,7 @@ bahsettiği DeMasque'ın
 ⟦17⟧amblemi⟦18⟧ olmalı...)⟦19⟧
 @@ 12
 ⟦1⟧Beşinci soygun...⟦2⟧ Senin de beşinci çuvallaman,⟦3⟧⟦4⟧ ha?⟦5⟧⟦6⟧İtiraz,⟦7⟧ dostum!⟦8⟧Haksızlık bu!⟦9⟧⟦10⟧
-Dört kere çuvalladım dersen tamam!⟦11⟧Ama sonuncusu benim suçum değildi!⟦12⟧ Bu sefer kartvizitten haberim yoktu!⟦13⟧(Buna gülecek en son kişi sensin,⟦14⟧ Dedektif Gumshoe...)⟦15⟧Salondaki herkes şunu iyi bilsin!⟦16⟧Bu heriften kartvizit gelirse gidip salak bir özel dedektif aramayın!⟦17⟧⟦18⟧Hemen polisi arayın.⟦19⟧ Anlaşıldı mı?⟦20⟧Vay,⟦21⟧ Dedektif Atmey'e fena takmış galiba.⟦22⟧
+Dört kere çuvalladım dersen tamam!⟦11⟧Ama sonuncusu benim suçum değildi!⟦12⟧ Bu sefer kartvizitten haberim yoktu!⟦13⟧(Buna gülecek en son kişi sensin,⟦14⟧ Dedektif Gumshoe...)⟦15⟧Salondaki herkes şunu iyi bilsin!⟦16⟧Bu heriften kartvizit gelirse gidip salak bir özel dedektif aramayın!⟦17⟧⟦18⟧Hemen polisi arayın.⟦19⟧ Anlaşıldı mı?⟦20⟧Vay,⟦21⟧ Dedektif Atmey'e fena takmış herhalde.⟦22⟧
 @@ 13
 ⟦1⟧Sanat eserleri mi?⟦2⟧⟦3⟧
 Ne gibi?⟦4⟧⟦5⟧Şey,⟦6⟧ ilk hedefi ünlü
@@ -159,7 +159,7 @@ Bunu...⟦49⟧ Bunu nasıl gözden kaçırırsınız!?⟦50⟧⟦51⟧Ö-Özür
 ⟦67⟧Bahsettiğin
 broş...⟦68⟧Bunu mu diyorsun?⟦69⟧Ah...!⟦70⟧B-Bu...!⟦71⟧ Mask DeMasque'ın broşu!⟦72⟧⟦73⟧⟦74⟧⟦75⟧N-Nerede buldunuz!?⟦76⟧⟦77⟧Kanıta karşı burnum hep iyi koku alır...⟦78⟧ Olay yerinde buldum.⟦79⟧Koca bir kadın Buda heykelinin gölgesinde duruyordu.⟦80⟧("⟦81⟧Buda heykeli⟦82⟧" mi...?⟦83⟧
 ⟦84⟧Ami Fey heykelini kastediyor
-olmalı.)⟦85⟧B-Bana niye söylemediniz,⟦86⟧ efendim!?⟦87⟧⟦88⟧...Ben kanıtı hep cebime koyarım.⟦89⟧...Önemli bir kanıt için en güvenli yer orası ne de olsa.⟦90⟧⟦91⟧Grrr...⟦92⟧ Bu adam pek soğukkanlı.⟦93⟧⟦94⟧⟦95⟧Sarsılmak için biraz erken değil mi,⟦96⟧ küçük hanım?⟦97⟧⟦98⟧...⟦99⟧ Arkadaşınız bunun üstünde minik⟦100⟧ öpücük izleri⟦101⟧ de bırakmış.⟦102⟧⟦103⟧M⟦104⟧-Morluk mu?⟦105⟧Mecazen,⟦106⟧⟦107⟧ tabii...⟦108⟧ Kastım⟦109⟧ Ron DeLite'ın parmak izleri⟦110⟧.⟦111⟧Neee...?⟦112⟧Ne!?⟦113⟧⟦114⟧
+olmalı.)⟦85⟧B-Bana neden söylemediniz,⟦86⟧ efendim!?⟦87⟧⟦88⟧...Ben kanıtı hep cebime koyarım.⟦89⟧...Önemli bir kanıt için en güvenli yer orası ne de olsa.⟦90⟧⟦91⟧Grrr...⟦92⟧ Bu adam pek soğukkanlı.⟦93⟧⟦94⟧⟦95⟧Sarsılmak için biraz erken değil mi,⟦96⟧ küçük hanım?⟦97⟧⟦98⟧...⟦99⟧ Arkadaşınız bunun üstünde minik⟦100⟧ öpücük izleri⟦101⟧ de bırakmış.⟦102⟧⟦103⟧M⟦104⟧-Morluk mu?⟦105⟧Mecazen,⟦106⟧⟦107⟧ tabii...⟦108⟧ Kastım⟦109⟧ Ron DeLite'ın parmak izleri⟦110⟧.⟦111⟧Neee...?⟦112⟧Ne!?⟦113⟧⟦114⟧
 Broşta sanığın parmak izleri mi var!?⟦115⟧⟦116⟧Sessizlik!⟦117⟧ Salonda sessizlik!⟦118⟧Bay Godot!⟦119⟧⟦120⟧
 Şu broşu bir görelim!⟦121⟧Metal sevgilime alışmıştım.⟦122⟧⟦123⟧
 ...Ona iyi bak.⟦124⟧Hmm...⟦125⟧ Bu hanım-- yani,⟦126⟧ bir giysiden⟦127⟧ koparılmış⟦128⟧ gibi.⟦129⟧Arkasında küçük bir kumaş
@@ -229,7 +229,7 @@ Kafanıza hiç durup dururken darbe yediniz mi?⟦9⟧Ha!?⟦10⟧⟦11⟧
 Ş-Şey...⟦12⟧ Aslında evet.⟦13⟧ Yangın tüpüyle.⟦14⟧⟦15⟧⟦16⟧Peki ne oldu?⟦17⟧...⟦18⟧B⟦19⟧-Bayıldım.⟦20⟧Üstelik hafızanı da kaybetmiştin!⟦21⟧⟦22⟧Gördünüz mü?⟦23⟧ O halde beni küçümsemeye hakkınız yok,⟦24⟧ değil mi?⟦25⟧Benim hafızamı kaybetmemem, baştan daha çok beynim olduğundan.⟦26⟧(Beyni olabilir ama özeleştiriye giden kablolar kopmuş...)⟦27⟧⟦28⟧Her neyse,⟦29⟧ işte böyle bayıltıldım.⟦30⟧
 Sonra...⟦31⟧
 @@ 32
-⟦1⟧Bu "30 dakika"...⟦2⟧Gümüş kordonum çözüldü, ruhum Elysium'un Altın Salonları'na uçtu...⟦3⟧Her zamanki gibi hiçbir şey anlamadım.⟦4⟧⟦5⟧Baygındım demek istiyor galiba.⟦6⟧Peki...⟦7⟧ Bu 30 dakikada ne oldu?⟦8⟧⟦9⟧Bilinmez,⟦10⟧ Sayın Yargıç...⟦11⟧ O dakikalar boşluğa karışıp gitti!⟦12⟧⟦13⟧⟦14⟧⟦15⟧⟦16⟧(Neden bahsediyor bu adam ya!?)⟦17⟧
+⟦1⟧Bu "30 dakika"...⟦2⟧Gümüş kordonum çözüldü, ruhum Elysium'un Altın Salonları'na uçtu...⟦3⟧Her zamanki gibi hiçbir şey anlamadım.⟦4⟧⟦5⟧Baygındım demek istiyor herhalde.⟦6⟧Peki...⟦7⟧ Bu 30 dakikada ne oldu?⟦8⟧⟦9⟧Bilinmez,⟦10⟧ Sayın Yargıç...⟦11⟧ O dakikalar boşluğa karışıp gitti!⟦12⟧⟦13⟧⟦14⟧⟦15⟧⟦16⟧(Neden bahsediyor bu adam ya!?)⟦17⟧
 @@ 33
 ⟦1⟧...Bay Atmey.⟦2⟧Şuna o özel monoklünüzle
 bir bakar
@@ -239,7 +239,7 @@ avukatım.⟦16⟧ Belli ki iyi
 yapıştırılmamış.⟦17⟧Pek sayılmaz.⟦18⟧ Bir giysiden⟦19⟧ koparıldığı⟦20⟧ açıkça belli.⟦21⟧Koparılmış⟦22⟧...?⟦23⟧
 ⟦24⟧Aha!⟦25⟧...Tek bir sonuç çıkıyor: Hırsız o gece biriyle⟦26⟧ boğuşmuş⟦27⟧!⟦28⟧Aklıma başka bir şey gelmiyor.⟦29⟧Hırsızla boğuşabilecek de tek bir kişi vardı.⟦30⟧O gece nöbette olan tek kişi...⟦31⟧ Siz,⟦32⟧ Dedektif Atmey!⟦33⟧⟦34⟧⟦35⟧⟦36⟧...Urk!⟦37⟧Dedektif Atmey!⟦38⟧
 O gece hırsızla boğuşmuş
-olmalısınız!⟦39⟧Peki ifadenizde mahkemeye niye yalan söylediniz?⟦40⟧⟦41⟧⟦42⟧Tanık!⟦43⟧ Yalancı tanıklık
+olmalısınız!⟦39⟧Peki ifadenizde mahkemeye neden yalan söylediniz?⟦40⟧⟦41⟧⟦42⟧Tanık!⟦43⟧ Yalancı tanıklık
 ciddi bir suçtur!⟦44⟧Şey,⟦45⟧ ben...⟦46⟧ H-Hayır!⟦47⟧ B-Bir saniye,⟦48⟧⟦49⟧ İhtiyar Efendi!⟦50⟧⟦51⟧⟦52⟧Benimle huzurevinde yaşıyormuşum gibi konuşma!⟦53⟧Hi hi hi he he he...⟦54⟧
 ⟦55⟧Şimdi hatırladım,⟦56⟧ Sayın
 Yargıç.⟦57⟧Son zamanlarda o kadar çok davam var ki kafam karışmış.⟦58⟧Bir adamın gerçek ölçüsü yaptığı işin miktarıdır.⟦59⟧⟦60⟧
@@ -256,7 +256,7 @@ katılıyorum!⟦84⟧
 ⟦85⟧-- Hırsızla Dövüş --⟦86⟧Evet,⟦87⟧ gözümü kapıdan kısa bir an ayırdığım doğru.⟦88⟧Lakin...⟦89⟧⟦90⟧
 Luke Atmey öyle kolay kolay teşevvüşe kapılmaz!⟦91⟧Ne yazık ki hırsız yandan bir silah kapıp...⟦92⟧ beni bayılttı.⟦93⟧⟦94⟧⟦95⟧Gerçek bir centilmen yalnız yumruklarıyla dövüşür...⟦96⟧ Ama yetmedi.⟦97⟧⟦98⟧⟦99⟧İlk darbesi tam isabetti!⟦100⟧⟦101⟧
 Bam!⟦102⟧⟦103⟧
-...Gerisi malum.⟦104⟧Yani sonuçta Mask DeMasque'ı bir an da olsa gördünüz,⟦105⟧ öyle mi?⟦106⟧Doğru.⟦107⟧Bana arkadan vurması üçüncü suçundaymış.⟦108⟧Hafızam biraz karışmış galiba,⟦109⟧ tabiri caizse.⟦110⟧Hmmm...⟦111⟧⟦112⟧
+...Gerisi malum.⟦104⟧Yani sonuçta Mask DeMasque'ı bir an da olsa gördünüz,⟦105⟧ öyle mi?⟦106⟧Doğru.⟦107⟧Bana arkadan vurması üçüncü suçundaymış.⟦108⟧Hafızam biraz karışmış herhalde,⟦109⟧ tabiri caizse.⟦110⟧Hmmm...⟦111⟧⟦112⟧
 Eh,⟦113⟧ olabilir tabii.⟦114⟧Hangi ifade hangi davaya ait,⟦115⟧ ben de hep karıştırırım.⟦116⟧⟦117⟧(B-Bu hiç iyi değil...)⟦118⟧⟦119⟧
 
 ⟦120⟧-- Hırsızla Dövüş --⟦121⟧
@@ -277,7 +277,7 @@ Eh,⟦113⟧ olabilir tabii.⟦114⟧Hangi ifade hangi davaya ait,⟦115⟧ ben 
 @@ 43
 ⟦1⟧Dövüşmek için sırtımı duvara verdim ama hırsızın darbesi üçüncü gözüme indi.⟦2⟧
 @@ 45
-⟦1⟧Peki gözünüzü kapıdan niye ayırdınız?⟦2⟧Kameradan başka çeşitli sensörler de kurmuştum.⟦3⟧⟦4⟧Birinin alarmı⟦5⟧ çalınca⟦6⟧ verilere bakmam gerekti.⟦7⟧⟦8⟧Bilgisayara o yüzden gittim!⟦9⟧
+⟦1⟧Peki gözünüzü kapıdan neden ayırdınız?⟦2⟧Kameradan başka çeşitli sensörler de kurmuştum.⟦3⟧⟦4⟧Birinin alarmı⟦5⟧ çalınca⟦6⟧ verilere bakmam gerekti.⟦7⟧⟦8⟧Bilgisayara o yüzden gittim!⟦9⟧
 ...Zarafetle,⟦10⟧ tabii ki!⟦11⟧Yani bilgisayarla uğraşırken bir an savunmasız kaldınız, öyle mi?⟦12⟧(Ne yapsam?⟦13⟧ Biraz daha soru mu sorsam...?)⟦14⟧
 
 ⟦15⟧
@@ -304,7 +304,7 @@ Sinirimi bozuyorlar.⟦10⟧Güzelim eski kelimeler unutulup gidiyor, umurların
 Unuttum şimdi.⟦16⟧⟦17⟧
 Ne diyordum?⟦18⟧(Aman.⟦19⟧ 5 saniye önce ne
 dediğini unutan
-ihtiyarlardan iyidir!)⟦20⟧...Eh,⟦21⟧ bu da aydınlandı galiba.⟦22⟧ İfadenize devam edin.⟦23⟧
+ihtiyarlardan iyidir!)⟦20⟧...Eh,⟦21⟧ bu da aydınlandı herhalde.⟦22⟧ İfadenize devam edin.⟦23⟧
 @@ 50
 ⟦1⟧"Yandan silah" derken
 ne demek istiyorsunuz?⟦2⟧O hırsız benim,⟦3⟧ Luke Atmey'in orada saklandığını bilmiyordu tabii!⟦4⟧⟦5⟧⟦6⟧Depo kapısının yanındaki heykelin kılıcını kaptı.⟦7⟧Kılıç mı...?⟦8⟧ Şu ağaç dalı gibi eğri büğrü olan mı?⟦9⟧Doğru.⟦10⟧⟦11⟧
@@ -346,7 +346,7 @@ B-Bir hata daha yaptım.⟦27⟧⟦28⟧...Dedektif Atmey.⟦29⟧
 bu değil.⟦31⟧N-Nasıl yani?⟦32⟧⟦33⟧Mesela...⟦34⟧Kartviziti polisten saklamanız da tuhaf!⟦35⟧Sanki...⟦36⟧ güvenliğe yardım edecekler diye korkmuşsunuz!⟦37⟧⟦38⟧⟦39⟧U⟦40⟧-Urk...!⟦41⟧Benim gibi dahiler hep yanlış anlaşılmıştır!⟦42⟧⟦43⟧
 Ne acı...⟦44⟧Bu yanlış!⟦45⟧...Beşer şaşar,⟦46⟧ affetmek Tanrı'ya mahsustur.⟦47⟧İnsan makine değildir...⟦48⟧
 Ruhu vardır,⟦49⟧ duyguları vardır.⟦50⟧Yaşar,⟦51⟧ ölür,⟦52⟧ sever,⟦53⟧ nefret eder...⟦54⟧ Evet,⟦55⟧ hata da yapar...⟦56⟧Hey,⟦57⟧ dur bir dakika!⟦58⟧
-O-O kadar da güzel bir şey değil bu!⟦59⟧⟦60⟧Sahi mi?⟦61⟧
+O-O kadar da güzel bir şey değil bu!⟦59⟧⟦60⟧Gerçekten mi?⟦61⟧
 Nasıl bir şey peki!?⟦62⟧...!⟦63⟧Her bilmecenin peşinden sonuna kadar git.⟦64⟧⟦65⟧
 Kurallarımdan biridir.⟦66⟧(İşte bu...)⟦67⟧(Durumu tersine çevirme şansım bu olabilir!)⟦68⟧
 @@ 59
@@ -358,6 +358,6 @@ Tam olarak ne iddia ediyorsunuz?⟦4⟧Pekala,⟦5⟧ Sayın Yargıç.⟦6⟧
 @@ 60
 ⟦1⟧Gerçek şu ki...⟦2⟧ bu tanık As Dedektif falan değil!⟦3⟧⟦4⟧...⟦5⟧ Neymişim ben peki, sizce?
 ⟦6⟧Şey,⟦7⟧ ıı...⟦8⟧⟦9⟧
-Sıradan bir dedektif...?⟦10⟧⟦11⟧Bunun konuyla ne ilgisi var, anlamadım.⟦12⟧N-Ne yapıyorsun,⟦13⟧ Nick!?⟦14⟧ Hani saldırıya geçecektin?⟦15⟧⟦16⟧⟦17⟧Geçecektim ama galiba saldırıya uğrayan ben oldum.⟦18⟧⟦19⟧Bir dahaki sefere iyi düşün!⟦20⟧
+Sıradan bir dedektif...?⟦10⟧⟦11⟧Bunun konuyla ne ilgisi var, anlamadım.⟦12⟧N-Ne yapıyorsun,⟦13⟧ Nick!?⟦14⟧ Hani saldırıya geçecektin?⟦15⟧⟦16⟧⟦17⟧Geçecektim ama sanırım saldırıya uğrayan ben oldum.⟦18⟧⟦19⟧Bir dahaki sefere iyi düşün!⟦20⟧
 @@ 61
 ⟦1⟧Bu tanık Luke Atmey değil...⟦2⟧ O bir sahtekar!⟦3⟧⟦4⟧...Yani artık sadece Mask DeMasque değil,⟦5⟧⟦6⟧ ben de mi sahteyim?⟦7⟧⟦8⟧Hiçbir As Dedektif bu adam kadar unutkan olamaz!⟦9⟧Sahtekarlar hep başkalarından şüphelenir zaten.⟦10⟧⟦11⟧Bu kadarı fazla artık.⟦12⟧ Sırada bana sahte demek var herhalde!⟦13⟧⟦14⟧⟦15⟧⟦16⟧

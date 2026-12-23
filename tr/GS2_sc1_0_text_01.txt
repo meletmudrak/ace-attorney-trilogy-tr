@@ -18,7 +18,7 @@ mi bahsediyor?)⟦19⟧Siz avukatsınız,⟦20⟧ değil mi,⟦21⟧ beyefendi?�
 Morgan Fey.⟦28⟧M⟦29⟧-Memnun oldum.⟦30⟧Ah,⟦31⟧ sizinle bir konuyu konuşmak istiyordum,⟦32⟧ beyefendi.⟦33⟧Anladığım kadarıyla işinizde Usta Maya'dan pek çok şey bekliyormuşsunuz.⟦34⟧Doğrusu hiç yakıştıramadım.⟦35⟧⟦36⟧Ha?⟦37⟧Yoksa şimdiden
 unuttunuz mu?⟦38⟧Usta Maya'nın yardımı olmasa asla kazanamazdınız...⟦39⟧⟦40⟧(Önce kaçan bir kız,⟦41⟧ şimdi de beni beceriksiz bulan yaşlı bir hanım...)⟦42⟧(Ben ne zaman "Kötü İlk İzlenim Nasıl Bırakılır"ın maskotu oldum?)⟦43⟧Neyse, geçmiş geçmişte kaldı.⟦44⟧ Biz bugüne bakalım.⟦45⟧...Ah,⟦46⟧ teşekkürler...⟦47⟧
 @@ 90
-⟦1⟧...⟦2⟧Ah,⟦3⟧ evet.⟦4⟧Pearl'le henüz tanışmadınız galiba,⟦5⟧ beyefendi.⟦6⟧Pearl?⟦7⟧O sevimli,⟦8⟧ melek gibi bir kızdır.⟦9⟧Ah,⟦10⟧ o tuhaf...⟦11⟧O benim kızım.⟦12⟧
+⟦1⟧...⟦2⟧Ah,⟦3⟧ evet.⟦4⟧Pearl'le henüz tanışmadınız sanırım,⟦5⟧ beyefendi.⟦6⟧Pearl?⟦7⟧O sevimli,⟦8⟧ melek gibi bir kızdır.⟦9⟧Ah,⟦10⟧ o tuhaf...⟦11⟧O benim kızım.⟦12⟧
 Siz bir şey söylüyordunuz galiba...?⟦13⟧⟦14⟧N⟦15⟧-Ne tatlı bir kızınız
 varmış...⟦16⟧ Ahaha...⟦17⟧Dünyanın kötülüğünü bilmeyen tertemiz bir kalp büyük bir güçtür,⟦18⟧ beyefendi.⟦19⟧Lütfen ona yaklaşmayın,⟦20⟧ rica ediyorum.⟦21⟧(Zaten yaklaşabilen kim...)⟦22⟧⟦23⟧Bu konuda çok ciddiyim.⟦24⟧Tamam,⟦25⟧ tamam,⟦26⟧ anladım!⟦27⟧
 @@ 91
@@ -95,15 +95,15 @@ gidiyorum,⟦11⟧evini aratmasın diye birkaç şey götüreyim dedim.⟦12⟧Y
 @@ 110
 ⟦1⟧Bu ağır kapının öbür tarafında Meditasyon Odası var.⟦2⟧Kilidi kırık, çünkü,⟦3⟧ şey...⟦4⟧ ben kırdım.⟦5⟧İnsan inanamıyor ama bayağı fena kırmışım.⟦6⟧⟦7⟧İnsan bir şeyi çok isteyince neler yapabiliyor.⟦8⟧⟦9⟧
 @@ 111
-⟦1⟧Güzel ve pahalı bir paravan.⟦2⟧ Çok da eski görünüyor.⟦3⟧Üstünde kutsal bir metin yazılı galiba ama okuyamıyorum.⟦4⟧⟦5⟧...⟦6⟧!⟦7⟧
+⟦1⟧Güzel ve pahalı bir paravan.⟦2⟧ Çok da eski görünüyor.⟦3⟧Üstünde kutsal bir metin yazılı herhalde ama okuyamıyorum.⟦4⟧⟦5⟧...⟦6⟧!⟦7⟧
 B-Bu...⟦8⟧Bir delik!⟦9⟧ Kurşun deliği olabilir mi?⟦10⟧Katlanır Paravan Mahkeme
 Kaydı'na eklendi.⟦11⟧Bu paravan yaşını epey belli ediyor.⟦12⟧ Kenarları hep yırtılmış.⟦13⟧Yazılar da silinmeye başlamış.⟦14⟧
-Birkaç harfi seçebiliyorum galiba...⟦15⟧...Ku
+Birkaç harfi seçebiliyorum sanırım...⟦15⟧...Ku
     ...ra
        ...in...⟦16⟧Eminim öyle yazıyor...⟦17⟧ Sonra Maya'ya sorarım...⟦18⟧
 @@ 112
 ⟦1⟧Bu paravan yaşını epey belli ediyor.⟦2⟧ Kenarları hep yırtılmış.⟦3⟧Yazılar da silinmeye başlamış.⟦4⟧
-Birkaç harfi seçebiliyorum galiba...⟦5⟧...Ku
+Birkaç harfi seçebiliyorum sanırım...⟦5⟧...Ku
     ...ra
        ...in...⟦6⟧Eminim öyle yazıyor...⟦7⟧ Sonra Maya'ya sorarım...⟦8⟧
 @@ 113
@@ -141,7 +141,7 @@ Tam 6 panel.⟦5⟧Anlıyorum...⟦6⟧Ama benim derdim o değil.⟦7⟧ Şu del
 (...Hey,⟦7⟧ bir dakika!⟦8⟧ Bütün bunlar nasıl benim suçum oldu!?)⟦9⟧Pearl'e de ona da kaç kere söyledim:⟦10⟧⟦11⟧"Tanımadığın garip yaşlı adamlarla düşüp kalkma."⟦12⟧(O zaman bana uymaz,⟦13⟧ ne de olsa "yaşlı adam" değilim daha!!)⟦14⟧⟦15⟧
 @@ 122
 ⟦1⟧O doktor da öyle biriydi.⟦2⟧Ruhlara zarar vermek isteyen, karşılığını görür. Karma böyledir.⟦3⟧Hemşirenin canını alan da oydu bence.⟦4⟧
-Siz ne dersiniz?⟦5⟧(Olabilir galiba...)⟦6⟧
+Siz ne dersiniz?⟦5⟧(Olabilir herhalde...)⟦6⟧
 @@ 123
 ⟦1⟧Ey⟦2⟧ beyefendi!⟦3⟧E...⟦4⟧Evet?⟦5⟧Ne zaman çektiniz bunu!?⟦6⟧Bunlar...⟦7⟧ neydi adı...?⟦8⟧ Hani... "gizli kamera" resimleri!⟦9⟧H-Hayır!!⟦10⟧ Asla öyle bir şey değil!!⟦11⟧⟦12⟧Bu affedilmez bir suç!⟦13⟧ O resmi hemen bana vereceksiniz!⟦14⟧⟦15⟧H-Hayır!⟦16⟧ Vermem!⟦17⟧⟦18⟧(Pearl'den söz ederken dikkatli olmalıyım, bunu unutmayayım...)⟦19⟧
 @@ 124
@@ -155,7 +155,7 @@ oluyor!?)⟦16⟧
 ⟦2⟧19 Haziran
 Fey Köşkü
 Yan Oda⟦3⟧(Demek burası...⟦4⟧ Yan Oda.⟦5⟧
-Daha çok dinlenme odasına benziyor.)⟦6⟧(Yerde yataklar serili.⟦7⟧ Birinde biri uyuyor galiba.)⟦8⟧(Rahatsız etmesem iyi olur...)⟦9⟧
+Daha çok dinlenme odasına benziyor.)⟦6⟧(Yerde yataklar serili.⟦7⟧ Birinde biri uyuyor herhalde.)⟦8⟧(Rahatsız etmesem iyi olur...)⟦9⟧
 @@ 127
 ⟦1⟧Yerde yataklar serili.⟦2⟧ Şu yatakta biri mi uyuyor?⟦3⟧Herhalde yorgun bir medyum mola verip kestiriyordur.⟦4⟧Uyandırırsam huysuzlanıp bana büyü yapabilir.⟦5⟧⟦6⟧En iyisi uykusunu bölmemek...⟦7⟧
 @@ 128
@@ -227,7 +227,7 @@ Fey Köşkü
 Yan Oda⟦3⟧Ah,⟦4⟧ hey!⟦5⟧ Yani,⟦6⟧ siz dünkü adamsınız...⟦7⟧ Şu,⟦8⟧ ee,⟦9⟧ dişçi...⟦10⟧Yok,⟦11⟧ yok,⟦12⟧ ben avukatım.⟦13⟧Doğru!⟦14⟧
 ⟦15⟧Şey⟦16⟧...⟦17⟧ Bay Smith,⟦18⟧ Avukat.⟦19⟧..."Wright" olacak.⟦20⟧
 Dur,⟦21⟧ yani,⟦22⟧ yanlış.⟦23⟧
-Adım "Wright".⟦24⟧"Smith",⟦25⟧ "Wright" ...⟦26⟧ Neyse,⟦27⟧ yani,⟦28⟧ üç harfini tutturdum ya.⟦29⟧⟦30⟧⟦31⟧⟦32⟧(Meselenin özünü anlamadı galiba...)⟦33⟧Her neyse,⟦34⟧ neden buradasınız?⟦35⟧Şey,⟦36⟧ yani,⟦37⟧ ben üniversitede şey okuyorum:⟦38⟧ "parapsikoloji" falan...⟦39⟧⟦40⟧Şey,⟦41⟧ bunu bana dün anlattınız.⟦42⟧ Susam alerjinizi de.⟦43⟧⟦44⟧Benim sorum, bugün neden hala burada olduğunuz.⟦45⟧Ah!⟦46⟧ Yani,⟦47⟧ yani, onu mu soruyordunuz!⟦48⟧ Yani,⟦49⟧ daha,⟦50⟧ yani,⟦51⟧ açık söyleseydiniz ya!⟦52⟧Ö-Özür dilerim.⟦53⟧ Kabahat bende.⟦54⟧⟦55⟧Yok,⟦56⟧ sorun değil.⟦57⟧
+Adım "Wright".⟦24⟧"Smith",⟦25⟧ "Wright" ...⟦26⟧ Neyse,⟦27⟧ yani,⟦28⟧ üç harfini tutturdum ya.⟦29⟧⟦30⟧⟦31⟧⟦32⟧(Meselenin özünü anlamadı sanırım...)⟦33⟧Her neyse,⟦34⟧ neden buradasınız?⟦35⟧Şey,⟦36⟧ yani,⟦37⟧ ben üniversitede şey okuyorum:⟦38⟧ "parapsikoloji" falan...⟦39⟧⟦40⟧Şey,⟦41⟧ bunu bana dün anlattınız.⟦42⟧ Susam alerjinizi de.⟦43⟧⟦44⟧Benim sorum, bugün neden hala burada olduğunuz.⟦45⟧Ah!⟦46⟧ Yani,⟦47⟧ yani, onu mu soruyordunuz!⟦48⟧ Yani,⟦49⟧ daha,⟦50⟧ yani,⟦51⟧ açık söyleseydiniz ya!⟦52⟧Ö-Özür dilerim.⟦53⟧ Kabahat bende.⟦54⟧⟦55⟧Yok,⟦56⟧ sorun değil.⟦57⟧
 Yani,⟦58⟧ sahiden...⟦59⟧...⟦60⟧...?⟦61⟧...Bu kadar mı?⟦62⟧⟦63⟧
 Neden lafın ortasında durdunuz!?⟦64⟧Durdum mu?⟦65⟧
 ⟦66⟧...Yani,⟦67⟧ yani...⟦68⟧ ne
@@ -308,12 +308,12 @@ kanıtınız nerede?⟦13⟧
 ⟦1⟧Dr. Grey'le hiç yüz yüze gelmemiş olabilirsiniz⟦2⟧ama en azından⟦3⟧ dolaylı yoldan⟦4⟧ onu tanıyorsunuz bence.⟦5⟧Yani,⟦6⟧ nasıl yani,⟦7⟧ "dolaylı yoldan"...?⟦8⟧⟦9⟧(Şimdilik bir⟦10⟧ ihtimal olduğunu göstersem yeter...)⟦11⟧⟦12⟧⟦13⟧(Hmm,⟦14⟧ yani Ini ile Dr. Grey arasında⟦15⟧ bir bağ olabileceğini gösteren bir şey...)⟦16⟧⟦17⟧
 @@ 161
 ⟦1⟧İşte kanıtınız!⟦2⟧Yani,⟦3⟧ bu da ne...?⟦4⟧Ay...⟦5⟧⟦6⟧
-Galiba bunun konuyla ilgisi yokmuş ha?⟦7⟧⟦8⟧(Pearl beni uyarmıştı...)⟦9⟧("Yanlış yaparsanız⟦10⟧⟦11⟧ canınız yanar" demişti.)⟦12⟧⟦13⟧⟦14⟧(Yeterli kanıtım yoksa "⟦15⟧⟦16⟧bıraksam" iyi olur.)⟦17⟧⟦18⟧(Mahkeme Kaydı'na bir daha bakıp iyice düşüneyim.)⟦19⟧
+Sanırım bunun konuyla ilgisi yokmuş ha?⟦7⟧⟦8⟧(Pearl beni uyarmıştı...)⟦9⟧("Yanlış yaparsanız⟦10⟧⟦11⟧ canınız yanar" demişti.)⟦12⟧⟦13⟧⟦14⟧(Yeterli kanıtım yoksa "⟦15⟧⟦16⟧bıraksam" iyi olur.)⟦17⟧⟦18⟧(Mahkeme Kaydı'na bir daha bakıp iyice düşüneyim.)⟦19⟧
 @@ 162
 ⟦1⟧Şu gazete kupürüne bakın.⟦2⟧Yani,⟦3⟧ bu ne?⟦4⟧
 ...
 Bir kaza haberi mi?⟦5⟧Lütfen kurbanın adını okuyun.⟦6⟧Şey...⟦7⟧"⟦8⟧Mimi Miney⟦9⟧"...⟦10⟧"Miney" pek rastlanan bir soyadı değil,⟦11⟧ değil mi?⟦12⟧Bayan Mimi Miney sizin⟦13⟧ akrabanız⟦14⟧ olabilir mi acaba?⟦15⟧⟦16⟧...!⟦17⟧Anladınız demek.⟦18⟧
-A-Ablamdı o.⟦19⟧Başınız sağ olsun...⟦20⟧Ablanız...⟦21⟧ Hemşireydi,⟦22⟧ değil mi... Yoksa⟦23⟧ Dr. Grey'in kliniğinde⟦24⟧ mi?⟦25⟧...!⟦26⟧Grey Cerrahi Kliniği...⟦27⟧Kliniği kimin yönettiğini söylememe gerek yok galiba:⟦28⟧ Dr. Turner Grey⟦29⟧.⟦30⟧Dr.⟦31⟧ Grey'i işte böyle tanıyordunuz:⟦32⟧
+A-Ablamdı o.⟦19⟧Başınız sağ olsun...⟦20⟧Ablanız...⟦21⟧ Hemşireydi,⟦22⟧ değil mi... Yoksa⟦23⟧ Dr. Grey'in kliniğinde⟦24⟧ mi?⟦25⟧...!⟦26⟧Grey Cerrahi Kliniği...⟦27⟧Kliniği kimin yönettiğini söylememe gerek yok herhalde:⟦28⟧ Dr. Turner Grey⟦29⟧.⟦30⟧Dr.⟦31⟧ Grey'i işte böyle tanıyordunuz:⟦32⟧
 Ablanız sayesinde!⟦33⟧
 @@ 163
 ⟦1⟧
@@ -360,7 +360,7 @@ orada!?⟦9⟧ Hadi!⟦10⟧(Lotta Hart,⟦11⟧ ha?)⟦12⟧(O dava yüzünden 
 @@ 169
 ⟦1⟧Çok eski bir urna.⟦2⟧İçinde çoktan ölüp gitmiş birinin külleri var.⟦3⟧Epey bir geçmişi varmış gibi...⟦4⟧Onun dışında pek ilginç bir yanı yok,⟦5⟧ devam edelim.⟦6⟧⟦7⟧
 @@ 170
-⟦1⟧Şurada bir oda daha var galiba.⟦2⟧⟦3⟧İnsana huzur veriyor.⟦4⟧
+⟦1⟧Şurada bir oda daha var sanırım.⟦2⟧⟦3⟧İnsana huzur veriyor.⟦4⟧
 @@ 171
 ⟦1⟧Küçük bir çöp yakma fırını.⟦2⟧Çöp kamyonu böyle ücra küçük köylere uğramaz herhalde.⟦3⟧Yani herkes kendi çöpünü yakıyor.⟦4⟧
 @@ 172
@@ -385,7 +385,7 @@ Dolambaçlı Yol⟦3⟧(Küçük Pearl bugün yok...)⟦4⟧(Belki⟦5⟧ okulda
 ⟦2⟧20 Haziran
 Fey Köşkü
 Dolambaçlı Yol⟦3⟧...⟦4⟧Ah!⟦5⟧
-⟦6⟧B⟦7⟧-Beni korkuttun!⟦8⟧...⟦9⟧Bugün nasılsın?⟦10⟧...⟦11⟧(Hmm...⟦12⟧ Pek sohbet edecek hali yok galiba...)⟦13⟧(Ha?⟦14⟧ Yine elinde bir şey tutuyor...)⟦15⟧(...⟦16⟧Dünkünün aynısına benziyor...)⟦17⟧
+⟦6⟧B⟦7⟧-Beni korkuttun!⟦8⟧...⟦9⟧Bugün nasılsın?⟦10⟧...⟦11⟧(Hmm...⟦12⟧ Pek sohbet edecek hali yok herhalde...)⟦13⟧(Ha?⟦14⟧ Yine elinde bir şey tutuyor...)⟦15⟧(...⟦16⟧Dünkünün aynısına benziyor...)⟦17⟧
 @@ 177
 ⟦1⟧Şey,⟦2⟧ Bay Nick...?⟦3⟧Evet,⟦4⟧ Pearls?⟦5⟧ Sana böyle diyebilirim,⟦6⟧ değil mi?⟦7⟧ Sadece Pearl demek sana az gelir.⟦8⟧Tabii,⟦9⟧ Bay Nick...⟦10⟧ Şey...⟦11⟧
 Bu Magatama bende kalabilir mi sahiden?⟦12⟧Tabii.⟦13⟧ Onu sana vermemi söylediler.⟦14⟧⟦15⟧Ama ben bunu kabul edemem ki!⟦16⟧⟦17⟧...Bu Magatama'yı⟦18⟧ ruhsal enerjiyle⟦19⟧ doldurmam yeterli...⟦20⟧Ruhsal enerji mi?⟦21⟧Lütfen bunu alın.⟦22⟧

@@ -41,7 +41,7 @@ Bir şeyler buldum...⟦15⟧Yüzüme bakamayacak kadar mı kötü?⟦16⟧⟦17
 ⟦1⟧Ee, nasıldı?⟦2⟧
 Bugünkü duruşma yani...⟦3⟧⟦4⟧Harikaydın,⟦5⟧ Nick!⟦6⟧Ne zaman işimiz bitti desem,⟦7⟧ sen her şeyi tersine çevirdin.⟦8⟧Bundan harika bir Hollywood filmi olurdu!⟦9⟧Saçmalama.⟦10⟧
 Duruşmaya odaklanmamız
-lazım.⟦11⟧ Bunu kazanacağız,⟦12⟧ Maya!⟦13⟧...Çok sağ ol.⟦14⟧ Sahiden.⟦15⟧Hey,⟦16⟧ Nick?⟦17⟧Dr. Grey'i ben vurmadım,⟦18⟧ değil mi?⟦19⟧Tabii ki hayır.⟦20⟧
+lazım.⟦11⟧ Bunu kazanacağız,⟦12⟧ Maya!⟦13⟧...Çok sağ ol.⟦14⟧ Cidden.⟦15⟧Hey,⟦16⟧ Nick?⟦17⟧Dr. Grey'i ben vurmadım,⟦18⟧ değil mi?⟦19⟧Tabii ki hayır.⟦20⟧
 Senin hiçbir suçun yok.⟦21⟧Öyleyse çok sevinirim ama...⟦22⟧⟦23⟧⟦24⟧o odada bizden başka kimse yoktu,⟦25⟧ değil mi?⟦26⟧Paravanın arkasına baktın mı peki?⟦27⟧⟦28⟧Şey...⟦29⟧ Şöyle bir göz attım ama kimse yoktu.⟦30⟧⟦31⟧Hmm...⟦32⟧⟦33⟧
 (Lotta da aynısını söylemişti...)⟦34⟧
 @@ 12
@@ -65,14 +65,14 @@ Alışkanlık herhalde.⟦11⟧⟦12⟧
 @@ 16
 ⟦1⟧Şu delik...⟦2⟧ Kurşun deliğine benziyor...⟦3⟧Büyük ihtimalle öyle.⟦4⟧Bu KORKUNÇ!⟦5⟧⟦6⟧
 O paravana bu nasıl yapılır!?⟦7⟧...⟦8⟧Deliği boş ver,⟦9⟧ seni vurmamış ya,⟦10⟧ ona bak...⟦11⟧...⟦12⟧Hey,⟦13⟧ doğru!⟦14⟧⟦15⟧
-Yani vurulacak olan bendim,⟦16⟧ öyle mi?⟦17⟧Bu-Bu KORKUNÇ!⟦18⟧ Benim gibi minnacık birini kim vurmak ister!?⟦19⟧⟦20⟧(Hedefin kendisi olduğunu yeni fark etti galiba...)⟦21⟧
+Yani vurulacak olan bendim,⟦16⟧ öyle mi?⟦17⟧Bu-Bu KORKUNÇ!⟦18⟧ Benim gibi minnacık birini kim vurmak ister!?⟦19⟧⟦20⟧(Hedefin kendisi olduğunu yeni fark etti herhalde...)⟦21⟧
 @@ 17
 ⟦1⟧Bu bizim mutfaktaki bıçak.⟦2⟧Artık bunu asla kullanamam...⟦3⟧Dert etme.⟦4⟧
 Sana yenisini alırım,⟦5⟧ tamam mı?⟦6⟧Off!⟦7⟧
 Mesele o değil!⟦8⟧...Bir daha bıçak görmek istemiyorum...⟦9⟧ hiç...⟦10⟧
 @@ 18
 ⟦1⟧Bu...⟦2⟧ Bu...⟦3⟧
-⟦4⟧Bu benim,⟦5⟧ değil mi?⟦6⟧(Kahretsin!⟦7⟧ Yine canını sıktım...)⟦8⟧Sahiden benmişim,⟦9⟧ değil mi?⟦10⟧
+⟦4⟧Bu benim,⟦5⟧ değil mi?⟦6⟧(Kahretsin!⟦7⟧ Yine canını sıktım...)⟦8⟧Cidden benmişim,⟦9⟧ değil mi?⟦10⟧
 Değil mi,⟦11⟧ Nick?⟦12⟧
 @@ 19
 ⟦1⟧Bu ...⟦2⟧ Bu benim,⟦3⟧ değil mi?⟦4⟧⟦5⟧Demek Dr.⟦6⟧
@@ -145,7 +145,7 @@ Ziyaretçi Odası⟦3⟧Beni beklettin,⟦4⟧ Phoenix.⟦5⟧Mia!⟦6⟧Ee,⟦7
 Dene bakalım.⟦26⟧
 @@ 41
 ⟦1⟧Mia...⟦2⟧Evet?⟦3⟧Mia...⟦4⟧
-Bir şey biliyorsun,⟦5⟧ değil mi?⟦6⟧Yani⟦7⟧ gerçek katil⟦8⟧ hakkında.⟦9⟧⟦10⟧.⟦11⟧.⟦12⟧.!⟦13⟧Neden...⟦14⟧ öyle düşünüyorsun?⟦15⟧(Başkalarının sırlarını görebilmek bazen çok yorucu...)⟦16⟧Sebeplerini açıklama vakti geldi galiba.⟦17⟧⟦18⟧Evet...⟦19⟧⟦20⟧
+Bir şey biliyorsun,⟦5⟧ değil mi?⟦6⟧Yani⟦7⟧ gerçek katil⟦8⟧ hakkında.⟦9⟧⟦10⟧.⟦11⟧.⟦12⟧.!⟦13⟧Neden...⟦14⟧ öyle düşünüyorsun?⟦15⟧(Başkalarının sırlarını görebilmek bazen çok yorucu...)⟦16⟧Sebeplerini açıklama vakti geldi herhalde.⟦17⟧⟦18⟧Evet...⟦19⟧⟦20⟧
 (Mia'yla zeka savaşı! ...⟦21⟧⟦22⟧
 *yutkunur*)⟦23⟧⟦24⟧
 @@ 42
@@ -158,7 +158,7 @@ Göster bakalım avukatlığını.⟦8⟧⟦9⟧(İşte bu...)⟦10⟧(Mia'nın 
 @@ 44
 ⟦1⟧Pekala.⟦2⟧ Söyle bakalım,⟦3⟧ sence kimi koruyorum?⟦4⟧
 @@ 45
-⟦1⟧Şey,⟦2⟧ galiba şu kişiyi...?⟦3⟧Phoenix.⟦4⟧
+⟦1⟧Şey,⟦2⟧ sanırım şu kişiyi...?⟦3⟧Phoenix.⟦4⟧
 Beni hayal kırıklığına uğratma.⟦5⟧Ben...⟦6⟧ Özür dilerim.⟦7⟧Maya'nın hayatı tehlikede!⟦8⟧
 Topla kendini!⟦9⟧
 ⟦10⟧(Mia bugün çok sert...)⟦11⟧Ee?⟦12⟧ Aklını topladın mı?⟦13⟧
@@ -167,7 +167,7 @@ Topla kendini!⟦9⟧
 @@ 47
 ⟦1⟧Cinayet işlenirken teyzem de dışarıda,⟦2⟧ sizinleydi.⟦3⟧Yani mazereti var.⟦4⟧Bu doğru...⟦5⟧Bana teyzemden şüphelenmek için bir kanıt göster.⟦6⟧
 @@ 48
-⟦1⟧Şey,⟦2⟧ galiba bu...?⟦3⟧Hayır.⟦4⟧
+⟦1⟧Şey,⟦2⟧ herhalde bu...?⟦3⟧Hayır.⟦4⟧
 Yanılıyorsun.⟦5⟧
 Bir daha dene.⟦6⟧Bugün çok acımasızsın,⟦7⟧ Mia...⟦8⟧Kaç kere söyledim...⟦9⟧
 Bu işi hafife alma.⟦10⟧
@@ -195,7 +195,7 @@ Bilmiyorsun,⟦32⟧ değil mi?⟦33⟧
 @@ 55
 ⟦1⟧Phoenix,⟦2⟧ vaktimiz kalmadı.⟦3⟧(Daha ağzımı bile açmadım...)⟦4⟧Tek bir kanıtla teyzeme katil diyemezsin.⟦5⟧
 @@ 56
-⟦1⟧Aradığın kanıt bu galiba.⟦2⟧...Ruh Çağırma Odası'nın anahtarı ha?⟦3⟧⟦4⟧Ruh çağırma başlarken bu anahtar Maya'daydı.⟦5⟧⟦6⟧Ama nasıl olduysa bahçedeki yakma fırınından çıktı.⟦7⟧⟦8⟧⟦9⟧...Haklısın.⟦10⟧Maya bana şöyle dedi:⟦11⟧"Ruh çağırırken o anahtar⟦12⟧⟦13⟧ kolumun içindeydi⟦14⟧."⟦15⟧Anahtar da kumaş parçası da yakma fırınından çıktı.⟦16⟧⟦17⟧Demek ki bu parça Maya'nın kostümünden.⟦18⟧Öyle görünüyor...⟦19⟧Biri ona başka bir kıyafet giydirmiş.⟦20⟧Sonra da üstündeki kostümü fırında yakmış.⟦21⟧⟦22⟧Bunu yapabilecek tek bir kişi var.⟦23⟧Maya'nın başında sadece o vardı...⟦24⟧ Teyzem.⟦25⟧Aynen!⟦26⟧
+⟦1⟧Aradığın kanıt bu herhalde.⟦2⟧...Ruh Çağırma Odası'nın anahtarı ha?⟦3⟧⟦4⟧Ruh çağırma başlarken bu anahtar Maya'daydı.⟦5⟧⟦6⟧Ama nasıl olduysa bahçedeki yakma fırınından çıktı.⟦7⟧⟦8⟧⟦9⟧...Haklısın.⟦10⟧Maya bana şöyle dedi:⟦11⟧"Ruh çağırırken o anahtar⟦12⟧⟦13⟧ kolumun içindeydi⟦14⟧."⟦15⟧Anahtar da kumaş parçası da yakma fırınından çıktı.⟦16⟧⟦17⟧Demek ki bu parça Maya'nın kostümünden.⟦18⟧Öyle görünüyor...⟦19⟧Biri ona başka bir kıyafet giydirmiş.⟦20⟧Sonra da üstündeki kostümü fırında yakmış.⟦21⟧⟦22⟧Bunu yapabilecek tek bir kişi var.⟦23⟧Maya'nın başında sadece o vardı...⟦24⟧ Teyzem.⟦25⟧Aynen!⟦26⟧
 @@ 57
 ⟦1⟧Çok iyi iş çıkardın,⟦2⟧ Phoenix.⟦3⟧Teşekkürler.⟦4⟧Bu iki kanıtla teyzemi şüpheli duruma düşürebilirsin.⟦5⟧⟦6⟧Ancak.⟦7⟧A⟦8⟧-Ancak?⟦9⟧Ama baştan söyledim,⟦10⟧ teyzemin mazereti var.⟦11⟧Evet...⟦12⟧ Başından sonuna kadar bizimleydi...⟦13⟧Son bir sorum var.⟦14⟧⟦15⟧
 Bunun için sağlam kanıt istemiyorum.⟦16⟧Ama merak ediyorum.⟦17⟧ Teyzem suçluysa cinayeti nasıl işledi?⟦18⟧⟦19⟧⟦20⟧Nasıl mı yaptı...?⟦21⟧⟦22⟧Ne düşündüğünü duymak istiyorum.⟦23⟧
@@ -234,7 +234,7 @@ aradım.⟦4⟧
 ⟦1⟧Ee,⟦2⟧ ilk duruşmanı izledin, nasıldı?⟦3⟧Çok şaşırdım!⟦4⟧Hayatımda bu kadar çok insan görmemiştim!⟦5⟧A⟦6⟧-Ah...⟦7⟧Bir de Usta Maya çok küçük görünüyordu ...⟦8⟧ çok da çaresiz.⟦9⟧⟦10⟧(Maya'nın boyu zaten kısa da...)⟦11⟧⟦12⟧⟦13⟧Sonra şu kendini beğenmiş,⟦14⟧ fırfırlı kadın...⟦15⟧(Fırfırlı...⟦16⟧ Ha,⟦17⟧ Franziska'yı diyor...)⟦18⟧Çok terbiyesizdi!⟦19⟧Sanki Usta Maya'nın yaptığına çoktan karar vermiş...⟦20⟧Yarın ona ağzının payını vereceğim!⟦21⟧(Yarınki duruşmayı dünyaya
 değişmem...)⟦22⟧
 @@ 69
-⟦1⟧O kadın Usta Maya'ya niye zorbalık ediyordu?⟦2⟧O bir savcı,⟦3⟧ yani avukatın tam tersi.⟦4⟧ İşi insanları suçlu çıkarmak.⟦5⟧Birinin suçsuz olması umurlarında değil.⟦6⟧ Tek dertleri kazanmak.⟦7⟧Bu⟦8⟧-Bu korkunç!⟦9⟧A-Ama...⟦10⟧ Özünde iyi kalpli bir savcıdır,⟦11⟧ değil mi?⟦12⟧⟦13⟧...⟦14⟧Öyle savcı olmaz.⟦15⟧⟦16⟧
+⟦1⟧O kadın Usta Maya'ya neden zorbalık ediyordu?⟦2⟧O bir savcı,⟦3⟧ yani avukatın tam tersi.⟦4⟧ İşi insanları suçlu çıkarmak.⟦5⟧Birinin suçsuz olması umurlarında değil.⟦6⟧ Tek dertleri kazanmak.⟦7⟧Bu⟦8⟧-Bu korkunç!⟦9⟧A-Ama...⟦10⟧ Özünde iyi kalpli bir savcıdır,⟦11⟧ değil mi?⟦12⟧⟦13⟧...⟦14⟧Öyle savcı olmaz.⟦15⟧⟦16⟧
 Hepsi aynıdır.⟦17⟧...⟦18⟧Gerçi "o" belki sonunda iyi biri olurdu...⟦19⟧⟦20⟧⟦21⟧"O" mu?⟦22⟧⟦23⟧
 Kimi diyorsunuz,⟦24⟧ Bay Nick?⟦25⟧Usta Maya'nın söylediği kişiyi mi?⟦26⟧⟦27⟧
 Bay Ec-vört...?⟦28⟧...⟦29⟧ Çok uzun zaman önceydi.⟦30⟧
@@ -249,7 +249,7 @@ Bu anahtar...)⟦20⟧(Bunu tam olarak ne zaman aldı...?)⟦21⟧
 Kimseye söylemem.⟦20⟧
 Söz.⟦21⟧Aah!⟦22⟧...⟦23⟧Şey...⟦24⟧ Yalan söylediğimi anladınız,⟦25⟧ değil mi?⟦26⟧Evet...⟦27⟧ Açıkça.⟦28⟧Sizden bir şey gizlenmiyor,⟦29⟧ değil mi,⟦30⟧⟦31⟧ Bay Nick?⟦32⟧
 @@ 72
-⟦1⟧Cinayet sırasında ne yaptığını sahiden söylemeyecek misin...?⟦2⟧Üzgünüm...⟦3⟧Ama Magatama'yla Psiko-Kilitlerini açabilirim,⟦4⟧ biliyorsun.⟦5⟧⟦6⟧Evet...⟦7⟧⟦8⟧
+⟦1⟧Cinayet sırasında ne yaptığını gerçekten söylemeyecek misin...?⟦2⟧Üzgünüm...⟦3⟧Ama Magatama'yla Psiko-Kilitlerini açabilirim,⟦4⟧ biliyorsun.⟦5⟧⟦6⟧Evet...⟦7⟧⟦8⟧
 Ah,⟦9⟧ ne yapsam...?⟦10⟧Sırrımı size söylesem mi...?⟦11⟧(Söylesen ikimiz için de kolay olurdu...)⟦12⟧⟦13⟧Çok gerginim...⟦14⟧(Bu davanın anahtarı Pearls'te!⟦15⟧
 Hissediyorum!)⟦16⟧( ...⟦17⟧ Anahtar demişken,⟦18⟧ bu da çok önemli çıktı...)⟦19⟧⟦20⟧(Bugünkü duruşmanın "anahtarı" olacağı aklıma gelmezdi.)⟦21⟧
 @@ 73
@@ -272,12 +272,12 @@ Evet?⟦31⟧Anneme söyleyecek
 misiniz?⟦32⟧Ha?⟦33⟧ Yaptığını Morgan'a mı?⟦34⟧⟦35⟧Evet.⟦36⟧ Yine çöpleri karıştırdığımı öğrenirse⟦37⟧dayak yerim.⟦38⟧...Ha,⟦39⟧ anladım.⟦40⟧
 Peki,⟦41⟧ ona söylemeyelim,⟦42⟧ tamam mı?⟦43⟧(Hmm,⟦44⟧ yakma fırını ha?⟦45⟧ Bir de oraya bakayım...)⟦46⟧⟦47⟧
 @@ 76
-⟦1⟧Bu bıçağı daha önce görmüştüm.⟦2⟧Sahi mi!?⟦3⟧
+⟦1⟧Bu bıçağı daha önce görmüştüm.⟦2⟧Gerçekten mi!?⟦3⟧
 Nerede!?⟦4⟧B⟦5⟧-Bizim mutfakta...⟦6⟧(Ah...⟦7⟧ Doğru...⟦8⟧
 Bu bıçak Fey ailesinin...)⟦9⟧Size sonra elma soyup dilimlerim,⟦10⟧ Bay Nick!⟦11⟧T-Tamam...⟦12⟧ Teşekkürler.⟦13⟧⟦14⟧
 @@ 77
 ⟦1⟧B⟦2⟧-Bu⟦3⟧ Usta Maya'nın!⟦4⟧(Ah!⟦5⟧! Ona böyle bir şeyi göstermemeliydim...)⟦6⟧B-B⟦7⟧-Bu...⟦8⟧
-Kan mı!?⟦9⟧Şey...⟦10⟧ Yok bir şey.⟦11⟧ Sahiden.⟦12⟧
+Kan mı!?⟦9⟧Şey...⟦10⟧ Yok bir şey.⟦11⟧ Gerçekten.⟦12⟧
 Bunu görmedin say,⟦13⟧ tamam mı?⟦14⟧(Aklım neredeydi?⟦15⟧
 Çocuğa böyle şey gösterilir mi.)⟦16⟧
 @@ 78
@@ -317,7 +317,7 @@ kaçtı...)⟦11⟧
 @@ 87
 ⟦1⟧
 ⟦2⟧21 Haziran
-Kurain Köyü⟦3⟧(Oh be.⟦4⟧ Öğrenebileceğim her şeyi öğrendim galiba.)⟦5⟧(Ama parçalar nasıl birleşiyor,⟦6⟧ göremiyorum...⟦7⟧ Hmm...)⟦8⟧...⟦9⟧H...⟦10⟧
+Kurain Köyü⟦3⟧(Oh be.⟦4⟧ Öğrenebileceğim her şeyi öğrendim sanırım.)⟦5⟧(Ama parçalar nasıl birleşiyor,⟦6⟧ göremiyorum...⟦7⟧ Hmm...)⟦8⟧...⟦9⟧H...⟦10⟧
 Hey...⟦11⟧(Ini Miney'nin burada olması tesadüf mü...?)⟦12⟧...⟦13⟧Hey,⟦14⟧ Bay...⟦15⟧(Dr. Grey o hemşirenin ruhunu çağırtmak istiyor,)⟦16⟧(hemşire de Ini'nin ablası çıkıyor ...⟦17⟧ Fazla...⟦18⟧
 denk geldi...)⟦19⟧⟦20⟧...Hey!⟦21⟧ Phoenix! Sana
 sesleniyorum!⟦22⟧(Ini hakkında biraz daha bilgim olsaydı...⟦23⟧ Ama nereden bulacağım?)⟦24⟧Ha,⟦25⟧ ben⟦26⟧ anladım.⟦27⟧Benim gibi bir çöpe dönüp bakmaya tenezzül etmiyorsun demek,⟦28⟧ Bay Kibirli!?⟦29⟧⟦30⟧Aah!⟦31⟧
@@ -329,7 +329,7 @@ iyi biliyorsun!⟦40⟧Benim gibi koca bir çöp yığınının peşinden koştu
 Lotta.⟦7⟧Şey...⟦8⟧Benim gibi birini affedemezsin herhalde...?⟦9⟧
 ⟦10⟧
 @@ 89
-⟦1⟧Affederim galiba.⟦2⟧ Vaktiyle sen de Maya'ya yardım etmiştin.⟦3⟧⟦4⟧⟦5⟧Sahi mi?⟦6⟧Evet,⟦7⟧ sahiden.⟦8⟧Ah,⟦9⟧ çok şükür...⟦10⟧
+⟦1⟧Affederim sanırım.⟦2⟧ Vaktiyle sen de Maya'ya yardım etmiştin.⟦3⟧⟦4⟧⟦5⟧Sahi mi?⟦6⟧Evet,⟦7⟧ gerçekten.⟦8⟧Ah,⟦9⟧ çok şükür...⟦10⟧
 Demek hala...⟦11⟧"Demek hala ..."⟦12⟧ ne...?⟦13⟧⟦14⟧Y-Yok,⟦15⟧ yok bir şey.⟦16⟧ Kendi kendime konuşuyorum,⟦17⟧ saçmalıyorum işte...⟦18⟧⟦19⟧⟦20⟧⟦21⟧⟦22⟧...⟦23⟧ Neyse!⟦24⟧
 Lotta Hart emrinizde!⟦25⟧⟦26⟧?⟦27⟧Bulduğum bütün kirli
 çamaşırları sana anlatacağım!⟦28⟧T⟦29⟧-Teşekkürler.⟦30⟧Hey,⟦31⟧ öyle şaşırma!⟦32⟧
@@ -359,7 +359,7 @@ Kendimi öyle düşünemiyorum.⟦12⟧
 ⟦1⟧Aaaaah!⟦2⟧
 O⟦3⟧-Orada...⟦4⟧
 Üstünde kan var!!⟦5⟧Çek şunu üstümden!⟦6⟧
-Bana böyle bir şeyi nasıl gösterirsin!?⟦7⟧(Hay aksi,⟦8⟧ bunu göstermekle hata ettim galiba...)⟦9⟧
+Bana böyle bir şeyi nasıl gösterirsin!?⟦7⟧(Hay aksi,⟦8⟧ bunu göstermekle hata ettim sanırım...)⟦9⟧
 @@ 96
 ⟦1⟧Doğuştan yetenekliyim,⟦2⟧ değil mi?⟦3⟧Cinayeti anında yakaladım,⟦4⟧ bir de gizemli hava kattım.⟦5⟧Gizemli mi!?⟦6⟧⟦7⟧
 Tek yaptığın netlik ayarını unutmaktı!⟦8⟧Kes sesini!⟦9⟧
@@ -384,7 +384,7 @@ Bu ufaklık gözümden kaçmış.⟦4⟧N⟦5⟧-Ne demek istiyorsun?⟦6⟧Beni
 ⟦1⟧Bu çocuğun biraz terbiyeye ihtiyacı var bence.⟦2⟧⟦3⟧Başı ikinci kez belaya giriyor, değil mi?⟦4⟧ Babam olsa çoktan tokadı basmıştı!⟦5⟧⟦6⟧E⟦7⟧-Evet...⟦8⟧Hani derler ya,⟦9⟧ ikincisi olduysa üçüncüsü de olur,⟦10⟧ dörd-⟦11⟧⟦12⟧A⟦13⟧Y!⟦14⟧Of...⟦15⟧ Tokat atmana gerek yoktu.⟦16⟧ Anladım,⟦17⟧ anladım.⟦18⟧
 Özür dilerim...⟦19⟧
 @@ 102
-⟦1⟧Bu saç modelinden sıkılmaya başladım.⟦2⟧⟦3⟧Bir dahaki sefere kuaförde düzleştireceğim galiba.⟦4⟧⟦5⟧⟦6⟧Sen ne dersin,⟦7⟧ Phoenix?⟦8⟧Afron gidince seni tanıyamam ki.⟦9⟧⟦10⟧Evet,⟦11⟧ sorun da o ya!⟦12⟧⟦13⟧(Artık önemli konuya geçsek...?⟦14⟧ Mesela katile...)⟦15⟧⟦16⟧⟦17⟧
+⟦1⟧Bu saç modelinden sıkılmaya başladım.⟦2⟧⟦3⟧Bir dahaki sefere kuaförde düzleştireceğim sanırım.⟦4⟧⟦5⟧⟦6⟧Sen ne dersin,⟦7⟧ Phoenix?⟦8⟧Afron gidince seni tanıyamam ki.⟦9⟧⟦10⟧Evet,⟦11⟧ sorun da o ya!⟦12⟧⟦13⟧(Artık önemli konuya geçsek...?⟦14⟧ Mesela katile...)⟦15⟧⟦16⟧⟦17⟧
 @@ 103
 ⟦1⟧O yaşlı kadın adamı ezip geçiyor.⟦2⟧O gün beni bile korkuttu.⟦3⟧⟦4⟧
 ...Yani,⟦5⟧ azıcık,⟦6⟧ tamam mı?⟦7⟧
@@ -398,9 +398,9 @@ Bana sorarsan sinsi kızın teki...⟦18⟧⟦19⟧Hey,⟦20⟧ onun hakkında d
 ⟦1⟧
 ⟦2⟧21 Haziran
 Kurain Köyü⟦3⟧Hey!⟦4⟧ Ee, nasıldı!?⟦5⟧⟦6⟧
-Kliniğe gittin mi?⟦7⟧Evet...⟦8⟧ Bir şeyler öğrendim... galiba...⟦9⟧...Ne oldu?⟦10⟧
+Kliniğe gittin mi?⟦7⟧Evet...⟦8⟧ Bir şeyler öğrendim... herhalde...⟦9⟧...Ne oldu?⟦10⟧
 Pek iyi görünmüyorsun.⟦11⟧Ah,⟦12⟧ evet.⟦13⟧ Az önce o nine polisi aramış.⟦14⟧⟦15⟧...⟦16⟧ Ha?⟦17⟧⟦18⟧
-Polisi mi?⟦19⟧ Morgan polisi niye arasın?⟦20⟧"Söyleyeceklerim var" demiş.⟦21⟧ İşler ilginçleşiyor.⟦22⟧
+Polisi mi?⟦19⟧ Morgan polisi neden arasın?⟦20⟧"Söyleyeceklerim var" demiş.⟦21⟧ İşler ilginçleşiyor.⟦22⟧
 @@ 107
 ⟦1⟧Ama doğrusunu istersen o nine kafayı yemiş.⟦2⟧⟦3⟧⟦4⟧⟦5⟧Şey,⟦6⟧ öyle de denebilir...⟦7⟧Her şey küçük şeylerle başlar,⟦8⟧ bilirsin?⟦9⟧Usta'nın koltuğunu kapmak,⟦10⟧ köylülere hükmetmek...⟦11⟧sonra bir bakmışsın iş cinayete varmış!⟦12⟧⟦13⟧⟦14⟧Evet,⟦15⟧ ne karmaşa.⟦16⟧...⟦17⟧
 H-Hey,⟦18⟧ bir dakika!⟦19⟧⟦20⟧Ne var?⟦21⟧Az önce anlattıkların ...⟦22⟧ Bunları ilk kez duyuyorum.⟦23⟧⟦24⟧Heh,⟦25⟧ öyle mi?⟦26⟧Bunu senden başka herkes biliyor.⟦27⟧⟦28⟧(İnsan kurtarmaktan dedikoduya vakit bulamadım,⟦29⟧ kusura bakma!)⟦30⟧⟦31⟧"Usta'nın koltuğunu kapmak" dedin?⟦32⟧⟦33⟧Evet.⟦34⟧Şu anki Usta,⟦35⟧ Misty Fey diye bir medyum ama...⟦36⟧⟦37⟧aslında Usta'nın o nine olması gerekiyormuş.⟦38⟧(Morgan'ın ...⟦39⟧⟦40⟧ Usta olması mı gerekiyormuş ...?)⟦41⟧⟦42⟧

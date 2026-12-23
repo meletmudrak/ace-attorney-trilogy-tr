@@ -103,9 +103,9 @@ Ne demek bu?⟦14⟧"Müşteriyi uzlaştır, sen kazan."⟦15⟧ Bu demek işte.
 @@ 23
 ⟦1⟧Bay Glen Elg'i tanımıyor
 muydunuz?⟦2⟧
-⟦3⟧Sahiden mi?⟦4⟧Büyük balık varken hamsiyle uğraşmam ben.⟦5⟧
+⟦3⟧Gerçekten mi?⟦4⟧Büyük balık varken hamsiyle uğraşmam ben.⟦5⟧
 Ne dersin,⟦6⟧ patron!?
-⟦7⟧Hmm?⟦8⟧ Kim?⟦9⟧ Ben mi!?⟦10⟧Sana kabağından bi 200.000 dolar çakayım mı?⟦11⟧Hmm...⟦12⟧ Avrupa'dan güzel bir araba alsam diyordum...⟦13⟧⟦14⟧(Ciddi ciddi düşünüyor!?)⟦15⟧Vay,⟦16⟧ Kaplan sahiden iyi satıcıymış,⟦17⟧ ha?⟦18⟧Evet.⟦19⟧ Bu davayı satmak istiyorsam onu örnek almam lazım!⟦20⟧⟦21⟧Ona kabağından bir kanıt çaksana,⟦22⟧ patron!⟦23⟧(Keşke o kadar kolay olsa...)
+⟦7⟧Hmm?⟦8⟧ Kim?⟦9⟧ Ben mi!?⟦10⟧Sana kabağından bi 200.000 dolar çakayım mı?⟦11⟧Hmm...⟦12⟧ Avrupa'dan güzel bir araba alsam diyordum...⟦13⟧⟦14⟧(Ciddi ciddi düşünüyor!?)⟦15⟧Vay,⟦16⟧ Kaplan cidden iyi satıcıymış,⟦17⟧ ha?⟦18⟧Evet.⟦19⟧ Bu davayı satmak istiyorsam onu örnek almam lazım!⟦20⟧⟦21⟧Ona kabağından bir kanıt çaksana,⟦22⟧ patron!⟦23⟧(Keşke o kadar kolay olsa...)
 ⟦24⟧
 @@ 24
 ⟦1⟧Bay Tigre...⟦2⟧Bay Glen Elg'i tanımıyordum diyorsunuz.⟦3⟧Ama Bay Elg sizi tanıyormuş.⟦4⟧Ne!?⟦5⟧Takvimine şu küçük notu düşmüş.⟦6⟧"⟦7⟧Kaplan'la buluşma⟦8⟧"... Tarih de 3 Aralık.⟦9⟧⟦10⟧3⟦11⟧-3 Aralık mı!?⟦12⟧Bu...⟦13⟧ cinayet
@@ -132,7 +132,7 @@ Hızlı trene binecem artık.⟦96⟧Faturası da doğru sana...⟦97⟧ Wright!
 @@ 29
 ⟦1⟧O Tres Bien denen yere hayatımda gitmedim, duydun mu?⟦2⟧
 @@ 30
-⟦1⟧Sence sahiden Glen Elg'le buluşmadı mı?⟦2⟧Sanmam.⟦3⟧Ben bütün bu işin arkasında bu adam var diye eminim.⟦4⟧Yani...⟦5⟧ demin söylediklerinin hepsi yalan mı?⟦6⟧Tabii.⟦7⟧ O yüzden açıkları kapatacak vakit bulamasın.⟦8⟧Hazır fırsat varken onu yakalamam lazım!⟦9⟧
+⟦1⟧Sence cidden Glen Elg'le buluşmadı mı?⟦2⟧Sanmam.⟦3⟧Ben bütün bu işin arkasında bu adam var diye eminim.⟦4⟧Yani...⟦5⟧ demin söylediklerinin hepsi yalan mı?⟦6⟧Tabii.⟦7⟧ O yüzden açıkları kapatacak vakit bulamasın.⟦8⟧Hazır fırsat varken onu yakalamam lazım!⟦9⟧
 @@ 31
 ⟦1⟧Ama adınız kurbanın takviminde yazıyordu!⟦2⟧⟦3⟧Çek o atlı takvimi suratımdan!⟦4⟧ Kaplan'ım ben,⟦5⟧ topal beygir diil,⟦6⟧ kirpi seni!⟦7⟧Benim gibi kaplanlar öyle atları kahvaltıda yer!⟦8⟧⟦9⟧⟦10⟧⟦11⟧Hayır,⟦12⟧ hayır,⟦13⟧ hayır!⟦14⟧ Tanıklar kanıt yiyemez.⟦15⟧
 Zaten kim yer ki!⟦16⟧...⟦17⟧Gerçi bir keresinde bir davada genç bir çocuk ye--⟦18⟧⟦19⟧⟦20⟧N⟦21⟧-Neyse!⟦22⟧Kurbanı hiç görmediyseniz bu notu nasıl açıklıyorsunuz?⟦23⟧⟦24⟧
@@ -154,7 +154,7 @@ Bi bunu söylerim,⟦23⟧ başka da bi'şi demem.⟦24⟧
 Ne diyon sen lan?⟦5⟧Bunları Tender Lender'daki ofisinizde bulduk.⟦6⟧ "O" restoranın kibriti.⟦7⟧N...!?⟦8⟧Tres Bien'e hiç gitmediyseniz...⟦9⟧...o restoranın kibriti masanızda ne arıyordu!?⟦10⟧⟦11⟧⟦12⟧⟦13⟧⟦14⟧Bi de eşyamı mı karıştırdın lan,⟦15⟧ ukala!?⟦16⟧⟦17⟧⟦18⟧⟦19⟧Karım mısın sen benim!?⟦20⟧ Bana hiçbi karı hesap soramaz!⟦21⟧⟦22⟧Sessizlik!⟦23⟧ Sessizlik!⟦24⟧⟦25⟧
 Eee,⟦26⟧ tanık?⟦27⟧Artık bize doğruyu söylemenizin vakti geldi bence,⟦28⟧ ne dersiniz?⟦29⟧Grrraa⟦30⟧aaargh⟦31⟧!⟦32⟧P-Pardon!⟦33⟧ Çok çok özür dilerim!⟦34⟧ Affedin!⟦35⟧⟦36⟧Ben süt dökmüş kedi diilim!⟦37⟧
 Sözümden dönmem!⟦38⟧Ama,⟦39⟧ tamam...⟦40⟧ O gün o
-mekandaydım.⟦41⟧N-Ne!?⟦42⟧Ama iyi dinle,⟦43⟧ tamam mı?⟦44⟧Orda olmuş olabilirim ama o veletle yine de buluşmadım.⟦45⟧⟦46⟧⟦47⟧⟦48⟧Bak sen,⟦49⟧ bak sen...⟦50⟧Bir ifade siparişi daha geldi galiba.⟦51⟧(Onun yaptığını kanıtlamama ramak kaldı!)⟦52⟧(O gün Glen Elg'le
+mekandaydım.⟦41⟧N-Ne!?⟦42⟧Ama iyi dinle,⟦43⟧ tamam mı?⟦44⟧Orda olmuş olabilirim ama o veletle yine de buluşmadım.⟦45⟧⟦46⟧⟦47⟧⟦48⟧Bak sen,⟦49⟧ bak sen...⟦50⟧Bir ifade siparişi daha geldi herhalde.⟦51⟧(Onun yaptığını kanıtlamama ramak kaldı!)⟦52⟧(O gün Glen Elg'le
 buluştu.)⟦53⟧(Kahvesine zehri de o koydu!⟦54⟧ Koymuş olmalı!)⟦55⟧
 
 ⟦56⟧―― Tres Bien'de ――⟦57⟧O gün öğleden sonra veletle restoranda buluşacaktım.⟦58⟧Mekanın kapısını bi açtım,⟦59⟧ çirkin bi manzara.⟦60⟧Herif masaya serilmiş,⟦61⟧ beton gibi kaskatı.⟦62⟧Ortalık karışmadıysa bile karışacak dedim,⟦63⟧ tüydüm.⟦64⟧⟦65⟧Çıkarken aynasızların sirenini duydum,⟦66⟧ doğru ofise döndüm.⟦67⟧Anlıyorum...⟦68⟧ Yani sonunda onunla buluşmadınız.⟦69⟧⟦70⟧Evet,⟦71⟧ Bay Wright. Çapraz sorgunuz,⟦72⟧ lütfen.⟦73⟧Evet,⟦74⟧ Sayın Yargıç.⟦75⟧Durun lan!⟦76⟧ Burda biraz daha oyalanırsam hızlı treni bile kaçıracam.⟦77⟧⟦78⟧Salak soru yok artık.
@@ -180,10 +180,10 @@ Yine aynı şeyleri ısıtıyorsun,⟦10⟧ Trite.⟦11⟧P⟦12⟧-Pardon.⟦13
 @@ 44
 ⟦1⟧"Çirkin bir manzara" mı?⟦2⟧
 Nasıl yani?⟦3⟧Tanık onu söyledi zaten,⟦4⟧ Trite.⟦5⟧ Yani bu soru...⟦6⟧ alakasız!⟦7⟧A⟦8⟧-Ama...!⟦9⟧Bir duruşmada en fazla 17 fincan içerim.⟦10⟧ Kuralım bu.⟦11⟧Sen de yediğin cezaya bir sınır koy,⟦12⟧ Trite.⟦13⟧Yoksa için baca gibi olur!⟦14⟧
-Kül dolu!⟦15⟧⟦16⟧Beni bir daha sizi yakmak zorunda bırakmayın,⟦17⟧ Bay Wright!⟦18⟧(Onun üstüne gitmeyecektim galiba.)⟦19⟧O özel trene yetişecem galiba yine de.⟦20⟧Toparlayalım...⟦21⟧ O gördüğünüz "çirkin manzara" neydi...?⟦22⟧⟦23⟧
+Kül dolu!⟦15⟧⟦16⟧Beni bir daha sizi yakmak zorunda bırakmayın,⟦17⟧ Bay Wright!⟦18⟧(Onun üstüne gitmeyecektim sanırım.)⟦19⟧O özel trene yetişecem galiba yine de.⟦20⟧Toparlayalım...⟦21⟧ O gördüğünüz "çirkin manzara" neydi...?⟦22⟧⟦23⟧
 @@ 45
 ⟦1⟧Yani Glen Elg'in cesedini mi
-gördünüz?⟦2⟧Öyle galiba.⟦3⟧ Ama sadece arkadan gördüm.⟦4⟧Kafasında şapka dediği paçavra bi bez vardı.⟦5⟧Peki saat kaçtı?
+gördünüz?⟦2⟧Öyle herhalde.⟦3⟧ Ama sadece arkadan gördüm.⟦4⟧Kafasında şapka dediği paçavra bi bez vardı.⟦5⟧Peki saat kaçtı?
 ⟦6⟧Bilmem.⟦7⟧Ha?⟦8⟧Bu dünyada beni en çok ne delirtir,⟦9⟧ biliyon mu?⟦10⟧
 Saatler!⟦11⟧ Yuvarlak saatler!⟦12⟧⟦13⟧⟦14⟧Koluma tik tak diye dırdır eden bi'şi takmam ben!⟦15⟧Merak ettim,⟦16⟧ Bay Tigre,⟦17⟧ ikinci sırada ne var?⟦18⟧Ha?⟦19⟧ Ne olacak lan!?⟦20⟧⟦21⟧
 Kare saatler!⟦22⟧(Bu adam ciddi mi!?)⟦23⟧Bak,⟦24⟧ o mekanda kötü bi'şiler dönüyodu, bana bu kadarı yeter.⟦25⟧
@@ -233,7 +233,7 @@ Tender Lender'da çalışıyor.⟦6⟧Büyük hata yapıyon...⟦7⟧Violetta'n�
 Yanımda senin gibi biri işime yarardı.⟦59⟧N-Nasıl yani?⟦60⟧⟦61⟧Tamam,⟦62⟧ bu oyunda ben de varım!⟦63⟧Toplantıya yetişmek için artık jet kiralıycam ama...⟦64⟧⟦65⟧...gitmeden sana düşünecek bi'şi daha verecem.⟦66⟧Düşünecek bir şey mi?⟦67⟧Her şeyi bi güzel paketledin,⟦68⟧ ha,⟦69⟧ Wright?⟦70⟧Ama çok mühim bi'şi atladın!⟦71⟧⟦72⟧⟦73⟧Ama olamaz!⟦74⟧O gün o mekandaydım.⟦75⟧⟦76⟧
 O veletle de buluştum.⟦77⟧⟦78⟧...!⟦79⟧Ama onu ben zehirlemiş olamam,⟦80⟧ duydun mu?⟦81⟧Ne!?⟦82⟧⟦83⟧
 Size artık inanmamızı mı bekliyorsunuz,⟦84⟧ Bay Tigre?⟦85⟧Ha...!⟦86⟧Ne baş belası.
-⟦87⟧B-Baş belası mı...?⟦88⟧⟦89⟧Yola çıkmadan bir tane daha lazım galiba.⟦90⟧Dumanı üstünde bir fincan ifade daha!⟦91⟧⟦92⟧⟦93⟧Evet.⟦94⟧⟦95⟧
+⟦87⟧B-Baş belası mı...?⟦88⟧⟦89⟧Yola çıkmadan bir tane daha lazım sanırım.⟦90⟧Dumanı üstünde bir fincan ifade daha!⟦91⟧⟦92⟧⟦93⟧Evet.⟦94⟧⟦95⟧
 Tanık,⟦96⟧ bunu mahkemeye açıklayacaksınız.⟦97⟧Size ifade vermek için bir şans daha tanıyorum.⟦98⟧O gün Tres Bien'de kurbanla aranızda ne geçti?⟦99⟧
 
 ⟦100⟧―― Kurbanla Bağlar ――⟦101⟧Evet,⟦102⟧ Elg'e borç verdim.⟦103⟧ 100.000 dolar kadar.⟦104⟧O gün bi konuşacaktık.⟦105⟧ Veledin ödeme günü gelmişti,⟦106⟧ anladın mı?⟦107⟧⟦108⟧Neyse,⟦109⟧ bana ödeyecek param yok dedi.⟦110⟧Tam herifi ezecektim,⟦111⟧
@@ -259,8 +259,8 @@ başladı.⟦2⟧
 @@ 63
 ⟦1⟧O garson karı yapacağını yapmasaydı bu iş bitmişti.⟦2⟧
 @@ 64
-⟦1⟧Demek Kaplan, Glen Elg'le parasını almak için buluşmuş.⟦2⟧Bay Elg piyango biletini verseydi iş orada biterdi.⟦3⟧⟦4⟧Evet,⟦5⟧ o zaman Kaplan onu niye öldürsün?⟦6⟧(Bütün mesele bu.)
-⟦7⟧(Bu ifadeyi çürütemezsem her şey biter.)⟦8⟧⟦9⟧⟦10⟧Bay Elg'i niye zehirlesin ki?⟦11⟧Hem ödeyemeyeceğini bile bile niye o kadar borç verdi?⟦12⟧⟦13⟧
+⟦1⟧Demek Kaplan, Glen Elg'le parasını almak için buluşmuş.⟦2⟧Bay Elg piyango biletini verseydi iş orada biterdi.⟦3⟧⟦4⟧Evet,⟦5⟧ o zaman Kaplan onu neden öldürsün?⟦6⟧(Bütün mesele bu.)
+⟦7⟧(Bu ifadeyi çürütemezsem her şey biter.)⟦8⟧⟦9⟧⟦10⟧Bay Elg'i neden zehirlesin ki?⟦11⟧Hem ödeyemeyeceğini bile bile neden o kadar borç verdi?⟦12⟧⟦13⟧
 @@ 66
 ⟦1⟧O kızın yaptığı yüzünden veletle işim bitti!⟦2⟧
 @@ 69
@@ -274,7 +274,7 @@ yolu var mıydı?⟦2⟧Aptal herif kumarbazdı.
 ⟦5⟧Yardım mı?⟦6⟧ Siz mi?⟦7⟧Büyük vurgunu yapsın diye ona akıl verip durdum.⟦8⟧Ama herif habire kaybetti.⟦9⟧Yani ona kendi iyiliği için mi yardım ettiniz?⟦10⟧
 Yoksa sizin iyiliğiniz için mi?⟦11⟧"Uzlaşarak Kazan"!⟦12⟧⟦13⟧
 Sen bana yardım et,⟦14⟧ ben sana!⟦15⟧
-Ne fark eder,⟦16⟧ ha?⟦17⟧(...İnanamıyorum!)⟦18⟧Nick,⟦19⟧ insan güvenmediği birine sahiden borç verir mi?⟦20⟧Mesela sen olsan sana en fazla beş dolar verirdim.⟦21⟧⟦22⟧⟦23⟧⟦24⟧⟦25⟧(Sağ ol,⟦26⟧ Maya.)⟦27⟧
+Ne fark eder,⟦16⟧ ha?⟦17⟧(...İnanamıyorum!)⟦18⟧Nick,⟦19⟧ insan güvenmediği birine cidden borç verir mi?⟦20⟧Mesela sen olsan sana en fazla beş dolar verirdim.⟦21⟧⟦22⟧⟦23⟧⟦24⟧⟦25⟧(Sağ ol,⟦26⟧ Maya.)⟦27⟧
 @@ 72
 ⟦1⟧O gün size ne kadar
 ödemesini
@@ -299,7 +299,7 @@ Sende o irade yok!⟦23⟧Benim bildiğim,⟦24⟧ velet bi şansını denedi, s
 @@ 77
 ⟦1⟧Tam olarak ne yaptı diyorsunuz?⟦2⟧O yarım milyon dolarlık bileti git dört göze sor!⟦3⟧⟦4⟧⟦5⟧O bileti öyle istiyodu ki...
 ⟦6⟧...Elg'in kahvesini zehirledi.⟦7⟧Tabii, tabii!⟦8⟧
-Son zamanlarda sözleriniz pek su götürüyor,⟦9⟧ Bay Tigre.⟦10⟧⟦11⟧Unutma, Trite,⟦12⟧ bu tanık sahiden olay yerindeydi.⟦13⟧⟦14⟧Yaptığım bazı anlaşmalara kanun pek sıcak bakmıyo.⟦15⟧Aynasızlar gelince orda olamazdım,⟦16⟧ tüydüm.⟦17⟧A⟦18⟧-Anlıyorum...⟦19⟧Sayın Yargıç!⟦20⟧ Tanığın son sözleri iki fincan kahveye değer.⟦21⟧Katılıyorum,⟦22⟧ Bay Godot!⟦23⟧⟦24⟧
+Son zamanlarda sözleriniz pek su götürüyor,⟦9⟧ Bay Tigre.⟦10⟧⟦11⟧Unutma, Trite,⟦12⟧ bu tanık gerçekten olay yerindeydi.⟦13⟧⟦14⟧Yaptığım bazı anlaşmalara kanun pek sıcak bakmıyo.⟦15⟧Aynasızlar gelince orda olamazdım,⟦16⟧ tüydüm.⟦17⟧A⟦18⟧-Anlıyorum...⟦19⟧Sayın Yargıç!⟦20⟧ Tanığın son sözleri iki fincan kahveye değer.⟦21⟧Katılıyorum,⟦22⟧ Bay Godot!⟦23⟧⟦24⟧
 İfadenizi buna göre değiştirin,⟦25⟧ tanık!⟦26⟧Ha ha ha!⟦27⟧
 ⟦28⟧Demek peşinde olduğun buydu,⟦29⟧
 Phoenix Wright!⟦30⟧

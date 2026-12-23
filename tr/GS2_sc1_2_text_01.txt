@@ -39,7 +39,7 @@ Dolambaçlı Yol⟦3⟧(Burada kimse yok galiba...)⟦4⟧(Hava harika ama benim
 ⟦2⟧21 Haziran
 Fey Köşkü
 Dolambaçlı Yol⟦3⟧(Hey,⟦4⟧ çöp yakma ocağının
-yanında biri var...)⟦5⟧(Oo,⟦6⟧ beni gördü galiba.)⟦7⟧(Bana doğru son sürat koşuyor...)⟦8⟧⟦9⟧⟦10⟧Ah,⟦11⟧ hey!⟦12⟧
+yanında biri var...)⟦5⟧(Oo,⟦6⟧ beni gördü herhalde.)⟦7⟧(Bana doğru son sürat koşuyor...)⟦8⟧⟦9⟧⟦10⟧Ah,⟦11⟧ hey!⟦12⟧
 ⟦13⟧*hah,⟦14⟧ hah*⟦15⟧Yani!⟦16⟧⟦17⟧
 *hah,⟦18⟧ hah* Siz şu dişçi adamsınız.⟦19⟧⟦20⟧Aslında adım Phoenix Wright,⟦21⟧ avukatım.⟦22⟧ Sizi yeniden görmek güzel.⟦23⟧⟦24⟧Ay,⟦25⟧ yani,⟦26⟧ ne kibarsınız.⟦27⟧
 Şey,⟦28⟧ hani,⟦29⟧ sıra bende.⟦30⟧ Sizi görmek de güzel.⟦31⟧⟦32⟧⟦33⟧Ne oldu?⟦34⟧ Nefes nefese kalmışsınız...⟦35⟧⟦36⟧Y-Yani,⟦37⟧ ha?⟦38⟧ Ah!⟦39⟧⟦40⟧
@@ -84,7 +84,7 @@ Ben de ...⟦4⟧ içindeydim...⟦5⟧⟦6⟧O arabada ...⟦7⟧ ablamla birli
 dönüyorduk...⟦13⟧Ön koltukta uyuyakalmışım...⟦14⟧...⟦15⟧Ve sonra,⟦16⟧ o oldu.⟦17⟧Çantamı kaptım,⟦18⟧ yolcu kapısından zor kurtuldum.⟦19⟧⟦20⟧...Ya ablanız...?⟦21⟧Ben,⟦22⟧ yani,⟦23⟧ hiçbir şey
 yapamadım...⟦24⟧Araba duman içindeydi ...⟦25⟧ Hiçbir şey göremiyordum...⟦26⟧⟦27⟧Ah,⟦28⟧ özür dilerim...⟦29⟧
 @@ 128
-⟦1⟧Dr. Grey sahiden ablanıza uyku hapı verip o kazaya mı sebep oldu?⟦2⟧Yani,⟦3⟧ ablamın peşinde olduğu kesin ...⟦4⟧⟦5⟧Bunu,⟦6⟧ yani,⟦7⟧ ablamdan intikam almak için yaptı...⟦8⟧(Hmm,⟦9⟧ acaba...)⟦10⟧(Demek Ini'nin Dr. Grey'i öldürmek için çok iyi bir sebebi var!)⟦11⟧Ha ha ha.⟦12⟧⟦13⟧
+⟦1⟧Dr. Grey gerçekten ablanıza uyku hapı verip o kazaya mı sebep oldu?⟦2⟧Yani,⟦3⟧ ablamın peşinde olduğu kesin ...⟦4⟧⟦5⟧Bunu,⟦6⟧ yani,⟦7⟧ ablamdan intikam almak için yaptı...⟦8⟧(Hmm,⟦9⟧ acaba...)⟦10⟧(Demek Ini'nin Dr. Grey'i öldürmek için çok iyi bir sebebi var!)⟦11⟧Ha ha ha.⟦12⟧⟦13⟧
 Kolay görünüyor,⟦14⟧ değil mi?⟦15⟧Bu da ne demek!?⟦16⟧Ama beni yakalayamazdınız.⟦17⟧ Bence imkansızdı.⟦18⟧⟦19⟧⟦20⟧Ne!?⟦21⟧Durumu anladınız galiba.⟦22⟧Size bir dilim pişmanlık pastası!⟦23⟧⟦24⟧
 Afiyet olsun.⟦25⟧Ha ha ha...⟦26⟧
 @@ 129
@@ -172,7 +172,7 @@ Yani,⟦6⟧ ne zamandır görünmüyordunuz...⟦7⟧Evet.⟦8⟧(Sırrını or
 ⟦1⟧
 ⟦2⟧21 Haziran
 Fey Köşkü
-Meditasyon Odası⟦3⟧(Bomboş...)⟦4⟧(Bugün burada eğitim olacaktı)⟦5⟧(ama galiba çoktan bitmiş...)⟦6⟧
+Meditasyon Odası⟦3⟧(Bomboş...)⟦4⟧(Bugün burada eğitim olacaktı)⟦5⟧(ama sanırım çoktan bitmiş...)⟦6⟧
 @@ 154
 ⟦1⟧Bu dört Çince karakteri usta bir el fırçayla yazmış.⟦2⟧Çevirisi de burada:⟦3⟧ "Ömürde Bir Kez."⟦4⟧⟦5⟧Ruhlarla karşılaşmak insanın eline ömürde bir kez geçen bir fırsatmış.⟦6⟧
 @@ 155
@@ -180,7 +180,7 @@ Meditasyon Odası⟦3⟧(Bomboş...)⟦4⟧(Bugün burada eğitim olacaktı)⟦5
 @@ 156
 ⟦1⟧Üstüne incecik yazılar sıkıştırılmış bir kumaş parçası.⟦2⟧Herhalde sadece medyumların bildiği sırlar. ...Hmm,⟦3⟧⟦4⟧ bakalım...⟦5⟧⟦6⟧Türkçe bir tane var...⟦7⟧
 Şöyle diyor...⟦8⟧
-⟦9⟧"Para Biriktirmenin 100 Yolu".⟦10⟧...⟦11⟧Medyumluk zor zanaat galiba...⟦12⟧
+⟦9⟧"Para Biriktirmenin 100 Yolu".⟦10⟧...⟦11⟧Medyumluk zor zanaat sanırım...⟦12⟧
 @@ 157
 ⟦1⟧Bu kapı Dolambaçlı Yol'a
 açılıyor.⟦2⟧Dışarıda hava çok güzel.⟦3⟧
@@ -221,7 +221,7 @@ Kaydı'nda güncellendi.⟦41⟧
 ...D⟦9⟧-Doğru bildiniz.⟦10⟧Peki?⟦11⟧ Artık söyleyebilir misin?⟦12⟧...Özür dilerim...⟦13⟧ Daha değil...⟦14⟧Eh,⟦15⟧ peki...⟦16⟧
 Sırada ne var...?⟦17⟧⟦18⟧
 @@ 166
-⟦1⟧Tamam,⟦2⟧ galiba orada ne yaptığını biliyorum.⟦3⟧S-Sahiden o kadarını biliyor musunuz?⟦4⟧⟦5⟧Eh,⟦6⟧ ben avukatım ya.⟦7⟧⟦8⟧Bakalım Pearls Dolambaçlı Yol'da ne yapıyordu?⟦9⟧⟦10⟧
+⟦1⟧Tamam,⟦2⟧ herhalde orada ne yaptığını biliyorum.⟦3⟧S-Sahiden o kadarını biliyor musunuz?⟦4⟧⟦5⟧Eh,⟦6⟧ ben avukatım ya.⟦7⟧⟦8⟧Bakalım Pearls Dolambaçlı Yol'da ne yapıyordu?⟦9⟧⟦10⟧
 @@ 167
 ⟦1⟧...⟦2⟧Eee?⟦3⟧İçim biraz rahatladı.⟦4⟧Ha?⟦5⟧Avukatsınız ama siz de insansınız sonuçta...⟦6⟧⟦7⟧⟦8⟧Pardon,⟦9⟧ bu sefer bileceğim...⟦10⟧
 @@ 168
@@ -241,7 +241,7 @@ Yine deneyebilirsiniz.⟦16⟧
 ⟦3⟧Köyün hazinesi,⟦4⟧
 değil mi?⟦5⟧Ah...⟦6⟧ Şey...⟦7⟧Kurain tekniğini kuran kişinin ruhu da burada mühürlü,⟦8⟧ değil mi?⟦9⟧...E⟦10⟧-Evet...⟦11⟧Bu da ne?⟦12⟧ Baştan aşağı çatlak.⟦13⟧ Yer yer boşluklar bile var...⟦14⟧⟦15⟧Şey...⟦16⟧
 ⟦17⟧Lütfen benimle dalga geçmeyin...⟦18⟧Pearl,⟦19⟧ Kutsal Urna'yı
-sen kırdın,⟦20⟧ değil mi?⟦21⟧...!⟦22⟧Top çarpıp devirdi,⟦23⟧ öyle değil mi?⟦24⟧Morgan öğrenirse çok kızar ha?⟦25⟧⟦26⟧⟦27⟧...⟦28⟧(İtiraz edecek gibi değil...⟦29⟧ Galiba bu sefer tam on ikiden vurdum.)⟦30⟧(Ama kilit hala kırılmadı,⟦31⟧ tuhaf...)⟦32⟧B⟦33⟧-Bu...⟦34⟧ Bu çok eski
+sen kırdın,⟦20⟧ değil mi?⟦21⟧...!⟦22⟧Top çarpıp devirdi,⟦23⟧ öyle değil mi?⟦24⟧Morgan öğrenirse çok kızar ha?⟦25⟧⟦26⟧⟦27⟧...⟦28⟧(İtiraz edecek gibi değil...⟦29⟧ Sanırım bu sefer tam on ikiden vurdum.)⟦30⟧(Ama kilit hala kırılmadı,⟦31⟧ tuhaf...)⟦32⟧B⟦33⟧-Bu...⟦34⟧ Bu çok eski
 bir urna,⟦35⟧ değil mi?⟦36⟧S-Galiba?⟦37⟧B-B-Bu çok eski...⟦38⟧ O yüzden...⟦39⟧ biraz çatlak olması normal...⟦40⟧⟦41⟧(Sesi titriyor...)⟦42⟧
 @@ 172
 ⟦1⟧N-Nasıl anladınız urnanın kırıldığını!?⟦2⟧
@@ -260,7 +260,7 @@ Fey Köşkü
 Ruh Çağırma Odası⟦3⟧(...Hmm,⟦4⟧ Morgan burada ama beni fark etmedi...)⟦5⟧⟦6⟧(Ne yapıyor ...⟦7⟧?⟦8⟧ Bir fotoğrafla konuşuyor galiba...)⟦9⟧...⟦10⟧ Görmüyor musun?⟦11⟧⟦12⟧
 Bak etrafına...⟦13⟧Nihayet fırsat ayağıma geldi...⟦14⟧⟦15⟧Bu günü ne kadar uzun zamandır bekliyordum!⟦16⟧Evet ...⟦17⟧ Hazırlan,⟦18⟧⟦19⟧ sevgili Misty...⟦20⟧⟦21⟧(Bu da ne...!?)⟦22⟧Kim⟦23⟧ var orada!?⟦24⟧...⟦25⟧ Ah,⟦26⟧ Bay Wright...⟦27⟧Şey...⟦28⟧ Sadece merak ettim,⟦29⟧ az önce baktığınız fotoğraf...⟦30⟧Ah,⟦31⟧ bugün şu duruşma vardı,⟦32⟧ değil mi,⟦33⟧ beyefendi?⟦34⟧ İyi iş çıkarmışsınız, duydum.⟦35⟧Ha,⟦36⟧ ah,⟦37⟧ evet...⟦38⟧ Teşekkürler.⟦39⟧Bugünkü duruşmaya gelemediğim için çok üzgünüm.⟦40⟧
 Lütfen bağışlayın.⟦41⟧Bir işim vardı.⟦42⟧
-Bugün müritlerin eğitiminin başında durmam gerekiyordu.⟦43⟧(Fotoğraftan söz etmek istemiyor galiba...)⟦44⟧Usta aramızda olmadığı için,⟦45⟧ anlarsınız ya.⟦46⟧O yüzden benim gibi sıradan bir yan kol üyesine düştü bu iş.⟦47⟧
+Bugün müritlerin eğitiminin başında durmam gerekiyordu.⟦43⟧(Fotoğraftan söz etmek istemiyor herhalde...)⟦44⟧Usta aramızda olmadığı için,⟦45⟧ anlarsınız ya.⟦46⟧O yüzden benim gibi sıradan bir yan kol üyesine düştü bu iş.⟦47⟧
 @@ 176
 ⟦1⟧Bu ağır kapının öbür tarafında Meditasyon Odası var.⟦2⟧Kilidi kırık, çünkü,⟦3⟧⟦4⟧ şey...⟦5⟧ ben kırdım.⟦6⟧⟦7⟧İnsan inanamıyor ama bayağı fena kırmışım.⟦8⟧⟦9⟧İnsan bir şeyi çok isteyince neler yapabiliyor.⟦10⟧⟦11⟧
 @@ 177
@@ -273,7 +273,7 @@ Bugün müritlerin eğitiminin başında durmam gerekiyordu.⟦43⟧(Fotoğrafta
 ⟦1⟧Paravanın arkasında boş bir alan var.⟦2⟧Mum ışığı oraya varmıyor,⟦3⟧ o yüzden zifiri karanlık.⟦4⟧Cinayet sırasında burada
 kimse yoktu...⟦5⟧En azından Lotta mahkemede öyle söyledi...⟦6⟧(Bakmam gerektiğini biliyordum...⟦7⟧ Lotta işleri zorlaştırmaya birebir...)⟦8⟧
 @@ 181
-⟦1⟧Bu paravan yaşını epey belli ediyor.⟦2⟧ Kenarları hep yıpranmış.⟦3⟧Yazılar da silinmeye başlamış.⟦4⟧ Birkaç harfi seçebiliyorum galiba...⟦5⟧⟦6⟧...Ku
+⟦1⟧Bu paravan yaşını epey belli ediyor.⟦2⟧ Kenarları hep yıpranmış.⟦3⟧Yazılar da silinmeye başlamış.⟦4⟧ Birkaç harfi seçebiliyorum sanırım...⟦5⟧⟦6⟧...Ku
     ...ra
        ...in...⟦7⟧Eminim öyle yazıyor...⟦8⟧ Sonra Maya'ya sorarım...⟦9⟧
 @@ 182

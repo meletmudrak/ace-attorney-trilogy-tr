@@ -4,7 +4,7 @@
 Bölge Mahkemesi
 3 Numaralı Sanık Bekleme Odası⟦3⟧Şey...⟦4⟧ Nick...⟦5⟧Evet?⟦6⟧Von Karma'nın kızı daha 18 yaşındaymış, biliyor muydun...⟦7⟧
 Benimle yaşıt...?⟦8⟧Evet.⟦9⟧ ...⟦10⟧⟦11⟧
-Niye?⟦12⟧⟦13⟧Ne kadar güçlü diye düşünüp duruyordum...⟦14⟧Yani bunca zaman Almanya'da tek başına yaşamış,⟦15⟧ çok da olgun!⟦16⟧⟦17⟧...Evet,⟦18⟧ babasının ünü onu epey baskı altında bırakmıştır.⟦19⟧...Bir de bana bak,⟦20⟧ şey...⟦21⟧⟦22⟧Usta'nın kızıyım ama hala küçük bir çocuk gibiyim.⟦23⟧⟦24⟧Üstelik cinayetten yargılanıyorum.⟦25⟧⟦26⟧⟦27⟧(Bence sen de çok güçlüsün Maya,⟦28⟧ bunca şeyden sonra...)⟦29⟧⟦30⟧⟦31⟧Günaydın!⟦32⟧İkiniz de bugün iyi görünüyorsunuz.⟦33⟧⟦34⟧
+Neden?⟦12⟧⟦13⟧Ne kadar güçlü diye düşünüp duruyordum...⟦14⟧Yani bunca zaman Almanya'da tek başına yaşamış,⟦15⟧ çok da olgun!⟦16⟧⟦17⟧...Evet,⟦18⟧ babasının ünü onu epey baskı altında bırakmıştır.⟦19⟧...Bir de bana bak,⟦20⟧ şey...⟦21⟧⟦22⟧Usta'nın kızıyım ama hala küçük bir çocuk gibiyim.⟦23⟧⟦24⟧Üstelik cinayetten yargılanıyorum.⟦25⟧⟦26⟧⟦27⟧(Bence sen de çok güçlüsün Maya,⟦28⟧ bunca şeyden sonra...)⟦29⟧⟦30⟧⟦31⟧Günaydın!⟦32⟧İkiniz de bugün iyi görünüyorsunuz.⟦33⟧⟦34⟧
 Çok sevindim!⟦35⟧Hey!⟦36⟧
 Günaydın,⟦37⟧ Pearly!⟦38⟧Bugün kurtulacaksınız,⟦39⟧ Usta Maya!⟦40⟧Ha?⟦41⟧
 Ne demek istiyorsun?⟦42⟧Annem de bugün destek olmaya gelecek!⟦43⟧E⟦44⟧-Evet...⟦45⟧
@@ -34,7 +34,7 @@ uyguladım.⟦18⟧R⟦19⟧-Ruh Ayırma Tekniği mi?⟦20⟧Ruhu bedenden çık
 Yani...?⟦24⟧Mmfph!⟦25⟧Sen.⟦26⟧ Sessiz ol.⟦27⟧Şimdi,⟦28⟧ tanık.⟦29⟧O tekniği uygularken bir şey oldu,⟦30⟧ değil mi?⟦31⟧...Evet,⟦32⟧ doğru.⟦33⟧N-Ne olmuş olabilir...!?⟦34⟧⟦35⟧Usta Maya⟦36⟧...⟦37⟧ Odadan
 kaçtı...⟦38⟧N-Ne!?⟦39⟧İşte asıl meseleye geldik.⟦40⟧Maya Fey,⟦41⟧ bedeninde o ruh varken Ruh Çağırma Odası'ndan kaçtı!⟦42⟧⟦43⟧Sessizlik!⟦44⟧ Sessizlik!⟦45⟧ Sessizlik!⟦46⟧Bayan Fey!⟦47⟧ O sırada olanları mahkemeye anlatın lütfen!⟦48⟧Elimden geleni yapacağım,⟦49⟧ Sayın Yargıç...⟦50⟧Ortalık kızışıyor galiba...⟦51⟧
 
-⟦52⟧-- Maya'nın Kaçışı --⟦53⟧Silah sesinden sonra şu ikisi kapıyı kırıp odaya girdi.⟦54⟧⟦55⟧Bay Wright'la öbür hanımdan polisi aramalarını istedim.⟦56⟧Usta Maya'nın elinde bir tabanca vardı, sersem gibiydi...⟦57⟧Sonra birden beni itip odadan kaçtı.⟦58⟧⟦59⟧⟦60⟧Olanca gücüyle enseme vurdu,⟦61⟧ kısa bir süre bayılmışım...⟦62⟧Sonra nereye gitti, maalesef bilmiyorum.⟦63⟧Bunu şimdiye kadar niye sakladınız!?⟦64⟧Usta Maya'nın başına ...⟦65⟧ daha fazla dert açmak istemedim.⟦66⟧⟦67⟧Ama...⟦68⟧ yanlışlar ortaya çıkınca düzeltmek boynumun borcu.⟦69⟧Evet.⟦70⟧⟦71⟧
+⟦52⟧-- Maya'nın Kaçışı --⟦53⟧Silah sesinden sonra şu ikisi kapıyı kırıp odaya girdi.⟦54⟧⟦55⟧Bay Wright'la öbür hanımdan polisi aramalarını istedim.⟦56⟧Usta Maya'nın elinde bir tabanca vardı, sersem gibiydi...⟦57⟧Sonra birden beni itip odadan kaçtı.⟦58⟧⟦59⟧⟦60⟧Olanca gücüyle enseme vurdu,⟦61⟧ kısa bir süre bayılmışım...⟦62⟧Sonra nereye gitti, maalesef bilmiyorum.⟦63⟧Bunu şimdiye kadar neden sakladınız!?⟦64⟧Usta Maya'nın başına ...⟦65⟧ daha fazla dert açmak istemedim.⟦66⟧⟦67⟧Ama...⟦68⟧ yanlışlar ortaya çıkınca düzeltmek boynumun borcu.⟦69⟧Evet.⟦70⟧⟦71⟧
 Sadece bir yanlışı düzeltiyor,⟦72⟧ Phoenix Wright.⟦73⟧(Niye bana laf sokuyor ki...⟦74⟧
 Neyse.)⟦75⟧Bay Wright,⟦76⟧ çapraz sorguya buyurun.⟦77⟧⟦78⟧Teyzem çok akıllı ve sinsidir.⟦79⟧⟦80⟧İfadesinde bir açık bulmamız zor olacak...⟦81⟧
 
@@ -65,7 +65,7 @@ istiyorum...)⟦19⟧
 ⟦20⟧
 @@ 17
 ⟦1⟧İkimizi de odadan çıkarmanızın başka bir sebebi vardı,⟦2⟧ değil mi!?⟦3⟧...⟦4⟧Söyleyin!⟦5⟧
-Bizi niye odadan kovdunuz!?⟦6⟧...Başkalarına da zarar gelsin istemedim.⟦7⟧...!⟦8⟧"Beyefendinin ve kameralı hanımın hayatı tehlikede olabilir..."⟦9⟧diye düşünmüştüm.⟦10⟧Bu çok asil bir davranış,⟦11⟧ Bayan Fey.⟦12⟧⟦13⟧(Kötü oldu...⟦14⟧ Şimdi o iyi göründü, biz kötü...)⟦15⟧Bizi gafil avladı.⟦16⟧⟦17⟧
+Bizi neden odadan kovdunuz!?⟦6⟧...Başkalarına da zarar gelsin istemedim.⟦7⟧...!⟦8⟧"Beyefendinin ve kameralı hanımın hayatı tehlikede olabilir..."⟦9⟧diye düşünmüştüm.⟦10⟧Bu çok asil bir davranış,⟦11⟧ Bayan Fey.⟦12⟧⟦13⟧(Kötü oldu...⟦14⟧ Şimdi o iyi göründü, biz kötü...)⟦15⟧Bizi gafil avladı.⟦16⟧⟦17⟧
 Teyzem böyledir işte...⟦18⟧⟦19⟧
 @@ 21
 ⟦1⟧İçiniz rahatladı mı,⟦2⟧ Bay Wright?⟦3⟧⟦4⟧
@@ -76,7 +76,7 @@ Bayan Fey,⟦5⟧ devam edin lütfen.⟦6⟧
 ⟦1⟧Savunmanın başka sorusu yoksa devam edelim.⟦2⟧⟦3⟧
 @@ 27
 ⟦1⟧Soruşturmada sanığın başına vurduğunuzu,⟦2⟧⟦3⟧Maya'nın bu yüzden bayıldığını söylemiştiniz.⟦4⟧ Bunun arkasında mısınız?⟦5⟧Hayır, maalesef.⟦6⟧⟦7⟧
-O ifadem yalandı...⟦8⟧...!⟦9⟧A-Ama böyle bir konuda niye yalan söylediniz!?⟦10⟧⟦11⟧Bunu söylemek içimi çok acıtıyor ama...⟦12⟧⟦13⟧Tanık⟦14⟧ sanığı⟦15⟧ korumak için yalan söyledi.⟦16⟧(Maya'yı ...⟦17⟧ mı koruyordu...?)⟦18⟧⟦19⟧
+O ifadem yalandı...⟦8⟧...!⟦9⟧A-Ama böyle bir konuda neden yalan söylediniz!?⟦10⟧⟦11⟧Bunu söylemek içimi çok acıtıyor ama...⟦12⟧⟦13⟧Tanık⟦14⟧ sanığı⟦15⟧ korumak için yalan söyledi.⟦16⟧(Maya'yı ...⟦17⟧ mı koruyordu...?)⟦18⟧⟦19⟧
 ⟦20⟧
 @@ 28
 ⟦1⟧"Sanığı koruyor" gibi mi yaptınız yani!?⟦2⟧⟦3⟧Şey,⟦4⟧ evet...⟦5⟧ Olanları ancak
@@ -88,7 +88,7 @@ sonradan öğrendim.⟦6⟧O asi Usta Maya hiç beklenmedik bir şey yapmış...
 @@ 37
 ⟦1⟧Tanık,⟦2⟧ olanları anlatmaya devam et.⟦3⟧⟦4⟧
 @@ 38
-⟦1⟧Sizden kaçmak sahiden bu kadar kolay mı?⟦2⟧İtiraf etmeye utanıyorum ama evet...⟦3⟧⟦4⟧Ama siz sanıktan daha iri, daha güçlüsünüz.⟦5⟧Elinizden bu kadar kolay kurtulmuş olamaz...⟦6⟧Ne çabuk unuttun,⟦7⟧ Phoenix Wright?⟦8⟧ Ya bu fotoğraf!?⟦9⟧O sırada sanığın bedeni "Maya Fey" değildi.⟦10⟧⟦11⟧...⟦12⟧Ah!⟦13⟧Hmm...⟦14⟧ Yaşlanmak çok tuhaf bir şey.⟦15⟧
+⟦1⟧Sizden kaçmak gerçekten bu kadar kolay mı?⟦2⟧İtiraf etmeye utanıyorum ama evet...⟦3⟧⟦4⟧Ama siz sanıktan daha iri, daha güçlüsünüz.⟦5⟧Elinizden bu kadar kolay kurtulmuş olamaz...⟦6⟧Ne çabuk unuttun,⟦7⟧ Phoenix Wright?⟦8⟧ Ya bu fotoğraf!?⟦9⟧O sırada sanığın bedeni "Maya Fey" değildi.⟦10⟧⟦11⟧...⟦12⟧Ah!⟦13⟧Hmm...⟦14⟧ Yaşlanmak çok tuhaf bir şey.⟦15⟧
 Ben bilirim,⟦16⟧ inanın.⟦17⟧Yani Usta Maya hala çağırdığı hemşirenin bedenindeydi.⟦18⟧⟦19⟧Ama kaçtıysa hemen peşinden gitmez miydiniz!?⟦20⟧⟦21⟧⟦22⟧Şey,⟦23⟧ giderdim tabii...⟦24⟧ ama...⟦25⟧⟦26⟧
 @@ 43
 ⟦1⟧Bayıldınız mı...?⟦2⟧Başım döndü,⟦3⟧ yere yığıldım.⟦4⟧Ne kadar baygın kaldınız?⟦5⟧Pek... Emin değilim.⟦6⟧
@@ -149,7 +149,7 @@ Ama dikkatsiz de olma,⟦11⟧ tamam mı?⟦12⟧ Sakin ve soğukkanlı ol.⟦13
 susam alerjiniz yüzünden mi?⟦3⟧⟦4⟧⟦5⟧Yani,⟦6⟧ aynen öyle.⟦7⟧Yani,⟦8⟧ o gün çıkan yemekte susam vardı galiba.⟦9⟧⟦10⟧⟦11⟧Zaten,⟦12⟧ yani,⟦13⟧ içime doğmuştu, bugün tam "susamlık" bir gün diye.⟦14⟧Evet,⟦15⟧ gerçekten.⟦16⟧Hmm...
 ⟦17⟧Anlıyorum...⟦18⟧(...Espriyi anlamayan bir tek ben miyim...?)⟦19⟧Neyse,⟦20⟧ uyuyordunuz.⟦21⟧ O sırada bir şey oldu mu?⟦22⟧
 @@ 71
-⟦1⟧Saat kaçtı peki?⟦2⟧Şey,⟦3⟧ ee...⟦4⟧ Yani,⟦5⟧ 11'e biraz var galiba?⟦6⟧ Öyle bir şey...⟦7⟧⟦8⟧O⟦9⟧-On bir mi...?⟦10⟧Evet.⟦11⟧ Yani,⟦12⟧ karnım çok acıktı,⟦13⟧ yani.⟦14⟧...⟦15⟧Ah,⟦16⟧ yok...⟦17⟧ Yanlış anladınız...⟦18⟧ Şimdi saat kaç diye sormuyorum...⟦19⟧O kişi odanıza girdiğinde saat kaçtı!⟦20⟧Ha!⟦21⟧ Yani,⟦22⟧ onu mu soruyordunuz!⟦23⟧ Yani,⟦24⟧ daha açık söyleseydiniz ya!⟦25⟧⟦26⟧⟦27⟧⟦28⟧Ö-Özür dilerim.⟦29⟧ Kabahat bende.⟦30⟧⟦31⟧Yok,⟦32⟧ sorun değil.⟦33⟧
+⟦1⟧Saat kaçtı peki?⟦2⟧Şey,⟦3⟧ ee...⟦4⟧ Yani,⟦5⟧ 11'e biraz var herhalde?⟦6⟧ Öyle bir şey...⟦7⟧⟦8⟧O⟦9⟧-On bir mi...?⟦10⟧Evet.⟦11⟧ Yani,⟦12⟧ karnım çok acıktı,⟦13⟧ yani.⟦14⟧...⟦15⟧Ah,⟦16⟧ yok...⟦17⟧ Yanlış anladınız...⟦18⟧ Şimdi saat kaç diye sormuyorum...⟦19⟧O kişi odanıza girdiğinde saat kaçtı!⟦20⟧Ha!⟦21⟧ Yani,⟦22⟧ onu mu soruyordunuz!⟦23⟧ Yani,⟦24⟧ daha açık söyleseydiniz ya!⟦25⟧⟦26⟧⟦27⟧⟦28⟧Ö-Özür dilerim.⟦29⟧ Kabahat bende.⟦30⟧⟦31⟧Yok,⟦32⟧ sorun değil.⟦33⟧
 Yani,⟦34⟧ sahiden...⟦35⟧...⟦36⟧...?⟦37⟧...Bu kadar mı?⟦38⟧
 Neden lafın ortasında durdunuz!?⟦39⟧Durdum mu?⟦40⟧⟦41⟧
 ...Yani,⟦42⟧ yani...⟦43⟧ ne anlatıyordum ben...?⟦44⟧...⟦45⟧
@@ -202,7 +202,7 @@ Yani,⟦16⟧ devam edebilir miyim...?⟦17⟧⟦18⟧
 ⟦1⟧Çok iyi örülmüş bir
 yalandı,⟦2⟧ Bayan Ini.⟦3⟧...!⟦4⟧N-Yine ne saçmalıyorsun,⟦5⟧ Bay Phoenix Wright!?⟦6⟧⟦7⟧İyi kurgulanmış ...⟦8⟧ o kadar.⟦9⟧⟦10⟧⟦11⟧⟦12⟧Bir de BENİM lafımı çalıyorsun,⟦13⟧ değil mi,⟦14⟧ Phoenix?⟦15⟧Bayan Miney,⟦16⟧ size ne dediğinizi hatırlatayım.⟦17⟧Ablanızın görünüşünde tuhaf bir şey yoktu dediniz.⟦18⟧Y-Yani,⟦19⟧ evet...⟦20⟧ Ne olmuş...?⟦21⟧Ama bence öyle düşünmüyordunuz.⟦22⟧ Şu fotoğrafa bakın.⟦23⟧⟦24⟧⟦25⟧Bu, karşılaştığınız
 "⟦26⟧ablanızın⟦27⟧" fotoğrafı.⟦28⟧Karşınıza böyle biri çıksa siz bile şaşırırdınız.⟦29⟧⟦30⟧⟦31⟧⟦32⟧⟦33⟧...⟦34⟧
-⟦35⟧Kan sıçraması...⟦36⟧Bayan Miney!⟦37⟧O kandan ifadenizde niye söz etmediniz!?⟦38⟧⟦39⟧⟦40⟧⟦41⟧Yalan söylemeseydiniz bunu hemen anlatırdınız!⟦42⟧⟦43⟧⟦44⟧Ummm...!⟦45⟧Sessizlik!⟦46⟧ Sessizlik!⟦47⟧⟦48⟧
+⟦35⟧Kan sıçraması...⟦36⟧Bayan Miney!⟦37⟧O kandan ifadenizde neden söz etmediniz!?⟦38⟧⟦39⟧⟦40⟧⟦41⟧Yalan söylemeseydiniz bunu hemen anlatırdınız!⟦42⟧⟦43⟧⟦44⟧Ummm...!⟦45⟧Sessizlik!⟦46⟧ Sessizlik!⟦47⟧⟦48⟧
 Bayan Miney!⟦49⟧ Bu ne demek!?⟦50⟧...⟦51⟧...Bayan Miney?⟦52⟧Düşünüyorum!⟦53⟧
 Lafımı kesmeyin!⟦54⟧...Şey,⟦55⟧ şu⟦56⟧...⟦57⟧Ay!⟦58⟧Sen neden kekeliyorsun,⟦59⟧ Sayın Yargıç...?⟦60⟧Şey,⟦61⟧ ee...⟦62⟧ Şey...⟦63⟧⟦64⟧
 Ben...⟦65⟧ ben şey...⟦66⟧O tanık ...⟦67⟧ Bir anda bambaşka biri oldu.⟦68⟧⟦69⟧⟦70⟧Gerçi kürsüye çıkanların çoğu öyle olur.⟦71⟧⟦72⟧...⟦73⟧Önce bir sakin olun,⟦74⟧ tanık.⟦75⟧...⟦76⟧Yani,⟦77⟧ özür dilerim.⟦78⟧
@@ -237,7 +237,7 @@ Tanık,⟦12⟧ bu sıradan adama aldırma.⟦13⟧Yani,⟦14⟧ tamam.⟦15⟧(
 ⟦21⟧Devam edin.⟦22⟧
 @@ 94
 ⟦1⟧Peki ablanız Bayan Mimi Miney o sırada nasıldı?⟦2⟧⟦3⟧⟦4⟧⟦5⟧Yani,⟦6⟧ Dr.⟦7⟧ Grey'i yeni vurduğu için tamamen çıldırmış gibiydi...⟦8⟧Ama bence,⟦9⟧ yani,⟦10⟧ farkındaydı.⟦11⟧
-Çok kötü bir şey yaptım dedi.⟦12⟧⟦13⟧⟦14⟧Yani,⟦15⟧ benimle gelip Bayan Morgan'dan özür dilemek istediğini söyledi.⟦16⟧⟦17⟧⟦18⟧⟦19⟧Mimi'nin ruhu sahiden bütün bunları mı söyledi...?⟦20⟧Yani,⟦21⟧ evet...⟦22⟧
+Çok kötü bir şey yaptım dedi.⟦12⟧⟦13⟧⟦14⟧Yani,⟦15⟧ benimle gelip Bayan Morgan'dan özür dilemek istediğini söyledi.⟦16⟧⟦17⟧⟦18⟧⟦19⟧Mimi'nin ruhu gerçekten bütün bunları mı söyledi...?⟦20⟧Yani,⟦21⟧ evet...⟦22⟧
 @@ 97
 ⟦1⟧Ablanız sakin miydi peki?⟦2⟧Yani,⟦3⟧ sakindi galiba...⟦4⟧Dr.⟦5⟧ Grey'den intikamını almak,⟦6⟧ yani,⟦7⟧ içini rahatlatmıştır belki...⟦8⟧⟦9⟧Benim de içim rahatlasa ne güzel olurdu,⟦10⟧ Phoenix Wright.⟦11⟧⟦12⟧
 Ne kadar çabuk olursa o kadar iyi...⟦13⟧(Kırbacı da elinde hazır bekliyor...)⟦14⟧Ruh Çağırma Odası'nda da,⟦15⟧ yani,⟦16⟧ sadece Bayan Morgan vardı.⟦17⟧⟦18⟧
@@ -291,10 +291,10 @@ Sana tavsiyem,⟦12⟧ evine git!⟦13⟧(Ahh...⟦14⟧ Sonunda iş "evine git"
 Dünü hatırlaman yeter.⟦17⟧
 @@ 114
 ⟦1⟧Bu urna benim kanıtım.⟦2⟧Eski,⟦3⟧ çatlak bir çömlek mi?⟦4⟧
-Bu neyi kanıtlayacak ki?⟦5⟧Niye çatlak, biliyor musun?⟦6⟧⟦7⟧
+Bu neyi kanıtlayacak ki?⟦5⟧Neden çatlak, biliyor musun?⟦6⟧⟦7⟧
 Çünkü Pearl onu kırdı!⟦8⟧⟦9⟧Urnayı o mu kırdı...?⟦10⟧Ayy!⟦11⟧Neden ...⟦12⟧ içime güzel günüm mahvolacakmış gibi bir his doğdu...?⟦13⟧⟦14⟧Bu urna⟦15⟧ ruh çağırmanın başladığı⟦16⟧ sıralarda kırıldı!⟦17⟧Ah⟦18⟧!⟦19⟧Pearl de onu oturup yapıştırdı...⟦20⟧⟦21⟧...⟦22⟧ hem de Dolambaçlı Yol'un tam ortasında!⟦23⟧⟦24⟧⟦25⟧⟦26⟧NE-⟦27⟧NEE⟦28⟧EEE⟦29⟧EEE⟦30⟧EEE⟦31⟧EEEY!?⟦32⟧
 @@ 115
-⟦1⟧Nihayet kusursuz yalanındaki kusuru,⟦2⟧ daha doğrusu "çatlağı" buldum.⟦3⟧⟦4⟧...⟦5⟧Şu urnaya bir bakın.⟦6⟧Yani,⟦7⟧ urna...?⟦8⟧Çatlakları görüyor musunuz?⟦9⟧⟦10⟧⟦11⟧N-Ne olmuş?⟦12⟧ Yani,⟦13⟧ bu neyi kanıtlıyor?⟦14⟧⟦15⟧Eski püskü bir urna kimin umurunda!?⟦16⟧Yani,⟦17⟧ evet.⟦18⟧Yani,⟦19⟧ dedim ya, Ruh Çağırma Odası'na giderken,⟦20⟧ yani,⟦21⟧ kimseyi görmedim.⟦22⟧Yani,⟦23⟧ urna hakkında bir şey söyledim mi ben?⟦24⟧⟦25⟧Hala anlamadınız galiba.⟦26⟧
+⟦1⟧Nihayet kusursuz yalanındaki kusuru,⟦2⟧ daha doğrusu "çatlağı" buldum.⟦3⟧⟦4⟧...⟦5⟧Şu urnaya bir bakın.⟦6⟧Yani,⟦7⟧ urna...?⟦8⟧Çatlakları görüyor musunuz?⟦9⟧⟦10⟧⟦11⟧N-Ne olmuş?⟦12⟧ Yani,⟦13⟧ bu neyi kanıtlıyor?⟦14⟧⟦15⟧Eski püskü bir urna kimin umurunda!?⟦16⟧Yani,⟦17⟧ evet.⟦18⟧Yani,⟦19⟧ dedim ya, Ruh Çağırma Odası'na giderken,⟦20⟧ yani,⟦21⟧ kimseyi görmedim.⟦22⟧Yani,⟦23⟧ urna hakkında bir şey söyledim mi ben?⟦24⟧⟦25⟧Hala anlamadınız sanırım.⟦26⟧
 @@ 116
 ⟦1⟧Şunu diyorum: O sırada Dolambaçlı Yol'dan geçseydiniz⟦2⟧bu kişiyi görmemeniz
 imkansızdı!⟦3⟧

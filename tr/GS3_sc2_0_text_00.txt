@@ -63,7 +63,7 @@ E,⟦5⟧ avukatım ya ben!⟦6⟧⟦7⟧Evet ama bu kadar uzun süre avukat kal
 ⟦3⟧"100.000"i de unutma.⟦4⟧⟦5⟧Bu "MC Bomber" adında bir şey var.⟦6⟧⟦7⟧Evet.⟦8⟧ Pek duyulmadık bir ad.⟦9⟧Bu aralar herkesin ağzında bomba var galiba.⟦10⟧⟦11⟧(Bunun bu davayla bir ilgisi olduğunu sanmıyorum...)⟦12⟧Neyse,⟦13⟧ bunu biraz daha araştıralım!⟦14⟧
 @@ 14
 ⟦1⟧Eee?⟦2⟧ Medyumluk eğitimin nasıl gidiyor?⟦3⟧Şey...⟦4⟧ Her gün duş başlığının coşkun sularının altında duruyorum.⟦5⟧...Ona "duş almak" denir.⟦6⟧
-Şelalenin coşkun sularına ne oldu?⟦7⟧Şey,⟦8⟧ biraz ara verdim...⟦9⟧ Şu aralar pek olmuyor da,⟦10⟧ anlarsın ya?⟦11⟧(Geçen yılki olayı hâlâ atlatamadı galiba...)⟦12⟧(O günden beri Maya'nın eğitim yaptığını hiç görmedim.)⟦13⟧(Mia "Bu aralar içi pek rahat değil" demişti...)⟦14⟧
+Şelalenin coşkun sularına ne oldu?⟦7⟧Şey,⟦8⟧ biraz ara verdim...⟦9⟧ Şu aralar pek olmuyor da,⟦10⟧ anlarsın ya?⟦11⟧(Geçen yılki olayı hâlâ atlatamadı sanırım...)⟦12⟧(O günden beri Maya'nın eğitim yaptığını hiç görmedim.)⟦13⟧(Mia "Bu aralar içi pek rahat değil" demişti...)⟦14⟧
 @@ 15
 ⟦1⟧Kararı çoktan verilmiş eski bir davayı deşmek...⟦2⟧Gumshoe'nun yapacağı iş değil,⟦3⟧ değil mi?⟦4⟧Değil.⟦5⟧ Adam önündeki davalara bile zor yetişiyor.⟦6⟧Evet,⟦7⟧ hep meşgul,⟦8⟧ üç kuruşa çalışıyor.⟦9⟧ Şu pejmürde paltosuna baksana!⟦10⟧⟦11⟧(Üç kuruş lafın gelişi, değil mi? Yoksa sahiden üç kuruş verdiklerini mi sanıyor?)⟦12⟧
 @@ 16
@@ -72,7 +72,7 @@ Mia'yı görmek istiyorsan...⟦9⟧...Pearls çağırsa olmaz mı?⟦10⟧Yok..
 Olmaz.⟦13⟧Pearly için çok endişelenirim.
 ⟦14⟧(Maya'nın da kafasında bir sürü şey var demek.)⟦15⟧⟦16⟧(...Çocuk gibi davransa da.)⟦17⟧
 @@ 17
-⟦1⟧Demek Godot'yu hâlâ hatırlamıyorsun,⟦2⟧ ha?⟦3⟧Söyledim ya.⟦4⟧ Kim olduğunu da bilmiyorum,⟦5⟧ benden niye bu kadar nefret ettiğini de.⟦6⟧Ama seninle bir derdi olduğu kesin.⟦7⟧Arkanı kolla, Nick.⟦8⟧
+⟦1⟧Demek Godot'yu hâlâ hatırlamıyorsun,⟦2⟧ ha?⟦3⟧Söyledim ya.⟦4⟧ Kim olduğunu da bilmiyorum,⟦5⟧ benden neden bu kadar nefret ettiğini de.⟦6⟧Ama seninle bir derdi olduğu kesin.⟦7⟧Arkanı kolla, Nick.⟦8⟧
 Kahve sevenlerin içi acıdır.⟦9⟧⟦10⟧Uyduruyorsun,⟦11⟧ Maya!⟦12⟧
 @@ 18
 ⟦1⟧Maggey ikinci kez cinayet zanlısı,⟦2⟧ ha?⟦3⟧Evet.⟦4⟧ İlki bir yıl kadar önceydi...⟦5⟧O zamanlar polisti.⟦6⟧Gumshoe'nun emrinde
@@ -82,7 +82,7 @@ Kahve sevenlerin içi acıdır.⟦9⟧⟦10⟧Uyduruyorsun,⟦11⟧ Maya!⟦12�
 @@ 20
 ⟦1⟧
 6 Ocak
-Wright & Co. Hukuk Bürosu⟦2⟧Zavallı Maya.⟦3⟧ Bay Armstrong onu pek sevdi galiba.⟦4⟧Bırakayım da bir süre restoranda çalışsın bari.⟦5⟧Ortalık yatışınca Tres Bien'e gidip alırım.⟦6⟧
+Wright & Co. Hukuk Bürosu⟦2⟧Zavallı Maya.⟦3⟧ Bay Armstrong onu pek sevdi herhalde.⟦4⟧Bırakayım da bir süre restoranda çalışsın bari.⟦5⟧Ortalık yatışınca Tres Bien'e gidip alırım.⟦6⟧
 @@ 21
 ⟦1⟧
 6 Ocak
@@ -92,11 +92,11 @@ Ağlamaktan helak oldum.⟦16⟧S⟦17⟧-Sen...⟦18⟧ yoksa...⟦19⟧Evet,�
 Sen yoksa...?⟦25⟧Tanımıyormuş gibi yapmayın! Benim,⟦26⟧ Maggey,⟦27⟧ hatırlamadınız mı!?⟦28⟧
 Maggey Byrde!⟦29⟧⟦30⟧Maggey Byrde...⟦31⟧ Ah!⟦32⟧(Maggey Byrde...⟦33⟧ Bir keresinde savunduğum polis.)⟦34⟧⟦35⟧(Sevgilisini öldürmekle suçlanmıştı.⟦36⟧ Sevgilisi de polisti.)⟦37⟧⟦38⟧Burada ne işin var!?⟦39⟧
 Seni beraat ettirmedi--⟦40⟧Ha,⟦41⟧ tabii!⟦42⟧ Çok komik!
-⟦43⟧O beşinci sınıf savunmadan sonra bir de gelmiş şaka mı yapıyorsunuz!?⟦44⟧⟦45⟧Ne olduğunu bir an önce anlatsan iyi olur,⟦46⟧ Nick.⟦47⟧H-Ha...⟦48⟧ Anladım...⟦49⟧⟦50⟧Durum şu an böyle yani.⟦51⟧Yine bir cinayete bulaşman çok üzücü...⟦52⟧Benim hayatım baştan sona bir talihsizlik, bir başarısızlık kasırgası.⟦53⟧(Geçen sefer de aynı şeyi söylemişti galiba...)⟦54⟧Ama olsun!⟦55⟧ Ha bir felaket eksik, ha bir fazla.⟦56⟧Hiç değilse artık gerçek Bay Wright yanımda.⟦57⟧Dünya beni yıkamaz,⟦58⟧ efendim!⟦59⟧
+⟦43⟧O beşinci sınıf savunmadan sonra bir de gelmiş şaka mı yapıyorsunuz!?⟦44⟧⟦45⟧Ne olduğunu bir an önce anlatsan iyi olur,⟦46⟧ Nick.⟦47⟧H-Ha...⟦48⟧ Anladım...⟦49⟧⟦50⟧Durum şu an böyle yani.⟦51⟧Yine bir cinayete bulaşman çok üzücü...⟦52⟧Benim hayatım baştan sona bir talihsizlik, bir başarısızlık kasırgası.⟦53⟧(Geçen sefer de aynı şeyi söylemişti herhalde...)⟦54⟧Ama olsun!⟦55⟧ Ha bir felaket eksik, ha bir fazla.⟦56⟧Hiç değilse artık gerçek Bay Wright yanımda.⟦57⟧Dünya beni yıkamaz,⟦58⟧ efendim!⟦59⟧
 @@ 22
 ⟦1⟧Bay Wright...⟦2⟧⟦3⟧
 Sizce dava yeniden görülür mü?⟦4⟧Herhalde.⟦5⟧ Ortada gerçek bir savunma avukatı yokken karar verilmiş.⟦6⟧Yeniden yargılama hakkımız olmalı.⟦7⟧Şey...⟦8⟧ Bay Wright...?⟦9⟧?⟦10⟧Bu sefer kazanır mıyız sizce?⟦11⟧ ...Efendim?⟦12⟧⟦13⟧...!⟦14⟧Hayatım mükellef bir talihsizlik sofrası,⟦15⟧ tatlı niyetine de hezimet var.⟦16⟧6 aylıkken evimizin 9.⟦17⟧ katından düştüm...⟦18⟧...Bana çarpmayan araç,⟦19⟧ zehirlenmediğim yemek kalmadı...⟦20⟧...girdiğim sınavların hemen hepsinden çaktım,⟦21⟧ başıma gelmeyen felaket kalmadı...⟦22⟧Cinayetle suçlanınca da bula bula sahte avukat buldum.⟦23⟧Ama!⟦24⟧ Ama ben yıkılmam!⟦25⟧⟦26⟧
-Maggey Byrde yarın yine ayağa kalkar!⟦27⟧Bir gün onu da bulacağım!⟦28⟧ Göreceksiniz,⟦29⟧ efendim!⟦30⟧⟦31⟧O tek bir şans anını bulacağım!⟦32⟧⟦33⟧Of,⟦34⟧ Xin Eohp bunun hesabını verecek!⟦35⟧N-Niye öyle bakıyorsunuz bana...?⟦36⟧⟦37⟧(Ama Maya haklı...)⟦38⟧(Benim adımı kullanmayı akıl eden kimse...)⟦39⟧(...masum bir kızı cinayetten mahkum ettirdiyse ayağını denk alsın!)⟦40⟧Bulacağız onu!⟦41⟧ Merak etme.⟦42⟧ Xin Eohp'u senin için yakalayacağız!⟦43⟧Sağ olun! Aa!⟦44⟧
+Maggey Byrde yarın yine ayağa kalkar!⟦27⟧Bir gün onu da bulacağım!⟦28⟧ Göreceksiniz,⟦29⟧ efendim!⟦30⟧⟦31⟧O tek bir şans anını bulacağım!⟦32⟧⟦33⟧Of,⟦34⟧ Xin Eohp bunun hesabını verecek!⟦35⟧N-Neden öyle bakıyorsunuz bana...?⟦36⟧⟦37⟧(Ama Maya haklı...)⟦38⟧(Benim adımı kullanmayı akıl eden kimse...)⟦39⟧(...masum bir kızı cinayetten mahkum ettirdiyse ayağını denk alsın!)⟦40⟧Bulacağız onu!⟦41⟧ Merak etme.⟦42⟧ Xin Eohp'u senin için yakalayacağız!⟦43⟧Sağ olun! Aa!⟦44⟧
 O zaman size⟦45⟧⟦46⟧ Tres Bien⟦47⟧'in yerini söyleyeyim!⟦48⟧Tres...⟦49⟧ Ha,⟦50⟧ evet.⟦51⟧
 Cinayetin işlendiği restoran.⟦52⟧Evet,⟦53⟧ efendim.⟦54⟧
 Gidince Bay Armstrong'a benden selam söyleyin!⟦55⟧⟦56⟧Tabii!⟦57⟧ Hadi,⟦58⟧ Nick!⟦59⟧ Gidip şu restoranı, bir de yemeklerini görelim!⟦60⟧
@@ -231,7 +231,7 @@ Araya biraz mizah katacaksın,⟦7⟧ işin sırrı bu.⟦8⟧...⟦9⟧Trafik k
 ⟦1⟧Dedektiflerin şefi bu olmalı.⟦2⟧Gözünü ekrandan ayırmıyor.⟦3⟧NE!?⟦4⟧
 Mask☆DeMasque bankaya mı girmiş?⟦5⟧ Ne yapıyor!?⟦6⟧"Eller yukarı,⟦7⟧ alçaklar!"⟦8⟧
 "Tutuklusunuz!" Hey!⟦9⟧⟦10⟧
-O bizim işimiz!⟦11⟧⟦12⟧(Ron DeLite kendine yeni bir meslek bulmuş galiba.)⟦13⟧İnternette gezinmeyi bırakın,⟦14⟧ Şef!
+O bizim işimiz!⟦11⟧⟦12⟧(Ron DeLite kendine yeni bir meslek bulmuş herhalde.)⟦13⟧İnternette gezinmeyi bırakın,⟦14⟧ Şef!
 ⟦15⟧P-Pardon...⟦16⟧ Ben sadece,⟦17⟧ şey...⟦18⟧⟦19⟧⟦20⟧(Burada hava biraz gergin...)⟦21⟧
 @@ 50
 ⟦1⟧Bir kadın polis
@@ -288,7 +288,7 @@ bahsetmişti...)⟦21⟧Masada da bir demo CD duruyordu,⟦22⟧ efendim.⟦23�
 ⟦1⟧Şey,⟦2⟧ bir şey soracaktım...
 ⟦3⟧Kurbanı anlatır mısın?⟦4⟧Glen Elg,⟦5⟧ bilgisayar programcısı.⟦6⟧Anlıyorum.⟦7⟧
 Programcı...⟦8⟧Küçük bir bilgisayar firmasında çalışan sıradan biriydi.⟦9⟧Maggey'nin o günden önce adamla hiç işi olmamış.⟦10⟧...Cinayet günü de sadece kahvesini götürmüş,⟦11⟧ dostum.⟦12⟧⟦13⟧(Evet,⟦14⟧ Maggey de adamı daha önce⟦15⟧ hiç görmemiştim⟦16⟧ demişti...)⟦17⟧Kurban restorana sık gider miymiş?⟦18⟧Şefe göre hayır.⟦19⟧
-Adamı ilk kez görmüş.⟦20⟧(Bir programcı...⟦21⟧ üstelik ilk kez gelen bir müşteri...)⟦22⟧Maggey öyle birini niye öldürsün ki?⟦23⟧Ben de onu diyorum.⟦24⟧Ama duruşmada yine de bir sebep bulmuşlar.⟦25⟧Şaka yapıyorsun!⟦26⟧
+Adamı ilk kez görmüş.⟦20⟧(Bir programcı...⟦21⟧ üstelik ilk kez gelen bir müşteri...)⟦22⟧Maggey öyle birini neden öldürsün ki?⟦23⟧Ben de onu diyorum.⟦24⟧Ama duruşmada yine de bir sebep bulmuşlar.⟦25⟧Şaka yapıyorsun!⟦26⟧
 Neymiş o "sebep"?⟦27⟧Kusura bakma,⟦28⟧ dostum.⟦29⟧ Çok işim var.⟦30⟧
 Şu evraka bakacak vaktim bile yok.⟦31⟧Kendin araştır,⟦32⟧ olur mu?⟦33⟧(Ne olabilir ki bu⟦34⟧ sebep⟦35⟧...?)⟦36⟧
 @@ 58
@@ -296,12 +296,12 @@ Neymiş o "sebep"?⟦27⟧Kusura bakma,⟦28⟧ dostum.⟦29⟧ Çok işim var.�
 @@ 59
 ⟦1⟧Peki Bay Armstrong'un
 ⟦2⟧sırrı⟦3⟧ ne?⟦4⟧Tres Bien'de öğle yemeği yedin mi hiç,⟦5⟧ dostum?⟦6⟧Iı...⟦7⟧ Evet...⟦8⟧Ee,⟦9⟧ nasıldı?⟦10⟧Kibarca söylersem...⟦11⟧
-yenecek gibi değildi.⟦12⟧Benim yanımda kibarlığa gerek yok,⟦13⟧ dostum.⟦14⟧⟦15⟧O restoran niye bomboş, ikimiz de biliyoruz. Yemekler yüzünden.⟦16⟧Yani yer temiz,⟦17⟧ Maggey gibi bir garson da var,⟦18⟧ o yüzden...⟦19⟧⟦20⟧Evet...⟦21⟧ Yemek yüzünden herhalde.⟦22⟧Asıl bomba şu: Adam boğazına kadar⟦23⟧ borçta⟦24⟧.⟦25⟧Sahi mi?⟦26⟧ Ne kadar borcu var?
+yenecek gibi değildi.⟦12⟧Benim yanımda kibarlığa gerek yok,⟦13⟧ dostum.⟦14⟧⟦15⟧O restoran niye bomboş, ikimiz de biliyoruz. Yemekler yüzünden.⟦16⟧Yani yer temiz,⟦17⟧ Maggey gibi bir garson da var,⟦18⟧ o yüzden...⟦19⟧⟦20⟧Evet...⟦21⟧ Yemek yüzünden herhalde.⟦22⟧Asıl bomba şu: Adam boğazına kadar⟦23⟧ borçta⟦24⟧.⟦25⟧Gerçekten mi?⟦26⟧ Ne kadar borcu var?
 ⟦27⟧Borç senedinin kopyası.⟦28⟧⟦29⟧
 Yarım milyon⟦30⟧ kadar içeride.⟦31⟧Y-Yarım milyon mu?⟦32⟧ Dolar mı?⟦33⟧⟦34⟧⟦35⟧Evet.⟦36⟧ Sterlin olsa yanmıştı asıl!⟦37⟧⟦38⟧⟦39⟧Pardon.⟦40⟧ Rakama şaşırdım da.⟦41⟧Evet,⟦42⟧ bu davada sürpriz bitmiyor.⟦43⟧Çoğunun altından da o şef çıkacak,⟦44⟧ bahse girerim.⟦45⟧İçime öyle doğuyor.⟦46⟧Jean'in Borç Senedi Mahkeme
 Kaydı'na eklendi.⟦47⟧
 @@ 60
-⟦1⟧O gerçek mi,⟦2⟧ dostum?⟦3⟧Niye herkes bunu soruyor?⟦4⟧Nasıl biri acaba senin bu sahten...⟦5⟧Maggey'yi cinayetten suçlu buldurdu.⟦6⟧ Daha ne olsun?⟦7⟧(Bu herifi bulmam lazım!)⟦8⟧
+⟦1⟧O gerçek mi,⟦2⟧ dostum?⟦3⟧Neden herkes bunu soruyor?⟦4⟧Nasıl biri acaba senin bu sahten...⟦5⟧Maggey'yi cinayetten suçlu buldurdu.⟦6⟧ Daha ne olsun?⟦7⟧(Bu herifi bulmam lazım!)⟦8⟧
 @@ 61
 ⟦1⟧Ben duruşmada değildim.
 ⟦2⟧Ama tanıdığım bir dedektife senin savunmanı sordum.⟦3⟧Ne dedi?⟦4⟧"Kelimeler kifayetsiz..."⟦5⟧⟦6⟧

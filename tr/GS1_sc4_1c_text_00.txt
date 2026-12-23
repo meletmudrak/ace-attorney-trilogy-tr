@@ -108,8 +108,8 @@ ediyor.⟦196⟧Ama önce savunmadan bir
 ricam olacak.⟦197⟧E-⟦198⟧evet?⟦199⟧Emin olmak için...⟦200⟧Bu bıçağın
 ağzına bir göz atmak
 istiyorum.⟦201⟧Ağ-Ağzı mı,⟦202⟧ Sayın Yargıç?⟦203⟧⟦204⟧
-Niye olmasın...⟦205⟧Benim için açar mısınız
-acaba?⟦206⟧Evet,⟦207⟧ şey.⟦208⟧ Şu düğmeye basacaksınız galiba, sonra...⟦209⟧Parmağımı kesersem, Bay Wright,
+Neden olmasın...⟦205⟧Benim için açar mısınız
+acaba?⟦206⟧Evet,⟦207⟧ şey.⟦208⟧ Şu düğmeye basacaksınız sanırım, sonra...⟦209⟧Parmağımı kesersem, Bay Wright,
 tokmağımı bir daha
 vuramam.⟦210⟧(Evet. Ama ben parmağımı
 kesersem, artık insanlara
@@ -206,7 +206,7 @@ bir sürü şey oluyor...⟦5⟧Konu...⟦6⟧ hassas,⟦7⟧ tamam mı?⟦8⟧
 bir şey vardır!⟦13⟧Elimizdeyken şu bıçağı
 inceleyelim,⟦14⟧ Wrighto!⟦15⟧(Hmmm... bu bıçağı Dedektif
 Goodman'a bağlayan
-bir kanıt...)⟦16⟧(Parçalar yerine oturmaya başlıyor galiba...)⟦17⟧(Bunca zamandır kafamı karıştıran
+bir kanıt...)⟦16⟧(Parçalar yerine oturmaya başlıyor sanırım...)⟦17⟧(Bunca zamandır kafamı karıştıran
 kanıtı sunmayı denemeliyim!)⟦18⟧Peki, ⟦19⟧Emniyet'te işler nasıldı...?⟦20⟧
 @@ 22
 ⟦1⟧Emniyet'te de bir şey olmuş
@@ -214,7 +214,7 @@ demek...⟦2⟧Gözlerinde güzel bir bakış
 var,⟦3⟧ evet,⟦4⟧ Wrighto evladım.
 ⟦5⟧Keskin! ⟦6⟧Aç gözlü!⟦7⟧Demek...⟦8⟧ gerçekten bir şey oldu.⟦9⟧⟦10⟧
 Neden bana haber verilmedi?⟦11⟧Sana niye haber verilmedi?⟦12⟧⟦13⟧
-Eh, niye sormadın?⟦14⟧...!⟦15⟧Önemli değil, anlıyorum.
+Eh, neden sormadın?⟦14⟧...!⟦15⟧Önemli değil, anlıyorum.
 ⟦16⟧Meşguldün, ⟦17⟧Lana'nın davası
 falan derken.⟦18⟧Peki,⟦19⟧ ne oldu!?
 ⟦20⟧O gün Emniyet'te
@@ -299,7 +299,7 @@ anlayabildi ⟦25⟧sizin burada
 çıkardığınızı.⟦26⟧Müdür!⟦27⟧Emniyet'teki kurbanı bize anlatmanızı istiyorum!⟦28⟧⟦29⟧Bakın, işin ⟦30⟧zor kısmı da
 burada. ⟦31⟧Henüz duyurulmadı, falan...⟦32⟧Bilgiyi alabilir miyiz...⟦33⟧
 ⟦34⟧gayri resmi olarak?⟦35⟧Hmmmmm...⟦36⟧ Tabii!⟦37⟧⟦38⟧
-Niye olmasın?⟦39⟧ Sonuçta gayri resmi.⟦40⟧⟦41⟧⟦42⟧(Ne?⟦43⟧⟦44⟧ Sahi mi!?)⟦45⟧Kim tahmin ederdi?⟦46⟧
+Neden olmasın?⟦39⟧ Sonuçta gayri resmi.⟦40⟧⟦41⟧⟦42⟧(Ne?⟦43⟧⟦44⟧ Sahi mi!?)⟦45⟧Kim tahmin ederdi?⟦46⟧
 @@ 32
 ⟦1⟧Demek bu bıçak...⟦2⟧
 ⟦3⟧çalındı mı?⟦4⟧Evet ama cinayet günü.⟦5⟧⟦6⟧Kanıt olduğunu söylüyorsunuz.⟦7⟧
@@ -312,7 +312,7 @@ kanıtıydı...⟦15⟧(Demek bu bıçak cinayet günü
 egzoz borusunda bulunmuş...)⟦17⟧Burada bir bağlantı olmadığını
 düşünmek zor!⟦18⟧
 @@ 33
-⟦1⟧Biraz anlatacaksanız, niye her şeyi anlatmıyorsunuz?⟦2⟧Ah,⟦3⟧ şey,⟦4⟧ dava bilgisi hassas
+⟦1⟧Biraz anlatacaksanız, neden her şeyi anlatmıyorsunuz?⟦2⟧Ah,⟦3⟧ şey,⟦4⟧ dava bilgisi hassas
 iştir. ⟦5⟧Her şeyi usulüne
 uygun yapmak gerekir.⟦6⟧(Neyse...⟦7⟧ elimden geldiğince
 ondan bir şeyler koparmaya
@@ -394,7 +394,7 @@ bakın ne görüyorsunuz!?⟦31⟧Ah...⟦32⟧ ⟦33⟧Ah ⟦34⟧haaa⟦35⟧a
 kağıdı ters tutmuş!⟦37⟧SL-9⟦38⟧...⟦39⟧⟦40⟧
 Bu,⟦41⟧ bıçağın etiketinde yazanla aynı!⟦42⟧⟦43⟧Sessizlik!⟦44⟧ Sessizlik!⟦45⟧
 ⟦46⟧Peki, Müdür?⟦47⟧...⟦48⟧
-⟦49⟧Neyse.⟦50⟧Sır ortaya çıktı galiba...⟦51⟧ Sen kazandın,⟦52⟧ Wrighto!⟦53⟧Ben...⟦54⟧ kazandım mı?⟦55⟧ ⟦56⟧Ah...⟦57⟧
+⟦49⟧Neyse.⟦50⟧Sır ortaya çıktı herhalde...⟦51⟧ Sen kazandın,⟦52⟧ Wrighto!⟦53⟧Ben...⟦54⟧ kazandım mı?⟦55⟧ ⟦56⟧Ah...⟦57⟧
 ⟦58⟧(Bu adam hangi oyunu
 oynuyor!?)⟦59⟧
 @@ 42

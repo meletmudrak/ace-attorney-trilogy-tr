@@ -10,7 +10,7 @@ Eğitimimi daha fazla ihmal edemem dedi.⟦28⟧...Beni sevmiyorsunuz...⟦29⟧
 ...o olaydan beri.⟦34⟧Lüüütfeeeen!⟦35⟧⟦36⟧
 Beni yok saymayııın!⟦37⟧⟦38⟧⟦39⟧...Aa,⟦40⟧ Bay DeLite!⟦41⟧
 ⟦42⟧Günaydın!⟦43⟧Beni kimse sevmiyor...⟦44⟧Birini öldürsem bile kimse fark etmez...⟦45⟧⟦46⟧Yapmayın,⟦47⟧ saçmalamayın!⟦48⟧⟦49⟧
-...B-Bir saniye!⟦50⟧⟦51⟧⟦52⟧⟦53⟧Yoksa siz...⟦54⟧ Katil siz misiniz...!?⟦55⟧⟦56⟧⟦57⟧⟦58⟧Y-Y-Y-Yo,⟦59⟧ yo!⟦60⟧ Ben fakir bir hırsızım sadece!⟦61⟧⟦62⟧⟦63⟧⟦64⟧⟦65⟧...Yok,⟦66⟧⟦67⟧ dur,⟦68⟧ olmadı.⟦69⟧ Hırsız "fakir" olmaz ki⟦70⟧⟦71⟧⟦72⟧(Bir bakalım...⟦73⟧ Bay DeLite'ın dediğine göre...)⟦74⟧⟦75⟧(İkinci soygundan sonra hep⟦76⟧⟦77⟧ hazır planlara⟦78⟧ uymuş.)⟦79⟧(Birinin ona soygunlarda⟦80⟧ "yardım" için⟦81⟧ yolladığı planlara.)⟦82⟧Sence hırsızla cinayet arasında sahiden bir bağlantı var mı,⟦83⟧ Nick?⟦84⟧Olabilir...⟦85⟧
+...B-Bir saniye!⟦50⟧⟦51⟧⟦52⟧⟦53⟧Yoksa siz...⟦54⟧ Katil siz misiniz...!?⟦55⟧⟦56⟧⟦57⟧⟦58⟧Y-Y-Y-Yo,⟦59⟧ yo!⟦60⟧ Ben fakir bir hırsızım sadece!⟦61⟧⟦62⟧⟦63⟧⟦64⟧⟦65⟧...Yok,⟦66⟧⟦67⟧ dur,⟦68⟧ olmadı.⟦69⟧ Hırsız "fakir" olmaz ki⟦70⟧⟦71⟧⟦72⟧(Bir bakalım...⟦73⟧ Bay DeLite'ın dediğine göre...)⟦74⟧⟦75⟧(İkinci soygundan sonra hep⟦76⟧⟦77⟧ hazır planlara⟦78⟧ uymuş.)⟦79⟧(Birinin ona soygunlarda⟦80⟧ "yardım" için⟦81⟧ yolladığı planlara.)⟦82⟧Sence hırsızla cinayet arasında cidden bir bağlantı var mı,⟦83⟧ Nick?⟦84⟧Olabilir...⟦85⟧
 Ama bugünkü duruşmada zamana karşı yarışıyoruz.⟦86⟧Ha?⟦87⟧ Niye ki?⟦88⟧ Her zamanki gibi ağırdan alalım.⟦89⟧Maalesef...⟦90⟧⟦91⟧
 O lüksümüz yok.⟦92⟧...?⟦93⟧
 @@ 1
@@ -36,7 +36,7 @@ Bay Wright?⟦68⟧ Savunmanın itirazı var mı?⟦69⟧⟦70⟧Sanığın tan�
 ⟦82⟧Yürekli adamsın,⟦83⟧ Trite.⟦84⟧Pekala,⟦85⟧ Bay Ron DeLite,⟦86⟧ kürsüye lütfen!⟦87⟧...Sen yaptın.⟦88⟧ Değil mi?⟦89⟧Evet.⟦90⟧Ne?⟦91⟧Ee...⟦92⟧ Yok yok yok yok yok yok!⟦93⟧⟦94⟧
 Ö-Ö-Ö-Öyle bir şey yok!⟦95⟧⟦96⟧⟦97⟧⟦98⟧⟦99⟧⟦100⟧...Hmm.⟦101⟧Bir an tarihin en kısa duruşması rekorunu kırdık sandım.⟦102⟧*of* Bay DeLite daha şu suratıyla bile suçlu görünüyor zaten...⟦103⟧⟦104⟧Bir de o koca ağzını açarsa kendi ipini kendi çeker herhalde...⟦105⟧⟦106⟧Ha...!⟦107⟧
 ⟦108⟧Pekala.⟦109⟧Neyse...⟦110⟧
-Bana bir şey söylesene.⟦111⟧Bullard'ı öldürmediysen KB Güvenlik'e niye gittin?⟦112⟧⟦113⟧Ş-Ş-Şey,⟦114⟧ ben...⟦115⟧ Nasıl desem bilmem ki.⟦116⟧ Of,⟦117⟧⟦118⟧ keşke eve gidebilsem⟦119⟧⟦120⟧⟦121⟧⟦122⟧Olanları tanıktan dinleyelim!⟦123⟧⟦124⟧
+Bana bir şey söylesene.⟦111⟧Bullard'ı öldürmediysen KB Güvenlik'e neden gittin?⟦112⟧⟦113⟧Ş-Ş-Şey,⟦114⟧ ben...⟦115⟧ Nasıl desem bilmem ki.⟦116⟧ Of,⟦117⟧⟦118⟧ keşke eve gidebilsem⟦119⟧⟦120⟧⟦121⟧⟦122⟧Olanları tanıktan dinleyelim!⟦123⟧⟦124⟧
 
 ⟦125⟧-- KB Güvenlik Ziyaretim --⟦126⟧O gece saat 1 sularında Bay Bullard'ı görmeye,⟦127⟧ KB Güvenlik'teki odasına gittim.⟦128⟧⟦129⟧Şantaj mektubu gelmişti...⟦130⟧⟦131⟧
 Oraya gitmemi emrediyordu.⟦132⟧Bir yıl öncesine kadar KB Güvenlik'te çalıştığım için odasının yerini biliyordum.⟦133⟧⟦134⟧Gece 1...⟦135⟧ Tam cinayet saati.⟦136⟧Zayıfları kader dalgası sürükler...⟦137⟧
@@ -86,7 +86,7 @@ Cinayet için birebir sebep,⟦13⟧ sence de öyle değil mi?⟦14⟧Hmm...⟦1
 Ben asıl--⟦19⟧Sayın Yargıç!⟦20⟧ Devam edelim artık,⟦21⟧ olur mu!?⟦22⟧Ama soruyu siz sordunuz...⟦23⟧
 Bugün pek tuhafsınız,⟦24⟧ Bay Wright.⟦25⟧(Aferin As Avukat,⟦26⟧ dönen testereyi boynuna bir diş daha yaklaştırdın.)⟦27⟧
 @@ 20
-⟦1⟧Bay DeLite.⟦2⟧ İşten niye kovulduğunuzu anlatın lütfen.⟦3⟧Ş⟦4⟧-Şey...⟦5⟧Dünya,⟦6⟧ "Keşke sormasaydım" diyenlerle dolu.⟦7⟧T-Tamam,⟦8⟧ o zaman geri alıyo--⟦9⟧⟦10⟧...Tanık.⟦11⟧
+⟦1⟧Bay DeLite.⟦2⟧ İşten neden kovulduğunuzu anlatın lütfen.⟦3⟧Ş⟦4⟧-Şey...⟦5⟧Dünya,⟦6⟧ "Keşke sormasaydım" diyenlerle dolu.⟦7⟧T-Tamam,⟦8⟧ o zaman geri alıyo--⟦9⟧⟦10⟧...Tanık.⟦11⟧
 Soruya cevap verin lütfen.⟦12⟧Ben...⟦13⟧ Şey.⟦14⟧
 ⟦15⟧Paraya ihtiyacım vardı.⟦16⟧Paraya ihtiyacınız mı...?⟦17⟧Şey,⟦18⟧ yani...⟦19⟧ Dessie para harcamaya bayılır.⟦20⟧
 Hobisi gibi bir şey...⟦21⟧⟦22⟧Pek de iyi bir hobi sayılmaz,⟦23⟧ ha,⟦24⟧ Nick?⟦25⟧Maaşım yetmiyordu, hem de hiç...⟦26⟧O yüzden şirketten⟦27⟧⟦28⟧ veri çaldım⟦29⟧.
@@ -106,20 +106,20 @@ Biliyordum, bir şey demeliydim!)⟦13⟧
 Bay Bullard'ın elinde bir şey yoktu.⟦9⟧Yok muydu...?⟦10⟧Hem hakkımda kim ne derse desin,⟦11⟧ umurumda değil.⟦12⟧Dessie bana
 inansın yeter.⟦13⟧(Bayan DeLite onun Mask☆DeMasque olduğuna bu yüzden inanmadı demek.)⟦14⟧O yüzden kuru tehdit olduğunu biliyordum!⟦15⟧Hmm...⟦16⟧
 @@ 23
-⟦1⟧Size ne diye "şantaj" yapılıyordu peki?⟦2⟧Mektupta "Kimliğinin ortaya çıkmasını istemiyorsan" yazıyordu,⟦3⟧ değil mi?⟦4⟧⟦5⟧Şu Mask☆DeMasque meselesinden bahsediyordu,⟦6⟧ eminim.⟦7⟧Cık cık.⟦8⟧ O bahane artık tutmaz.⟦9⟧⟦10⟧⟦11⟧Nasıl yani?⟦12⟧Kurbanın elinde sanığın Mask☆DeMasque olduğuna dair kanıt yoktu.⟦13⟧Ama...⟦14⟧ Bir yıl önce⟦15⟧ şirket sırlarını çalan⟦16⟧ tek kişi sendin.⟦17⟧A-A-Ama...⟦18⟧ Kovulunca o iş kapanmıştı!⟦19⟧⟦20⟧⟦21⟧⟦22⟧Sırları çaldığım gizli tutuldu, orası doğru...⟦23⟧Yine de aradan koca bir yıl geçmiş,⟦24⟧ niye para vereyim ki!⟦25⟧⟦26⟧(Hmm...⟦27⟧ Sahiden öyle mi?)⟦28⟧⟦29⟧Ne oldu,⟦30⟧ Nick?⟦31⟧Ron'un şirketten veri çaldığı...⟦32⟧Herkes öğrense başı derde girer miydi acaba...?⟦33⟧
+⟦1⟧Size ne diye "şantaj" yapılıyordu peki?⟦2⟧Mektupta "Kimliğinin ortaya çıkmasını istemiyorsan" yazıyordu,⟦3⟧ değil mi?⟦4⟧⟦5⟧Şu Mask☆DeMasque meselesinden bahsediyordu,⟦6⟧ eminim.⟦7⟧Cık cık.⟦8⟧ O bahane artık tutmaz.⟦9⟧⟦10⟧⟦11⟧Nasıl yani?⟦12⟧Kurbanın elinde sanığın Mask☆DeMasque olduğuna dair kanıt yoktu.⟦13⟧Ama...⟦14⟧ Bir yıl önce⟦15⟧ şirket sırlarını çalan⟦16⟧ tek kişi sendin.⟦17⟧A-A-Ama...⟦18⟧ Kovulunca o iş kapanmıştı!⟦19⟧⟦20⟧⟦21⟧⟦22⟧Sırları çaldığım gizli tutuldu, orası doğru...⟦23⟧Yine de aradan koca bir yıl geçmiş,⟦24⟧ neden para vereyim ki!⟦25⟧⟦26⟧(Hmm...⟦27⟧ Sahiden öyle mi?)⟦28⟧⟦29⟧Ne oldu,⟦30⟧ Nick?⟦31⟧Ron'un şirketten veri çaldığı...⟦32⟧Herkes öğrense başı derde girer miydi acaba...?⟦33⟧
 ⟦34⟧
 @@ 24
 ⟦1⟧...Yok,⟦2⟧ sanmıyorum.⟦3⟧Ama daha şimdi girerdi demediniz mi!?⟦4⟧⟦5⟧Hoşuna gitmeyen, işine gelmeyen gerçeklerden kaç...⟦6⟧⟦7⟧ Kurallarımdan biridir.⟦8⟧Havalı laflarla kaçamazsınız!⟦9⟧
 @@ 25
 ⟦1⟧Bay DeLite...⟦2⟧
 Başınız epey derde girerdi bence...⟦3⟧...şirketten veri çaldığınız ortaya çıksaydı.⟦4⟧Ay!⟦5⟧B⟦6⟧-Bay Wright!
-⟦7⟧Kendi müvekkilinizi neden hırpalıyorsunuz!?⟦8⟧Ha...!⟦9⟧Erkekler bakteri kolonisi gibidir.⟦10⟧ Isıttıkça ürerler.⟦11⟧⟦12⟧A⟦13⟧-Aynen öyle!⟦14⟧O zaman ateşi harlamaya devam et,⟦15⟧ küçük avukat amigom!⟦16⟧⟦17⟧K-Küçük avukat amigo mu...?⟦18⟧⟦19⟧Evet,⟦20⟧ hadi bakalım.⟦21⟧ İddianı destekleyecek bir kanıt göster.⟦22⟧Bay DeLite veri çaldığının duyulmasını niye istemesin!?⟦23⟧
+⟦7⟧Kendi müvekkilinizi neden hırpalıyorsunuz!?⟦8⟧Ha...!⟦9⟧Erkekler bakteri kolonisi gibidir.⟦10⟧ Isıttıkça ürerler.⟦11⟧⟦12⟧A⟦13⟧-Aynen öyle!⟦14⟧O zaman ateşi harlamaya devam et,⟦15⟧ küçük avukat amigom!⟦16⟧⟦17⟧K-Küçük avukat amigo mu...?⟦18⟧⟦19⟧Evet,⟦20⟧ hadi bakalım.⟦21⟧ İddianı destekleyecek bir kanıt göster.⟦22⟧Bay DeLite veri çaldığının duyulmasını neden istemesin!?⟦23⟧
 @@ 26
 ⟦1⟧Ha...!⟦2⟧⟦3⟧
 Ne diyorsun,⟦4⟧ Bay Sanık?⟦5⟧...!⟦6⟧...⟦7⟧Sanığı duydun.⟦8⟧(Daha fazla sinir olamam derken adam işi bambaşka bir seviyeye taşıdı...)⟦9⟧⟦10⟧Savunma kendi kendine oynuyormuş meğer.⟦11⟧(Bunu başka türlü söyleyemez miydiniz,⟦12⟧ Sayın Yargıç...?⟦13⟧
 Hatırım için...?)⟦14⟧Neyse,⟦15⟧ ifadeye dönelim.⟦16⟧⟦17⟧
 @@ 27
-⟦1⟧Böyle bir şeyi niye yaptınız?⟦2⟧Dessie'nin hobisi için.⟦3⟧ Niye olacak?⟦4⟧⟦5⟧Para saçmak,⟦6⟧ ha...?⟦7⟧Saçmak değiiiiiil!⟦8⟧⟦9⟧⟦10⟧⟦11⟧Yani Bayan DeLite kocasının
+⟦1⟧Böyle bir şeyi neden yaptınız?⟦2⟧Dessie'nin hobisi için.⟦3⟧ Niye olacak?⟦4⟧⟦5⟧Para saçmak,⟦6⟧ ha...?⟦7⟧Saçmak değiiiiiil!⟦8⟧⟦9⟧⟦10⟧⟦11⟧Yani Bayan DeLite kocasının
 kovulduğunu bilmiyor,⟦12⟧
 öyle mi?⟦13⟧Öyle görünüyor.⟦14⟧Birbirinden böyle sır saklayan çiftlere ne desem bilemiyorum.⟦15⟧(İnanamıyorum.⟦16⟧ Bu dava Maya'yı bile evlilik üstüne düşündürdü...)⟦17⟧Konuyu dağıtmayın lütfen,⟦18⟧ Bay Wright.⟦19⟧
 @@ 28
@@ -172,9 +172,9 @@ soğuk soğuk bakıyor.⟦40⟧Her halükarda bu yeni bilgiyi görmezden gelemey
 ⟦1⟧"Kendinize geldiğinizde"...?⟦2⟧Evet.⟦3⟧ Odanın köşesinde
 baygın yatıyordum.⟦4⟧Saldırgan ne zaman,⟦5⟧ nereye kaçtı, biliyor musunuz...?⟦6⟧M-Maalesef...⟦7⟧ Pek hatırlamıyorum.⟦8⟧⟦9⟧Ha...?⟦10⟧Bana vurdukları anda her şey koptu.⟦11⟧⟦12⟧O sırada kaçmışlardır herhalde...⟦13⟧Ha...!⟦14⟧⟦15⟧
 İşine ne güzel geliyor,⟦16⟧ değil mi?⟦17⟧Gerçekten öyle,⟦18⟧ değil mi,⟦19⟧ Bay Wright?⟦20⟧ Sanki biraz...⟦21⟧
-ezberlemiş gibi.⟦22⟧B-Bana niye söylüyorsunuz ki...⟦23⟧⟦24⟧
+ezberlemiş gibi.⟦22⟧B-Bana neden söylüyorsunuz ki...⟦23⟧⟦24⟧
 @@ 48
-⟦1⟧Niye Mask☆DeMasque kılığına girmiştiniz?⟦2⟧Niye mi...⟦3⟧ Mask☆DeMasque benim de ondan tabii.⟦4⟧⟦5⟧N-Ne diyorsunuz siz!?⟦6⟧⟦7⟧Mask☆DeMasque'ın duruşması yan salonda görülüyor!⟦8⟧Ah...⟦9⟧ D-Doğru ya.⟦10⟧ Neyse,⟦11⟧ o sırada...⟦12⟧⟦13⟧⟦14⟧⟦15⟧...Mask☆DeMasque olduğum için şantaj yapılıyor sanıyordum.⟦16⟧O yüzden ne olur ne olmaz,⟦17⟧ o kılıkla gideyim dedim.⟦18⟧Ah be...⟦19⟧O pelerinle hareket etmek tam bir işkence,⟦20⟧ söyleyeyim...⟦21⟧O yüzden de iş beklediğimden çok daha uzun sürdü.⟦22⟧"Çok daha uzun sürdü" mü...?⟦23⟧⟦24⟧
+⟦1⟧Neden Mask☆DeMasque kılığına girmiştiniz?⟦2⟧Neden mi...⟦3⟧ Mask☆DeMasque benim de ondan tabii.⟦4⟧⟦5⟧N-Ne diyorsunuz siz!?⟦6⟧⟦7⟧Mask☆DeMasque'ın duruşması yan salonda görülüyor!⟦8⟧Ah...⟦9⟧ D-Doğru ya.⟦10⟧ Neyse,⟦11⟧ o sırada...⟦12⟧⟦13⟧⟦14⟧⟦15⟧...Mask☆DeMasque olduğum için şantaj yapılıyor sanıyordum.⟦16⟧O yüzden ne olur ne olmaz,⟦17⟧ o kılıkla gideyim dedim.⟦18⟧Ah be...⟦19⟧O pelerinle hareket etmek tam bir işkence,⟦20⟧ söyleyeyim...⟦21⟧O yüzden de iş beklediğimden çok daha uzun sürdü.⟦22⟧"Çok daha uzun sürdü" mü...?⟦23⟧⟦24⟧
 (Ne işi bu...?)⟦25⟧
 ⟦26⟧
 @@ 49
@@ -190,7 +190,7 @@ Göründüğün kadar aptal değilmişsin!⟦46⟧Bu seferki benzetme epey kapal
 ⟦62⟧Bunu ifadenize mutlaka
 ekleyin!⟦63⟧E⟦64⟧-Peki,⟦65⟧ efendim!⟦66⟧(Eyvah...⟦67⟧ Güneşli yargıcımızda sağanak bekleniyor.)⟦68⟧
 @@ 51
-⟦1⟧Cesedi niye kasaya sakladınız ki?⟦2⟧Şey...⟦3⟧⟦4⟧
+⟦1⟧Cesedi neden kasaya sakladınız ki?⟦2⟧Şey...⟦3⟧⟦4⟧
 Çekmeceye sığmazdı.⟦5⟧Yok,⟦6⟧ onu sormamıştım...⟦7⟧O cesedi görünce kafayı yedim biraz.⟦8⟧⟦9⟧ "Cesedi bulurlarsa benim yaptığımı sanırlar!"⟦10⟧⟦11⟧ dedim.⟦12⟧⟦13⟧Ha...!⟦14⟧⟦15⟧
 Bence senin daha basit bir sebebin vardı.⟦16⟧Çünkü onu sen öldürdün!⟦17⟧⟦18⟧
 Cesedi saklamak için o yüzden 10 dakika uğraştın.⟦19⟧Hmmm...⟦20⟧⟦21⟧
@@ -224,7 +224,7 @@ kanıtlayabilir miyim?)⟦115⟧
 ⟦1⟧Savunma...⟦2⟧ aksini gösteren bir kanıt olmadığını kabul ediyor.⟦3⟧Zile kurbanın kendisi basmış olabilir...⟦4⟧Ha...!⟦5⟧⟦6⟧
 "Olabilir" değil,⟦7⟧ "basmıştır",⟦8⟧ Bay Trite.⟦9⟧Demek ki...⟦10⟧⟦11⟧
 Olay yerinde sadece iki kişi vardı.⟦12⟧Kurban Kane Bullard,⟦13⟧ bir de katili...⟦14⟧
-Bay DeLite.⟦15⟧⟦16⟧Hadi,⟦17⟧ Nick!⟦18⟧"Gerçek katil oradaydı" diyorsan ve kanıtlayamıyorsan...⟦19⟧...bu duruşma bitmiştir!⟦20⟧(Of!⟦21⟧ Yine de bir kanıt göstermem gerekecek galiba...!)⟦22⟧
+Bay DeLite.⟦15⟧⟦16⟧Hadi,⟦17⟧ Nick!⟦18⟧"Gerçek katil oradaydı" diyorsan ve kanıtlayamıyorsan...⟦19⟧...bu duruşma bitmiştir!⟦20⟧(Of!⟦21⟧ Yine de bir kanıt göstermem gerekecek herhalde...!)⟦22⟧
 @@ 54
 ⟦1⟧Savunmanın görüşü şu,⟦2⟧⟦3⟧ Sayın Yargıç!⟦4⟧Bu kanıt, zile kurbanın basmadığını gösteriyor!⟦5⟧
 @@ 55
@@ -236,12 +236,12 @@ zili!⟦11⟧Sahiden mi?⟦12⟧...Belki birazcık.⟦13⟧Bay Wright!⟦14⟧ B
 @@ 56
 ⟦1⟧Aradığınız sapasağlam kanıt bu olmalı!⟦2⟧A-Acil durum zili mi...?⟦3⟧⟦4⟧Üstünde ipucu mu var?⟦5⟧Kesinlikle yok.⟦6⟧Hadi ama...⟦7⟧ Ağzını açmadan önce ne diyeceğini biraz düşün.⟦8⟧⟦9⟧Üstünde hiç ipucu olmaması...⟦10⟧ ipucunun ta kendisi.⟦11⟧⟦12⟧⟦13⟧Bu sefer de ben hiçbir şey anlamadım!⟦14⟧Bu düğmenin üstünde hiç⟦15⟧ parmak izi⟦16⟧ yok.⟦17⟧Düğmeye Bay Bullard basmış olsa...⟦18⟧...üstünde parmak izi kalırdı!⟦19⟧⟦20⟧Fööööööööö!!⟦21⟧R...⟦22⟧ Ron DeLite...⟦23⟧⟦24⟧
 silmiş işte!
-⟦25⟧Niye silsin ki?⟦26⟧⟦27⟧
+⟦25⟧Neden silsin ki?⟦26⟧⟦27⟧
 Her an bir görevli gelebilirdi!⟦28⟧O düğmeye dokundu!⟦29⟧
 Biliyorum, dokundu!⟦30⟧Sanık Bay DeLite⟦31⟧⟦32⟧⟦33⟧ Mask☆DeMasque⟦34⟧ kılığındaydı.⟦35⟧Mask☆DeMasque ise...⟦36⟧
-hep⟦37⟧ eldiven⟦38⟧ takar!⟦39⟧Düğmedeki parmak izini niye silsin ki!?⟦40⟧⟦41⟧⟦42⟧⟦43⟧Sessizlik!⟦44⟧ Sessizlik!⟦45⟧ Sessizlik!⟦46⟧Ha...!⟦47⟧⟦48⟧
+hep⟦37⟧ eldiven⟦38⟧ takar!⟦39⟧Düğmedeki parmak izini neden silsin ki!?⟦40⟧⟦41⟧⟦42⟧⟦43⟧Sessizlik!⟦44⟧ Sessizlik!⟦45⟧ Sessizlik!⟦46⟧Ha...!⟦47⟧⟦48⟧
 Anlaşılan...⟦49⟧yediğim lokma boğazıma dizildi!⟦50⟧Lokmalı kahve kaç numaralı harmandı acaba?⟦51⟧İyi ama gerçek katil olay yerindeyse...⟦52⟧⟦53⟧...acil durum ziline neden bassın?⟦54⟧...⟦55⟧Kendini daha fazla tehlikeye atmadan kaçması gerekmez miydi?⟦56⟧...⟦57⟧......⟦58⟧...⟦59⟧...⟦60⟧...⟦61⟧Ne bu birden çöken tuhaf sessizlik!?⟦62⟧⟦63⟧⟦64⟧Ha...!⟦65⟧⟦66⟧
-Numaraların bitti galiba.⟦67⟧⟦68⟧⟦69⟧Yakalandın,⟦70⟧ Nick!⟦71⟧B-Bir dakika,⟦72⟧ düşüncelerimi toparlayayım...!⟦73⟧
+Numaraların bitti herhalde.⟦67⟧⟦68⟧⟦69⟧Yakalandın,⟦70⟧ Nick!⟦71⟧B-Bir dakika,⟦72⟧ düşüncelerimi toparlayayım...!⟦73⟧
 ⟦74⟧Gerçek suçlu Bay Bullard'ı gece⟦75⟧ 1:00 sularında⟦76⟧ öldürdü.
 ⟦77⟧
 ⟦78⟧Bay DeLite da tam cinayetin üstüne geldi,⟦79⟧ öyle mi?⟦80⟧Katil Bay DeLite'ı bayılttı,⟦81⟧ sonra da zile bastı.⟦82⟧Üstelik zile basılınca

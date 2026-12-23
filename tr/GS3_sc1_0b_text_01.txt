@@ -44,7 +44,7 @@ Hiçbir zaman.)⟦20⟧
 ⟦1⟧
 ⟦2⟧12 Ekim
 Atmey Dedektiflik Bürosu⟦3⟧Dedektiflik bürosu mu bu?⟦4⟧⟦5⟧
-Daha çok ikinci sınıf korku filmi setine benziyor.⟦6⟧M-Merhaba?⟦7⟧ Kimse yok mu...?⟦8⟧⟦9⟧...⟦10⟧Evde kimse yok galiba.⟦11⟧Hıh.⟦12⟧ Boşuna geldik.⟦13⟧Hey,⟦14⟧ buldum!⟦15⟧ Şu çerçeveli resmi hatıra diye götürelim!⟦16⟧Sakın ha,⟦17⟧ Maya!⟦18⟧(Sonra bir daha uğrayalım bari...)⟦19⟧
+Daha çok ikinci sınıf korku filmi setine benziyor.⟦6⟧M-Merhaba?⟦7⟧ Kimse yok mu...?⟦8⟧⟦9⟧...⟦10⟧Evde kimse yok sanırım.⟦11⟧Hıh.⟦12⟧ Boşuna geldik.⟦13⟧Hey,⟦14⟧ buldum!⟦15⟧ Şu çerçeveli resmi hatıra diye götürelim!⟦16⟧Sakın ha,⟦17⟧ Maya!⟦18⟧(Sonra bir daha uğrayalım bari...)⟦19⟧
 @@ 205
 ⟦1⟧Bu masanın üstü baştan başa kimya malzemesi dolu.⟦2⟧Ay,⟦3⟧ kimyaya bayılırım!
 ⟦4⟧Bak Nick,⟦5⟧ eminim bunu bilmiyorsundur...⟦6⟧⟦7⟧⟦8⟧Su, karbonla hidrojenden oluşur!⟦9⟧Hayır,⟦10⟧ hayır,⟦11⟧ hayır.⟦12⟧
@@ -130,7 +130,7 @@ gücü mü var!?⟦12⟧...⟦13⟧Maya,⟦14⟧ onu bana geçen yıl sen verdin
 Psiko-Kilit'i nasıl kırıyorsun?⟦24⟧...Şey,⟦25⟧ sırrı olan
 kişiye⟦26⟧ Magatama'yı⟦27⟧
 gösteriyorsun.⟦28⟧...Süper!⟦29⟧ Bir an önce görmek istiyorum! Hadi!⟦30⟧
-Dene!⟦31⟧⟦32⟧(Eyvah...⟦33⟧ Geleceğin Usta'sı önce sabırlı olmayı öğrenmeli galiba...)⟦34⟧
+Dene!⟦31⟧⟦32⟧(Eyvah...⟦33⟧ Geleceğin Usta'sı önce sabırlı olmayı öğrenmeli sanırım...)⟦34⟧
 @@ 221
 ⟦1⟧Bay Atmey...⟦2⟧ Söylediğinizden fazlasını biliyor olmalısınız.⟦3⟧⟦4⟧Mask DeMasque, Kutsal Urna'yı nasıl çalabildi...?⟦5⟧Bir sırrın sır kalması için sır olarak saklanması gerekir.⟦6⟧⟦7⟧(Luke Atmey dün gece Mask DeMasque'la karşılaşmış olmalı...)⟦8⟧(Ama bunu niye saklasın ki...?)⟦9⟧Nick!⟦10⟧ Hadi!⟦11⟧
 Kıralım şunun Psiko-Kilit'ini!⟦12⟧(...Ne dediğini bildiğini hiç sanmıyorum.)⟦13⟧(Eh,⟦14⟧ epeydir yapmadım ama bir deneyelim...)⟦15⟧⟦16⟧⟦17⟧
@@ -164,7 +164,7 @@ yeterli kanıtım⟦18⟧ yok.)⟦19⟧(O zaman devam etmek tehlikeli.⟦20⟧ A
 @@ 228
 ⟦1⟧Dedektif Atmey.⟦2⟧
 Dün gece hırsızı görmüş
-olmalısınız.⟦3⟧Peki bunu niye saklamaya çalışıyorsunuz!⟦4⟧(Saklıyorsa bir sebebi vardır!)⟦5⟧⟦6⟧(Onun⟦7⟧ umutsuzca saklı
+olmalısınız.⟦3⟧Peki bunu neden saklamaya çalışıyorsunuz!⟦4⟧(Saklıyorsa bir sebebi vardır!)⟦5⟧⟦6⟧(Onun⟦7⟧ umutsuzca saklı
 tutmak istediği⟦8⟧ bir
 sebep...)⟦9⟧(Ve elimde tam da bunu
 kanıtlayacak
@@ -195,7 +195,7 @@ Usta Maya!
 ⟦6⟧Pearly!⟦7⟧İkinizi bir daha göremem sandım!⟦8⟧⟦9⟧...Yani Bay As Dedektif burada değil mi?⟦10⟧Evet,⟦11⟧ ben geldiğimde...
 ⟦12⟧...ortalıkta Allah'ın kulu yoktu.⟦13⟧Bak,⟦14⟧ Nick...⟦15⟧Buraya son gelişimizden beri bir şeyler değişmiş gibi,⟦16⟧ değil mi?⟦17⟧(Şimdi o söyleyince...)⟦18⟧
 @@ 236
-⟦1⟧(Bugünlük araştırma bitti galiba.)⟦2⟧Hi hi hi hi hi...⟦3⟧
+⟦1⟧(Bugünlük araştırma bitti herhalde.)⟦2⟧Hi hi hi hi hi...⟦3⟧
 ⟦4⟧Avukat Efendi...⟦5⟧Sahne kuruldu, bütün taşlar nihayet yerine oturdu.⟦6⟧Artık tek eksik...⟦7⟧ dansın başlaması!⟦8⟧⟦9⟧⟦10⟧(Yeni bir savcı,⟦11⟧ bir As Dedektif, bir de hırsız...⟦12⟧⟦13⟧
 Zor bir duruşma olacak.)⟦14⟧
 
@@ -232,7 +232,7 @@ Adı "⟦39⟧⟦40⟧Godot⟦41⟧".⟦42⟧G⟦43⟧-Godot mu...?⟦44⟧
 @@ 240
 ⟦1⟧Şey...⟦2⟧ Bu "Godot" kim...?
 ⟦3⟧...Bir ruh medyumunun bu ismi duymamış olması normal.⟦4⟧Godot.⟦5⟧ Dengi bu ülkede değil,⟦6⟧ ancak cennette bulunan savcı.⟦7⟧Godot.⟦8⟧ Bir efsane...⟦9⟧ İnsanlar onunla bir kez karşılaşmak umuduyla ömür tüketir.⟦10⟧Savcı Godot...⟦11⟧Ama ülkenin en iyi savcısı Godot değil ki,⟦12⟧ Bay Edgeworth!⟦13⟧⟦14⟧⟦15⟧⟦16⟧Değil mi,⟦17⟧ Nick!?⟦18⟧...Bir ruh medyumunun bundan haberi olmaması normal.⟦19⟧Ama As Savcı Miles Edgeworth şu sıra yurt dışında.⟦20⟧⟦21⟧Ha...?⟦22⟧Hatta Godot'nun bu ülkenin en iyisi olduğunu kabul eden bizzat Bay Edgeworth'tür.⟦23⟧⟦24⟧Siz de aynı fikirde misiniz?⟦25⟧Elbette.⟦26⟧ Hatta ona Savcılığın Luke Atmey'i diyebilirsiniz.⟦27⟧⟦28⟧Eh,⟦29⟧ güzel haber!⟦30⟧
-İddia makamının yarın bir şansı var demek!⟦31⟧Bay Nick,⟦32⟧ bu "Godot" o kadar güçlü mü?⟦33⟧Hmm...⟦34⟧ Böyle birini duymuştum galiba...⟦35⟧Şaşırtıcı değil...⟦36⟧ Kimileri bütün ömrünü onu boş yere bekleyerek geçirir.⟦37⟧
+İddia makamının yarın bir şansı var demek!⟦31⟧Bay Nick,⟦32⟧ bu "Godot" o kadar güçlü mü?⟦33⟧Hmm...⟦34⟧ Böyle birini duymuştum sanırım...⟦35⟧Şaşırtıcı değil...⟦36⟧ Kimileri bütün ömrünü onu boş yere bekleyerek geçirir.⟦37⟧
 @@ 241
 ⟦1⟧Ahmaklık yolunda bir adım attınız.⟦2⟧İdamdan aşağısını hak etmeyen azılı bir suçluyu savunmaya kalkmak--⟦3⟧Hey!⟦4⟧ Bay DeLite'ın sahiden DeMasque olduğu daha kesin değil!⟦5⟧⟦6⟧Hi hi hi hi hi...⟦7⟧
 ⟦8⟧Sevgili hanımefendi...⟦9⟧Devir değişir ama insanlar maalesef değişmez...⟦10⟧⟦11⟧⟦12⟧...Eh.⟦13⟧⟦14⟧

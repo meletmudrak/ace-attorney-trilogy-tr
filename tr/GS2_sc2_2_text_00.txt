@@ -27,7 +27,7 @@ Eleştirmenler "Bu destanı kaçıran 'harakiri' yapsın!"⟦11⟧
 diyor.⟦12⟧Deme ya...⟦13⟧Bahse girerim bu yılki Kahramanların Kahramanı ödülünü başrol alacak!!⟦14⟧⟦15⟧*esner* Hı hı...⟦16⟧...⟦17⟧Tamam, peki...⟦18⟧ Filme gideriz!!⟦19⟧Yaşasın!⟦20⟧
 Davayı çabucak bitirelim de filmi görelim!⟦21⟧
 @@ 6
-⟦1⟧Bir çıkış yolu göremiyorum.⟦2⟧ İki arada bir derede kaldık.⟦3⟧Uçan bir katilin sırrını yarına kadar çözemeyiz...⟦4⟧Düşünüyorum da...⟦5⟧ Katil sahiden uçmuş olabilir mi?⟦6⟧Bir tek Moe öyle diyor,⟦7⟧ değil mi?⟦8⟧ Gördüm diyor.⟦9⟧Doğru...⟦10⟧Moe bunu söylerken çok ciddiydi.⟦11⟧Max'e iftira atıyor olabilir mi?⟦12⟧Öyle olsa "Max'i gördüm" der geçerdi.⟦13⟧ O yeterdi.⟦14⟧⟦15⟧"Uçtu" lafına kimse inanmaz ki.⟦16⟧Ama...⟦17⟧ Ya katil sahiden uçtuysa?⟦18⟧Bunu yapabilecek tek kişi var...⟦19⟧
+⟦1⟧Bir çıkış yolu göremiyorum.⟦2⟧ İki arada bir derede kaldık.⟦3⟧Uçan bir katilin sırrını yarına kadar çözemeyiz...⟦4⟧Düşünüyorum da...⟦5⟧ Katil cidden uçmuş olabilir mi?⟦6⟧Bir tek Moe öyle diyor,⟦7⟧ değil mi?⟦8⟧ Gördüm diyor.⟦9⟧Doğru...⟦10⟧Moe bunu söylerken çok ciddiydi.⟦11⟧Max'e iftira atıyor olabilir mi?⟦12⟧Öyle olsa "Max'i gördüm" der geçerdi.⟦13⟧ O yeterdi.⟦14⟧⟦15⟧"Uçtu" lafına kimse inanmaz ki.⟦16⟧Ama...⟦17⟧ Ya katil sahiden uçtuysa?⟦18⟧Bunu yapabilecek tek kişi var...⟦19⟧
 Max.⟦20⟧(Hiç moral vermiyorsun,⟦21⟧ Maya...)⟦22⟧
 @@ 7
 ⟦1⟧Max'ten herkes nefret ediyor. Ben,⟦2⟧ Trilo,⟦3⟧ Moe...⟦4⟧ Hiçbiri iyi bir laf etmiyor.⟦5⟧⟦6⟧O sihirbaz da kendini pek beğeniyor,⟦7⟧ değil mi?⟦8⟧Hele "herkes sirke beni görmeye geliyor" gibi laflar edince.⟦9⟧Ben'in kafasında şişe bile kırdı.⟦10⟧Ama...⟦11⟧Ama ne?⟦12⟧Ama bu, birine cinayet iftirası atmaya yetmez!!⟦13⟧Hem Ben'in de Moe'nun da kürsüde yalan söylemediği ortaya çıktı.⟦14⟧Belki Ben, Max'in kostümünü giymiş Sirk Müdürü'nü gördü,⟦15⟧ama Moe açıkça Max'i gördüm dedi.⟦16⟧
@@ -79,10 +79,10 @@ Ama...⟦10⟧Ne olur ne olmaz diye otobiyografimi yazacağım.⟦11⟧⟦12⟧O
 ⟦1⟧Bu kadar huysuz olmasa onunla iyi anlaşırdık bence...⟦2⟧⟦3⟧⟦4⟧Evet ama sorun da bu...⟦5⟧ Çok huysuz.⟦6⟧⟦7⟧Bir de o kırbaç...⟦8⟧
 Çok acıtıyor.⟦9⟧
 Çok acıtıyor.⟦10⟧Yine de biraz havalı.⟦11⟧
-Ben de bir kırbaç alabilirim.⟦12⟧Seni bir iki kere kırbaçlasam sana ilaç gibi gelir!⟦13⟧N-Niye ben!?⟦14⟧ N-Ne yaptım ki!?⟦15⟧⟦16⟧⟦17⟧
+Ben de bir kırbaç alabilirim.⟦12⟧Seni bir iki kere kırbaçlasam sana ilaç gibi gelir!⟦13⟧N-Neden ben!?⟦14⟧ N-Ne yaptım ki!?⟦15⟧⟦16⟧⟦17⟧
 @@ 22
 ⟦1⟧Herkes Sirk Müdürü'nü
-severmiş...⟦2⟧Öyle dediler.⟦3⟧Bu kadar sevilen birini kim niye öldürsün?⟦4⟧Cinayetin sebebini hala
+severmiş...⟦2⟧Öyle dediler.⟦3⟧Bu kadar sevilen birini kim neden öldürsün?⟦4⟧Cinayetin sebebini hala
 bilmiyoruz.⟦5⟧(Yarınki duruşmadan önce bir sebep bulsak iyi olur...)⟦6⟧
 @@ 23
 ⟦1⟧Vantrilokluk ilginç bir meslek.⟦2⟧Ustalaşınca eğlencelidir herhalde.⟦3⟧Bir gün ben de denesem!⟦4⟧İşte başlıyorum!⟦5⟧"Merhaba he⟦6⟧-he⟦7⟧-herkes...⟦8⟧
@@ -120,7 +120,7 @@ Uçmanın sırrını bana da
 öğretir misin?⟦16⟧Hmm...⟦17⟧ Kusura bakma,⟦18⟧ tatlım.⟦19⟧Benim o ucuz taklitçilerden farkım, ağzımın sıkı olması.⟦20⟧Kimseye numara öğretmem ama şunu söyleyeyim.⟦21⟧ Sandığından çok daha zor.⟦22⟧⟦23⟧
 @@ 31
 ⟦1⟧Bugün mahkemede düşündüm de...⟦2⟧ Senden bir ricam var.⟦3⟧Sana her şey feda,⟦4⟧ tatlım.⟦5⟧Sirktekilerle arkadaş ol!⟦6⟧ŞAHANE!⟦7⟧ Harika espri!!⟦8⟧
-O beceriksizlerle niye arkadaş olayım?⟦9⟧Ama...!⟦10⟧Ben dünya sahnesinde kazandım!⟦11⟧
+O beceriksizlerle neden arkadaş olayım?⟦9⟧Ama...!⟦10⟧Ben dünya sahnesinde kazandım!⟦11⟧
 Hem de⟦12⟧ Uluslararası Büyük Ödül'ü⟦13⟧!⟦14⟧Uluslararası Büyük Ödül mi?⟦15⟧Sanatçı dediğin gözünü dünya sahnesine diker!⟦16⟧Ama buradakilerde hırsın zerresi yok!⟦17⟧Buna katlanamıyorum!⟦18⟧(Hırs,⟦19⟧ ha...?)⟦20⟧Max'in az önce söylediği bana mantıklı geldi...⟦21⟧
 @@ 32
 ⟦1⟧Aman!⟦2⟧ Tatlılarım Büyük Ödül'ü merak ediyor,⟦3⟧ değil mi?⟦4⟧Ama bu hikayeyi 100 kere anlattım,⟦5⟧ biraz sıkıcı artık.⟦6⟧⟦7⟧Sana bir daha anlattırıyoruz, kusura bakma.⟦8⟧Beni duymadın galiba...⟦9⟧
@@ -165,7 +165,7 @@ Haklısın galiba.⟦14⟧
 Kupanı bir gün görmek isterim.⟦7⟧Ödüllerimden birini görmek istiyorsan kafeteryaya git.⟦8⟧⟦9⟧Kafeteryaya mı?⟦10⟧⟦11⟧
 Sirkteki mi?⟦12⟧Tabii ki.⟦13⟧ Kupa orada değil ama büstüm orada!⟦14⟧⟦15⟧Kafeteryada mı?⟦16⟧ Dün oradaydık.⟦17⟧Nick,⟦18⟧ kafeteryada büst gördün mü?⟦19⟧
 @@ 38
-⟦1⟧Bu notla ilgili bir şey biliyor musun?⟦2⟧Cinayet sabahı kafeteryanın duvarında asılıydı...⟦3⟧⟦4⟧O notu gayet iyi biliyorum.⟦5⟧ Okuyunca kalbim duracak gibi oldu.⟦6⟧⟦7⟧Yüreğin hop mu etti?⟦8⟧Sabah çayımı içerken Sirk Müdürü ve maiyeti içeri girdi.⟦9⟧⟦10⟧Maiyeti mi...?⟦11⟧Maiyet dediğim de...⟦12⟧ Sirk Müdürü'yle tatlı prensesim.⟦13⟧Sirk Müdürü notu okuyunca kıpkırmızı kesildi.⟦14⟧⟦15⟧Birden duvardan söküp frakının⟦16⟧ cebine tıkıştırdı⟦17⟧!⟦18⟧Sahi mi!?⟦19⟧Merak ettim,⟦20⟧ o notta Allah aşkına ne yazıyordu?⟦21⟧...⟦22⟧
+⟦1⟧Bu notla ilgili bir şey biliyor musun?⟦2⟧Cinayet sabahı kafeteryanın duvarında asılıydı...⟦3⟧⟦4⟧O notu gayet iyi biliyorum.⟦5⟧ Okuyunca kalbim duracak gibi oldu.⟦6⟧⟦7⟧Yüreğin hop mu etti?⟦8⟧Sabah çayımı içerken Sirk Müdürü ve maiyeti içeri girdi.⟦9⟧⟦10⟧Maiyeti mi...?⟦11⟧Maiyet dediğim de...⟦12⟧ Sirk Müdürü'yle tatlı prensesim.⟦13⟧Sirk Müdürü notu okuyunca kıpkırmızı kesildi.⟦14⟧⟦15⟧Birden duvardan söküp frakının⟦16⟧ cebine tıkıştırdı⟦17⟧!⟦18⟧Cidden mi!?⟦19⟧Merak ettim,⟦20⟧ o notta Allah aşkına ne yazıyordu?⟦21⟧...⟦22⟧
 ⟦23⟧Bakalım...⟦24⟧Hı hı...⟦25⟧Ah, tatlılarımın keyfini kaçırmayayım!⟦26⟧ Gidin kendiniz öğrenin!⟦27⟧Bir yerlerde bulursunuz, eminim.⟦28⟧Tatlı prensesime de sorabilirsiniz.⟦29⟧
 @@ 39
 ⟦1⟧Peki ya bu?⟦2⟧Şahane!⟦3⟧! Bunu senin için imzalayayım mı?⟦4⟧(*iç çeker*)⟦5⟧
@@ -271,7 +271,7 @@ Küçük bir hata.⟦35⟧Dışarıdaki maymuna bir ders verecektim...⟦36⟧Am
 ⟦1⟧Sirk Müdürü'ne çok yazık oldu.⟦2⟧Babama mı?⟦3⟧Onu herkes severmiş,⟦4⟧ değil mi?⟦5⟧ Çok iyi biriymiş.⟦6⟧Öyleydi!!⟦7⟧
 ⟦8⟧Babamı çooook seviyorum!⟦9⟧(Söylemesi ayıp ama pek de üzgün durmuyor...)⟦10⟧⟦11⟧O yüzden çok yalnızım.⟦12⟧Onu bir süre göremeyeceğim ya...⟦13⟧Bir süre mi?⟦14⟧Evet.⟦15⟧Leon öldüğünde babamla konuşmuştum,⟦16⟧ bana dedi ki...⟦17⟧⟦18⟧"Ölen herkes⟦19⟧⟦20⟧ gökte bir yıldız⟦21⟧ olur."⟦22⟧Y⟦23⟧-Yıldız mı?⟦24⟧Yani babam gökyüzünden bana bakıyor.⟦25⟧O yüzden geceyi çok seviyorum.⟦26⟧ Gidenlerin hepsini görebiliyorum.⟦27⟧("Ölen herkes gökte bir yıldız olur."⟦28⟧ Çok tatlı...)⟦29⟧⟦30⟧(Ama Maya buna hayatta inanmaz, bahse girerim...)⟦31⟧Ne demek "Maya buna hayatta inanmaz"!?⟦32⟧Sence bir gün ...⟦33⟧ ben de yıldız olur muyum?⟦34⟧⟦35⟧Tabii ki!⟦36⟧Sahi mi?⟦37⟧Evet...⟦38⟧
 Olursun.⟦39⟧
-Galiba...⟦40⟧Yukarıda herkesin keyfi yerinde, içime öyle doğuyor!⟦41⟧(Regina iyi mi acaba...)⟦42⟧
+Sanırım...⟦40⟧Yukarıda herkesin keyfi yerinde, içime öyle doğuyor!⟦41⟧(Regina iyi mi acaba...)⟦42⟧
 @@ 57
 ⟦1⟧Baştan alırsak ...⟦2⟧ Money'ye niye ders vermek istedin?⟦3⟧⟦4⟧Çünkü o bir pislik!⟦5⟧Benim için çok değerli bir
 şeyi aldı...⟦6⟧Çok değerli bir şey mi?⟦7⟧ Parlak bir şeydir, değil mi?⟦8⟧Şey...⟦9⟧ Aslında...⟦10⟧
@@ -314,7 +314,7 @@ Kafeteryadaki mi?⟦7⟧Değil mi?⟦8⟧
 Orada görmüştüm.⟦9⟧(Hmm...⟦10⟧ Demek kafeteryanın karabiberiymiş...)⟦11⟧Ben karabiberi pek sevmem.⟦12⟧⟦13⟧
 @@ 64
 ⟦1⟧Regina,⟦2⟧ bunu daha önce gördün mü?⟦3⟧Şey...⟦4⟧
-Bunun ne olduğunu biliyorum.⟦5⟧S-⟦6⟧Sahi mi!?⟦7⟧Bir süre⟦8⟧⟦9⟧ cebimdeydi⟦10⟧.⟦11⟧C-Cebinde miydi!?⟦12⟧ Bu kağıt parçası...⟦13⟧ senin cebinde miydi!?⟦14⟧⟦15⟧⟦16⟧⟦17⟧Hmm...⟦18⟧ Kahvaltıdan önce fark ettim galiba.⟦19⟧Kahvaltı saati mi?⟦20⟧Evet.⟦21⟧ Sabahları Acro'nun kahvaltısını hep ben götürürüm.⟦22⟧Odasının çöpünü de o sırada çıkarırım.⟦23⟧Sonra kafeteryaya gidip kendim kahvaltı ederim...⟦24⟧Kağıdı o zaman mı fark ettin?⟦25⟧Evet.⟦26⟧⟦27⟧
+Bunun ne olduğunu biliyorum.⟦5⟧S-⟦6⟧Cidden mi!?⟦7⟧Bir süre⟦8⟧⟦9⟧ cebimdeydi⟦10⟧.⟦11⟧C-Cebinde miydi!?⟦12⟧ Bu kağıt parçası...⟦13⟧ senin cebinde miydi!?⟦14⟧⟦15⟧⟦16⟧⟦17⟧Hmm...⟦18⟧ Kahvaltıdan önce fark ettim galiba.⟦19⟧Kahvaltı saati mi?⟦20⟧Evet.⟦21⟧ Sabahları Acro'nun kahvaltısını hep ben götürürüm.⟦22⟧Odasının çöpünü de o sırada çıkarırım.⟦23⟧Sonra kafeteryaya gidip kendim kahvaltı ederim...⟦24⟧Kağıdı o zaman mı fark ettin?⟦25⟧Evet.⟦26⟧⟦27⟧
 Ama ben katil değilim ki,⟦28⟧yanlışlıkla benim cebime girmiştir dedim.⟦29⟧Peki sonra...?⟦30⟧Kaybeden kişi zor durumda kalmasın diye de...⟦31⟧⟦32⟧Onu kafeteryanın ilan panosuna asmadın,⟦33⟧ değil mi?⟦34⟧⟦35⟧Astım!⟦36⟧ Oraya yapıştırdım.⟦37⟧
 ⟦38⟧Nereden bildin...?⟦39⟧Hmm...⟦40⟧⟦41⟧
 (Demek notu Regina asmış!)⟦42⟧Bu ne zaman oldu?⟦43⟧Şey...⟦44⟧
@@ -351,7 +351,7 @@ mi?⟦10⟧(Dur...⟦11⟧ Soruyu soran bizdik...)⟦12⟧
 Sen ruh medyumu musun?⟦3⟧Evet!⟦4⟧
 Ama daha öğreniyorum.⟦5⟧Çok eğlencelidir herhalde!⟦6⟧Bence sen de bizimle sirkte çalış!⟦7⟧Ha?⟦8⟧⟦9⟧
 Medyum olarak mı?⟦10⟧Evet!⟦11⟧
-Herkes sana bayılır!⟦12⟧Sahi mi!?⟦13⟧⟦14⟧
+Herkes sana bayılır!⟦12⟧Cidden mi!?⟦13⟧⟦14⟧
 Bana bayılırlarmış!⟦15⟧(Bence kibarlıktan diyor.)⟦16⟧
 @@ 72
 ⟦1⟧Vay!⟦2⟧

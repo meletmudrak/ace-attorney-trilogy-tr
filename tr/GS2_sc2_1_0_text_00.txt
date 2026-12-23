@@ -59,7 +59,7 @@ Moe,⟦6⟧ vantrilok
 Ben...⟦7⟧Bir de sanık Maximillion Galactica'yla kurban,⟦8⟧ yani Sirk Müdürü.⟦9⟧⟦10⟧⟦11⟧⟦12⟧Ha,⟦13⟧ az kalsın unutuyordum...⟦14⟧
 Kaplan Regent da oradaydı.⟦15⟧Peki ya sirkin maymunu?⟦16⟧⟦17⟧Dün ben çalışırken kol saatimi kaptı götürdü.⟦18⟧⟦19⟧Dedektif,⟦20⟧ saatinin tutanağını duruşmadan SONRA tutarsın!⟦21⟧
 @@ 21
-⟦1⟧Provadan sonra herkes nereye gitti...?⟦2⟧⟦3⟧Regina, Regent'la oynuyordu.⟦4⟧ Moe yorulmuş, odasına dönmüş...⟦5⟧Vantrilok Ben kendi dünyasına dalıp ön kapıya gitmiş...⟦6⟧Sirk Müdürü'yle Max özel konuşmak için Müdür'ün odasına geçmiş.⟦7⟧Özel konuşmak mı?⟦8⟧ Çok şüpheli...⟦9⟧⟦10⟧⟦11⟧Ne konuştuklarını biliyor musun?⟦12⟧Max'in maaşını konuşuyorlarmış galiba...⟦13⟧(Aslında Max Regina'yı istiyordu!)⟦14⟧⟦15⟧
+⟦1⟧Provadan sonra herkes nereye gitti...?⟦2⟧⟦3⟧Regina, Regent'la oynuyordu.⟦4⟧ Moe yorulmuş, odasına dönmüş...⟦5⟧Vantrilok Ben kendi dünyasına dalıp ön kapıya gitmiş...⟦6⟧Sirk Müdürü'yle Max özel konuşmak için Müdür'ün odasına geçmiş.⟦7⟧Özel konuşmak mı?⟦8⟧ Çok şüpheli...⟦9⟧⟦10⟧⟦11⟧Ne konuştuklarını biliyor musun?⟦12⟧Max'in maaşını konuşuyorlarmış herhalde...⟦13⟧(Aslında Max Regina'yı istiyordu!)⟦14⟧⟦15⟧
 @@ 22
 ⟦1⟧Saat 22:15'te olanları biraz daha ayrıntılı anlatır mısın?⟦2⟧Şey...⟦3⟧ Tamam...⟦4⟧⟦5⟧
 Olur,⟦6⟧ dostum.⟦7⟧Bize her şeyi anlatan bir görgü tanığımız var.⟦8⟧AAAH!!⟦9⟧Bu tamamen gereksiz.⟦10⟧
@@ -78,7 +78,7 @@ Kaydı'na eklendi.⟦2⟧
 @@ 26
 ⟦1⟧Bu kutu...⟦2⟧ 9 kilo kadar gelir,⟦3⟧ değil mi?⟦4⟧O kadar vardır.⟦5⟧
 Her yeri demir kaplı.⟦6⟧Demir kaplı mı?⟦7⟧
-Niye acaba?⟦8⟧Bence sırf daha ağır olsun diye...⟦9⟧Ayy!!⟦10⟧Tahminlerini kendine sakla,⟦11⟧ Dedektif.⟦12⟧Bildiğin o azıcık şeyi söyle, yeter!⟦13⟧Ö⟦14⟧-Özür dilerim...⟦15⟧Kısacası,⟦16⟧ kutu çok ağır.⟦17⟧Şimdi oldu.⟦18⟧
+Neden acaba?⟦8⟧Bence sırf daha ağır olsun diye...⟦9⟧Ayy!!⟦10⟧Tahminlerini kendine sakla,⟦11⟧ Dedektif.⟦12⟧Bildiğin o azıcık şeyi söyle, yeter!⟦13⟧Ö⟦14⟧-Özür dilerim...⟦15⟧Kısacası,⟦16⟧ kutu çok ağır.⟦17⟧Şimdi oldu.⟦18⟧
 Devam edin,⟦19⟧ Dedektif.⟦20⟧
 @@ 27
 ⟦1⟧Kutu kilitliydi demiştin.⟦2⟧
@@ -106,7 +106,7 @@ Sana bir şarkı hediye edeyim.⟦12⟧⟦13⟧*Ehm*...⟦14⟧ Mi mi mi mi mi!�
 Ne heyecanlı, ne cesur...⟦17⟧
 Suçlu mu, suçsuz mu...⟦18⟧Karar veren, etek giymiş bir hakim!!⟦19⟧
 ...Ee,⟦20⟧ nasıl buldun?⟦21⟧...⟦22⟧...⟦23⟧Ritmi iyiydi...⟦24⟧Yalnız sözleri...⟦25⟧
-biraz zayıf diyelim.⟦26⟧⟦27⟧T-Trilo!⟦28⟧ Yargıca hakaret edilmez!!⟦29⟧⟦30⟧Kes sesini!⟦31⟧ Şu burnuna bak.⟦32⟧ İnsan bir düzelttirir!!⟦33⟧O kadar çirkin ki bir yumruk atasım var,⟦34⟧ belki şişince düzelir.⟦35⟧Bu burunla asla A sınıfı yıldız olamazsın, haberin olsun.⟦36⟧Ünlüler ağzına geleni söylemeyi seviyor galiba.⟦37⟧Ne oluyor burada!?⟦38⟧
+biraz zayıf diyelim.⟦26⟧⟦27⟧T-Trilo!⟦28⟧ Yargıca hakaret edilmez!!⟦29⟧⟦30⟧Kes sesini!⟦31⟧ Şu burnuna bak.⟦32⟧ İnsan bir düzelttirir!!⟦33⟧O kadar çirkin ki bir yumruk atasım var,⟦34⟧ belki şişince düzelir.⟦35⟧Bu burunla asla A sınıfı yıldız olamazsın, haberin olsun.⟦36⟧Ünlüler ağzına geleni söylemeyi seviyor herhalde.⟦37⟧Ne oluyor burada!?⟦38⟧
 Sessizlik!⟦39⟧ Sessizlik!⟦40⟧ Tanığın kim olduğunu bilmek istiyorum!!⟦41⟧Şey...⟦42⟧ Beni merak etmeyin, efendim.⟦43⟧
 Ben sözü Trilo'ya bırakırım.⟦44⟧⟦45⟧Sizi merak ettiğim yok...⟦46⟧
 Ben doğru dürüst ifade alabilecek miyim, onu merak ediyorum!⟦47⟧AAAH!!⟦48⟧Bu tanığı çözmeye kalkarsan bir yere varamazsın!⟦49⟧ Devam edelim!⟦50⟧
@@ -131,13 +131,13 @@ Savcılıkta üstünüze yok.⟦110⟧ Tebrikler.⟦111⟧Malumu ilan ettin, sa�
 ⟦1⟧Sonra polis geldi, sihirbaz bozuntusunu götürdü.⟦2⟧
 @@ 44
 ⟦1⟧Hmm...⟦2⟧ Trilo'nun Max'i suçlamak için gizli bir sebebi olabilir mi?⟦3⟧⟦4⟧Max'le aralarında Regina yüzünden fena bir aşk üçgeni var ya.⟦5⟧⟦6⟧Max onun kafasına da bu yüzden vurdu herhalde.⟦7⟧Nick...⟦8⟧ Kafasına vurduğu kişi Ben değil miydi?⟦9⟧Şey...⟦10⟧ Evet...⟦11⟧
-Galiba...⟦12⟧⟦13⟧
+Sanırım...⟦12⟧⟦13⟧
 Kafam karıştı!⟦14⟧
 @@ 45
 ⟦1⟧Palyaço...⟦2⟧⟦3⟧
 Moe mu?⟦4⟧O moruktan bahsediyorum tabii.⟦5⟧ O kadar acınası ki katlanamıyorum!⟦6⟧⟦7⟧Biraz çalışınca makyajı her yere akıyor...⟦8⟧Prova bittiğinde ölüp gidecekti neredeyse...⟦9⟧⟦10⟧Zavallı adam...⟦11⟧Mecburen Ben onu odasına götürdü.⟦12⟧⟦13⟧Ezikler yarışında o adam açık ara birinci!⟦14⟧⟦15⟧Hmm...⟦16⟧ Sonra ne oldu?⟦17⟧
 @@ 46
-⟦1⟧Niye meydanın girişi?
+⟦1⟧Neden meydanın girişi?
 ⟦2⟧Düşünmek için, ne sandın!⟦3⟧O gece dışarısı çok soğuktu...⟦4⟧ Hele o kadar karla...⟦5⟧Lojmanda, sıcacık odanızda düşünseydiniz ya?⟦6⟧Bay Phoenix Wright.⟦7⟧ Düşünme işini tanığa bırak.⟦8⟧(Ama ben iyi düşünürüm!⟦9⟧
 En azından öğretmenlerim öyle derdi...)⟦10⟧
 @@ 47
@@ -178,7 +178,7 @@ gördünüz?⟦2⟧Off,⟦3⟧ ne ısrarcısın!⟦4⟧
 @@ 57
 ⟦1⟧Polis olay yerine kaç gibi geldi?⟦2⟧Hmm ...⟦3⟧ Galiba...⟦4⟧ Hey,⟦5⟧⟦6⟧ saat kaçtı!?⟦7⟧⟦8⟧Ha!?⟦9⟧ Şey...⟦10⟧ Galiba...⟦11⟧ 22:30'u biraz geçiyordu...⟦12⟧ Galiba...⟦13⟧Prova 22:00'de bitti, o zamana kadar hep orada mıydınız?⟦14⟧Ben...⟦15⟧ Ben...⟦16⟧ Ben...⟦17⟧
 Öyle galiba...⟦18⟧Hava çok soğuk değil miydi?⟦19⟧
-O soğukta öylece dışarıda mı durdunuz!⟦20⟧Şey...⟦21⟧ Doğrusu...⟦22⟧⟦23⟧Kes sesini,⟦24⟧ koca burunlu aptal!⟦25⟧ Niye ona gereğinden fazlasını anlatıyorsun!?⟦26⟧O havada dışarıda durmamızın nesi inanılmaz?⟦27⟧Şey,⟦28⟧ belki birini bekliyordunuz?⟦29⟧B-B-B-B-NE!?⟦30⟧ BİRİNİ BEKLİYORDUK DİYEN Mİ OLDU!?⟦31⟧⟦32⟧⟦33⟧⟦34⟧⟦35⟧Bay Phoenix Wright!⟦36⟧
+O soğukta öylece dışarıda mı durdunuz!⟦20⟧Şey...⟦21⟧ Doğrusu...⟦22⟧⟦23⟧Kes sesini,⟦24⟧ koca burunlu aptal!⟦25⟧ Neden ona gereğinden fazlasını anlatıyorsun!?⟦26⟧O havada dışarıda durmamızın nesi inanılmaz?⟦27⟧Şey,⟦28⟧ belki birini bekliyordunuz?⟦29⟧B-B-B-B-NE!?⟦30⟧ BİRİNİ BEKLİYORDUK DİYEN Mİ OLDU!?⟦31⟧⟦32⟧⟦33⟧⟦34⟧⟦35⟧Bay Phoenix Wright!⟦36⟧
 Kafadan attığın teorileri kendine sakla!⟦37⟧Ama tanık şimdiden bocalıyor!⟦38⟧ Bir şey yakaladım!⟦39⟧⟦40⟧⟦41⟧Hmm...⟦42⟧ Bay Wright!⟦43⟧Sizce tanık o soğukta kimi bekliyordu?⟦44⟧
 @@ 59
 ⟦1⟧O soğukta dışarıda bekliyorsa bu tek bir kişi içindir...⟦2⟧⟦3⟧⟦4⟧Sadece o kişi için!⟦5⟧
@@ -187,7 +187,7 @@ Bana böyle bir şey soramazsın...⟦18⟧O gece kimi beklediğimden sana ne!�
 Kukla biraz odun kafalı ama haklı.⟦26⟧⟦27⟧Ee...⟦28⟧
 @@ 61
 ⟦1⟧Sizce polis olay yerine kaçta geldi?⟦2⟧Kaçta gelirse gelsin, bir şey değişmez...⟦3⟧22:30'dan biraz sonra...⟦4⟧
-Adım gibi eminim!⟦5⟧(Bu konuda yalan söylemiyor galiba...)⟦6⟧
+Adım gibi eminim!⟦5⟧(Bu konuda yalan söylemiyor herhalde...)⟦6⟧
 @@ 62
 ⟦1⟧Pekala!⟦2⟧Tanığın o gece orada olmasının bir sebebi vardı!⟦3⟧Bütün o süre boyunca Regina'yı bekledi!⟦4⟧Üstelik...⟦5⟧Önünden başka biri geçse bile⟦6⟧dönüp ikinci kere bakmazdı!⟦7⟧⟦8⟧⟦9⟧⟦10⟧AHHHH!!⟦11⟧Bu çok mantıklı.⟦12⟧Sen ne dedin!?⟦13⟧Tanık sanığı olay yerinde gördü!!⟦14⟧Ama ölüme giden kurbanı yolda görmedi!⟦15⟧⟦16⟧Bunu kabul ediyorsanız şunu da kabul etmelisiniz...⟦17⟧⟦18⟧Max'ten başka birinin geçtiğini de fark etmemiş olabilir!⟦19⟧AHHH!!⟦20⟧Tanığın o hayvan terbiyecisini beklediğine dair hiçbir kanıt yok!⟦21⟧⟦22⟧⟦23⟧Ii...⟦24⟧
 Ii...⟦25⟧Yakalandım galiba...⟦26⟧Tamam!⟦27⟧ Tamam!⟦28⟧
@@ -236,7 +236,7 @@ Amma ödleksin!⟦4⟧
 ⟦1⟧Yüzük kimin cebindeydi?⟦2⟧Benim cebimdeydi tabii!⟦3⟧
 Ne salak soru!!⟦4⟧Şaka mı bu!⟦5⟧⟦6⟧
 Ben böyle bir şeyi beceremez miyim sanıyorsun!?⟦7⟧Ü⟦8⟧-Ben ü⟦9⟧-üz⟦10⟧-üzgünüm...⟦11⟧
-G⟦12⟧-G⟦13⟧-Sahiden...⟦14⟧Sen niye özür diliyorsun!!⟦15⟧ Özür dilemesi gereken o!!⟦16⟧(Sahi mi?)⟦17⟧
+G⟦12⟧-G⟦13⟧-Sahiden...⟦14⟧Sen neden özür diliyorsun!!⟦15⟧ Özür dilemesi gereken o!!⟦16⟧(Sahi mi?)⟦17⟧
 @@ 82
 ⟦1⟧Yani yüzüğü vermek için mi lojmana gittiniz?⟦2⟧Aynen öyle!⟦3⟧Provada kaç kere vermeye çalıştım,⟦4⟧ sayısını unuttum ama...⟦5⟧O kendini beğenmiş züppe
 hep araya girdi!⟦6⟧Kendini beğenmiş züppe mi!?⟦7⟧
@@ -336,7 +336,7 @@ Dur bir düşüneyim.........⟦14⟧...AYY!!⟦15⟧ Ben hesaptan hiç anlamam!
 ⟦1⟧(Adamın gösterisine laf etmek biraz ayıp olur...)⟦2⟧Bence de...⟦3⟧ Galiba işlerin gerçekten hep "Wright'ında" gidiyor! (İng. right: haklı)⟦4⟧Sonunda anladın demek, sevindim.⟦5⟧Çapraz sorguya devam edin lütfen!⟦6⟧
 @@ 101
 ⟦1⟧Bu size biraz garip
-gelmiyor mu?⟦2⟧Nasıl yani?⟦3⟧Max'ten bu kadar nefret ediyorsanız ona niye selam verdiniz?⟦4⟧⟦5⟧⟦6⟧Bana biraz garip geldi.⟦7⟧Garip olan ne varmış?⟦8⟧Kesinlikle!⟦9⟧ İş arkadaşına kibar davranmanın nesi garip?⟦10⟧Şey...⟦11⟧ Sıradan bir iş arkadaşı olsa anlardım...⟦12⟧AHH!!⟦13⟧
+gelmiyor mu?⟦2⟧Nasıl yani?⟦3⟧Max'ten bu kadar nefret ediyorsanız ona neden selam verdiniz?⟦4⟧⟦5⟧⟦6⟧Bana biraz garip geldi.⟦7⟧Garip olan ne varmış?⟦8⟧Kesinlikle!⟦9⟧ İş arkadaşına kibar davranmanın nesi garip?⟦10⟧Şey...⟦11⟧ Sıradan bir iş arkadaşı olsa anlardım...⟦12⟧AHH!!⟦13⟧
 Acıdı!!⟦14⟧Bir dahaki sefere ağzını açmadan önce kanıt bulmayı dene!⟦15⟧Bu dünyada kanıt her şeydir!⟦16⟧ Bunu ilkokulda öğretiyorlar!!⟦17⟧⟦18⟧⟦19⟧⟦20⟧(Trilo'nun Max'e güzel bir laf etmesi için hiçbir sebep yok...)⟦21⟧(Ama bunu nasıl kanıtlayacağım?)⟦22⟧Bu dünyada blöf her şeydir!⟦23⟧ ...⟦24⟧ Ama bunu sen zaten biliyorsun!!⟦25⟧⟦26⟧⟦27⟧Bir deneyeyim bari...⟦28⟧Tanık ifadesine devam etsin.⟦29⟧
 @@ 102
 ⟦1⟧Kusura bakma ama gösterindeki Ben kısmı biraz bayatlamış!⟦2⟧⟦3⟧İşin ustası görse eminim şöyle derdi...⟦4⟧⟦5⟧AHHH!!⟦6⟧Kendini usta diye yutturmaya çalışmıyorsun,⟦7⟧ değil mi?⟦8⟧Hemen havalara girme,⟦9⟧ Bay Phoenix Wright!⟦10⟧Bunu!⟦11⟧⟦12⟧
@@ -350,4 +350,4 @@ AHHHHHH!⟦19⟧ BU⟦20⟧ ACIDI!!⟦21⟧Bu onun aklını başına getirir!⟦
 Hadi hep beraber!⟦7⟧⟦8⟧"SİLİNDİR ŞAPKA!⟦9⟧
 ⟦10⟧PELERİN!⟦11⟧
 ⟦12⟧BEYAZ GÜLLER!"⟦13⟧Çok teşekkürler!⟦14⟧Maya...⟦15⟧
-Sen niye katılıyorsun!?⟦16⟧Ama...⟦17⟧ Herkesle birlikte bağırmak çok eğlenceli!!⟦18⟧
+Sen neden katılıyorsun!?⟦16⟧Ama...⟦17⟧ Herkesle birlikte bağırmak çok eğlenceli!!⟦18⟧

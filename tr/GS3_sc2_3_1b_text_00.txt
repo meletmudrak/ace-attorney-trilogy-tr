@@ -9,7 +9,7 @@ Yok yok.⟦70⟧Sen...⟦71⟧ Sen yanıldın,⟦72⟧ di mi?⟦73⟧ Başka bir
 ⟦78⟧Biz burada insanların hayatına karar veriyoruz,⟦79⟧ Trite!⟦80⟧⟦81⟧Nrrrgh...⟦82⟧...⟦83⟧
 ⟦84⟧Bay Godot haklı.⟦85⟧Sayın Yargıç!?⟦86⟧Kendi adıma ben ikna oldum.⟦87⟧⟦88⟧O avukat, şu an karşımda duran tanıktı!⟦89⟧
 Ancak...⟦90⟧Bu mahkemenin yargıcı benim!⟦91⟧ Kararı veren benim.⟦92⟧Benim konumumdaki biri, kanıtı olmayan bir hatırayla karar veremez.⟦93⟧Hayıı⟦94⟧ııır⟦95⟧ııı!⟦96⟧Savunmanın başka kanıtı yoksa tanığı serbest bırakıyorum.⟦97⟧⟦98⟧Bay Tigre'nin durumu şüpheli,⟦99⟧ orası kesin ama bu yetmez!⟦100⟧Ama buraya kadar geldik!⟦101⟧⟦102⟧Glen Elg'in kılığına girdi diyorsunuz.⟦103⟧ Sizin kılığınıza girdi diyorsunuz.⟦104⟧Ama bunların hiçbiri cinayet suçlamasına yetmez.⟦105⟧Kurbanın kahvesini tanığın zehirlediğine dair en ufak bir kanıtınız yok!⟦106⟧⟦107⟧⟦108⟧⟦109⟧Nnaaaa⟦110⟧aaaaaa⟦111⟧aargh!⟦112⟧...⟦113⟧
-⟦114⟧Ha!⟦115⟧...!⟦116⟧Yazık oldu sana,⟦117⟧ Wright.⟦118⟧Kaplan'a bulaşma,⟦119⟧⟦120⟧ yoksa paramparça olursun,⟦121⟧ çaktın mı!?⟦122⟧(Bütün yaptığımız onu biraz kovalamak oldu.)⟦123⟧(Ama ağzından kaçırmasına ramak kalmıştı!)⟦124⟧Ha...!⟦125⟧Bir fincan daha içmeme gerek kalmadı galiba.⟦126⟧(Bir kanıtım daha olsaydı...)⟦127⟧(Bir kanıt daha olsa Maggey'yi belki kurtarırdım!)⟦128⟧Bu tanığın çapraz
+⟦114⟧Ha!⟦115⟧...!⟦116⟧Yazık oldu sana,⟦117⟧ Wright.⟦118⟧Kaplan'a bulaşma,⟦119⟧⟦120⟧ yoksa paramparça olursun,⟦121⟧ çaktın mı!?⟦122⟧(Bütün yaptığımız onu biraz kovalamak oldu.)⟦123⟧(Ama ağzından kaçırmasına ramak kalmıştı!)⟦124⟧Ha...!⟦125⟧Bir fincan daha içmeme gerek kalmadı herhalde.⟦126⟧(Bir kanıtım daha olsaydı...)⟦127⟧(Bir kanıt daha olsa Maggey'yi belki kurtarırdım!)⟦128⟧Bu tanığın çapraz
 sorgusu bitmiştir.⟦129⟧
 Gidebilirsiniz,⟦130⟧ Bay Tigre!⟦131⟧
 ⟦132⟧...Sayın Yargıç,⟦133⟧ efendim...⟦134⟧Duruuuuuu⟦135⟧uuuun!⟦136⟧D⟦137⟧-Dedektif!⟦138⟧Dedektif⟦139⟧ Gumshoe!⟦140⟧Geciktim, kusura bakma,⟦141⟧ dostum!⟦142⟧⟦143⟧
@@ -77,7 +77,7 @@ sahteydi.)⟦30⟧(O zaman⟦31⟧ biraz sahte kanıt da⟦32⟧ tam yerinde olu
 
 ⟦7⟧
 @@ 7
-⟦1⟧(Kanıt tek başına bir işe yaramıyor.)⟦2⟧(Balıklama dalmaktan başka çarem yok galiba...)⟦3⟧D-Dur bir dakika,⟦4⟧ Nick!⟦5⟧⟦6⟧Aromaterapi yağının artık kimseye faydası yok!⟦7⟧⟦8⟧
+⟦1⟧(Kanıt tek başına bir işe yaramıyor.)⟦2⟧(Balıklama dalmaktan başka çarem yok sanırım...)⟦3⟧D-Dur bir dakika,⟦4⟧ Nick!⟦5⟧⟦6⟧Aromaterapi yağının artık kimseye faydası yok!⟦7⟧⟦8⟧
 @@ 8
 ⟦1⟧Bay Wright!⟦2⟧Bu saatten sonra tahmin yürütmenize izin vereceğimi sanıyorsanız yanılıyorsunuz!⟦3⟧⟦4⟧(Eyvah.⟦5⟧ Bir daha düşünsem iyi olacak.)⟦6⟧(Kaplan kazandığını sanıyor, bundan yararlanmalıyım...)⟦7⟧(...ve onu bir⟦8⟧ tuzağa⟦9⟧
 çekmeliyim!)
@@ -115,16 +115,16 @@ Duruşma bitmiştir!⟦171⟧
 Bölge Mahkemesi
 1 Numaralı Sanık Bekleme Odası⟦3⟧Bay Wright!⟦4⟧⟦5⟧
 N-N-Ne...⟦6⟧⟦7⟧⟦8⟧Ne diyeceğimi bilemiyorum!⟦9⟧⟦10⟧
-Çok teşekkür ederim,⟦11⟧ efendim!⟦12⟧Tebrikler,⟦13⟧ Maggey!⟦14⟧Bir ay önce Bay Wright beni o kadar belaya sokunca çok kızmıştım.⟦15⟧Ama artık onu affedebilirim galiba!⟦16⟧Hey!⟦17⟧ O ben değildim,⟦18⟧ Maggey!⟦19⟧
+Çok teşekkür ederim,⟦11⟧ efendim!⟦12⟧Tebrikler,⟦13⟧ Maggey!⟦14⟧Bir ay önce Bay Wright beni o kadar belaya sokunca çok kızmıştım.⟦15⟧Ama artık onu affedebilirim sanırım!⟦16⟧Hey!⟦17⟧ O ben değildim,⟦18⟧ Maggey!⟦19⟧
 Kaplan'dı.⟦20⟧Bak,⟦21⟧ Nick!⟦22⟧⟦23⟧
 Kapıda!⟦24⟧(Dedektif Gumshoe!)⟦25⟧Şey.⟦26⟧ Ben kaçayım o zaman.⟦27⟧ Görüşürüz,⟦28⟧ dostum.⟦29⟧B⟦30⟧-Bekle!⟦31⟧...
-⟦32⟧...⟦33⟧Dedektif Gumshoe...⟦34⟧Ha,⟦35⟧ bu arada.⟦36⟧ Tebrikler,⟦37⟧ Maggey!⟦38⟧Teşekkürler...⟦39⟧...⟦40⟧...⟦41⟧S-Suçsuz olduğunu baştan beri biliyordum.⟦42⟧⟦43⟧...⟦44⟧O zaman ifadenizde niye
+⟦32⟧...⟦33⟧Dedektif Gumshoe...⟦34⟧Ha,⟦35⟧ bu arada.⟦36⟧ Tebrikler,⟦37⟧ Maggey!⟦38⟧Teşekkürler...⟦39⟧...⟦40⟧...⟦41⟧S-Suçsuz olduğunu baştan beri biliyordum.⟦42⟧⟦43⟧...⟦44⟧O zaman ifadenizde neden
 öyle demediniz?⟦45⟧Ha?⟦46⟧ Aa...⟦47⟧ Şey...⟦48⟧
 ⟦49⟧Ben...⟦50⟧...⟦51⟧Neyse,⟦52⟧ ben kaçayım artık.⟦53⟧ Görüşürüz.⟦54⟧Dur,⟦55⟧ Dedektif!⟦56⟧⟦57⟧
 (Kaçıp gitti!)⟦58⟧Maggey!⟦59⟧ Ona niye bu kadar sert davranıyorsun?⟦60⟧Senin için canını dişine taktı!
 ⟦61⟧İlaç şişesini onun sayesinde bulduk...⟦62⟧O bir işe bile yaramadı!
 ⟦63⟧Ama...⟦64⟧Bay Wright onu çok zekice kullandı, o yüzden işe yaradı.⟦65⟧Dedektif Gumshoe ise boşuna
-dönüp durdu.⟦66⟧(Zavallı adam...)⟦67⟧Onu affetmeye hâlâ hazır değil galiba.⟦68⟧Onun için iki güzel laf etsene,⟦69⟧ Nick.⟦70⟧(Evet,⟦71⟧ Maya haklı.⟦72⟧
+dönüp durdu.⟦66⟧(Zavallı adam...)⟦67⟧Onu affetmeye hâlâ hazır değil sanırım.⟦68⟧Onun için iki güzel laf etsene,⟦69⟧ Nick.⟦70⟧(Evet,⟦71⟧ Maya haklı.⟦72⟧
 Gumshoe'ya yardım edeyim.⟦73⟧
 Belli ki ihtiyacı var.)⟦74⟧Iı,⟦75⟧ Maggey...⟦76⟧Dedektif Gumshoe baştan beri senin için çok endişelendi,⟦77⟧ biliyor musun?⟦78⟧Buna ben de inanmak istedim,⟦79⟧ efendim.
 ⟦80⟧Ama duruşmanın o ilk

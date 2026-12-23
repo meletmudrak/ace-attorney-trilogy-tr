@@ -109,7 +109,7 @@ geliyor gibiydi?⟦2⟧Gölden diye düşünüyorum.⟦3⟧Emin misiniz?⟦4⟧E
 @@ 17
 ⟦1⟧Teknede biri var mıydı?⟦2⟧Epey uzaktaydı...⟦3⟧ Net
 göremedim...⟦4⟧Ama orada iki adam vardı
-galiba, hıhı.⟦5⟧Ama net göremediniz!⟦6⟧Hıhı...⟦7⟧ o zaman için.⟦8⟧(O zaman için...?)⟦9⟧
+herhalde, hıhı.⟦5⟧Ama net göremediniz!⟦6⟧Hıhı...⟦7⟧ o zaman için.⟦8⟧(O zaman için...?)⟦9⟧
 @@ 18
 ⟦1⟧Yani toplam ⟦2⟧iki silah sesi⟦3⟧
 duydunuz?⟦4⟧Hıhı.⟦5⟧(Lotta da dünkü ifadesinde
@@ -293,7 +293,7 @@ bir tekne görmedim.⟦2⟧
 duyduktan sonra eve gittim.⟦2⟧
 @@ 33
 ⟦1⟧Ee, Nick?⟦2⟧Hmm...⟦3⟧Epey belirsiz bir
-ifadeydi, değil mi?⟦4⟧Çelişkileri aramaya başlasam iyi olur galiba.⟦5⟧Üzgünüm...⟦6⟧Keşke daha fazla
+ifadeydi, değil mi?⟦4⟧Çelişkileri aramaya başlasam iyi olur sanırım.⟦5⟧Üzgünüm...⟦6⟧Keşke daha fazla
 yardımcı olabilsem.⟦7⟧ Keşke ablamı
 çağırabilsem...⟦8⟧
 @@ 34
@@ -304,7 +304,7 @@ saat kaçtı?⟦7⟧Şey, ⟦8⟧saat 11:00'den sonra⟦9⟧
 tekneyle çıktım.⟦10⟧O saatte herkes geceyi
 bitirip evine gitmişti.⟦11⟧Ben de ortalık
 boşalana kadar
-bekledim, yani.⟦12⟧Peki bu kadar geç bir saatte niye tekneyle dışarıdaydınız...?⟦13⟧
+bekledim, yani.⟦12⟧Peki bu kadar geç bir saatte neden tekneyle dışarıdaydınız...?⟦13⟧
 @@ 35
 ⟦1⟧"Bir şey arıyordum" mu...?⟦2⟧Şey, evet.⟦3⟧Bay Butz, tam olarak
 ne arıyordunuz?⟦4⟧Tanığın ne aradığı
@@ -562,7 +562,7 @@ Kanıtınızı gösterin!⟦14⟧
 Lotta Hart otomatik
 kamerasıyla çekti.⟦3⟧Fotoğraftaki zaman damgası
 "24 Aralık, 23:50" yazıyor.⟦4⟧Ha?⟦5⟧Hmm?⟦6⟧Ama bu resimde gölün
-üzerinde hiçbir şey yok.⟦7⟧Sayın Yargıç.⟦8⟧Asıl mesele, bu fotoğrafta niye hiçbir şey olmadığı değil.⟦9⟧Bu fotoğrafın niye var olduğu!⟦10⟧Nasıl yani?⟦11⟧Sayın Yargıç...⟦12⟧Bu fotoğraf otomatik bir
+üzerinde hiçbir şey yok.⟦7⟧Sayın Yargıç.⟦8⟧Asıl mesele, bu fotoğrafta neden hiçbir şey olmadığı değil.⟦9⟧Bu fotoğrafın neden var olduğu!⟦10⟧Nasıl yani?⟦11⟧Sayın Yargıç...⟦12⟧Bu fotoğraf otomatik bir
 kamerayla çekildi.⟦13⟧O kamera,
 ⟦14⟧yüksek seslere⟦15⟧ tepki verecek
 şekilde ayarlıydı!⟦16⟧Ahah!⟦17⟧Doğru!⟦18⟧Gölde ⟦19⟧yüksek bir ses⟦20⟧ duyuldu,
@@ -635,7 +635,7 @@ Bay Wright!⟦5⟧
 Lotta Hart otomatik
 kamerasıyla çekti.⟦3⟧Fotoğraftaki zaman damgası
 "24 Aralık, 23:50" yazıyor.⟦4⟧Öyle mi?⟦5⟧Hmm?⟦6⟧Ama bu resimde gölün
-üzerinde hiçbir şey yok.⟦7⟧Sayın Yargıç.⟦8⟧Asıl mesele, bu fotoğrafta niye hiçbir şey olmadığı değil.⟦9⟧Bu fotoğrafın niye var olduğu!⟦10⟧Nasıl yani?⟦11⟧Sayın Yargıç...⟦12⟧Bu fotoğraf otomatik bir
+üzerinde hiçbir şey yok.⟦7⟧Sayın Yargıç.⟦8⟧Asıl mesele, bu fotoğrafta neden hiçbir şey olmadığı değil.⟦9⟧Bu fotoğrafın neden var olduğu!⟦10⟧Nasıl yani?⟦11⟧Sayın Yargıç...⟦12⟧Bu fotoğraf otomatik bir
 kamerayla çekildi.⟦13⟧O kamera,
 ⟦14⟧yüksek seslere⟦15⟧ tepki verecek
 şekilde ayarlıydı!⟦16⟧Aha⟦17⟧!⟦18⟧Doğru!⟦19⟧Gölde ⟦20⟧yüksek bir ses⟦21⟧ duyuldu,
@@ -719,7 +719,7 @@ kabul etti.⟦11⟧Şey, doğru, Sayın Yargıç.⟦12⟧
 ⟦4⟧katil⟦5⟧di!⟦6⟧Katil, 23:50'de Robert
 Hammond'ı öldürdükten sonra...⟦7⟧Bay Hammond kılığına girip
 Edgeworth'la buluştu!⟦8⟧N... Ne!?⟦9⟧
-⟦10⟧Ciddi misiniz?⟦11⟧Evet.⟦12⟧ Edgeworth o gece niye göle gittiğini söylemiyor.⟦13⟧Ama bir önsezim var.⟦14⟧O gece Robert Hammond,
+⟦10⟧Ciddi misiniz?⟦11⟧Evet.⟦12⟧ Edgeworth o gece neden göle gittiğini söylemiyor.⟦13⟧Ama bir önsezim var.⟦14⟧O gece Robert Hammond,
 Edgeworth'u göle çağırdı.⟦15⟧Edgeworth, Robert Hammond'ın
 yüzünü pek iyi
 tanımıyordu.⟦16⟧Bu yüzden katil Hammond'ın
@@ -765,7 +765,7 @@ bilmiyorum.⟦3⟧S-Siz bilmiyor musunuz!?⟦4⟧⟦5⟧⟦6⟧Pöh!⟦7⟧ ⟦8
 bekçisi, o yaşlı adam!⟦15⟧23:50'de Robert Hammond'ı
 öldüren oydu.⟦16⟧Tekne dükkânının
 bekçisi mi!?⟦17⟧N-Nerede yaptı bunu!?⟦18⟧⟦19⟧O sırada gölde hiç
-tekne yoktu!⟦20⟧Birini vurmak için niye göle kadar açılsın ki?⟦21⟧Önerebilir miyim...
+tekne yoktu!⟦20⟧Birini vurmak için neden göle kadar açılsın ki?⟦21⟧Önerebilir miyim...
 ⟦22⟧Bu cinayetin gerçek mekanı⟦23⟧
 bir ⟦24⟧tekne değildi⟦25⟧!⟦26⟧Ne!?⟦27⟧O-o halde,⟦28⟧ nerede işlendi bu cinayet!?⟦29⟧⟦30⟧⟦31⟧
 @@ 90

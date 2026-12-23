@@ -28,7 +28,7 @@ bunu yapabilirim...)⟦130⟧Anladın mı!?⟦131⟧ O yüzden ne yap et, duruş
 Bay Edgeworth'le bunu başarırsınız!⟦143⟧Yani!⟦144⟧Sen de bize inan!⟦145⟧⟦146⟧
 Biz de senin gibi elimizden geleni yapacağız!⟦147⟧⟦148⟧Tamam!⟦149⟧⟦150⟧
 Sağ ol,⟦151⟧ Gumshoe!⟦152⟧...*⟦153⟧bip*...⟦154⟧...Hey,⟦155⟧ Phoenix.⟦156⟧Şimdi anladın,⟦157⟧ değil mi?⟦158⟧Sende parayla satın alınamayacak bir şey var.⟦159⟧
-Dostluk.⟦160⟧Dünyanın en güçlü silahı, sende de bol bol var.⟦161⟧...⟦162⟧Evet!⟦163⟧(Sona geldik galiba...)⟦164⟧(Duruşmayı uzatabildiğim kadar uzatmalıyım!⟦165⟧ Gumshoe başaracak,⟦166⟧ biliyorum!)⟦167⟧
+Dostluk.⟦160⟧Dünyanın en güçlü silahı, sende de bol bol var.⟦161⟧...⟦162⟧Evet!⟦163⟧(Sona geldik sanırım...)⟦164⟧(Duruşmayı uzatabildiğim kadar uzatmalıyım!⟦165⟧ Gumshoe başaracak,⟦166⟧ biliyorum!)⟦167⟧
 @@ 10
 ⟦1⟧
 ⟦2⟧23 Mart, 10:00
@@ -44,7 +44,7 @@ Ama ben pek öyle matah biri değilim.⟦80⟧⟦81⟧Cinayet gecesi sanığın 
 (Bunu ...⟦89⟧ Bunu bilmiyordum...)⟦90⟧Şey,⟦91⟧ ama aslında...⟦92⟧gittiğimde Matt'le görüşemedim...⟦93⟧Siz sadece sorulana cevap verin.⟦94⟧Bay Engarde'ın odasına gittiğinizde ne oldu,⟦95⟧ bize anlatın lütfen.⟦96⟧P⟦97⟧-Peki⟦98⟧...⟦99⟧ Tabii...⟦100⟧
 
 ⟦101⟧-- Matt'in Odasına Ziyaret --⟦102⟧Ödül töreninden sonra tek başıma Matt'in odasına gittim.⟦103⟧⟦104⟧Matt odasının önündeydi,⟦105⟧ hâlâ Nikel Samuray kostümü üstündeydi.⟦106⟧Biriyle konuşuyordu.⟦107⟧
-İlk başta komi sandım.⟦108⟧⟦109⟧Onlara biraz baktım,⟦110⟧ sonra vazgeçip geri döndüm.⟦111⟧O gece misafirlerim vardı,⟦112⟧ onları bekletemezdim.⟦113⟧Hmm ...⟦114⟧ Bay Powers'ın ifadesinde bir tuhaflık yok.⟦115⟧(Komiyle konuşması da büyütülecek bir şey değil...)⟦116⟧Bay Engarde'ın konuştuğu kişi sıradan bir komiyse tabii...⟦117⟧N-Ne demek istiyorsunuz?⟦118⟧⟦119⟧Eh,⟦120⟧ Bay Wright.⟦121⟧ Çapraz sorguya başlayın bakalım.⟦122⟧Yine zor durumdayız galiba.⟦123⟧Ha?⟦124⟧Bu bir tuzak.⟦125⟧ Kokusunu almıyor musun,⟦126⟧ Phoenix?⟦127⟧Ama daha fazlasını öğrenmek için içine dalmaktan başka çaremiz yok,⟦128⟧ değil mi?⟦129⟧⟦130⟧
+İlk başta komi sandım.⟦108⟧⟦109⟧Onlara biraz baktım,⟦110⟧ sonra vazgeçip geri döndüm.⟦111⟧O gece misafirlerim vardı,⟦112⟧ onları bekletemezdim.⟦113⟧Hmm ...⟦114⟧ Bay Powers'ın ifadesinde bir tuhaflık yok.⟦115⟧(Komiyle konuşması da büyütülecek bir şey değil...)⟦116⟧Bay Engarde'ın konuştuğu kişi sıradan bir komiyse tabii...⟦117⟧N-Ne demek istiyorsunuz?⟦118⟧⟦119⟧Eh,⟦120⟧ Bay Wright.⟦121⟧ Çapraz sorguya başlayın bakalım.⟦122⟧Yine zor durumdayız sanırım.⟦123⟧Ha?⟦124⟧Bu bir tuzak.⟦125⟧ Kokusunu almıyor musun,⟦126⟧ Phoenix?⟦127⟧Ama daha fazlasını öğrenmek için içine dalmaktan başka çaremiz yok,⟦128⟧ değil mi?⟦129⟧⟦130⟧
 
 ⟦131⟧-- Matt'in Odasına Ziyaret --⟦132⟧
 @@ 11
@@ -67,7 +67,7 @@ sandım.⟦2⟧
 ⟦2⟧
 @@ 23
 ⟦1⟧Sanığın odasına mı?⟦2⟧⟦3⟧
-Niye gittiniz?⟦4⟧Eh,⟦5⟧ akıl hocasıyım ya,⟦6⟧ abisi gibi yani,⟦7⟧ tebrik edeyim dedim...⟦8⟧...⟦9⟧...⟦10⟧N-Ne oldu?⟦11⟧ Neden durdunuz?⟦12⟧⟦13⟧B⟦14⟧-B⟦15⟧-Bay Wright!⟦16⟧Ne⟦17⟧-Ne⟦18⟧-Ne oldu?⟦19⟧Siz ...⟦20⟧ Beni köşeye sıkıştıracaksınız,⟦21⟧ değil mi?⟦22⟧Ha?⟦23⟧Ben ...⟦24⟧ Biliyorum,⟦25⟧ fakir,⟦26⟧ parası az bir aksiyon yıldızıyım ama...⟦27⟧⟦28⟧Ama ...⟦29⟧ Ben ...⟦30⟧⟦31⟧
+Neden gittiniz?⟦4⟧Eh,⟦5⟧ akıl hocasıyım ya,⟦6⟧ abisi gibi yani,⟦7⟧ tebrik edeyim dedim...⟦8⟧...⟦9⟧...⟦10⟧N-Ne oldu?⟦11⟧ Neden durdunuz?⟦12⟧⟦13⟧B⟦14⟧-B⟦15⟧-Bay Wright!⟦16⟧Ne⟦17⟧-Ne⟦18⟧-Ne oldu?⟦19⟧Siz ...⟦20⟧ Beni köşeye sıkıştıracaksınız,⟦21⟧ değil mi?⟦22⟧Ha?⟦23⟧Ben ...⟦24⟧ Biliyorum,⟦25⟧ fakir,⟦26⟧ parası az bir aksiyon yıldızıyım ama...⟦27⟧⟦28⟧Ama ...⟦29⟧ Ben ...⟦30⟧⟦31⟧
 Ben katil değilim!⟦32⟧Şey,⟦33⟧ kimse öyle demedi,⟦34⟧ Bay Powers.⟦35⟧Hayır,⟦36⟧ n'olur!⟦37⟧ Beni kandırmayın!⟦38⟧Siz ne zaman o avukatlık işini yapsanız tanık birden kötü adam oluveriyor...⟦39⟧⟦40⟧("Ne zaman"...?)⟦41⟧...Tanık.⟦42⟧Ben savunmayla sonra bizzat konuşurum.⟦43⟧Siz şimdilik ifadenize devam edin lütfen.⟦44⟧⟦45⟧Ö⟦46⟧-Özür dilerim...⟦47⟧Sanığın odasına gittiniz.⟦48⟧ Sonra?⟦49⟧⟦50⟧(Hey,⟦51⟧ bir dakika!⟦52⟧
 Ben ne ara kötü adam oldum??)⟦53⟧
 @@ 24
@@ -75,15 +75,15 @@ Ben ne ara kötü adam oldum??)⟦53⟧
 O sırada Nikel Samuray
 maskesi takmıyordu.⟦5⟧(O zaman karıştırmış olamaz...)⟦6⟧⟦7⟧Ve?⟦8⟧Sanık kendi odasının önünde ne yapıyordu?⟦9⟧⟦10⟧
 @@ 25
-⟦1⟧"İlk başta" mı?⟦2⟧ Nasıl yani?⟦3⟧Eh,⟦4⟧ komi üniforması gibi bir şey giymişti, elindeki tepside meyve suyu vardı.⟦5⟧...Bana sıradan bir komi gibi geldi.⟦6⟧Ii,⟦7⟧ evet,⟦8⟧ ama...⟦9⟧Bana normal bir komi gibi gelmedi.⟦10⟧Peki neden?⟦11⟧Şey ...⟦12⟧ Niye öyle gelmişti,⟦13⟧ Bay Wright?⟦14⟧⟦15⟧B-Ben nereden bileyim!?⟦16⟧⟦17⟧Özür dilerim,⟦18⟧ şu an hatırlayamadım.⟦19⟧
-...Özür dilerim.⟦20⟧(Sabredip beklemem lazım galiba...)⟦21⟧
+⟦1⟧"İlk başta" mı?⟦2⟧ Nasıl yani?⟦3⟧Eh,⟦4⟧ komi üniforması gibi bir şey giymişti, elindeki tepside meyve suyu vardı.⟦5⟧...Bana sıradan bir komi gibi geldi.⟦6⟧Ii,⟦7⟧ evet,⟦8⟧ ama...⟦9⟧Bana normal bir komi gibi gelmedi.⟦10⟧Peki neden?⟦11⟧Şey ...⟦12⟧ Neden öyle gelmişti,⟦13⟧ Bay Wright?⟦14⟧⟦15⟧B-Ben nereden bileyim!?⟦16⟧⟦17⟧Özür dilerim,⟦18⟧ şu an hatırlayamadım.⟦19⟧
+...Özür dilerim.⟦20⟧(Sabredip beklemem lazım sanırım...)⟦21⟧
 @@ 26
 ⟦1⟧Komiyle sanığı birlikte gördünüz,⟦2⟧ doğru mu?⟦3⟧⟦4⟧⟦5⟧Evet.⟦6⟧ Komi tebrik etmeye gelmişti sadece.⟦7⟧Onlara bakarken tuhaf bir şey gördünüz mü?⟦8⟧⟦9⟧⟦10⟧Şey ...⟦11⟧ Aslında bir tuhaflık hissettim.⟦12⟧⟦13⟧Herhalde Matt ...⟦14⟧ komiye bahşiş verdiği için.⟦15⟧⟦16⟧⟦17⟧Bahşiş mi?⟦18⟧⟦19⟧
 (Ama gayet normal bir şey bu...)⟦20⟧Onlara ne kadar baktınız?⟦21⟧⟦22⟧Ah,⟦23⟧ bir iki dakikadan fazla değildir.⟦24⟧⟦25⟧
 @@ 27
 ⟦1⟧Bu "misafirleriniz" kimdi?⟦2⟧Sizdiniz tabii.⟦3⟧ Siz,⟦4⟧ Maya, bir de küçük Pearl.⟦5⟧Sizi davet edip de ortadan kaybolsam çok ayıp olurdu...⟦6⟧⟦7⟧O yüzden Matt'i koridorda görünce hemen yerime döndüm.⟦8⟧(Taştan su çıkarmak gibi bu ...⟦9⟧ Daha fazla zorlamanın anlamı yok galiba...)⟦10⟧
 @@ 28
-⟦1⟧"İlk başta" mı?⟦2⟧ Nasıl yani?⟦3⟧Bana normal bir komi gibi gelmedi.⟦4⟧Peki neden?⟦5⟧Şey ...⟦6⟧ Niye öyle gelmişti,⟦7⟧ Bay Wright?⟦8⟧⟦9⟧B-Ben nereden bileyim!?⟦10⟧⟦11⟧⟦12⟧
+⟦1⟧"İlk başta" mı?⟦2⟧ Nasıl yani?⟦3⟧Bana normal bir komi gibi gelmedi.⟦4⟧Peki neden?⟦5⟧Şey ...⟦6⟧ Neden öyle gelmişti,⟦7⟧ Bay Wright?⟦8⟧⟦9⟧B-Ben nereden bileyim!?⟦10⟧⟦11⟧⟦12⟧
 (...Hey,⟦13⟧ bir saniye...)⟦14⟧Sahi,⟦15⟧ Bay Powers,⟦16⟧ daha demin şöyle dediniz:⟦17⟧⟦18⟧Şey ...⟦19⟧ Aslında bir tuhaflık hissettim.⟦20⟧⟦21⟧Herhalde Matt ...⟦22⟧ komiye bahşiş verdiği için.⟦23⟧⟦24⟧⟦25⟧Yani size asıl "tuhaf" gelen, bahşiş vermesi olabilir mi?⟦26⟧...⟦27⟧AH!⟦28⟧
 Evet!⟦29⟧ Buydu!⟦30⟧
 İşinizi biliyorsunuz!⟦31⟧Hmm ...⟦32⟧⟦33⟧
@@ -109,7 +109,7 @@ Ona "bahşiş" denmez,⟦28⟧ Sayın Yargıç!⟦29⟧Hmm...⟦30⟧(Yargıç b
 ⟦1⟧(Buna itiraz edemem.)⟦2⟧(Kim çıkıp da bir tomar para gayet normal diyebilir ki...?)⟦3⟧⟦4⟧
 @@ 34
 ⟦1⟧Hmm,⟦2⟧ yani o para bahşiş değildiyse...⟦3⟧Neydi peki?⟦4⟧Ödeme⟦5⟧,⟦6⟧ Sayın Yargıç.⟦7⟧...!⟦8⟧Ödeme mi...?⟦9⟧Belli değil mi?⟦10⟧ Bay Juan⟦11⟧ Corrida cinayetinin⟦12⟧ ödemesi.⟦13⟧O zaman ...⟦14⟧ Tanığın gördüğü komi...⟦15⟧⟦16⟧Evet,⟦17⟧ suikastçıydı.⟦18⟧D-Durun bakalım!⟦19⟧ Bay Edgeworth,⟦20⟧⟦21⟧ bunun kanıtı yok ...⟦22⟧ değil mi?⟦23⟧⟦24⟧Ben hiç kanıtsız konuştum mu,⟦25⟧ Sayın Yargıç?⟦26⟧Elimde Shelly de Killer'ın olay yerinde bıraktığı kart var.⟦27⟧⟦28⟧Shelly...⟦29⟧ de Killer...⟦30⟧Polisin özel ekibinin yıllardır peşinde olduğu adam.⟦31⟧Tanığın gördüğü kişi işte bu suikastçı,⟦32⟧ Shelly de Killer!⟦33⟧S-⟦34⟧Sahi mi!?⟦35⟧...?⟦36⟧
-⟦37⟧Ne oldu,⟦38⟧ Bay Powers?⟦39⟧Yok bir şey.⟦40⟧ Kafamda bir şey "tık" etti,⟦41⟧ galiba bir şeyi çözdüm!⟦42⟧Ya?⟦43⟧Aslında o komiyi o gece bir daha gördüm!⟦44⟧⟦45⟧NEEEE!?⟦46⟧Bay Powers!⟦47⟧ Lütfen ifade verin!⟦48⟧
+⟦37⟧Ne oldu,⟦38⟧ Bay Powers?⟦39⟧Yok bir şey.⟦40⟧ Kafamda bir şey "tık" etti,⟦41⟧ herhalde bir şeyi çözdüm!⟦42⟧Ya?⟦43⟧Aslında o komiyi o gece bir daha gördüm!⟦44⟧⟦45⟧NEEEE!?⟦46⟧Bay Powers!⟦47⟧ Lütfen ifade verin!⟦48⟧
 Ne gördünüz, anlatın!⟦49⟧Peki efendim!⟦50⟧ Hemen!⟦51⟧⟦52⟧
 
 ⟦53⟧-- İkinci Görüşme --⟦54⟧Bu sefer tuvalete gitmek için koridordaydım!⟦55⟧⟦56⟧Tam o sırada demin gördüğüm komi odadan çıktı!⟦57⟧"Oda" derken Juan Corrida'nın odasını diyorum tabii!⟦58⟧⟦59⟧⟦60⟧Şimdi düşününce o komi biraz eğreti duruyordu sanki!⟦61⟧⟦62⟧Evet!⟦63⟧ Demek ki suikastçı oydu!⟦64⟧ Eminim!⟦65⟧Yani...⟦66⟧Çok teşekkür ederiz.⟦67⟧
@@ -156,7 +156,7 @@ Elinin boş olması için hiçbir sebep yoktur.⟦9⟧⟦10⟧Sayın Yargıç!�
 ⟦1⟧Hemen hüküm vermeyin!⟦2⟧Ah,⟦3⟧ ama Powers ailesinde bu adettir.⟦4⟧"Herkesi hırsız bil" deriz.⟦5⟧(Eh,⟦6⟧ hırsız da suikastçı da sinsi sinsi dolaşır ne de olsa...)⟦7⟧Mesele o değil,⟦8⟧ Phoenix.
 ⟦9⟧
 @@ 54
-⟦1⟧Yani eli boş diye mi şüpheli?⟦2⟧Evet,⟦3⟧ çok şüpheli.⟦4⟧Yani o komiyi ilk gördüğümde⟦5⟧⟦6⟧elinde bir tepsi vardı!⟦7⟧Üstünde de bir⟦8⟧ şişe meyve suyu⟦9⟧, bir de⟦10⟧ şarap kadehi⟦11⟧ duruyordu!⟦12⟧Meyve suyu mu ...?⟦13⟧ Ne suyuydu?⟦14⟧⟦15⟧⟦16⟧Şey,⟦17⟧ domates suyuydu, neredeyse eminim...⟦18⟧Niye eli boş çıktığını açıklayan bir şey,⟦19⟧bir kanıt bulursak bunu şimdilik atlatırız bence.⟦20⟧⟦21⟧Kanıt,⟦22⟧ ha?⟦23⟧
+⟦1⟧Yani eli boş diye mi şüpheli?⟦2⟧Evet,⟦3⟧ çok şüpheli.⟦4⟧Yani o komiyi ilk gördüğümde⟦5⟧⟦6⟧elinde bir tepsi vardı!⟦7⟧Üstünde de bir⟦8⟧ şişe meyve suyu⟦9⟧, bir de⟦10⟧ şarap kadehi⟦11⟧ duruyordu!⟦12⟧Meyve suyu mu ...?⟦13⟧ Ne suyuydu?⟦14⟧⟦15⟧⟦16⟧Şey,⟦17⟧ domates suyuydu, neredeyse eminim...⟦18⟧Neden eli boş çıktığını açıklayan bir şey,⟦19⟧bir kanıt bulursak bunu şimdilik atlatırız bence.⟦20⟧⟦21⟧Kanıt,⟦22⟧ ha?⟦23⟧
 ⟦24⟧(İş yine Mahkeme Kaydı'na
 düştü!)⟦25⟧
 @@ 55
@@ -203,7 +203,7 @@ Ben bir tek onu merak ediyorum.⟦21⟧
 @@ 67
 ⟦1⟧Dedim ki,⟦2⟧ "Durun!"⟦3⟧Ii⟦4⟧...⟦5⟧ Peki.⟦6⟧Hah, şöyle!⟦7⟧⟦8⟧
 *öhöm*⟦9⟧Bu ne biçim ifade!?⟦10⟧
-Biraz açın,⟦11⟧ bize daha fazla ayrıntı verin!⟦12⟧Ha,⟦13⟧ ii...⟦14⟧ Peki...⟦15⟧(Hmm,⟦16⟧ ona her seferinde tek bir soru sorsam daha iyi galiba...)⟦17⟧
+Biraz açın,⟦11⟧ bize daha fazla ayrıntı verin!⟦12⟧Ha,⟦13⟧ ii...⟦14⟧ Peki...⟦15⟧(Hmm,⟦16⟧ ona her seferinde tek bir soru sorsam daha iyi sanırım...)⟦17⟧
 
 ⟦18⟧
 @@ 68

@@ -125,7 +125,7 @@ gerisindeydi.⟦9⟧Bu yıl nihayet ona yetişmişti,⟦10⟧ son kapışmaya ha
 Ödül'ü kaybetti...⟦13⟧Çok yazık...⟦14⟧
 Kaybedince morali epey bozulmuştur.⟦15⟧...⟦16⟧
 @@ 34
-⟦1⟧Bir saniye!⟦2⟧Bay Engarde, Bay Corrida'dan daha popülerdi!⟦3⟧Şey,⟦4⟧ evet,⟦5⟧ galiba ama...⟦6⟧⟦7⟧Yani sanığın gözünde kurban rakip bile değildi!⟦8⟧⟦9⟧Onu öldürmek için hiçbir sebebi yoktu!⟦10⟧Hmm...⟦11⟧
+⟦1⟧Bir saniye!⟦2⟧Bay Engarde, Bay Corrida'dan daha popülerdi!⟦3⟧Şey,⟦4⟧ evet,⟦5⟧ herhalde ama...⟦6⟧⟦7⟧Yani sanığın gözünde kurban rakip bile değildi!⟦8⟧⟦9⟧Onu öldürmek için hiçbir sebebi yoktu!⟦10⟧Hmm...⟦11⟧
 ⟦12⟧Evet,⟦13⟧ tamamen katılıyorum.⟦14⟧Ee,⟦15⟧ Dedektif?⟦16⟧Şey,⟦17⟧ öyle değil...⟦18⟧
 Yani...⟦19⟧Öyle bakarsan,⟦20⟧ evet,⟦21⟧ sanığın sebebi yok...⟦22⟧Dedektif.⟦23⟧ Neden kovulduğunuzu anlamaya başladım.⟦24⟧Ha!?⟦25⟧ Ha-Hayır! Siz de mi,⟦26⟧ Bay Edgeworth,⟦27⟧ efendim!⟦28⟧
 Bu...⟦29⟧Emeklilik görüşmenizi iple çekiyorum.⟦30⟧H-H-H⟦31⟧-HAYIIIIIIIIIIIR!⟦32⟧Hadi,⟦33⟧ hadi,⟦34⟧ Dedektif.⟦35⟧
@@ -275,7 +275,7 @@ O...?⟦12⟧...⟦13⟧⟦14⟧
 Ah!⟦15⟧ Çok korkuyorum!⟦16⟧ Adını söyleyemem!⟦17⟧(Of,⟦18⟧ keşke şimdi Franziska'nın kırbacı elimde olsaydı...)⟦19⟧Eh,⟦20⟧ söyleyeyim bari,⟦21⟧ çok yaramaz bir çocuktu zaten.⟦22⟧
 @@ 60
 ⟦1⟧Müvekkilimi mi gördünüz!?⟦2⟧⟦3⟧
-Emin misiniz!?⟦4⟧Eveeet!⟦5⟧Sahi mi?⟦6⟧Sinir bozucu velet!⟦7⟧
+Emin misiniz!?⟦4⟧Eveeet!⟦5⟧Gerçekten mi?⟦6⟧Sinir bozucu velet!⟦7⟧
 Gördüm diyorsam görmüşümdür!⟦8⟧⟦9⟧(Bunu daha önce de yaşamıştım sanki...)⟦10⟧⟦11⟧(Geçen yılki gibi olmasın diye biraz daha kurcalayayım...)⟦12⟧⟦13⟧
 
 ⟦14⟧
@@ -285,7 +285,7 @@ yüzünü daha ayrıntılı anlatın!⟦2⟧Yüzünü sana anlatmama ne gerek va
 yanı parlıyor,⟦13⟧
 canım.⟦14⟧...⟦15⟧⟦16⟧
 Bu haftaki poster mi...?⟦17⟧
-Siz niye...⟦18⟧ Yani!⟦19⟧Bu haftaki sayı umurumda değil!⟦20⟧ O gece ne gördüyseniz onu anlatın!⟦21⟧Ne!?⟦22⟧ Engarde'ın yüzü her yerde aynı yüz,⟦23⟧ seni sümüklü!⟦24⟧⟦25⟧
+Siz neden...⟦18⟧ Yani!⟦19⟧Bu haftaki sayı umurumda değil!⟦20⟧ O gece ne gördüyseniz onu anlatın!⟦21⟧Ne!?⟦22⟧ Engarde'ın yüzü her yerde aynı yüz,⟦23⟧ seni sümüklü!⟦24⟧⟦25⟧
 @@ 62
 ⟦1⟧Gördüğünüz adamın elinde ne vardı?⟦2⟧Hangi elinde?⟦3⟧ Sağında mı, solunda mı?⟦4⟧Şey...⟦5⟧Al işte,⟦6⟧ iş iyice karıştı.
 ⟦7⟧Böyle muğlak soruya cevap mı verilir!⟦8⟧⟦9⟧Doğru.⟦10⟧ Lütfen daha açık sorun,⟦11⟧ Bay Wright.⟦12⟧Ö⟦13⟧-Özür dilerim...⟦14⟧Gördüğünüz adamın sağ elinde ne vardı?⟦15⟧⟦16⟧Ha,⟦17⟧ o elinde bir şey yoktu.⟦18⟧Peki ya solunda?⟦19⟧Boştu.⟦20⟧...⟦21⟧⟦22⟧
@@ -294,14 +294,14 @@ Siz niye...⟦18⟧ Yani!⟦19⟧Bu haftaki sayı umurumda değil!⟦20⟧ O gec
 ⟦1⟧Evet,⟦2⟧ Bay Wright.⟦3⟧Bu ifadenin davayla bir ilgisi ya da önemi var mıydı?⟦4⟧Hmm...⟦5⟧
 ⟦6⟧
 @@ 64
-⟦1⟧O kadar da önemli değilmiş galiba.⟦2⟧*of* Bay Wright,⟦3⟧ vakit neden nakittir, bilir misiniz?⟦4⟧
+⟦1⟧O kadar da önemli değilmiş sanırım.⟦2⟧*of* Bay Wright,⟦3⟧ vakit neden nakittir, bilir misiniz?⟦4⟧
 Bilmiyorsanız öğrenin.⟦5⟧⟦6⟧Gençliğimden üç dakikayı çaldın.⟦7⟧ Benim için altından değerliydi!⟦8⟧(Bu çocukça sızlanmaları dinlerken niye birden ihtiyarladım ben?)⟦9⟧
 @@ 66
 ⟦1⟧Elbette önemliydi,⟦2⟧
 Sayın Yargıç!⟦3⟧O halde neresi önemliydi, gösterin bakalım!⟦4⟧Böyle söylemenize gerek yoktu ki, zaten anlata...⟦5⟧Bay Wright.⟦6⟧ İnsanın
 gururundan çok daha değerli
 bir şey vardır.⟦7⟧O da "zaman"dır.⟦8⟧Lütfen mahkemenin değerli vaktini boş sorularla harcamayın!⟦9⟧E-Evet,⟦10⟧ Sayın Yargıç...⟦11⟧⟦12⟧
-(Galiba sabrını tükettim...)⟦13⟧
+(Sanırım sabrını tükettim...)⟦13⟧
 @@ 68
 ⟦1⟧Lütfen mahkemeye adamın
 kıyafetini daha ayrıntılı
@@ -315,8 +315,8 @@ Sayın Yargıç!⟦3⟧O halde neresi önemliydi, gösterin bakalım!⟦4⟧Gör
 ⟦6⟧...⟦7⟧Sayın Yargıç!⟦8⟧ Tanığın ceketle ilgili sözleri ifadesine eklensin.⟦9⟧⟦10⟧⟦11⟧Hmm ...⟦12⟧ Nereye varacaksınız anlamadım ama peki.⟦13⟧ Tanık,⟦14⟧ lütfen...⟦15⟧⟦16⟧Eh,⟦17⟧ kimseyi boş yere kötülemeyi sevmem ama madem istiyorsun...⟦18⟧⟦19⟧
 @@ 70
 ⟦1⟧Müvekkilimi mi gördünüz!?⟦2⟧⟦3⟧
-Emin misiniz!?⟦4⟧Eveeet!⟦5⟧Sahi mi?⟦6⟧Sinir bozucu velet!⟦7⟧
-Gördüm diyorsam görmüşümdür!⟦8⟧⟦9⟧(Bunu biraz daha sıkıştırmam lazım galiba...)⟦10⟧(Burada koca bir çelişki olmalı...)⟦11⟧
+Emin misiniz!?⟦4⟧Eveeet!⟦5⟧Gerçekten mi?⟦6⟧Sinir bozucu velet!⟦7⟧
+Gördüm diyorsam görmüşümdür!⟦8⟧⟦9⟧(Bunu biraz daha sıkıştırmam lazım sanırım...)⟦10⟧(Burada koca bir çelişki olmalı...)⟦11⟧
 @@ 71
 ⟦1⟧Sanığın yarışçı ceketi
 giydiğinden emin misiniz?⟦2⟧Sen ne sanıyorsun?⟦3⟧Üstünde o korkunç şeyden başka bir şey görmedim ki.⟦4⟧Onu giyiyordu, eminim!⟦5⟧(Kendinden bu kadar emin olması artık kendine hayranlık sayılır...)⟦6⟧

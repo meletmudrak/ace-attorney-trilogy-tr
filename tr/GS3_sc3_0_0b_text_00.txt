@@ -43,7 +43,7 @@ Saldır!)⟦141⟧
 ⟦1⟧Ah, özür dilerim... Sadece gördüklerimi anlatacaktım.⟦2⟧
 @@ 12
 ⟦1⟧(Bu ifadede içime sinmeyen bir şey var ama ne...?)⟦2⟧⟦3⟧Hey,⟦4⟧ Kedicik...⟦5⟧
-⟦6⟧Hiç kahvene tuz attın mı?⟦7⟧Hayır...⟦8⟧ Niye atayım ki!?⟦9⟧Neden olmasın?⟦10⟧Ha...?⟦11⟧Belki şekerden daha çok yakışır,⟦12⟧ kim bilir?⟦13⟧...⟦14⟧Bak.⟦15⟧ Demek istediğim,⟦16⟧ emin değilsen içine bir ton tuz boca et gitsin.⟦17⟧Belki...⟦18⟧ bir şeyin pasını
+⟦6⟧Hiç kahvene tuz attın mı?⟦7⟧Hayır...⟦8⟧ Neden atayım ki!?⟦9⟧Neden olmasın?⟦10⟧Ha...?⟦11⟧Belki şekerden daha çok yakışır,⟦12⟧ kim bilir?⟦13⟧...⟦14⟧Bak.⟦15⟧ Demek istediğim,⟦16⟧ emin değilsen içine bir ton tuz boca et gitsin.⟦17⟧Belki...⟦18⟧ bir şeyin pasını
 ortaya çıkarır.⟦19⟧ Bir
 kanıtın mesela.⟦20⟧(Haklı,⟦21⟧ Mia...⟦22⟧⟦23⟧
 Bir şey göster.⟦24⟧
@@ -62,9 +62,9 @@ Bu atkı mı!?⟦11⟧Söyledikleri olay yerinde bulduklarımıza uyuyor.⟦12�
 Bir sorun görmüyorum...⟦13⟧
 @@ 18
 ⟦1⟧Sanık cesedi tek başına
-mı taşıdı yani?⟦2⟧E⟦3⟧-Evet...⟦4⟧Sanığın iriliğine bakılırsa zor olduğunu sanmam.⟦5⟧⟦6⟧Evet ama...⟦7⟧ Unutmayın,⟦8⟧ çökmek üzere olan dar bir köprüdeydiler!⟦9⟧Öyle bir köprüde ceset taşınır mı...?⟦10⟧⟦11⟧Ama TAŞIMIŞ işte!⟦12⟧⟦13⟧Bu laflar düpedüz saçmalık!⟦14⟧(Vay...⟦15⟧ Niye birden bu kadar sinirlendi?)⟦16⟧Bayan Fey,⟦17⟧ başka bir ihtimal varsa bizimle de paylaşın lütfen.⟦18⟧⟦19⟧
+mı taşıdı yani?⟦2⟧E⟦3⟧-Evet...⟦4⟧Sanığın iriliğine bakılırsa zor olduğunu sanmam.⟦5⟧⟦6⟧Evet ama...⟦7⟧ Unutmayın,⟦8⟧ çökmek üzere olan dar bir köprüdeydiler!⟦9⟧Öyle bir köprüde ceset taşınır mı...?⟦10⟧⟦11⟧Ama TAŞIMIŞ işte!⟦12⟧⟦13⟧Bu laflar düpedüz saçmalık!⟦14⟧(Vay...⟦15⟧ Neden birden bu kadar sinirlendi?)⟦16⟧Bayan Fey,⟦17⟧ başka bir ihtimal varsa bizimle de paylaşın lütfen.⟦18⟧⟦19⟧
 @@ 19
-⟦1⟧Niye öyle diyorsunuz?⟦2⟧ Zaten dağ başında saklı, yıkık bir köprü.⟦3⟧Cesedi saklamak için daha ne yapsın?⟦4⟧⟦5⟧Evet ama o dağ doğa yürüyüşçüleri arasında çok ünlü.⟦6⟧⟦7⟧Oraya çıkan çok insan olur.⟦8⟧Ama şubattayız,⟦9⟧ değil mi?⟦10⟧
+⟦1⟧Neden öyle diyorsunuz?⟦2⟧ Zaten dağ başında saklı, yıkık bir köprü.⟦3⟧Cesedi saklamak için daha ne yapsın?⟦4⟧⟦5⟧Evet ama o dağ doğa yürüyüşçüleri arasında çok ünlü.⟦6⟧⟦7⟧Oraya çıkan çok insan olur.⟦8⟧Ama şubattayız,⟦9⟧ değil mi?⟦10⟧
 O gün yağmur da yağıyordu.⟦11⟧⟦12⟧Orada küçük bir tapınakla bir ruh çağırma dojosu da var.⟦13⟧Keşişleri bilirsiniz...⟦14⟧
 Soğuk,⟦15⟧ ıssız yerlere
 bayılırlar...⟦16⟧Tanık, cesedi her an biri bulabilirdi diyor sanırım...⟦17⟧Hem tanık sadece kendi gözleriyle gördüğünü anlatıyor.⟦18⟧⟦19⟧...⟦20⟧
@@ -116,7 +116,7 @@ Burada hata yapamam!)⟦121⟧
 bir çelişki var mı acaba...?)⟦3⟧
 ⟦4⟧
 @@ 30
-⟦1⟧(Hâlâ içime sinmeyen bir şey var ama...)⟦2⟧⟦3⟧Ben,⟦4⟧ şey...⟦5⟧ Tamam,⟦6⟧ etti galiba...⟦7⟧ Sayılır.⟦8⟧Umarım bütün şüpheler dağılmıştır...⟦9⟧Evet,⟦10⟧ dağıldı bence.⟦11⟧Hey, Kedicik,⟦12⟧ oyun oynamanın sırası değil!⟦13⟧Ha...?⟦14⟧Böyle koca bir çelişkiyi kaçırdın...⟦15⟧ Ben seninle ne yapacağım?⟦16⟧(Çelişki mi...!?)⟦17⟧(Demek bana öyle gelmemiş!)⟦18⟧Pekala,⟦19⟧ bir sonrakine
+⟦1⟧(Hâlâ içime sinmeyen bir şey var ama...)⟦2⟧⟦3⟧Ben,⟦4⟧ şey...⟦5⟧ Tamam,⟦6⟧ etti sanırım...⟦7⟧ Sayılır.⟦8⟧Umarım bütün şüpheler dağılmıştır...⟦9⟧Evet,⟦10⟧ dağıldı bence.⟦11⟧Hey, Kedicik,⟦12⟧ oyun oynamanın sırası değil!⟦13⟧Ha...?⟦14⟧Böyle koca bir çelişkiyi kaçırdın...⟦15⟧ Ben seninle ne yapacağım?⟦16⟧(Çelişki mi...!?)⟦17⟧(Demek bana öyle gelmemiş!)⟦18⟧Pekala,⟦19⟧ bir sonrakine
 geçelim...⟦20⟧B⟦21⟧-Bir dakika!⟦22⟧Yine ne var,⟦23⟧ Bayan Fey!?⟦24⟧Tanığın söylediğinde büyük bir sorun var!⟦25⟧⟦26⟧⟦27⟧...⟦28⟧5 saniyede bir fikir değiştirmeseniz sevinirim!⟦29⟧(Off...⟦30⟧ Dayan,⟦31⟧ Mia!)⟦32⟧
 @@ 31
 ⟦1⟧Melissa Foster.⟦2⟧Sonunda kendinizi ele verdiniz.⟦3⟧Ne...!?⟦4⟧Bir çayırda yaban çiçeği fotoğrafı çekiyordum dediniz.⟦5⟧Ama çizikleri biliyordunuz...⟦6⟧⟦7⟧Soru şu:⟦8⟧ Ne zaman!⟦9⟧
@@ -151,7 +151,7 @@ düşünmeye gerek yok.⟦2⟧Yani bu fotoğrafı çeken Bayan Foster olmayabili
 Sana boş kaleye gol pası veriyorum.⟦15⟧(Ben de öyle düşünmüştüm ama...)⟦16⟧⟦17⟧Bayan Fey,⟦18⟧ bir durun, tekrar düşünün.⟦19⟧
 @@ 39
 ⟦1⟧Şu kameraya bir daha bakalım,⟦2⟧ ne özellikleri varmış?⟦3⟧İçinde zamanlayıcı var!⟦4⟧
-Mini tripodu bile var!⟦5⟧Hmmmm...!⟦6⟧Vay!⟦7⟧ Sanki bu kamerayı sırf bu fotoğraf için getirmiş!⟦8⟧⟦9⟧⟦10⟧...⟦11⟧Ne demeye çalışıyorsunuz,⟦12⟧ Bayan Fey!?⟦13⟧Olay sırasında Bayan Foster⟦14⟧⟦15⟧⟦16⟧ dediği gibi⟦17⟧ çayırda değil miydi yani!?⟦18⟧(Kameranın zamanlayıcısını sahiden kullandıysa...)⟦19⟧⟦20⟧(...cevap evet,⟦21⟧⟦22⟧ başka bir yerdeydi⟦23⟧.)⟦24⟧Aynen öyle.⟦25⟧
+Mini tripodu bile var!⟦5⟧Hmmmm...!⟦6⟧Vay!⟦7⟧ Sanki bu kamerayı sırf bu fotoğraf için getirmiş!⟦8⟧⟦9⟧⟦10⟧...⟦11⟧Ne demeye çalışıyorsunuz,⟦12⟧ Bayan Fey!?⟦13⟧Olay sırasında Bayan Foster⟦14⟧⟦15⟧⟦16⟧ dediği gibi⟦17⟧ çayırda değil miydi yani!?⟦18⟧(Kameranın zamanlayıcısını gerçekten kullandıysa...)⟦19⟧⟦20⟧(...cevap evet,⟦21⟧⟦22⟧ başka bir yerdeydi⟦23⟧.)⟦24⟧Aynen öyle.⟦25⟧
 ⟦26⟧Çayırda DEĞİLDİ.⟦27⟧Hmm...⟦28⟧⟦29⟧
 Savunma biraz daha açıklasın lütfen.⟦30⟧Dinleyin...⟦31⟧⟦32⟧
 Bu çok önemli.⟦33⟧"Olay sırasında Bayan Foster neredeydi...?"⟦34⟧Bu sorunun cevabı Bayan Foster'ın gerçek kimliğini de ortaya çıkaracak.⟦35⟧⟦36⟧⟦37⟧
@@ -197,7 +197,7 @@ Bu kanıt davayı tersine çevirecek...!)⟦7⟧Olay sırasında Bay Fawles,⟦8
 unutmuştu.⟦2⟧O yüzden onu⟦3⟧ tanıyacağı bir işaret⟦4⟧ lazımdı.⟦5⟧⟦6⟧
 Yani bu çamurlu⟦7⟧⟦8⟧ atkı⟦9⟧!⟦10⟧Ah...!⟦11⟧Tanınmak için bu atkıyı tak diyen Bay Fawles'du.⟦12⟧Kurbanın bıraktığı not bunu zaten gösteriyor!⟦13⟧...⟦14⟧Yani istediği gibi bir atkı taktıktan sonra...⟦15⟧ ...⟦16⟧...herkes Valerie Hawthorne'un yerine geçebilirdi!⟦17⟧⟦18⟧⟦19⟧⟦20⟧...⟦21⟧Evet?⟦22⟧ Buna ne diyeceksiniz,⟦23⟧ Melissa Foster!?⟦24⟧⟦25⟧⟦26⟧Nnng...⟦27⟧Gggh...⟦28⟧Unnn...!⟦29⟧H-H-H-H-H-Haaayııııır!!!⟦30⟧⟦31⟧⟦32⟧⟦33⟧⟦34⟧⟦35⟧⟦36⟧⟦37⟧⟦38⟧Şey...⟦39⟧ Ahh...⟦40⟧
 Bayan Foster nerede...?⟦41⟧Lobide kendine gelmeye çalışıyor.⟦42⟧Hmm⟦43⟧mmm⟦44⟧...⟦45⟧(Melissa Foster yaptı, gün gibi ortada.)⟦46⟧(Cesedi bagaja sakladı, kurbanın⟦47⟧ kılığına girdi⟦48⟧...)⟦49⟧(İkisinin⟦50⟧ sahte bir fotoğrafı⟦51⟧ çekilsin diye kamerayı kurdu...)⟦52⟧Geriye tek soru kalıyor...⟦53⟧
-Niye yaptı bunu...?⟦54⟧Eee,⟦55⟧ belli değil mi?⟦56⟧O,⟦57⟧ asıl⟦58⟧ suçlu⟦59⟧!⟦60⟧Ha...!⟦61⟧Devam etmeden önce Bayan Foster'ın kendine gelmesini bekleyeceğiz.⟦62⟧⟦63⟧O zamana kadar duruşmaya ara veriyorum.⟦64⟧⟦65⟧Savunma da iddia makamı da kendi odasında beklesin.⟦66⟧Peki,⟦67⟧ Sayın Yargıç.⟦68⟧Anlaşıldı.⟦69⟧Pekala!⟦70⟧
+Neden yaptı bunu...?⟦54⟧Eee,⟦55⟧ belli değil mi?⟦56⟧O,⟦57⟧ asıl⟦58⟧ suçlu⟦59⟧!⟦60⟧Ha...!⟦61⟧Devam etmeden önce Bayan Foster'ın kendine gelmesini bekleyeceğiz.⟦62⟧⟦63⟧O zamana kadar duruşmaya ara veriyorum.⟦64⟧⟦65⟧Savunma da iddia makamı da kendi odasında beklesin.⟦66⟧Peki,⟦67⟧ Sayın Yargıç.⟦68⟧Anlaşıldı.⟦69⟧Pekala!⟦70⟧
 Duruşmaya ara verilmiştir!⟦71⟧
 
               Devam edecek.⟦72⟧

@@ -58,7 +58,7 @@ takılırdı!⟦39⟧B⟦40⟧-Bat mi?⟦41⟧Bana sorarsanız o ikisi birbirine
 Acro'nun hikayesini duydunuz, değil mi?⟦6⟧Hani küçükken onu evlat edinmişti?⟦7⟧Şimdi biraz sakinleşti ama cinayeti duyunca çılgına döndü.⟦8⟧⟦9⟧Öyle yıkıldı ki "devam edemem" dedi.⟦10⟧O kadar mı üzüldü?⟦11⟧Evet, o kadar...⟦12⟧
 Neyse,⟦13⟧ ben biraz
 düşündüm.⟦14⟧Yarım yamalak palyaçoluk yapmaktan vazgeçsem iyi olur belki...⟦15⟧Sirk Müdürü'nün yerine ben geçeyim diyorum...⟦16⟧Ne!?⟦17⟧
-Sahi mi!?⟦18⟧Gerçi Max yine sorun çıkarır...⟦19⟧Max mi?⟦20⟧Huysuzdur,⟦21⟧ onunla çalışmak zordur ama değerini inkar edemeyiz.⟦22⟧Sirk hala ayaktaysa onun sayesinde...⟦23⟧
+Cidden mi!?⟦18⟧Gerçi Max yine sorun çıkarır...⟦19⟧Max mi?⟦20⟧Huysuzdur,⟦21⟧ onunla çalışmak zordur ama değerini inkar edemeyiz.⟦22⟧Sirk hala ayaktaysa onun sayesinde...⟦23⟧
 Dediklerinin çoğu da doğru.⟦24⟧Moe...⟦25⟧Geriye bir tek bu acıyı atlatabilecek miyiz, o kaldı... Trajediyi yani.⟦26⟧Bilirsiniz işte...⟦27⟧(Trajedi mi?⟦28⟧ Neden bahsediyor bu?)⟦29⟧⟦30⟧
 @@ 96
 ⟦1⟧Hangi trajediyi "atlatmak",⟦2⟧
@@ -85,7 +85,7 @@ kardeşiydi.⟦22⟧K⟦23⟧-Kardeşi mi?⟦24⟧İki kardeş akrobat, Acro ve 
 Ne güzel lakaplar...⟦26⟧⟦27⟧⟦28⟧Neyse,⟦29⟧ müthiş bir ikiliydiler ...⟦30⟧ En parlak çağlarında birlikte yıkıldılar...⟦31⟧⟦32⟧
 @@ 99
 ⟦1⟧Peki...⟦2⟧ Acro'nun kardeşinin adı ne?⟦3⟧Sean Dingling...⟦4⟧ Ama herkes ona Bat derdi.⟦5⟧Regina'ya aşıktı.⟦6⟧
-Onun gönlünü kazanayım derken oldu ne olduysa.⟦7⟧(Regina'ya aşık olmayan yok galiba...)⟦8⟧Altı ay önce...⟦9⟧
+Onun gönlünü kazanayım derken oldu ne olduysa.⟦7⟧(Regina'ya aşık olmayan yok sanırım...)⟦8⟧Altı ay önce...⟦9⟧
 Provadaydık...⟦10⟧Bat birden "Bırakın,⟦11⟧ bu numarayı Leon'la ben yapayım!" dedi.⟦12⟧Niye öyle dedi ki?⟦13⟧Bilmiyorum.⟦14⟧
 Ama kaza bu yüzden oldu.⟦15⟧O anı hiç unutmayacağım...⟦16⟧Çok tuhaftı ...⟦17⟧ Leon'un yüzünde acayip bir ifade vardı.⟦18⟧⟦19⟧⟦20⟧O⟦21⟧...⟦22⟧
 Gülümsüyordu.⟦23⟧O mu?⟦24⟧
@@ -120,7 +120,7 @@ Hadi yemek yiyelim!!⟦12⟧Maalesef ben daha çok tavuklu sandviççiyim.⟦13�
 bahsetmiştin, değil mi?⟦3⟧Bu kazanın sebebi şu olabilir mi?⟦4⟧⟦5⟧
 @@ 106
 ⟦1⟧Peki ya bu!?⟦2⟧Lezzetli görünüyor!!⟦3⟧N⟦4⟧-Ne!?⟦5⟧Biliyorsun!!⟦6⟧
-⟦7⟧Burgerler!!⟦8⟧(Kurusıkı attım galiba...)⟦9⟧Ne dersin?⟦10⟧ Bir hamburger daha?⟦11⟧
+⟦7⟧Burgerler!!⟦8⟧(Kurusıkı attım sanırım...)⟦9⟧Ne dersin?⟦10⟧ Bir hamburger daha?⟦11⟧
 @@ 107
 ⟦1⟧Regina'dan bir şeyler duydum.⟦2⟧Leon provada bir hata
 yapmış,⟦3⟧ değil mi?⟦4⟧Nasıl--!?⟦5⟧...⟦6⟧Onlara kaç kere söyledim...⟦7⟧"Bu kadar tehlikeli numaralar yapmayın!" dedim.⟦8⟧Kafasını Leon'un ağzına
@@ -147,7 +147,7 @@ Hava o kadar mı soğuktu?⟦8⟧
 ⟦1⟧Bilmiyorsan söyleyeyim,⟦2⟧ buna "frak" denir.⟦3⟧Benimkine de "bunu zaten bilen adamın suratı" denir...⟦4⟧ Hmm...⟦5⟧Ne?⟦6⟧Ceketin cebinden⟦7⟧ beyaz bir kağıt parçası⟦8⟧ görünüyor.⟦9⟧Ha?⟦10⟧ Nerede?⟦11⟧ Nerede?⟦12⟧Sakin ol,⟦13⟧ Maya.⟦14⟧İnsanların ceketini öyle karıştıramazsın!⟦15⟧Off...⟦16⟧ Sen de insana hep suç işliyormuş gibi hissettiriyorsun...⟦17⟧
 @@ 113
 ⟦1⟧Hey,⟦2⟧ görüyor musun?⟦3⟧Frakın cebine bir kağıt parçası tıkıştırılmış.⟦4⟧Biliyor musun...⟦5⟧
-Ne olduğunu tahmin ediyorum galiba...⟦6⟧Bahse girerim Moe'nun verdiği⟦7⟧ notun⟦8⟧ öbür yarısı.⟦9⟧Hadi çabuk bakalım,⟦10⟧ Nick!⟦11⟧Biliyordum!⟦12⟧
+Ne olduğunu tahmin ediyorum sanırım...⟦6⟧Bahse girerim Moe'nun verdiği⟦7⟧ notun⟦8⟧ öbür yarısı.⟦9⟧Hadi çabuk bakalım,⟦10⟧ Nick!⟦11⟧Biliyordum!⟦12⟧
 Öbür parçaya tam uyuyor.⟦13⟧Ne yazıyor?⟦14⟧
 Ne yazıyor?⟦15⟧"Katile!⟦16⟧
 Olanlarla ilgili elimde kesin kanıt var."⟦17⟧"Bu gece 22:00'de lojman
@@ -183,7 +183,7 @@ Donduk burada!⟦37⟧Rüzgar bıçak gibi kesiyor...⟦38⟧AHHHH!!⟦39⟧...K
 Bay Phoenix Wright!?⟦49⟧Öyle birden çıkıp ödümüzü koparman şart mıydı?⟦50⟧
 Ne istiyorsun?⟦51⟧Yarın büyük gün.⟦52⟧⟦53⟧
 Hayalim nihayet gerçek olacak!⟦54⟧Yani sana yenildiğim ulusal haberlere mi çıkacak?⟦55⟧Ha ha ha...⟦56⟧ Ulusal haber mi?⟦57⟧
-Ne kadar küçük düşünüyorsun...⟦58⟧Dünya haberleri,⟦59⟧ Bay Phoenix Wright!⟦60⟧ Zavallı halini bütün dünya duyacak!⟦61⟧(Bir davayı birazcık fazla abartıyor galiba...)⟦62⟧
+Ne kadar küçük düşünüyorsun...⟦58⟧Dünya haberleri,⟦59⟧ Bay Phoenix Wright!⟦60⟧ Zavallı halini bütün dünya duyacak!⟦61⟧(Bir davayı birazcık fazla abartıyor herhalde...)⟦62⟧
 @@ 117
 ⟦1⟧N-N-Nick!⟦2⟧ Şey...⟦3⟧⟦4⟧
 Bay Edgeworth'ü soracaktım...!⟦5⟧⟦6⟧Maya,⟦7⟧ sana bir kere söyledim.⟦8⟧ Bir daha söyletme.⟦9⟧Yanımda onun adını bir daha anma,⟦10⟧ tamam mı?⟦11⟧N⟦12⟧-Nick...?⟦13⟧Bayan von Karma mı?⟦14⟧Ne?⟦15⟧Kendini savcıların en büyüğü mü sanıyorsun, bilmem,⟦16⟧ama senden bıktım artık!!⟦17⟧
@@ -208,7 +208,7 @@ Bay...⟦38⟧
 E⟦44⟧-Ed⟦45⟧-Edg⟦46⟧-Edgeworth!!⟦47⟧
 @@ 120
 ⟦1⟧Miles Edgeworth...⟦2⟧⟦3⟧
-Onun adını niye açtın şimdi!?⟦4⟧Unutmadın,⟦5⟧ değil mi?⟦6⟧Dahi savcı Miles Edgeworth'ü kim yetiştirdi,⟦7⟧ biliyor musun?⟦8⟧!!⟦9⟧Manfred⟦10⟧...⟦11⟧
+Onun adını neden açtın şimdi!?⟦4⟧Unutmadın,⟦5⟧ değil mi?⟦6⟧Dahi savcı Miles Edgeworth'ü kim yetiştirdi,⟦7⟧ biliyor musun?⟦8⟧!!⟦9⟧Manfred⟦10⟧...⟦11⟧
 von...⟦12⟧
 Karma...⟦13⟧Aynen öyle.⟦14⟧
 Babacığım.⟦15⟧Yani Edgeworth de...⟦16⟧Yine doğru.⟦17⟧Miles benim küçük kardeşim
@@ -273,7 +273,7 @@ Tek numaram tekerlekli sandalyede.⟦23⟧
 Yine geldiniz demek.⟦4⟧"Geri döneceğim" demişti ya.⟦5⟧ Dur...⟦6⟧
 yoksa onu başkası mı demişti?⟦7⟧⟦8⟧(Döndük, çünkü Acro⟦9⟧ bacaklarına ne olduğunu saklıyor!)⟦10⟧⟦11⟧(Altı ay önceki⟦12⟧ kazada yaralandı!)⟦13⟧⟦14⟧(Bildiğimizi biliyor galiba...)⟦15⟧Bakın hele ...⟦16⟧ Konuşmak istediğiniz şeyler var galiba.⟦17⟧ Buyurun,⟦18⟧ sorun.⟦19⟧
 @@ 132
-⟦1⟧Acro,⟦2⟧ sirke niye katıldın?⟦3⟧Ben çocukken annemle babam iflas etti.⟦4⟧⟦5⟧Bir gece her şeyi bırakıp kaçtılar ...⟦6⟧ beni de.⟦7⟧⟦8⟧⟦9⟧...!!⟦10⟧Bana anne babalık etmeye bir tek Sirk Müdürü razı oldu.⟦11⟧Bana çok iyi baktı.⟦12⟧ Hayatımı kurtardı resmen.⟦13⟧Sirk Müdürü ermiş gibi adammış.⟦14⟧Öyleydi...⟦15⟧
+⟦1⟧Acro,⟦2⟧ sirke neden katıldın?⟦3⟧Ben çocukken annemle babam iflas etti.⟦4⟧⟦5⟧Bir gece her şeyi bırakıp kaçtılar ...⟦6⟧ beni de.⟦7⟧⟦8⟧⟦9⟧...!!⟦10⟧Bana anne babalık etmeye bir tek Sirk Müdürü razı oldu.⟦11⟧Bana çok iyi baktı.⟦12⟧ Hayatımı kurtardı resmen.⟦13⟧Sirk Müdürü ermiş gibi adammış.⟦14⟧Öyleydi...⟦15⟧
 Ben de o yüzden bir karar verdim.⟦16⟧Bütün hayatımı onun iyiliğini ödemeye adayacaktım...⟦17⟧Bakın...⟦18⟧
 Bunca iyiliğinin karşılığını nasıl verdiler!!⟦19⟧Çok yazık.⟦20⟧Bazen fazla iyiydi diyorum...⟦21⟧Belki sanatçılarına fazla iyiydi ...⟦22⟧ Belki de kızına.⟦23⟧⟦24⟧(Hmm...⟦25⟧ Acaba Regina'yı
 şımarttı mı?)⟦26⟧Regina çok tatlı!!⟦27⟧⟦28⟧
@@ -294,7 +294,7 @@ O gördüğüm şeye...⟦14⟧"O gördüğün şey" mi...?⟦15⟧⟦16⟧
 ⟦1⟧Ne gördün,⟦2⟧ Acro?⟦3⟧O gece...⟦4⟧Uyuyordum, penceremin altından kocaman bir ses geldi.⟦5⟧Anladım...⟦6⟧ Olay yeri tam pencerenin altında.⟦7⟧Dışarı baktım...⟦8⟧Ne gördün?⟦9⟧Dosdoğru yukarı uçuyordu ...⟦10⟧⟦11⟧K⟦12⟧-Kim?⟦13⟧Maximillion⟦14⟧ Galactica.⟦15⟧Neeeeee!?⟦16⟧(Böyle diyeceğini biliyordum...)⟦17⟧Uçan kişinin Max olduğundan emin misin?⟦18⟧Eminim.⟦19⟧⟦20⟧
 Hiç şüphem yok.⟦21⟧N⟦22⟧-Nick...⟦23⟧
 @@ 137
-⟦1⟧Bacaklarımı Leon bu hale getirdi.⟦2⟧Altı ay önce.⟦3⟧Kardeşim Bat,⟦4⟧ Regina'yla⟦5⟧⟦6⟧ iddiaya⟦7⟧ girmişti.⟦8⟧İddia mı?⟦9⟧Saçma sapan bir iddia.⟦10⟧"Ben de senin gibi kafamı Leon'un ağzına sokarsam..."⟦11⟧"...benimle sinemaya gelirsin."⟦12⟧Delilik bu!!⟦13⟧ Ne kadar tehlikeli olduğunu bilmiyor muydu!?⟦14⟧Aptallık ettiğini hepimiz düşündük...⟦15⟧Ama o aslan artık çok yaşlıydı,⟦16⟧o numarayı da yıllar içinde sayısız kere yapmıştı.⟦17⟧Maalesef Leon o gün hazır değildi galiba.⟦18⟧⟦19⟧⟦20⟧Kaza da o zaman mı
+⟦1⟧Bacaklarımı Leon bu hale getirdi.⟦2⟧Altı ay önce.⟦3⟧Kardeşim Bat,⟦4⟧ Regina'yla⟦5⟧⟦6⟧ iddiaya⟦7⟧ girmişti.⟦8⟧İddia mı?⟦9⟧Saçma sapan bir iddia.⟦10⟧"Ben de senin gibi kafamı Leon'un ağzına sokarsam..."⟦11⟧"...benimle sinemaya gelirsin."⟦12⟧Delilik bu!!⟦13⟧ Ne kadar tehlikeli olduğunu bilmiyor muydu!?⟦14⟧Aptallık ettiğini hepimiz düşündük...⟦15⟧Ama o aslan artık çok yaşlıydı,⟦16⟧o numarayı da yıllar içinde sayısız kere yapmıştı.⟦17⟧Maalesef Leon o gün hazır değildi herhalde.⟦18⟧⟦19⟧⟦20⟧Kaza da o zaman mı
 oldu?⟦21⟧Tek istediği onu bir yere götürmekti...⟦22⟧
 Sinemaya...⟦23⟧Zavallı Bat...⟦24⟧Leon çenesini kapayınca üstüne atıldım.⟦25⟧⟦26⟧Leon bana da saldırdı,⟦27⟧ bu hale geldim...⟦28⟧Peki ya Bat?⟦29⟧Hala komada.⟦30⟧Dün onu görmeye hastaneye gittim.⟦31⟧Anlıyorum...⟦32⟧Hala gözlerini açmasını bekliyorum...⟦33⟧Beni ayakta tutan da bu.⟦34⟧
 @@ 138
@@ -359,15 +359,15 @@ Ona yardımım dokunsun diye.⟦17⟧Ne güzel bir hikaye.⟦18⟧
 
 ⟦2⟧-- Tekerlekli Sandalye --⟦3⟧Sormak zorundayım,⟦4⟧ nasıl yaralandın?⟦5⟧Onu konuşmadık mı?⟦6⟧ Provada kaza oldu.⟦7⟧⟦8⟧
 @@ 153
-⟦1⟧Provada kaza mı?⟦2⟧Evet.⟦3⟧ Akrobatlıkta sakatlık eksik olmaz.⟦4⟧(Yalan söylüyor ...⟦5⟧ Gerçek sebep bu olsa saklamazdı.)⟦6⟧⟦7⟧⟦8⟧Acro,⟦9⟧ sahiden provada mı yaralandın?⟦10⟧
+⟦1⟧Provada kaza mı?⟦2⟧Evet.⟦3⟧ Akrobatlıkta sakatlık eksik olmaz.⟦4⟧(Yalan söylüyor ...⟦5⟧ Gerçek sebep bu olsa saklamazdı.)⟦6⟧⟦7⟧⟦8⟧Acro,⟦9⟧ gerçekten provada mı yaralandın?⟦10⟧
 @@ 154
 ⟦1⟧Pekala, Acro...⟦2⟧
-Bana gerçeği anlat.⟦3⟧Önce ben size bir şey sorabilir miyim?⟦4⟧Ne sormak istiyorsun?⟦5⟧Sizce böyle bir şey insanı bu hale getirir mi?⟦6⟧(Eyvah!⟦7⟧ Yoldan çıktım galiba...)⟦8⟧Bu dikkatle ipe çıkacaksanız altınıza ağ gerin derim.⟦9⟧⟦10⟧(Haklı.⟦11⟧ Tökezledim ...⟦12⟧ Baştan düşüneyim.)⟦13⟧⟦14⟧
+Bana gerçeği anlat.⟦3⟧Önce ben size bir şey sorabilir miyim?⟦4⟧Ne sormak istiyorsun?⟦5⟧Sizce böyle bir şey insanı bu hale getirir mi?⟦6⟧(Eyvah!⟦7⟧ Yoldan çıktım sanırım...)⟦8⟧Bu dikkatle ipe çıkacaksanız altınıza ağ gerin derim.⟦9⟧⟦10⟧(Haklı.⟦11⟧ Tökezledim ...⟦12⟧ Baştan düşüneyim.)⟦13⟧⟦14⟧
 @@ 155
 ⟦1⟧Leon...⟦2⟧Altı ay önce sana aslan saldırdı.⟦3⟧⟦4⟧O zaman yaralandın.⟦5⟧...⟦6⟧(Doğru yoldayım,⟦7⟧ biliyorum. Devam...)⟦8⟧Bana aslan mı saldırdı diyorsunuz!?⟦9⟧⟦10⟧Evet, onu diyorum.⟦11⟧Kusura bakmayın Bay Wright,⟦12⟧ ama ben akrobatım.⟦13⟧Hayvan terbiyecisi değilim ki ...⟦14⟧ Üstüme aslan gelse kapıya koşarım.⟦15⟧⟦16⟧⟦17⟧Tamam, "saldırdı" demeyelim.⟦18⟧Şöyle diyelim ...⟦19⟧ aslanla "boğuştun".⟦20⟧⟦21⟧
 @@ 156
 ⟦1⟧Şaka mı yapıyorsunuz...⟦2⟧ Aslanla niye boğuşayım?⟦3⟧Çünkü mecburdun.⟦4⟧
 Birini kurtarman gerekiyordu.⟦5⟧
 @@ 157
-⟦1⟧Ee, ne dersin,⟦2⟧ Acro?⟦3⟧Önce size bir şey sorabilir miyim?⟦4⟧Buyur,⟦5⟧ sor.⟦6⟧Böyle bir şey için ormanlar kralıyla niye boğuşayım?⟦7⟧Ha?⟦8⟧⟦9⟧
-(Yanlış yöne gidiyorum galiba.)⟦10⟧Bay Wright,⟦11⟧ inanın, aslanın üstüne atlamam için bundan fazlası lazım.⟦12⟧
+⟦1⟧Ee, ne dersin,⟦2⟧ Acro?⟦3⟧Önce size bir şey sorabilir miyim?⟦4⟧Buyur,⟦5⟧ sor.⟦6⟧Böyle bir şey için ormanlar kralıyla neden boğuşayım?⟦7⟧Ha?⟦8⟧⟦9⟧
+(Yanlış yöne gidiyorum sanırım.)⟦10⟧Bay Wright,⟦11⟧ inanın, aslanın üstüne atlamam için bundan fazlası lazım.⟦12⟧

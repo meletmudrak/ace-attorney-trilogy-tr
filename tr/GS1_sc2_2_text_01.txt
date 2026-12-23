@@ -11,9 +11,9 @@ Hadi bakalım!⟦16⟧
 çok ağır!⟦4⟧Düşerken o ağacı da devirmiş, baksana.⟦5⟧Maymun kafasıyla ağaç cinayet günü düşmüştü, değil mi?⟦6⟧Evet, Dedektif Gumshoe
 öyle demişti.⟦7⟧
 @@ 140
-⟦1⟧Stüdyonun maskotu.⟦2⟧Bir çeşit maymun galiba.⟦3⟧Hiç böyle burunlu maymun görmemiştim!⟦4⟧Kafasını niye yerine takmıyorlar?⟦5⟧Şu asistana mı söylesek?⟦6⟧Ondan bir şey onarmasını istemesek daha iyi.⟦7⟧Hem bunu kaldırmak için vinç lazım.⟦8⟧Muhtemelen öyle.⟦9⟧
+⟦1⟧Stüdyonun maskotu.⟦2⟧Bir çeşit maymun sanırım.⟦3⟧Hiç böyle burunlu maymun görmemiştim!⟦4⟧Kafasını niye yerine takmıyorlar?⟦5⟧Şu asistana mı söylesek?⟦6⟧Ondan bir şey onarmasını istemesek daha iyi.⟦7⟧Hem bunu kaldırmak için vinç lazım.⟦8⟧Muhtemelen öyle.⟦9⟧
 @@ 141
-⟦1⟧Buradaki güvenlik kamerası, insanların otomatik olarak fotoğrafını çekiyor.⟦2⟧Cinayet günü, ölüm saatinden önce iki fotoğraf çekmiş.⟦3⟧Birinde Çelik Samuray vardı.⟦4⟧ Öbüründe de bir ilkokul çocuğu.⟦5⟧Bugün kapalı galiba.⟦6⟧
+⟦1⟧Buradaki güvenlik kamerası, insanların otomatik olarak fotoğrafını çekiyor.⟦2⟧Cinayet günü, ölüm saatinden önce iki fotoğraf çekmiş.⟦3⟧Birinde Çelik Samuray vardı.⟦4⟧ Öbüründe de bir ilkokul çocuğu.⟦5⟧Bugün kapalı sanırım.⟦6⟧
 @@ 142
 ⟦1⟧Çok yoruldum.⟦2⟧
 Şuraya biraz
@@ -47,7 +47,7 @@ Birinci Stüdyo⟦2⟧Ben...⟦3⟧ burada durmak istemiyorum.⟦4⟧Evet...⟦5
 Burada cinayet işlendi.⟦6⟧Başka yere gidelim, olur mu?⟦7⟧
 Nick?⟦8⟧(*of*...)⟦9⟧
 @@ 150
-⟦1⟧Bir sahne dekoru galiba.⟦2⟧Çelik Samuray gösterisinde kullanıyorlardır.⟦3⟧Tabii ki!⟦4⟧ Bu dağ, Neo Fujiyama!⟦5⟧Çelik Samuray Eski Tokyo'da geçmiyor mu?⟦6⟧ Oradan Fuji Dağı görünür mü ki?⟦7⟧Eski Tokyo değil, Nick!⟦8⟧
+⟦1⟧Bir sahne dekoru herhalde.⟦2⟧Çelik Samuray gösterisinde kullanıyorlardır.⟦3⟧Tabii ki!⟦4⟧ Bu dağ, Neo Fujiyama!⟦5⟧Çelik Samuray Eski Tokyo'da geçmiyor mu?⟦6⟧ Oradan Fuji Dağı görünür mü ki?⟦7⟧Eski Tokyo değil, Nick!⟦8⟧
 "Neo" Eski Tokyo!⟦9⟧
 @@ 151
 ⟦1⟧Vay, şu kameraya bak!⟦2⟧
@@ -108,7 +108,7 @@ Ama hiç stüdyoya benzemiyor.⟦7⟧
 ⟦1⟧Çöp yakma fırını.⟦2⟧ Yeni koymuşlar galiba.⟦3⟧Şimdiden is bağlamış.⟦4⟧
 Pek temizlemiyorlar demek.⟦5⟧
 @@ 169
-⟦1⟧Set yapımında kullanılan malzemeler galiba.⟦2⟧Epeydir burada
+⟦1⟧Set yapımında kullanılan malzemeler sanırım.⟦2⟧Epeydir burada
 duruyorlar.⟦3⟧Hurdalıktan farkı yok.⟦4⟧
 @@ 170
 ⟦1⟧Yakından bakınca bu karavan epeydir burada gibi.⟦2⟧Film seti için getirilmiş olamaz bence.⟦3⟧
@@ -150,7 +150,7 @@ Ama hiç stüdyoya benzemiyor.⟦5⟧
 ⟦1⟧Çöp yakma fırını.⟦2⟧ Yeni koymuşlar galiba.⟦3⟧Şimdiden is bağlamış.⟦4⟧
 Pek temizlemiyorlar demek.⟦5⟧
 @@ 182
-⟦1⟧Set yapımında kullanılan malzemeler galiba.⟦2⟧Epeydir burada
+⟦1⟧Set yapımında kullanılan malzemeler sanırım.⟦2⟧Epeydir burada
 duruyorlar.⟦3⟧Hurdalıktan farkı yok.⟦4⟧
 @@ 183
 ⟦1⟧Yakından bakınca bu karavan epeydir burada gibi.⟦2⟧Film seti için getirilmiş olamaz bence.⟦3⟧
@@ -188,7 +188,7 @@ yapmışlar.⟦2⟧Her yere kağıtlarla karton bardaklar saçılmış.⟦3⟧
 ⟦1⟧Cam buzlu.⟦2⟧
 Dışarısı görünmüyor.⟦3⟧Ekim ayındayız, gün ışığı soluyor, kış geliyor.⟦4⟧
 @@ 195
-⟦1⟧Çelik Samuray gösterisi için bir set tasarlıyorlar galiba.⟦2⟧Setin maliyeti yazıyor...⟦3⟧O setlere bu kadar para mı veriyorlar, inanamıyorum!⟦4⟧
+⟦1⟧Çelik Samuray gösterisi için bir set tasarlıyorlar sanırım.⟦2⟧Setin maliyeti yazıyor...⟦3⟧O setlere bu kadar para mı veriyorlar, inanamıyorum!⟦4⟧
 @@ 196
 ⟦1⟧Bize cinayet gününü biraz anlatır mısınız acaba...?⟦2⟧...⟦3⟧...⟦4⟧B-⟦5⟧Bayan Vasquez?⟦6⟧Senaryo.⟦7⟧E-⟦8⟧efendim?⟦9⟧Senaryo.⟦10⟧
 Bir senaryo arıyorum.⟦11⟧S-⟦12⟧senaryo mu?⟦13⟧"Çelik Samuray,

@@ -33,7 +33,7 @@ oydu!⟦49⟧Üstelik!⟦50⟧
 Üstelik!⟦52⟧Şu yüzsüzlüğe bakın,⟦53⟧ o hemşire hatasını kabul etmeden ölüp gitti!⟦54⟧Bana tek bir açıklama bile yapmadı!⟦55⟧
 Asıl vurucu kısmı şimdi geliyor!⟦56⟧Korkunç bir kaza yapıp arabasını hurdaya çevirmiş!⟦57⟧⟦58⟧Güm!⟦59⟧ Çat!⟦60⟧
 Araba bir anda akordeona dönmüş!⟦61⟧(Doğru...⟦62⟧ Bir yıl kadar önce bütün magazin programları bunu konuşuyordu.)⟦63⟧⟦64⟧(Tıbbi hataya kurban giden on dört kişi ve hemşirenin gizemli kazası.)⟦65⟧⟦66⟧(Kazanın arkasında Dr. Grey'in olduğu da söyleniyordu.)⟦67⟧(Güya hatanın gerçek sorumlusu hiç ortaya çıkmasın diye yapmıştı.)⟦68⟧Ben mi...?⟦69⟧
-Bakın,⟦70⟧ bunu bir kere söyleyeceğim:⟦71⟧O hemşireyi niye öldürmek isteyeyim?⟦72⟧O 14 hastayı öldüren
+Bakın,⟦70⟧ bunu bir kere söyleyeceğim:⟦71⟧O hemşireyi neden öldürmek isteyeyim?⟦72⟧O 14 hastayı öldüren
 oydu!⟦73⟧ Ben değil!⟦74⟧Doktor,⟦75⟧ bence derin bir nefes alıp sakinleşin...⟦76⟧Hem bu dava bir yıldan eski.⟦77⟧ Neden şimdi açıyorsunuz...?⟦78⟧⟦79⟧Çok basit!⟦80⟧ Çünkü işler elimden kayıp gidiyor.⟦81⟧Böyle gitmez.⟦82⟧
 Kliniğime artık eskisi kadar hasta gelmiyor.⟦83⟧Bu ne demek, anlıyor musunuz!?⟦84⟧ Kliniğime gelmiyorlar demek!⟦85⟧⟦86⟧(Yok canım...?⟦87⟧⟦88⟧
 Ben olsam ben de gitmezdim.)⟦89⟧⟦90⟧Peki...⟦91⟧ benden ne istiyorsunuz...?⟦92⟧⟦93⟧Suçsuz olduğumu kanıtlamama yardım etmenizi istiyorum.⟦94⟧Ee,⟦95⟧ ben avukatım,⟦96⟧ özel dedektif değilim,⟦97⟧ farkındasınız, değil mi?⟦98⟧Hayır,⟦99⟧ bunu ancak siz yapabilirsiniz.⟦100⟧...?⟦101⟧Maya Fey.⟦102⟧ Bu kızı
@@ -59,7 +59,7 @@ Odaya renk katan bir bitki.⟦3⟧Rahmetli patronum Mia'dan...⟦4⟧
 bir hatıra.⟦5⟧⟦6⟧⟦7⟧Odanın geri kalanı dökülse de bu küçük dostuma hep iyi bakarım.⟦8⟧⟦9⟧
 @@ 4
 ⟦1⟧Ağır hukuk kitapları heybetle dizilmiş.⟦2⟧
-Sanki benimle alay ediyorlar.⟦3⟧...Onları o kadar ihmal ettim ki üstleri toz tuttu.⟦4⟧⟦5⟧⟦6⟧Bir gün cesaretimi toplayıp birini okusam iyi olacak...⟦7⟧ galiba.⟦8⟧⟦9⟧
+Sanki benimle alay ediyorlar.⟦3⟧...Onları o kadar ihmal ettim ki üstleri toz tuttu.⟦4⟧⟦5⟧⟦6⟧Bir gün cesaretimi toplayıp birini okusam iyi olacak...⟦7⟧ sanırım.⟦8⟧⟦9⟧
 @@ 5
 ⟦1⟧Pencerenin hemen dışında kocaman bir bina var.⟦2⟧Gatewater Oteli.⟦3⟧ Lüks,⟦4⟧ birinci sınıf bir otel.⟦5⟧Kısa süre öncesine kadar sıradan bir iş oteliydi.⟦6⟧⟦7⟧⟦8⟧
 @@ 6
@@ -87,7 +87,7 @@ Sen yapmadın.⟦25⟧Hayır,⟦26⟧ ben...⟦27⟧ ben yaptım...⟦28⟧
 ⟦34⟧Ben yapmış sayılırım.⟦35⟧Çok zayıftım...⟦36⟧ ve ben...⟦37⟧⟦38⟧
 Ruhun gücüne hakim olamadım,⟦39⟧ o yüzden...⟦40⟧(Davadan hemen söz açmak istemiyorum ama...)⟦41⟧⟦42⟧...Beni avutmak zorunda değilsin.⟦43⟧ Anlıyorum.⟦44⟧
 @@ 10
-⟦1⟧...⟦2⟧(...Bugünlük bu kadar bilgi yeter galiba...)⟦3⟧⟦4⟧Sonra yine gelirim,⟦5⟧ Maya.⟦6⟧
+⟦1⟧...⟦2⟧(...Bugünlük bu kadar bilgi yeter sanırım...)⟦3⟧⟦4⟧Sonra yine gelirim,⟦5⟧ Maya.⟦6⟧
 O zamana kadar onu hazırla,⟦7⟧ tamam mı?⟦8⟧⟦9⟧Ha?⟦10⟧ "Onu"?⟦11⟧
 "Onu" da ne?⟦12⟧Avukatın olmamı isteyen dilekçeyi tabii ki.⟦13⟧⟦14⟧...!⟦15⟧Ama...⟦16⟧Ne var?⟦17⟧Emin misin?⟦18⟧
 Suçluyum ben!⟦19⟧ Katilim!⟦20⟧⟦21⟧Buna henüz kimse karar vermedi.⟦22⟧Ama ben yaptım!⟦23⟧ O adamı ben öldürdüm...⟦24⟧ şu iki elimle...!⟦25⟧⟦26⟧⟦27⟧Yeter,⟦28⟧ Maya.⟦29⟧Umut yok!⟦30⟧ Beni savunursan kesin kaybedersin...⟦31⟧⟦32⟧⟦33⟧Kes şunu!⟦34⟧...⟦35⟧...Bana yardım et...⟦36⟧Nick,⟦37⟧ yardım et...⟦38⟧⟦39⟧
@@ -192,7 +192,7 @@ tıbbi hatası yüzünden
 on dört kişi öldü,⟦12⟧ değil mi?⟦13⟧Suçu hemşireye yıkmak için de⟦14⟧⟦15⟧onu kaza süsü verip öldürdü!⟦16⟧Ha?⟦17⟧Ee,⟦18⟧ bu "Maya
 İstihbarat Ağı" da
 neyin nesi...?⟦19⟧Magazin programları.⟦20⟧Tahmin etmiştim.⟦21⟧...⟦22⟧⟦23⟧
-Ha ha ha.⟦24⟧ Takılıyorum,⟦25⟧ Nick!⟦26⟧İşin aslı tam tersi.⟦27⟧ Hepsini Dr. Grey'den dinledim.⟦28⟧...⟦29⟧Ah,⟦30⟧ yapma,⟦31⟧ Nick!⟦32⟧Çılgın bir katili müşteri diye kabul etmem herhalde!⟦33⟧O kadarı benim için bile fazla korkunç.⟦34⟧⟦35⟧(E⟦36⟧-Evet, galiba.)⟦37⟧
+Ha ha ha.⟦24⟧ Takılıyorum,⟦25⟧ Nick!⟦26⟧İşin aslı tam tersi.⟦27⟧ Hepsini Dr. Grey'den dinledim.⟦28⟧...⟦29⟧Ah,⟦30⟧ yapma,⟦31⟧ Nick!⟦32⟧Çılgın bir katili müşteri diye kabul etmem herhalde!⟦33⟧O kadarı benim için bile fazla korkunç.⟦34⟧⟦35⟧(E⟦36⟧-Evet, sanırım.)⟦37⟧
 @@ 34
 ⟦1⟧Demek memleketin burası,⟦2⟧ Maya?⟦3⟧⟦4⟧⟦5⟧Evet!⟦6⟧Kurain Köyü...⟦7⟧ Ama buraya "Medyum Vadisi" de derler.⟦8⟧⟦9⟧⟦10⟧İlginç...⟦11⟧Yani burada herkes ruh medyumu mu?⟦12⟧Hemen hemen.⟦13⟧Atalarımın çoğu öyleymiş galiba...⟦14⟧⟦15⟧(Doğrudur, Fey'lerin ölülerle konuşma yeteneği çok güçlü...)⟦16⟧Aslında bu köyde sadece kadınlar medyum olur.⟦17⟧⟦18⟧Peki erkekler ne yapıyor?⟦19⟧Genelde köyün dışında çalışıyorlar.⟦20⟧
 @@ 35
@@ -208,7 +208,7 @@ Hadi ama Nick.⟦40⟧⟦41⟧⟦42⟧
 ⟦1⟧Hmm,⟦2⟧ aklıma bir şey gelmiyor,⟦3⟧ Nick.⟦4⟧Bari bunu ağzın kulaklarında söyleme.⟦5⟧Ha ha.⟦6⟧ Ne yapayım?⟦7⟧
 Bugün keyfim yerinde.⟦8⟧
 @@ 38
-⟦1⟧Hey,⟦2⟧ müvekkilim bu!⟦3⟧"Müvekkil" ha?⟦4⟧ İşini sahiden ciddiye alıyorsun,⟦5⟧⟦6⟧ değil mi?⟦7⟧⟦8⟧Bir kerecik ben de söyleyeyim dedim,⟦9⟧⟦10⟧hani senin hep dediğin gibi:⟦11⟧⟦12⟧
+⟦1⟧Hey,⟦2⟧ müvekkilim bu!⟦3⟧"Müvekkil" ha?⟦4⟧ İşini gerçekten ciddiye alıyorsun,⟦5⟧⟦6⟧ değil mi?⟦7⟧⟦8⟧Bir kerecik ben de söyleyeyim dedim,⟦9⟧⟦10⟧hani senin hep dediğin gibi:⟦11⟧⟦12⟧
 "Müvekkilim."⟦13⟧
 @@ 39
 ⟦1⟧Ha ha ha.⟦2⟧ Bak, uyarıyorum!⟦3⟧
@@ -228,10 +228,10 @@ Benim de ödüm koptu...)⟦14⟧
 ⟦1⟧Hey,⟦2⟧ Bayım.⟦3⟧O kız...⟦4⟧ Maya.⟦5⟧ Tetiği o çekmedi,⟦6⟧ değil mi...?⟦7⟧(Ah,⟦8⟧ evet...)⟦9⟧(Lotta, ruh çağırınca Maya'nın⟦10⟧ bütün görünüşünün değiştiğini bilmiyor.)⟦11⟧⟦12⟧Gerçi...⟦13⟧ içeride sadece ikisi vardı ya?⟦14⟧O zaman o yaptı herhalde...⟦15⟧
 @@ 43
 ⟦1⟧Lotta,⟦2⟧ Dr. Grey hakkında
-ne biliyorsun?⟦3⟧Pek bir şey değil ama biraz araştırdım...⟦4⟧⟦5⟧Adamın adı pek iyi değil.⟦6⟧Sahi mi?⟦7⟧Ameliyatta iyiymiş falan ama huyu ıslak koyundan betermiş.⟦8⟧⟦9⟧⟦10⟧(Bende de aynı izlenimi bırakmıştı...)⟦11⟧Çok kontrolcüymüş.⟦12⟧Hemşiresi,⟦13⟧ hastası lafını dinlemeyince hemen bağırıp çağırırmış.⟦14⟧Yanında çalışmak çok zor olmuştur.⟦15⟧
+ne biliyorsun?⟦3⟧Pek bir şey değil ama biraz araştırdım...⟦4⟧⟦5⟧Adamın adı pek iyi değil.⟦6⟧Gerçekten mi?⟦7⟧Ameliyatta iyiymiş falan ama huyu ıslak koyundan betermiş.⟦8⟧⟦9⟧⟦10⟧(Bende de aynı izlenimi bırakmıştı...)⟦11⟧Çok kontrolcüymüş.⟦12⟧Hemşiresi,⟦13⟧ hastası lafını dinlemeyince hemen bağırıp çağırırmış.⟦14⟧Yanında çalışmak çok zor olmuştur.⟦15⟧
 @@ 44
 ⟦1⟧Hey,⟦2⟧ yakında gelirler,⟦3⟧
-değil mi?⟦4⟧ Polis,⟦5⟧ yani.⟦6⟧Bence sen olay yerine dönsen iyi olur,⟦7⟧ hadi.⟦8⟧(Evet,⟦9⟧ galiba...)⟦10⟧
+değil mi?⟦4⟧ Polis,⟦5⟧ yani.⟦6⟧Bence sen olay yerine dönsen iyi olur,⟦7⟧ hadi.⟦8⟧(Evet,⟦9⟧ sanırım...)⟦10⟧
 @@ 45
 ⟦1⟧
 ⟦2⟧19 Haziran
@@ -273,7 +273,7 @@ Kurain Köyü⟦3⟧(Ne pahasına olursa olsun Maya'yı kurtarmalıyım!)⟦4⟧
 @@ 53
 ⟦1⟧
 ⟦2⟧20 Haziran
-Kurain Köyü⟦3⟧Bay Nick.⟦4⟧Hmm?⟦5⟧ Ne oldu?⟦6⟧Ben Kurain Köyü'nden hiç çıkmadım.⟦7⟧⟦8⟧S-Sahi mi?⟦9⟧ Vay,⟦10⟧ bu,⟦11⟧ şey,⟦12⟧⟦13⟧ az şey değil...⟦14⟧Usta Maya'yı göreceksiniz...⟦15⟧
+Kurain Köyü⟦3⟧Bay Nick.⟦4⟧Hmm?⟦5⟧ Ne oldu?⟦6⟧Ben Kurain Köyü'nden hiç çıkmadım.⟦7⟧⟦8⟧G-Gerçekten mi?⟦9⟧ Vay,⟦10⟧ bu,⟦11⟧ şey,⟦12⟧⟦13⟧ az şey değil...⟦14⟧Usta Maya'yı göreceksiniz...⟦15⟧
 değil mi?⟦16⟧⟦17⟧Ona benden selam söyleyin,⟦18⟧ olur mu?⟦19⟧Hey,⟦20⟧ dur!⟦21⟧(Kaçtı gitti...⟦22⟧ Yine.⟦23⟧
 Neyse,⟦24⟧ artık Ini'nin sırrını biliyorum ama...)⟦25⟧⟦26⟧(Maya'yı nasıl kurtaracağımı hala bilmiyorum.)⟦27⟧(İçeri gülümseyerek mi girsem, ciddi mi dursam, onu bile bilmiyorum...⟦28⟧ *iç çeker*)⟦29⟧
 @@ 54
@@ -293,7 +293,7 @@ Mahkeme Kaydı'na eklendi.⟦23⟧
 @@ 57
 ⟦1⟧Üstüne incecik yazılar sıkıştırılmış bir kumaş parçası.⟦2⟧Herhalde sadece medyumların bildiği sırlar. ...Hmm,⟦3⟧ bakalım...⟦4⟧⟦5⟧Türkçe bir tane var...⟦6⟧
 ⟦7⟧Şöyle diyor...⟦8⟧
-⟦9⟧"Para Biriktirmenin 100 Yolu".⟦10⟧...⟦11⟧Medyumluk zor zanaat galiba...⟦12⟧
+⟦9⟧"Para Biriktirmenin 100 Yolu".⟦10⟧...⟦11⟧Medyumluk zor zanaat sanırım...⟦12⟧
 @@ 58
 ⟦1⟧Bu kapı Dolambaçlı Yol'a
 açılıyor.⟦2⟧Dışarıda hava çok güzel.⟦3⟧
@@ -311,7 +311,7 @@ Okulu'nun yurdu.⟦7⟧Yurt,⟦8⟧ ha...?⟦9⟧Bayan Maya da⟦10⟧ "Usta"nı
 rozetim.⟦3⟧O teneke parçasıyla benimle,⟦4⟧ mesleğimle yarışacağınızı mı sanıyorsunuz?⟦5⟧...Ee...⟦6⟧Ben cerrahım.⟦7⟧
 Siz avukatların yanında aziz sayılırım!⟦8⟧⟦9⟧Evet,⟦10⟧ şey,⟦11⟧ şu an hiç hastam yok⟦12⟧ama iyi dinleyin!⟦13⟧ O hatayı yapan ben değilim!⟦14⟧⟦15⟧(Bu doktorun kafasını bir muayene ettirmesi lazım...)⟦16⟧
 @@ 62
-⟦1⟧Vay,⟦2⟧ bu köşk sahiden
+⟦1⟧Vay,⟦2⟧ bu köşk gerçekten
 çok güzel,⟦3⟧ değil mi?⟦4⟧Burası size bu kadar mı etkileyici geldi?⟦5⟧
 Güldürmeyin beni.⟦6⟧Ha?⟦7⟧Taşrada arsa bedavaya gidiyor.⟦8⟧⟦9⟧Ben bir gün çok daha büyüğünü yaptıracağım!⟦10⟧ Görkemli bir konak!⟦11⟧Duydunuz mu!?⟦12⟧ Görkemli bir KONAK!⟦13⟧ Bu köşk onun yanında kulübe kalacak!⟦14⟧(Ee,⟦15⟧ o titreyen yumruğunu yüzümden çeker misin?⟦16⟧ Sağ ol...)⟦17⟧
 @@ 63
@@ -325,7 +325,7 @@ meşgul bir adamım.⟦3⟧Beni böyle ıvır zıvırla oyalamayın.⟦4⟧ Vakt
 ⟦1⟧Bu kişi hakkında
 ne diyeceksiniz,⟦2⟧ Dr. Grey?⟦3⟧...Bu kişi⟦4⟧...⟦5⟧
 Hmm...⟦6⟧
-⟦7⟧Yüzüne bakılırsa...⟦8⟧N⟦9⟧-Ne var?⟦10⟧Midesi zayıf.⟦11⟧S-⟦12⟧Sahiden...⟦13⟧
+⟦7⟧Yüzüne bakılırsa...⟦8⟧N⟦9⟧-Ne var?⟦10⟧Midesi zayıf.⟦11⟧S-⟦12⟧Gerçekten...⟦13⟧
 @@ 67
 ⟦1⟧
 ⟦2⟧19 Haziran
@@ -419,7 +419,7 @@ Acaba kamerası ne
 yakalamıştır...?)⟦24⟧...Hem şimdiye kadar anlamışsındır,⟦25⟧ dostum.⟦26⟧⟦27⟧Maya Fey'den⟦28⟧ başkası⟦29⟧ yapmış olamaz.⟦30⟧(...!)⟦31⟧...⟦32⟧(Şimdi Pearls'e ne diyeceğim...?)⟦33⟧
 @@ 76
 ⟦1⟧Dr. Grey hakkında...⟦2⟧Çok ünlü değildi ama kim olduğunu bilirlerdi.⟦3⟧⟦4⟧Geçen yıl bütün magazin programlarında yüzü vardı.⟦5⟧Evet,⟦6⟧ biliyorum.⟦7⟧Geçen yılın gazetelerine bakıyordum da...⟦8⟧⟦9⟧...⟦10⟧Ha?⟦11⟧Eminim vardı...⟦12⟧⟦13⟧
-Bir haber kesmiştim ama galiba kaybettim...⟦14⟧⟦15⟧(Ceplerini karıştırıyor...⟦16⟧ Vay be,⟦17⟧ ne cepmiş...)⟦18⟧Hmm ...⟦19⟧ Hem de çok ilginç bir haberdi.⟦20⟧⟦21⟧⟦22⟧Hey,⟦23⟧ sende var mı ondan,⟦24⟧ dostum?⟦25⟧(O gazete haberi mi...?)⟦26⟧(Galiba Dr. Grey büroya gelirken bir tane getirmişti...)⟦27⟧
+Bir haber kesmiştim ama galiba kaybettim...⟦14⟧⟦15⟧(Ceplerini karıştırıyor...⟦16⟧ Vay be,⟦17⟧ ne cepmiş...)⟦18⟧Hmm ...⟦19⟧ Hem de çok ilginç bir haberdi.⟦20⟧⟦21⟧⟦22⟧Hey,⟦23⟧ sende var mı ondan,⟦24⟧ dostum?⟦25⟧(O gazete haberi mi...?)⟦26⟧(Sanırım Dr. Grey büroya gelirken bir tane getirmişti...)⟦27⟧
 @@ 77
 ⟦1⟧Peki,⟦2⟧ ee...⟦3⟧
 von Karma'nın "halefi" kim?⟦4⟧Bildiğin çocuğu, dostum.⟦5⟧ Savcı von Karma'nın çocuğu.⟦6⟧Çok küçük yaşta savcı olmuş...⟦7⟧ 13'ünde falan.⟦8⟧ O günden beri de tek dava kaybetmemiş.⟦9⟧⟦10⟧Böylelerine⟦11⟧

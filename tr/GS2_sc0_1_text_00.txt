@@ -8,7 +8,7 @@ de artar!⟦22⟧Ah,⟦23⟧ yok⟦24⟧ yok⟦25⟧ yok.⟦26⟧
 Ben almayayım.⟦27⟧Hadi ama!⟦28⟧
 ⟦29⟧...⟦30⟧
 ⟦31⟧Ö-⟦32⟧Özür dilerim.⟦33⟧Başı dertte birini görünce⟦34⟧ dayanamıyorum, yardım etmek istiyorum...⟦35⟧Burnumu her şeye sokar, herkesin derdini çözmeye kalkarım.⟦36⟧(Neyse,⟦37⟧ kafamdaki derdi bugün çözemezsin...)⟦38⟧Neyse,⟦39⟧ önce sizin derdinizi çözelim.⟦40⟧
-Benimkine sonra bakarız.⟦41⟧Şimdilik⟦42⟧ bana birkaç konuda yardımcı olur musunuz?⟦43⟧Tabii ki!⟦44⟧ Onur duyarım!⟦45⟧Ah,⟦46⟧ peki,⟦47⟧ önce⟦48⟧ adımı söyleyeyim, sonra kendimi anlatırım!⟦49⟧Yok⟦50⟧ yok,⟦51⟧ gerek yok.⟦52⟧ Sahiden.⟦53⟧
+Benimkine sonra bakarız.⟦41⟧Şimdilik⟦42⟧ bana birkaç konuda yardımcı olur musunuz?⟦43⟧Tabii ki!⟦44⟧ Onur duyarım!⟦45⟧Ah,⟦46⟧ peki,⟦47⟧ önce⟦48⟧ adımı söyleyeyim, sonra kendimi anlatırım!⟦49⟧Yok⟦50⟧ yok,⟦51⟧ gerek yok.⟦52⟧ Gerçekten.⟦53⟧
 Sizi de adınızı da artık iyi biliyorum.⟦54⟧Asıl kendimle ilgili birkaç şeyi öğrenmek istiyordum.⟦55⟧Yani⟦56⟧ benim adım "Phoenix Wright", öyle mi?⟦57⟧⟦58⟧
 Ne tuhaf isim.⟦59⟧Hmmmm...⟦60⟧ Durum ciddi.⟦61⟧
 Hiçbir şey hatırlamıyorsunuz.⟦62⟧Şöyle yapalım⟦63⟧ efendim.⟦64⟧⟦65⟧
@@ -72,18 +72,18 @@ Peki,⟦106⟧ adımı söyleyeyim bari.⟦107⟧Ben Richard Wellington,⟦108�
 "⟦132⟧Yürüyüş⟦133⟧ "...⟦134⟧⟦135⟧
 Biliyor musunuz,⟦136⟧ siz--⟦137⟧Siz ne gördüğünüzü anlatın yeter,⟦138⟧⟦139⟧ Bay Wellington!⟦140⟧
 
-⟦141⟧―― O Gün Gördüklerim ――⟦142⟧Bütün öğleden sonra parktaydım,⟦143⟧ hayatımın gidişatını derin derin düşünüyordum.⟦144⟧Saati pek iyi hatırlamıyorum⟦145⟧ ama 6'yı geçiyordu galiba.⟦146⟧Birdenbire⟦147⟧ yukarıdan bir polis memuru düştü,⟦148⟧ tam gözümün önüne.⟦149⟧İster istemez⟦150⟧ yukarı baktım⟦151⟧ ve çekici,⟦152⟧ genç bir hanımla göz göze geldim.⟦153⟧O tatlı yüzü elbette hatırlıyorum.⟦154⟧
+⟦141⟧―― O Gün Gördüklerim ――⟦142⟧Bütün öğleden sonra parktaydım,⟦143⟧ hayatımın gidişatını derin derin düşünüyordum.⟦144⟧Saati pek iyi hatırlamıyorum⟦145⟧ ama 6'yı geçiyordu herhalde.⟦146⟧Birdenbire⟦147⟧ yukarıdan bir polis memuru düştü,⟦148⟧ tam gözümün önüne.⟦149⟧İster istemez⟦150⟧ yukarı baktım⟦151⟧ ve çekici,⟦152⟧ genç bir hanımla göz göze geldim.⟦153⟧O tatlı yüzü elbette hatırlıyorum.⟦154⟧
 Şuradaki güzel sanığın yüzüydü.⟦155⟧Bir de polis memuruyla birlikte düşen muzu gördüm, o kadar.⟦156⟧Hmm,⟦157⟧ gayet⟦158⟧ kesin bir ifadeydi.⟦159⟧Kesin mi!?⟦160⟧ Nick,⟦161⟧ az önce
 ne dediğini duydun mu!?⟦162⟧Evet.⟦163⟧Tek diyeceğin bu mu!?⟦164⟧⟦165⟧
 Nasıl bu kadar sakin olabiliyorsun!?⟦166⟧(Garip...⟦167⟧ İçim çok sakin, zihnim berrak.)⟦168⟧Belki de⟦169⟧ müvekkilime...⟦170⟧
-⟦171⟧inandığım⟦172⟧ için⟦173⟧.⟦174⟧Maggey'ye mi?⟦175⟧Evet.⟦176⟧ Sahiden masumsa⟦177⟧ bunun tek bir anlamı var:⟦178⟧Şu herif⟦179⟧ yalan⟦180⟧ söylüyor!⟦181⟧Artık tanığı sorgulayabilirsiniz,⟦182⟧ Bay Wright.⟦183⟧(Gerçeği bulacağım,⟦184⟧ yalanlarını ne kadar
+⟦171⟧inandığım⟦172⟧ için⟦173⟧.⟦174⟧Maggey'ye mi?⟦175⟧Evet.⟦176⟧ Gerçekten masumsa⟦177⟧ bunun tek bir anlamı var:⟦178⟧Şu herif⟦179⟧ yalan⟦180⟧ söylüyor!⟦181⟧Artık tanığı sorgulayabilirsiniz,⟦182⟧ Bay Wright.⟦183⟧(Gerçeği bulacağım,⟦184⟧ yalanlarını ne kadar
 ustaca kurarsan kur!)⟦185⟧
 
 ⟦186⟧―― O Gün Gördüklerim ――⟦187⟧
 @@ 10
 ⟦1⟧Bütün öğleden sonra parktaydım, hayatımın gidişatını derin derin düşünüyordum.⟦2⟧
 @@ 11
-⟦1⟧Saati pek iyi hatırlamıyorum ama 6'yı geçiyordu galiba.⟦2⟧
+⟦1⟧Saati pek iyi hatırlamıyorum ama 6'yı geçiyordu herhalde.⟦2⟧
 @@ 12
 ⟦1⟧Birdenbire yukarıdan bir polis memuru düştü, tam gözümün önüne.⟦2⟧
 @@ 13
@@ -111,7 +111,7 @@ Peki⟦12⟧ şimdi ne yapsam...?)⟦13⟧
 vardı...)⟦7⟧
 @@ 20
 ⟦1⟧Soruya cevap verin!⟦2⟧ Saati nereden bildiniz!?⟦3⟧Cık⟦4⟧ cık.⟦5⟧
-Senin gibi bir solucanla uğraştığıma inanamıyorum.⟦6⟧Senin bütün işin masalara vurup zevkine insanlara parmak sallamak.⟦7⟧Hıh,⟦8⟧ başka çarem yok galiba.⟦9⟧Üçüncü sınıf bir aptalın bile anlayacağı şekilde anlatayım.⟦10⟧Parkta "⟦11⟧saat⟦12⟧" denen küçük
+Senin gibi bir solucanla uğraştığıma inanamıyorum.⟦6⟧Senin bütün işin masalara vurup zevkine insanlara parmak sallamak.⟦7⟧Hıh,⟦8⟧ başka çarem yok herhalde.⟦9⟧Üçüncü sınıf bir aptalın bile anlayacağı şekilde anlatayım.⟦10⟧Parkta "⟦11⟧saat⟦12⟧" denen küçük
 bir şey vardı.⟦13⟧Anladın mı?⟦14⟧ Saat nedir, bilir misin?⟦15⟧ Zamanı gösteren bir şeydir.⟦16⟧Gördüğünüz gibi,⟦17⟧ Bay Wright,
 olay yeri fotoğrafında
 bile var.⟦18⟧(Ah...⟦19⟧ Doğru, var...)⟦20⟧O saate baktım,⟦21⟧ kaç olduğunu öyle öğrendim.⟦22⟧Ama bana sorarsanız⟦23⟧ zamanı parçalara bölmek...⟦24⟧İnsanın uymak zorunda olmadığı baştan aşağı bir⟦25⟧ saçmalık⟦26⟧.⟦27⟧Gerçek bir⟦28⟧ birinci sınıf⟦29⟧ insan zamana göre yaşamaz,⟦30⟧ ona zincirlenmez⟦31⟧ de.⟦32⟧Hele kol saati takmak?⟦33⟧ Hah!⟦34⟧
@@ -132,7 +132,7 @@ Tamam işte⟦12⟧ Nick!⟦13⟧ Muz konusunda yalan söylüyor kesin!⟦14⟧(
 Olabilir⟦18⟧ ama...)⟦19⟧(Olay yerinde muz vardı diye⟦20⟧ yalan söylemesi için⟦21⟧ bir sebep yok⟦22⟧.)⟦23⟧Ya yalan değilse?⟦24⟧Şey,⟦25⟧ belki bir şeyi muza benzetti,⟦26⟧ gördüğü aslında başka bir şeydi...?⟦27⟧(Başka bir şeyi muz sandıysa⟦28⟧ bu bir⟦29⟧ yanılgı⟦30⟧ olur.⟦31⟧)⟦32⟧(Düşün Phoenix,⟦33⟧ düşün!)⟦34⟧
 @@ 25
 ⟦1⟧Bay Wellington.⟦2⟧S⟦3⟧izin⟦4⟧ gördüğünüz muzlar⟦5⟧
-benim elimde galiba...⟦6⟧ işte burada!⟦7⟧Ah,⟦8⟧ demek muzlardan⟦9⟧ haberiniz varmış.⟦10⟧ Neden daha önce söylemediniz?⟦11⟧Ama bu yolla benden daha fazla laf alabileceğini sanma.⟦12⟧(İşte orada yanılıyorsun.)⟦13⟧B-⟦14⟧Bay Wright.⟦15⟧
+benim elimde sanırım...⟦6⟧ işte burada!⟦7⟧Ah,⟦8⟧ demek muzlardan⟦9⟧ haberiniz varmış.⟦10⟧ Neden daha önce söylemediniz?⟦11⟧Ama bu yolla benden daha fazla laf alabileceğini sanma.⟦12⟧(İşte orada yanılıyorsun.)⟦13⟧B-⟦14⟧Bay Wright.⟦15⟧
 Bu da ne demek?⟦16⟧Bu beyzbol⟦17⟧ eldiveni değil mi?⟦18⟧Ha!?⟦19⟧ N-⟦20⟧Ne-⟦21⟧Ne!?⟦22⟧
 ⟦23⟧Beyzbol eldiveni mi??⟦24⟧Çok lezzetli görünüyor, değil mi?⟦25⟧
 Bir ısırık alır mısınız?⟦26⟧B-⟦27⟧Bu...⟦28⟧Bu değil⟦29⟧...⟦30⟧
@@ -153,7 +153,7 @@ olduğunu bile bilmemesini
 açıklar!⟦4⟧...⟦5⟧...⟦6⟧...⟦7⟧............⟦8⟧Şey,⟦9⟧ Nick...⟦10⟧Umarım salondaki herkesin bize buz gibi baktığının farkındasındır!⟦11⟧Bu⟦12⟧ da⟦13⟧ ne demek şimdi?⟦14⟧Ortaokulda⟦15⟧ yıldız atıcıydım...⟦16⟧ Şey,⟦17⟧ aslında 4. yedektim⟦18⟧ ama...⟦19⟧Eyvah...⟦20⟧Bir daha düşünüp⟦21⟧ tekrar deneyin⟦22⟧ Bay Wright.⟦23⟧
 @@ 29
 ⟦1⟧Bu arada⟦2⟧ gözleriniz ne kadar bozuk?⟦3⟧Ha?⟦4⟧ Nasıl...⟦5⟧ Ne...⟦6⟧ Sen...⟦7⟧⟦8⟧
-Durup dururken bunu niye soruyorsun!?⟦9⟧Sayın Yargıç,⟦10⟧ insan bir eldiveni pekala muz sanabilir...⟦11⟧Hayır,⟦12⟧ sanmıyorum.⟦13⟧
+Durup dururken bunu neden soruyorsun!?⟦9⟧Sayın Yargıç,⟦10⟧ insan bir eldiveni pekala muz sanabilir...⟦11⟧Hayır,⟦12⟧ sanmıyorum.⟦13⟧
 ⟦14⟧İtiraz reddedildi.⟦15⟧S-⟦16⟧S-⟦17⟧Sen...⟦18⟧ Sen de o tiplerdensin.⟦19⟧ Evet,⟦20⟧ anladın sen onu.⟦21⟧Tıpkı⟦22⟧ Kopernik'in kuramı yüzünden⟦23⟧ Galileo'yu⟦24⟧ dışlayanlar gibi!⟦25⟧Kendi dünya görüşüne öyle saplanmışsın ki⟦26⟧ yeni⟦27⟧ olasılıkları⟦28⟧ göremiyorsun!⟦29⟧Evet,⟦30⟧⟦31⟧ sonunda⟦32⟧⟦33⟧ bunun muz değil⟦34⟧ eldiven olduğunu öğrendik. Ancak...⟦35⟧uzaktan⟦36⟧ bakınca⟦37⟧⟦38⟧ insan bir şüpheye düşebilir,⟦39⟧ değil mi...?⟦40⟧İşte bu yüzden gözlerinizin ne kadar bozuk olduğunu sordum!⟦41⟧İkisi de 20/200.⟦42⟧
 Berbatmış diyeceksin⟦43⟧ değil mi!?⟦44⟧Peki bugün neden
 gözlüğünüzü takmıyorsunuz?⟦45⟧...⟦46⟧Şeyyy...⟦47⟧⟦48⟧
@@ -193,7 +193,7 @@ Seni⟦18⟧!!!⟦19⟧ Sen⟦20⟧ sadece
 sıradan bir veledsin...⟦21⟧Mahkeme ne demek istediğinizi anladı.⟦22⟧ Neyse,⟦23⟧ polis ne yaptı?⟦24⟧
 @@ 38
 ⟦1⟧Yani saat 19:00'da polisler olay yerinde miydi?⟦2⟧Ondan önce gelmişlerdi,⟦3⟧
-galiba.⟦4⟧O saatte orada pek insan olmaz normalde.⟦5⟧Ama birdenbire,⟦6⟧ daha ne olduğunu anlamadan⟦7⟧ her yer bön bön bakan insanlarla doldu.⟦8⟧Bu da bu ülkedeki insanların ahlakını gösteriyor doğrusu.⟦9⟧
+herhalde.⟦4⟧O saatte orada pek insan olmaz normalde.⟦5⟧Ama birdenbire,⟦6⟧ daha ne olduğunu anlamadan⟦7⟧ her yer bön bön bakan insanlarla doldu.⟦8⟧Bu da bu ülkedeki insanların ahlakını gösteriyor doğrusu.⟦9⟧
 @@ 39
 ⟦1⟧Bay Wellington,⟦2⟧ lütfen şuna
 bir göz atar mısınız?⟦3⟧Kurbanın otopsi raporunu
@@ -220,7 +220,7 @@ Bay Wright?⟦9⟧Y-⟦10⟧Hayır,⟦11⟧ Sayın Yargıç.⟦12⟧⟦13⟧
 Böyle de söyleyebilirsiniz herhalde.⟦26⟧Başka sorunuz var mı,⟦27⟧ Bay Wright?⟦28⟧
 ⟦29⟧
 @@ 43
-⟦1⟧Hmm...⟦2⟧ Hayır,⟦3⟧ galiba bu kadar,⟦4⟧ Sayın Yargıç.⟦5⟧Dur⟦6⟧ dur⟦7⟧ dur!⟦8⟧
+⟦1⟧Hmm...⟦2⟧ Hayır,⟦3⟧ herhalde bu kadar,⟦4⟧ Sayın Yargıç.⟦5⟧Dur⟦6⟧ dur⟦7⟧ dur!⟦8⟧
 Bugün neyin var senin⟦9⟧ Nick!?⟦10⟧Mahkeme Kaydı'na iyice
 bak!!⟦11⟧Ha?⟦12⟧Ne diyorsun...?⟦13⟧
 ⟦14⟧...⟦15⟧
@@ -229,7 +229,7 @@ bak!!⟦11⟧Ha?⟦12⟧Ne diyorsun...?⟦13⟧
 ⟦1⟧Sayın Yargıç!⟦2⟧
 Tanığın ifadesi
 hiç mantıklı değil!⟦3⟧Bence tanığın telefon aramasına hiç gerek yoktu!⟦4⟧N⟦5⟧-Nasıl⟦6⟧ cüret edersin!⟦7⟧Böyle saçma iddialar atamazsın ortaya!⟦8⟧ Bir kanıtın var herhalde,⟦9⟧ değil mi?⟦10⟧Şey,⟦11⟧ evet...⟦12⟧ T-⟦13⟧Tabii ki!⟦14⟧⟦15⟧
-(Bu kanıt yeter herhalde⟦16⟧ galiba...)⟦17⟧
+(Bu kanıt yeter herhalde⟦16⟧ sanırım...)⟦17⟧
 @@ 45
 ⟦1⟧Pekala.⟦2⟧ O halde⟦3⟧ kanıtı görelim.⟦4⟧Tanığın telefon kulübesi aramasına gerek olmadığını kanıtlayın!⟦5⟧
 @@ 46

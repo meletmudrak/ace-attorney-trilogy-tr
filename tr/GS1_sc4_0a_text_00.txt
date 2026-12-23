@@ -278,7 +278,7 @@ dönüyor...⟦48⟧ ve bunu
 ⟦1⟧
 ⟦2⟧22 Şubat Başsavcılık 1202 Numaralı Oda⟦3⟧Burası...⟦4⟧ görülmeye değermiş.⟦5⟧Aynen.⟦6⟧Ama biliyor musunuz Bay Wright, siz de büronuzu böyle döşeyebilirsiniz!⟦7⟧Tek gereken para ve biraz
 dekorasyon zevki...⟦8⟧İkisinde de pek iyi
-değilim.⟦9⟧Neyse, savcı burada değil galiba.⟦10⟧Sonra tekrar gelelim.⟦11⟧
+değilim.⟦9⟧Neyse, savcı burada değil herhalde.⟦10⟧Sonra tekrar gelelim.⟦11⟧
 @@ 26
 ⟦1⟧Bu da ne?⟦2⟧ Bir tür kalkana
 benziyor...⟦3⟧
@@ -307,7 +307,7 @@ dosyası mı!?⟦3⟧Tavana kadar yığılmışlar!⟦4⟧ Hatta
 bir merdiven bile var...⟦5⟧Raflar zaten o kadar
 sıkış tıkış doluyken...⟦6⟧savcı yeni dosyalar
 gelince ne yapacak?⟦7⟧...⟦8⟧Harika, Bay Wright!⟦9⟧
-Ne sıra dışı bir gözlem!⟦10⟧(Bu iltifattı galiba...?)⟦11⟧
+Ne sıra dışı bir gözlem!⟦10⟧(Bu iltifattı herhalde...?)⟦11⟧
 @@ 33
 ⟦1⟧Hey, bir satranç tahtası!⟦2⟧Satrançtan pek anlamam ama Mavi epey sıkışmış gibi.⟦3⟧Kırmızı Şövalyeler
 Mavi Piyon'u kuşatmış...⟦4⟧Ha?⟦5⟧Şu atlar, atlı şövalyeler.⟦6⟧ Kılıçlarının "edge"leri çok keskin!⟦7⟧Şu zavallı piyona bak,
@@ -373,7 +373,7 @@ davada yeni kanıt mı
 buldun!?⟦18⟧(Bu konuşmanın gidişatı
 hiç hoşuma gitmiyor...)⟦19⟧Ee...⟦20⟧ Skye mı, efendim?⟦21⟧
 ⟦22⟧Hayır, ⟦23⟧efendim!⟦24⟧Öyle bir isim yok, ⟦25⟧efendim!⟦26⟧
-⟦27⟧Bu raporda yok, ⟦28⟧efendim!⟦29⟧...⟦30⟧!⟦31⟧(Edgeworth'un tepesi attı galiba.)⟦32⟧Bay Edgeworth'un tepesi
+⟦27⟧Bu raporda yok, ⟦28⟧efendim!⟦29⟧...⟦30⟧!⟦31⟧(Edgeworth'un tepesi attı sanırım.)⟦32⟧Bay Edgeworth'un tepesi
 çabuk atıyor, değil mi?⟦33⟧Emniyet'e ne istediğimi açıkça söyledim,⟦34⟧ değil mi?⟦35⟧Yarınki duruşmaya odaklanmam
 lazım,⟦36⟧ o yüzden bana ilgisiz
 hiçbir şey getirme!⟦37⟧Efendim!⟦38⟧ Ama ama efendim!⟦39⟧⟦40⟧⟦41⟧Sadece emirleri uyguluyorum,
@@ -570,7 +570,7 @@ bulundun, değil mi?⟦14⟧Orası, ⟦15⟧Dedektif Gumshoe'nun⟦16⟧
 çalıştığı yer mi?⟦17⟧ Evet.⟦18⟧Şey, kalkanınla ilgili bir şey merak ediyordum...⟦19⟧⟦20⟧
 Niye kırık?⟦21⟧Ne önemi var?⟦22⟧
 ⟦23⟧Endişelenecek daha
-⟦24⟧önemli şeylerim var.⟦25⟧Ha.⟦26⟧ Tamam...⟦27⟧(Ödülü pek umurunda değil galiba.)⟦28⟧Dün Savcılık için çok yoğun
+⟦24⟧önemli şeylerim var.⟦25⟧Ha.⟦26⟧ Tamam...⟦27⟧(Ödülü pek umurunda değil herhalde.)⟦28⟧Dün Savcılık için çok yoğun
 bir gündü.⟦29⟧Ona dünü...⟦30⟧ biraz daha soralım mı?⟦31⟧
 @@ 59
 ⟦1⟧Kanıtları savunmayla

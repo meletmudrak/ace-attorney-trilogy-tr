@@ -46,7 +46,7 @@ verdi.⟦9⟧Ama sonra ben gidip nehre düştüm, böyle ateşlendim...⟦10⟧B
 Dünyanın sonu gelmiş sanki.⟦3⟧Hayra alamet değil,⟦4⟧
 orası kesin.⟦5⟧Böyle bir karalamaya bir de sanat diyorlar, yüzsüzlüğe bak!⟦6⟧Ha?⟦7⟧Bugünlerde sanat bu kadar kolaysa ben de pop yıldızı olurum!⟦8⟧⟦9⟧⟦10⟧Şey,⟦11⟧ tabii.⟦12⟧ Peki resimdekilere ne diyorsunuz?⟦13⟧ Sizce ne anlama geliyor?⟦14⟧...⟦15⟧Kesin dünyanın sonu gelmiş.⟦16⟧
 @@ 170
-⟦1⟧Bu kristal küre...⟦2⟧İblis Kovan Başlık'tan değil ama aynı işe yarıyordur herhalde.⟦3⟧⟦4⟧Başlıktan değilse demek sahiden Bayan Deauxnim'in asasından.⟦5⟧⟦6⟧Üstündeki kana bakın.⟦7⟧
+⟦1⟧Bu kristal küre...⟦2⟧İblis Kovan Başlık'tan değil ama aynı işe yarıyordur herhalde.⟦3⟧⟦4⟧Başlıktan değilse demek gerçekten Bayan Deauxnim'in asasından.⟦5⟧⟦6⟧Üstündeki kana bakın.⟦7⟧
 ⟦8⟧Ah,⟦9⟧ zavallı Usta Elise...⟦10⟧
 @@ 171
 ⟦1⟧Şunu merak ediyordum da...⟦2⟧Hmm...⟦3⟧
@@ -65,7 +65,7 @@ var mı...?)⟦16⟧
 ⟦1⟧
 ⟦2⟧9 Şubat
 Hazakura Tapınağı
-Avlu⟦3⟧......⟦4⟧......⟦5⟧(Birinin keyfi yerinde galiba.⟦6⟧
+Avlu⟦3⟧......⟦4⟧......⟦5⟧(Birinin keyfi yerinde sanırım.⟦6⟧
 Mırıldandığı o şarkı ne...?)⟦7⟧♪Sebep yoksa suç da yok.⟦8⟧ Sebep yoksa suç da yok.⟦9⟧
 Hadi hep beraber,⟦10⟧ sebep yoksa suç da yok!♪⟦11⟧⟦12⟧⟦13⟧♪...Hatırlarım,⟦14⟧ arama yapardık...⟦15⟧ Kurain'deki Çağırma Odası'nda...♪⟦16⟧Yaşasın!⟦17⟧ İşime bayılıyorum!⟦18⟧Bulduğum ipuçları işe yaramıyorsa ne olmuş?⟦19⟧Araştırmanın ruhu bu değil ki!⟦20⟧Araştırmacı araştırmayı sevdiği için araştırır!⟦21⟧
 Bu bir tutku!⟦22⟧⟦23⟧⟦24⟧⟦25⟧♪Ne güzel davalarımız oldu,⟦26⟧ ne güzel davalar kaybettik...⟦27⟧⟦28⟧
@@ -148,10 +148,10 @@ Demin onun şarkısını söylemiyor muydun!?)⟦21⟧
 güzelce,⟦35⟧ sert sert bak.⟦36⟧Bu alet gizli metalleri de bulur...⟦37⟧ Şüpheli ne görürsen iyice bak,⟦38⟧
 ne olursa olsun,⟦39⟧ tamam mı, dostum!?⟦40⟧
 @@ 189
-⟦1⟧Hmm...⟦2⟧ Burada bir şey yok galiba.⟦3⟧Hey,⟦4⟧ dostuum!⟦5⟧ Sen dedektörü izle yeter, neyin nerede olduğunu O SANA söyler,⟦6⟧ tamam mı!⟦7⟧(İyi,⟦8⟧ tamam, anladık...⟦9⟧
+⟦1⟧Hmm...⟦2⟧ Burada bir şey yok herhalde.⟦3⟧Hey,⟦4⟧ dostuum!⟦5⟧ Sen dedektörü izle yeter, neyin nerede olduğunu O SANA söyler,⟦6⟧ tamam mı!⟦7⟧(İyi,⟦8⟧ tamam, anladık...⟦9⟧
 Makinelerden pek anlamam,⟦10⟧ ne yapayım...)⟦11⟧
 @@ 190
-⟦1⟧(Burada toprağa gömülü⟦2⟧ yuvarlak⟦3⟧ bir şey var galiba...)⟦4⟧Sakın dokunma,⟦5⟧ dostum!
+⟦1⟧(Burada toprağa gömülü⟦2⟧ yuvarlak⟦3⟧ bir şey var sanırım...)⟦4⟧Sakın dokunma,⟦5⟧ dostum!
 ⟦6⟧Ha?⟦7⟧ Ne oldu?⟦8⟧Tuzak o!⟦9⟧ Biz dedektifleri yakalamak için kuruyorlar.⟦10⟧⟦11⟧
 Çok pis şeyler.⟦12⟧Dedektiflere...⟦13⟧ tuzak mı?⟦14⟧Hani şu sivri dişli, insanın bacağını kapan korkunç tuzaklar gibi mi?⟦15⟧Evet!⟦16⟧ Onlar!⟦17⟧⟦18⟧
 Bir keresinde parmağımı kaptırmıştım.⟦19⟧P-Parmağını mı?⟦20⟧⟦21⟧Bir parça peynir vardı,⟦22⟧ öyle güzel görünüyordu ki.⟦23⟧
@@ -167,7 +167,7 @@ Mutlu musun?⟦22⟧...⟦23⟧
 Dedektif olmakla çok doğru yapmışım.⟦24⟧(Vay be...⟦25⟧ İnsan kendini bu kadar mı kandırır...)⟦26⟧
 @@ 193
 ⟦1⟧Bu...⟦2⟧ cüzdan mı?⟦3⟧İşteee!⟦4⟧
-Demek buradaymış!⟦5⟧Senin mi,⟦6⟧ Dedektif?⟦7⟧Hep düşürdüğüm için üstüne zil taktım.⟦8⟧⟦9⟧Ama yine de düşürmüşsün...⟦10⟧Evet ama yine buldum işte,⟦11⟧ dostum.⟦12⟧⟦13⟧...Cüzdanın bomboş.⟦14⟧Hep düşürüyorum diye artık içine para koymuyorum.⟦15⟧⟦16⟧⟦17⟧...⟦18⟧Peki dedektör niye öttü...?⟦19⟧Zilden herhalde.⟦20⟧⟦21⟧
+Demek buradaymış!⟦5⟧Senin mi,⟦6⟧ Dedektif?⟦7⟧Hep düşürdüğüm için üstüne zil taktım.⟦8⟧⟦9⟧Ama yine de düşürmüşsün...⟦10⟧Evet ama yine buldum işte,⟦11⟧ dostum.⟦12⟧⟦13⟧...Cüzdanın bomboş.⟦14⟧Hep düşürüyorum diye artık içine para koymuyorum.⟦15⟧⟦16⟧⟦17⟧...⟦18⟧Peki dedektör neden öttü...?⟦19⟧Zilden herhalde.⟦20⟧⟦21⟧
 @@ 194
 ⟦1⟧Bu eski bir tava sapı falan galiba.⟦2⟧N-Nereden biliyorsun!?⟦3⟧⟦4⟧Ha,⟦5⟧ neyi?⟦6⟧Ortaokuldaki lakabım oydu.⟦7⟧⟦8⟧Ne,⟦9⟧ "tava sapı" mı?⟦10⟧O zamanlar pek param
 yoktu,⟦11⟧ dostum.⟦12⟧Arada öbür çocuklardan bir şeyler otlanırdım,⟦13⟧ elim hep tava sapı gibi havadaydı.⟦14⟧...⟦15⟧"Tava Sapı" ha?⟦16⟧ Gözümün önüne geldi.⟦17⟧⟦18⟧⟦19⟧Şimdi düşününce güzel bir anı aslında.⟦20⟧⟦21⟧
@@ -179,7 +179,7 @@ Onu her yerde aradım!⟦14⟧S-Senin mi,⟦15⟧ Dedektif?⟦16⟧⟦17⟧Benim
 Gerisini duymama gerek yok.⟦28⟧
 @@ 196
 ⟦1⟧Bir çift kayak sadece.⟦2⟧
-Davaya yarar bir şey yok.⟦3⟧Kayakta epey iyiyimdir aslında,⟦4⟧ dostum.⟦5⟧Paltom uçuşa uçuşa yamaçtan aşağı kaymaya bayılırım!⟦6⟧Sahi mi?⟦7⟧ Hiç bilmiyordum.⟦8⟧
+Davaya yarar bir şey yok.⟦3⟧Kayakta epey iyiyimdir aslında,⟦4⟧ dostum.⟦5⟧Paltom uçuşa uçuşa yamaçtan aşağı kaymaya bayılırım!⟦6⟧Gerçekten mi?⟦7⟧ Hiç bilmiyordum.⟦8⟧
 Ne kadar iyisin?⟦9⟧⟦10⟧Şey...⟦11⟧Buz pateninden iyiyim.⟦12⟧ Ama snowboard kadar değil.⟦13⟧(Epey ayrıntılı bir cevap oldu.)⟦14⟧Ha!⟦15⟧ Ama asıl en iyi ne yaparım,⟦16⟧ biliyor musun? Et soslu patates püresi.⟦17⟧...⟦18⟧(Adam kafayı yiyor.⟦19⟧ Yükseklikten herhalde.⟦20⟧ Araştırmaya dönsek iyi olur...)⟦21⟧
 @@ 197
 ⟦1⟧Bak,⟦2⟧ bir merdiven!⟦3⟧O merdiven değil, "ayaklı" merdiven.⟦4⟧Ne farkı var?⟦5⟧
@@ -195,7 +195,7 @@ Ben, gardiyan. Ben,⟦24⟧ Mavi Porsuk...⟦25⟧(...Mavi Porsuk olarak Gumshoe
 @@ 199
 ⟦1⟧(Saçağın üstünde bir şey mi var?)⟦2⟧Buradan göremiyorum,⟦3⟧ dostum.⟦4⟧⟦5⟧
 ...Aman,⟦6⟧ boş ver.⟦7⟧Ama Elise Deauxnim'in
-penceresinin tam altında!⟦8⟧Kılıç gibi uzun,⟦9⟧ ince bir şey saklamak için de birebir!⟦10⟧⟦11⟧⟦12⟧⟦13⟧...⟦14⟧Gidip bir bakayım.⟦15⟧Ah,⟦16⟧ neyse ki bir şey değilmiş.⟦17⟧ Biri kaşık düşürmüş.⟦18⟧⟦19⟧Buna niye bu kadar sevindin...?⟦20⟧Eh,⟦21⟧ cinayet silahı oradan çıksaydı...⟦22⟧Epey aptal görünürdüm,⟦23⟧ ha?⟦24⟧(...Hiç değilse o kadarının farkında.)⟦25⟧
+penceresinin tam altında!⟦8⟧Kılıç gibi uzun,⟦9⟧ ince bir şey saklamak için de birebir!⟦10⟧⟦11⟧⟦12⟧⟦13⟧...⟦14⟧Gidip bir bakayım.⟦15⟧Ah,⟦16⟧ neyse ki bir şey değilmiş.⟦17⟧ Biri kaşık düşürmüş.⟦18⟧⟦19⟧Buna neden bu kadar sevindin...?⟦20⟧Eh,⟦21⟧ cinayet silahı oradan çıksaydı...⟦22⟧Epey aptal görünürdüm,⟦23⟧ ha?⟦24⟧(...Hiç değilse o kadarının farkında.)⟦25⟧
 @@ 200
 ⟦1⟧Bu Bayan Deauxnim'in asası,⟦2⟧
 ⟦3⟧değil mi?⟦4⟧Bilimsel konuşursak bunlar genelde tahtadan yapılır.⟦5⟧⟦6⟧Ama dedektör buna ötüyor.⟦7⟧Evet ama nereden bakarsan bak,⟦8⟧ bu tahta,⟦9⟧ tamam mı?⟦10⟧⟦11⟧Metale benzemeyen şeyle hiç uğraşmam ben.⟦12⟧(Dedektör dediğin, görünmeyen metali bulmak için değil mi?)⟦13⟧Bunun bu kadar ötmesi tuhaf...⟦14⟧Ver,⟦15⟧ bir bakayım.⟦16⟧Hey!⟦17⟧ Çek elini!⟦18⟧⟦19⟧
@@ -210,7 +210,7 @@ Yoksa bu...⟦36⟧...Cinayet⟦37⟧ silahı mı!?⟦38⟧
 inanamıyorum,⟦7⟧ hem de izin
 bile almadan.⟦8⟧Normal bir şirkette olsa kesin kovulurdu.⟦9⟧Şimdi nerede, biliyor musun?
 ⟦10⟧Yok.⟦11⟧ Ama elinde kahve, bir yerlerde dolanıyordur kesin.⟦12⟧(Hmm,⟦13⟧ tahmin etmeliydim...)
-⟦14⟧(Gumshoe'nun, Godot'nun sağlık durumundan haberi yok galiba...)⟦15⟧Tabii Cehennem'den iade edilmek zahmetli iş.⟦16⟧⟦17⟧Bütün iç organların tek tek yenilenmesi, ayarlanması...⟦18⟧Eh...⟦19⟧ Modern tıp sayesinde hepimiz uzun uzun yaşıyoruz işte.⟦20⟧Benim gibi biri bile.⟦21⟧(Duruşmaya gelmemesinin iyi bir sebebi varmış.)⟦22⟧(Peki niye kimseye söylemedi?)⟦23⟧
+⟦14⟧(Gumshoe'nun, Godot'nun sağlık durumundan haberi yok sanırım...)⟦15⟧Tabii Cehennem'den iade edilmek zahmetli iş.⟦16⟧⟦17⟧Bütün iç organların tek tek yenilenmesi, ayarlanması...⟦18⟧Eh...⟦19⟧ Modern tıp sayesinde hepimiz uzun uzun yaşıyoruz işte.⟦20⟧Benim gibi biri bile.⟦21⟧(Duruşmaya gelmemesinin iyi bir sebebi varmış.)⟦22⟧(Peki niye kimseye söylemedi?)⟦23⟧
 @@ 202
 ⟦1⟧Bir keresinde beni çapraz sorguya çekmişti.⟦2⟧⟦3⟧Evet.⟦4⟧ O bizdik.⟦5⟧ Devlerin kapışması.⟦6⟧Tanığa karşı avukat!⟦7⟧
 Kurnaz taktiklerin, numaraların savaşı.⟦8⟧(Ama tanığın numara yapmaması lazım...)⟦9⟧Yok oluşuna inanamıyorum...⟦10⟧
@@ -221,7 +221,7 @@ Bir tek orası kaldı.⟦5⟧⟦6⟧Orası çok soğukmuş diyorlar.⟦7⟧ Onu 
 ⟦13⟧...Ha?⟦14⟧Çoktan işin başındayız!⟦15⟧ Bilgisayar bile bu kadar hızlı olamaz.⟦16⟧Bay Godot her şeyi hemen ayarladı.⟦17⟧ O adam işini şakaya almıyor.⟦18⟧G⟦19⟧-Godot mu?⟦20⟧Evet.⟦21⟧ Mahkemeye gelmeyen, kahve tiryakisi gizemli adam.⟦22⟧Doğrusu onunla ilgili fikrim tamamen değişti,⟦23⟧ dostum.⟦24⟧⟦25⟧
 @@ 204
 ⟦1⟧Hey,⟦2⟧ sana bir şey diyeyim mi,⟦3⟧ dostum?⟦4⟧
-Hadi,⟦5⟧ merak ettin, biliyorum!⟦6⟧Maggey bana yeni palto alacakmış!⟦7⟧Sahi mi?⟦8⟧ Bu harika!⟦9⟧Evet.⟦10⟧ Son davada ona yardım ettim ya, teşekkür etmek istiyor galiba!⟦11⟧Yani...
+Hadi,⟦5⟧ merak ettin, biliyorum!⟦6⟧Maggey bana yeni palto alacakmış!⟦7⟧Gerçekten mi?⟦8⟧ Bu harika!⟦9⟧Evet.⟦10⟧ Son davada ona yardım ettim ya, teşekkür etmek istiyor galiba!⟦11⟧Yani...
 ⟦12⟧Şu leş gibi,⟦13⟧ ter kokan paçavrayı nihayet atabilirim!⟦14⟧⟦15⟧⟦16⟧
 @@ 205
 ⟦1⟧Kız cinayet gecesinden beri
@@ -246,9 +246,9 @@ Onun yapmış olması imkansız!⟦24⟧Hiçbir şey söylemeyecektim, biliyordu
 ⟦1⟧Bayan Elise Deauxnim'in çırağıymış diye duydum.⟦2⟧⟦3⟧...Eh,⟦4⟧ öyle de denebilir.⟦5⟧O herif benim portremi çizdi.⟦6⟧⟦7⟧Ne şanslısın o zaman.⟦8⟧⟦9⟧⟦10⟧Evet ama karşılığında 50 sentimi aldı.⟦11⟧⟦12⟧Bu epey berbat.⟦13⟧...⟦14⟧Sen de bu herifi pek sevmiyorsun galiba...?⟦15⟧⟦16⟧Eh...⟦17⟧ bugün mahkemeyi maskaraya çevirdi.⟦18⟧(Bunu bile bile yaptığına da neredeyse eminim...)⟦19⟧⟦20⟧
 @@ 210
 ⟦1⟧Hey,⟦2⟧ Bayan von Karma demişken,⟦3⟧ o ne yapıyor...?⟦4⟧İç Tapınak'ta Iris'e göz
-kulak oluyor.⟦5⟧Ya,⟦6⟧ sahi mi!?⟦7⟧Oh!⟦8⟧ Sen onu atlattığına göre nihayet rahatlayabilirim.⟦9⟧Seni kırbaçlamaya bayılıyor,⟦10⟧ ha?⟦11⟧Evet ama alışmaya başladım galiba...⟦12⟧ Bu da beni çok korkutuyor.⟦13⟧⟦14⟧Ha!⟦15⟧ Bir keresinde kırbacını evde mi ne unutmuştu...⟦16⟧⟦17⟧Eee...?⟦18⟧ O gün hiç dayak yemedim de bana.⟦19⟧Yok.⟦20⟧ Onun yerine tokat attı.⟦21⟧Kırbaç daha iyi.⟦22⟧ Bütün gün tokat yiyince insan çok ezik görünüyor.⟦23⟧(Kırbaç yiyince görünmüyor mu?)⟦24⟧
+kulak oluyor.⟦5⟧Ya,⟦6⟧ sahi mi!?⟦7⟧Oh!⟦8⟧ Sen onu atlattığına göre nihayet rahatlayabilirim.⟦9⟧Seni kırbaçlamaya bayılıyor,⟦10⟧ ha?⟦11⟧Evet ama alışmaya başladım sanırım...⟦12⟧ Bu da beni çok korkutuyor.⟦13⟧⟦14⟧Ha!⟦15⟧ Bir keresinde kırbacını evde mi ne unutmuştu...⟦16⟧⟦17⟧Eee...?⟦18⟧ O gün hiç dayak yemedim de bana.⟦19⟧Yok.⟦20⟧ Onun yerine tokat attı.⟦21⟧Kırbaç daha iyi.⟦22⟧ Bütün gün tokat yiyince insan çok ezik görünüyor.⟦23⟧(Kırbaç yiyince görünmüyor mu?)⟦24⟧
 @@ 211
-⟦1⟧Bay Edgeworth'u bir yıla yakındır görmüyorum.⟦2⟧ Ne uzun zaman!⟦3⟧Yurt dışına niye taşındı, biliyor musun?⟦4⟧Bilmem.⟦5⟧ Havalı görünmek için herhalde.⟦6⟧Ha?⟦7⟧Yurt dışında araştırma yaptım demenin bir ağırlığı var.⟦8⟧⟦9⟧Paris'teki görevimi bir bitireyim,⟦10⟧ bana Mösyö Gumchaussure diyeceksin.⟦11⟧...⟦12⟧(İnsanlar Edgeworth'u hiç anlamıyor,⟦13⟧ değil mi?)⟦14⟧
+⟦1⟧Bay Edgeworth'u bir yıla yakındır görmüyorum.⟦2⟧ Ne uzun zaman!⟦3⟧Yurt dışına neden taşındı, biliyor musun?⟦4⟧Bilmem.⟦5⟧ Havalı görünmek için herhalde.⟦6⟧Ha?⟦7⟧Yurt dışında araştırma yaptım demenin bir ağırlığı var.⟦8⟧⟦9⟧Paris'teki görevimi bir bitireyim,⟦10⟧ bana Mösyö Gumchaussure diyeceksin.⟦11⟧...⟦12⟧(İnsanlar Edgeworth'u hiç anlamıyor,⟦13⟧ değil mi?)⟦14⟧
 @@ 212
 ⟦1⟧Bu hanımı bir yerde gördüm ben.⟦2⟧...⟦3⟧ ...⟦4⟧ ...⟦5⟧ ...⟦6⟧⟦7⟧
 Bu, şu ağzı açık bırakan koca çilekli tatlının kadını değil mi?⟦8⟧Ha,⟦9⟧ evet!⟦10⟧ Pearl Fey'in
@@ -284,7 +284,7 @@ acaba?)⟦26⟧(Dusky Köprüsü'nün dibinde ne işi vardı...?)⟦27⟧
 O şeyin içinden kılıç çıkacağı hayatta aklıma gelmezdi.⟦4⟧Tamam,⟦5⟧ üstünde hiç kan kalmamış ama...⟦6⟧⟦7⟧...cinayet silahı büyük ihtimalle bu,⟦8⟧ dostum!⟦9⟧⟦10⟧⟦11⟧Ama bu Bayan Deauxnim'in
 asası,⟦12⟧ değil mi?⟦13⟧Yani kendi silahıyla öldürülmüş.⟦14⟧...⟦15⟧
 ⟦16⟧Galiba öyle.⟦17⟧Aklıma takılan bir şey daha var.⟦18⟧⟦19⟧Ya?⟦20⟧ Neymiş,⟦21⟧ dostum?
-⟦22⟧Bayan Deauxnim yazarla çizerdi,⟦23⟧ değil mi?⟦24⟧Peki yanında niye kılıç taşıyordu?⟦25⟧...⟦26⟧Güzel soru.
+⟦22⟧Bayan Deauxnim yazarla çizerdi,⟦23⟧ değil mi?⟦24⟧Peki yanında neden kılıç taşıyordu?⟦25⟧...⟦26⟧Güzel soru.
 ⟦27⟧Bunun iyi bir cevabı vardır herhalde.⟦28⟧⟦29⟧Onu bulmada bol şans,⟦30⟧ dostum!⟦31⟧⟦32⟧(...Niye o kadar maaş aldığını anlamaya başladım.)⟦33⟧
 @@ 220
 ⟦1⟧Olay yerinin bu fotoğrafına ne diyorsun...?⟦2⟧⟦3⟧Çok ürkütücü...⟦4⟧ Katilin kafadan sorunu var, tek diyeceğim bu.⟦5⟧Ama o Shichishito denen şey cinayet silahı bile değilmiş.⟦6⟧⟦7⟧O zaman biri onu niye kurbana öyle saplasın?⟦8⟧⟦9⟧(İşte çözmemiz gereken bilmece bu...)⟦10⟧

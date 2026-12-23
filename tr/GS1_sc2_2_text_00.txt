@@ -30,7 +30,7 @@ Başka kim olabilir, onu da bilmiyoruz.⟦5⟧O yaşlı geveze yapmış olamaz b
 söylüyor?⟦7⟧Hiç öyle birine benzemiyor ama.⟦8⟧
 (İş giderek tuhaflaşıyor...)⟦9⟧
 @@ 11
-⟦1⟧Keşke benim de bir Samuray Mızrağım olsaydı!⟦2⟧Sen de iğnedenliğim olurdun, Nick!⟦3⟧Ben mi!?⟦4⟧ Niye ben!?⟦5⟧
+⟦1⟧Keşke benim de bir Samuray Mızrağım olsaydı!⟦2⟧Sen de iğnedenliğim olurdun, Nick!⟦3⟧Ben mi!?⟦4⟧ Neden ben!?⟦5⟧
 @@ 12
 ⟦1⟧Kusura bakma, bunun ne faydası olur, bilmiyorum.⟦2⟧
 @@ 13
@@ -38,7 +38,7 @@ söylüyor?⟦7⟧Hiç öyle birine benzemiyor ama.⟦8⟧
 ⟦2⟧18 Ekim
 Wright & Co. Hukuk Bürosu⟦3⟧Şimdi ne olacak...⟦4⟧
 Elimizde ipucu kalmadı.⟦5⟧Herkesin mazereti sapasağlam.⟦6⟧ Peşine düşecek bir ipucumuz bile yok.⟦7⟧Durum hiç iyi görünmüyor.⟦8⟧Pes etmek için biraz
-erken değil mi?⟦9⟧Ha?⟦10⟧Bir ipucun var...⟦11⟧M-⟦12⟧Mia!⟦13⟧ Sensin!⟦14⟧Niye bu kadar geç kaldın!?⟦15⟧Üzgünüm, Phoenix.⟦16⟧Maya beni ancak başı sahiden belaya girince çağırabiliyor.⟦17⟧Doğru!⟦18⟧ Aa,⟦19⟧ dur. Demek ki sahiden beladayız.⟦20⟧Öyle sayılır.⟦21⟧Bir ipucun var derken ne demek istedin...?⟦22⟧Çocuk, tabii ki.⟦23⟧Evet, onları gördüm.⟦24⟧
+erken değil mi?⟦9⟧Ha?⟦10⟧Bir ipucun var...⟦11⟧M-⟦12⟧Mia!⟦13⟧ Sensin!⟦14⟧Neden bu kadar geç kaldın!?⟦15⟧Üzgünüm, Phoenix.⟦16⟧Maya beni ancak başı gerçekten belaya girince çağırabiliyor.⟦17⟧Doğru!⟦18⟧ Aa,⟦19⟧ dur. Demek ki gerçekten beladayız.⟦20⟧Öyle sayılır.⟦21⟧Bir ipucun var derken ne demek istedin...?⟦22⟧Çocuk, tabii ki.⟦23⟧Evet, onları gördüm.⟦24⟧
 Her şeyi gördüm!⟦25⟧Ne!?⟦26⟧Ama...⟦27⟧ size söylemem, ezikler!⟦28⟧Bilmem.⟦29⟧ Bize hiç yardım edecek gibi değildi.⟦30⟧Onu kendi tarafına çekmenin bir yolunu bulursun, eminim.⟦31⟧Her durumda stüdyolara dönmemiz lazım.⟦32⟧O çocuk son umudumuz,
 Phoenix.⟦33⟧(Sağ ol, şimdi daha beter endişelendim...)⟦34⟧
 @@ 14
@@ -87,7 +87,7 @@ soyunma odanızda bulduk.⟦2⟧Ah, o benim, evet.⟦3⟧Bu kartlardan dışarı
 ⟦1⟧
 18 Ekim
 Tutukevi
-Ziyaretçi Odası⟦2⟧Bay Powers'ı sorguya aldılar galiba...⟦3⟧Neyse.⟦4⟧Başka bir gün yine deneriz, Phoenix.⟦5⟧
+Ziyaretçi Odası⟦2⟧Bay Powers'ı sorguya aldılar sanırım...⟦3⟧Neyse.⟦4⟧Başka bir gün yine deneriz, Phoenix.⟦5⟧
 @@ 29
 ⟦1⟧Bu görevli ziyaretçi odasını gözlüyor.⟦2⟧Mırıldanıyor.⟦3⟧ Boş odada öylece durmak çok sıkıcı herhalde.⟦4⟧
 @@ 30
@@ -99,7 +99,7 @@ Yemeyecektim ki!⟦14⟧
 @@ 31
 ⟦1⟧Stüdyoların ana girişi.⟦2⟧Dışarıda nöbet tutan bir polis vardır herhalde.⟦3⟧
 @@ 32
-⟦1⟧Stüdyonun minibüsü galiba.⟦2⟧Film ekipmanı taşıyorlardır bununla.⟦3⟧
+⟦1⟧Stüdyonun minibüsü sanırım.⟦2⟧Film ekipmanı taşıyorlardır bununla.⟦3⟧
 @@ 33
 ⟦1⟧Güvenlik kulübesi.⟦2⟧Bayan Oldbag abur cubura bayılıyor anlaşılan.⟦3⟧ Masada bir dağ kadar var.⟦4⟧
 @@ 34
@@ -230,7 +230,7 @@ Ne anlamı var ki?⟦4⟧Yokuş çıkmak çok kolay oluyor!⟦5⟧İnsan bisikle
 ⟦1⟧Yani duruşmada adı geçen hayran çocuk...⟦2⟧O giderden mi girmiş?⟦3⟧Öyle görünüyor.⟦4⟧
 Alelacele kapatmışlar galiba.⟦5⟧Hey...
 Hey, Nick!⟦6⟧Gider kapanırsa çocuk içeri giremez.⟦7⟧Şey, evet.⟦8⟧ Amaç da oydu herhalde...?⟦9⟧Ama ona biraz üzülüyorum.⟦10⟧
-Sen üzülmüyor musun?⟦11⟧Ne yani, ızgarayı sökelim mi diyorsun?⟦12⟧Sahi mi, Nick?⟦13⟧
+Sen üzülmüyor musun?⟦11⟧Ne yani, ızgarayı sökelim mi diyorsun?⟦12⟧Cidden mi, Nick?⟦13⟧
 Sökelim mi!?⟦14⟧(Vay...⟦15⟧⟦16⟧ ciddi mi bu?⟦17⟧
 Eyvah...)⟦18⟧
 ⟦19⟧
@@ -275,7 +275,7 @@ misiniz?"⟦14⟧Hıh...⟦15⟧ fena değil, ufaklık.⟦16⟧Dikkat et!⟦17�
 ilgili bir şey duydun mu?⟦2⟧...⟦3⟧Sen oradaydın, değil mi?⟦4⟧...⟦5⟧Bir şey gördün mü...?⟦6⟧O...⟦7⟧ o... ⟦8⟧?⟦9⟧O...⟦10⟧ her zaman...⟦11⟧
 ⟦12⟧Çelik Samuray her zaman kazanır!⟦13⟧
 Her zaman!⟦14⟧Evet, onları gördüm!⟦15⟧
-Her şeyi gördüm!⟦16⟧Ne!?⟦17⟧Ama... size söylemem, ezikler!⟦18⟧Ne--!?⟦19⟧ Dur...⟦20⟧Bırak beni!⟦21⟧...⟦22⟧Gitti.⟦23⟧Ha?⟦24⟧Çıkarken çarpınca⟦25⟧ masadan⟦26⟧ bir şey düştü.⟦27⟧Bir...⟦28⟧ şişe mi?⟦29⟧Bu niye buradaydı acaba?⟦30⟧Boş Şişe cebe
+Her şeyi gördüm!⟦16⟧Ne!?⟦17⟧Ama... size söylemem, ezikler!⟦18⟧Ne--!?⟦19⟧ Dur...⟦20⟧Bırak beni!⟦21⟧...⟦22⟧Gitti.⟦23⟧Ha?⟦24⟧Çıkarken çarpınca⟦25⟧ masadan⟦26⟧ bir şey düştü.⟦27⟧Bir...⟦28⟧ şişe mi?⟦29⟧Bu neden buradaydı acaba?⟦30⟧Boş Şişe cebe
 indirildi.⟦31⟧Neyse, o çocuk ne
 diyordu?⟦32⟧"⟦33⟧Her şeyi gördüm⟦34⟧" diyordu...⟦35⟧
 @@ 88
@@ -287,7 +287,7 @@ Global Stüdyoları
 Çalışan Alanı⟦2⟧Hey!⟦3⟧Hey, sen!⟦4⟧
 D-Dur biraz!⟦5⟧⟦6⟧...⟦7⟧Phoenix...⟦8⟧
 ⟦9⟧O çocuk muydu?⟦10⟧Evet.⟦11⟧
-Adı Cody Hackins.⟦12⟧Soyunma odasına kaçtı galiba.⟦13⟧
+Adı Cody Hackins.⟦12⟧Soyunma odasına kaçtı sanırım.⟦13⟧
 @@ 90
 ⟦1⟧Bakalım...⟦2⟧ kola, şeker,
 cips, sakız...⟦3⟧Ha.⟦4⟧ Çok...⟦5⟧ normal.⟦6⟧Bir film stüdyosunda daha havalı bir şeyler beklerdim.⟦7⟧
@@ -316,7 +316,7 @@ Soyunma Odası⟦2⟧Çelik Samuray kostümü cinayet günü buradaydı.⟦3⟧Y
 @@ 96
 ⟦1⟧Kostümlerin arasında normal takım elbiseler de var.⟦2⟧Bay Powers'ın kendi kıyafetleri herhalde.⟦3⟧
 @@ 97
-⟦1⟧Kilitli.⟦2⟧Pencereyi pek açmıyor galiba.⟦3⟧Dışı da biraz tozlu.⟦4⟧
+⟦1⟧Kilitli.⟦2⟧Pencereyi pek açmıyor herhalde.⟦3⟧Dışı da biraz tozlu.⟦4⟧
 @@ 99
 ⟦1⟧Masada bir sürü atıştırmalık var.⟦2⟧ Çalışanlara ikram ediyorlar demek.⟦3⟧Biraz çay, biraz kurabiye...⟦4⟧Dur... Nick!⟦5⟧N-Ne oldu?⟦6⟧⟦7⟧Bu atıştırmalıklar...⟦8⟧ tarihleri geçmiş!⟦9⟧...⟦10⟧
 O zaman yeme.⟦11⟧*hırr* (Bunlar atıştırmalık!⟦12⟧
@@ -335,7 +335,7 @@ böyle aynalar olur.⟦2⟧Saçlarım hâlâ diken diken, tam sevdiğim gibi.⟦
 malzemesi var.⟦2⟧Maya'ya göre o peruk eski bir dizide kullanılmış...⟦3⟧"Samuray Boogey-Woogey," Nick!⟦4⟧ Dünyadan haberin yok!⟦5⟧Peruğa bakıp dizisini nasıl biliyorsun sen!?⟦6⟧Ben, şey, samuray
 filmlerini biraz severim.⟦7⟧("Biraz"...?)⟦8⟧
 @@ 103
-⟦1⟧Burada biri uyumuş galiba.⟦2⟧Powers dediği gibi sahiden burada kestirmiş belki.⟦3⟧
+⟦1⟧Burada biri uyumuş galiba.⟦2⟧Powers dediği gibi gerçekten burada kestirmiş belki.⟦3⟧
 @@ 104
 ⟦1⟧NABER?⟦2⟧ ⟦3⟧
 S3N1ZZ K1MS1N1Z!?⟦4⟧ LMAO!⟦5⟧H-⟦6⟧ha!?⟦7⟧ B-⟦8⟧biz...⟦9⟧Dur, önce sen söyle!⟦10⟧
@@ -428,7 +428,7 @@ Hepsi Çelik Samuray fotoğrafı.⟦11⟧Bütün canlı gösterilere gidiyorum!�
 ⟦20⟧Yeni dijital kameram!⟦21⟧Vay, süper.⟦22⟧
 En yeni model, değil mi?⟦23⟧Aynen, abla!⟦24⟧⟦25⟧
 Daha yeni doğum günümde aldılar.⟦26⟧Albümümün adını duymak ister misin?⟦27⟧ "Çelik Samuray: Zafere Giden Yol."⟦28⟧Çelik Samuray her zaman kazanır!⟦29⟧
-Her zaman!⟦30⟧İstersen sana verebilirim, abla.⟦31⟧Sahi mi?⟦32⟧ Emin misin?⟦33⟧Evet, bunları dijital
+Her zaman!⟦30⟧İstersen sana verebilirim, abla.⟦31⟧Gerçekten mi?⟦32⟧ Emin misin?⟦33⟧Evet, bunları dijital
 kamerayla çektim.⟦34⟧Hepsi evde kayıtlı, istediğim zaman bir tane daha yaparım.⟦35⟧O zaman seve seve alırım!⟦36⟧ Teşekkürler.⟦37⟧"Zafere Giden Yol" alındı.⟦38⟧(Niye herkes Mia'ya hep bir şeyler veriyor?⟦39⟧
 Ne hayat!)⟦40⟧?⟦41⟧
 @@ 126
@@ -440,11 +440,11 @@ Yarım saat falan orada dolandım.⟦9⟧Sonra stüdyoya vardım işte.⟦10⟧O
 Hep yaptığı gibi!⟦16⟧ Tek vuruş, tek ölüm!⟦17⟧O kadar hızlı oldu ki...⟦18⟧
 ⟦19⟧Korktum.⟦20⟧Sonra eve gittim.⟦21⟧An... Anladım.⟦22⟧
 Senin için zor olmuştur.⟦23⟧Of, güzel güzel konuşuyorsun ama içinden gelmiyor, çok belli.⟦24⟧(Şey... doğru.)⟦25⟧
-Mia?⟦26⟧Evet?⟦27⟧Artık eminiz:⟦28⟧ Bunu Çelik Samuray yaptı.⟦29⟧Doğru.⟦30⟧Yönetmenin de mazereti var, demek ki o değil.⟦31⟧Sahiden.⟦32⟧O zaman...⟦33⟧ geriye bir tek⟦34⟧ Will Powers⟦35⟧ kalıyor!⟦36⟧...⟦37⟧Açıkçası biraz şaşırdım.⟦38⟧Ama bu çocuğu tanık kürsüsüne çıkarırsan müvekkilin kesin "⟦39⟧suçlu⟦40⟧" çıkar.⟦41⟧O zaman onu çağırmayalım...⟦42⟧Akıllıca olur bence.⟦43⟧
+Mia?⟦26⟧Evet?⟦27⟧Artık eminiz:⟦28⟧ Bunu Çelik Samuray yaptı.⟦29⟧Doğru.⟦30⟧Yönetmenin de mazereti var, demek ki o değil.⟦31⟧Gerçekten.⟦32⟧O zaman...⟦33⟧ geriye bir tek⟦34⟧ Will Powers⟦35⟧ kalıyor!⟦36⟧...⟦37⟧Açıkçası biraz şaşırdım.⟦38⟧Ama bu çocuğu tanık kürsüsüne çıkarırsan müvekkilin kesin "⟦39⟧suçlu⟦40⟧" çıkar.⟦41⟧O zaman onu çağırmayalım...⟦42⟧Akıllıca olur bence.⟦43⟧
 Bu işi hiç kurcalama.⟦44⟧O kadar kolay değil, dostum!⟦45⟧Her şeyi duydum!⟦46⟧Bu çocuk çok önemli bir tanık!⟦47⟧Şu andan itibaren de polis koruması altında!⟦48⟧Hadi, evlat.⟦49⟧Karakolda biraz konuşacağız seninle!⟦50⟧Hayır!⟦51⟧ Gitmiyorum!⟦52⟧Vaah!⟦53⟧...⟦54⟧Pek iyi gitmedi.⟦55⟧Yine elimizde ipucu kalmadı.⟦56⟧Üstelik artık mahkemede işimiz çok zor.⟦57⟧N-Ne yapacağız,⟦58⟧ Mia!⟦59⟧Şey, hmm...⟦60⟧Benim...⟦61⟧ gitmem lazım.⟦62⟧Merak etme, Phoenix.⟦63⟧
 Sen halledersin, eminim!⟦64⟧Dur dur dur!⟦65⟧Y-Yarınki duruşmaya gel,⟦66⟧ ne olur!⟦67⟧
 Sana orada ihtiyacım var!⟦68⟧Phoenix, sana bir
-şey sorabilir miyim?⟦69⟧Bay Powers'ın masum olduğuna sahiden inanıyor musun?⟦70⟧
+şey sorabilir miyim?⟦69⟧Bay Powers'ın masum olduğuna gerçekten inanıyor musun?⟦70⟧
 ⟦71⟧
 @@ 128
 ⟦1⟧Tabii ki masum!⟦2⟧...⟦3⟧Bunu duymak istiyordum.⟦4⟧Harika.⟦5⟧
@@ -465,7 +465,7 @@ bana yardım edersen.⟦12⟧Ama o benim kartım!⟦13⟧
 Zaten benim olanı bana teklif ederek...⟦14⟧tüketim toplumumuzun temelini, yani adil ticaret ilkesini hiçe sayıyorsun!⟦15⟧Of, koskoca adamsın, ne aptalsın ya!⟦16⟧(B-Bu çocuklara okulda ne öğretiyorlar!?⟦17⟧ Kuantum fiziği mi!?)⟦18⟧⟦19⟧Neyse, o karta ihtiyacım
 yok.⟦20⟧Ha?⟦21⟧Bende bir tane daha var.⟦22⟧Al.⟦23⟧
 Senin olsun.⟦24⟧(Ne!?⟦25⟧ O kadar uğraştık...)⟦26⟧Takas istiyorsan bana⟦27⟧ SAHİDEN nadir kart⟦28⟧ bul!⟦29⟧"Sahiden nadir" mi!?⟦30⟧
-Ultra Nadir'den de nadir bir şey mi var!?⟦31⟧Ultra Nadir Premium kartlar, sıradan Ultra Nadir'lerden çok daha nadir!⟦32⟧ Hadi ama!⟦33⟧Of, koskoca adamsın, ne aptalsın ya!⟦34⟧Premium... nadir...⟦35⟧ Niye biftek hakkında konuşuyormuşuz gibi geldi?⟦36⟧
+Ultra Nadir'den de nadir bir şey mi var!?⟦31⟧Ultra Nadir Premium kartlar, sıradan Ultra Nadir'lerden çok daha nadir!⟦32⟧ Hadi ama!⟦33⟧Of, koskoca adamsın, ne aptalsın ya!⟦34⟧Premium... nadir...⟦35⟧ Neden biftek hakkında konuşuyormuşuz gibi geldi?⟦36⟧
 @@ 132
 ⟦1⟧Bu kartı görüyor musun?⟦2⟧Evet, yani...⟦3⟧ Dur!⟦4⟧ İşte bu!!!⟦5⟧⟦6⟧⟦7⟧⟦8⟧Bende olmayan tek Ultra Nadir Premium kart bu!⟦9⟧⟦10⟧Hadi,⟦11⟧ ver onu bana,⟦12⟧⟦13⟧ lütfen!⟦14⟧ Vermen lazım!⟦15⟧(Vay, onu hiç bu kadar...
 hevesli görmemiştim.)⟦16⟧T-Tamam!⟦17⟧ Peki!⟦18⟧ Takasa ne dersin?⟦19⟧⟦20⟧Anlaştık!⟦21⟧Sana bir "Samuray Mızrağı" vereyim, üstüne bir de "Kötü Yargıç"!!⟦22⟧Yok yok yok...⟦23⟧ o tür bir takas değil.⟦24⟧⟦25⟧Kart istemiyorum.⟦26⟧

@@ -34,8 +34,8 @@ Burası "Hazine Sergisi" ya!⟦7⟧⟦8⟧Eh, evet,⟦9⟧ sanırım.⟦10⟧...
 ⟦12⟧Saçmalama...⟦13⟧ O hepten küçük.⟦14⟧⟦15⟧⟦16⟧
 @@ 135
 ⟦1⟧Kurain Kutsal Yazıları
-paravanı.⟦2⟧Ama üstünde ne yazıyor, okuyamıyorum.⟦3⟧Sahi mi?⟦4⟧ Ben de önemli bir büyü sanıyordum!⟦5⟧Ha,⟦6⟧ evet.⟦7⟧ Annem okuyup
-bana ezberletmişti.⟦8⟧Bir gün unutursam yandım.⟦9⟧(Kurain Ruh Çağırma Okulu uçurumun kenarında sallanıyor galiba...)⟦10⟧
+paravanı.⟦2⟧Ama üstünde ne yazıyor, okuyamıyorum.⟦3⟧Gerçekten mi?⟦4⟧ Ben de önemli bir büyü sanıyordum!⟦5⟧Ha,⟦6⟧ evet.⟦7⟧ Annem okuyup
+bana ezberletmişti.⟦8⟧Bir gün unutursam yandım.⟦9⟧(Kurain Ruh Çağırma Okulu uçurumun kenarında sallanıyor herhalde...)⟦10⟧
 @@ 136
 ⟦1⟧Vay,⟦2⟧ inanılmaz!⟦3⟧
 Bütün köyümün minicik hali!⟦4⟧Hey!⟦5⟧ Harika bir fikrim var!⟦6⟧
@@ -102,7 +102,7 @@ eklendi.⟦18⟧...Mantıklı.⟦19⟧
 ⟦1⟧...Doğrusu, dostum,⟦2⟧ içimi kemiren bir şey var.⟦3⟧⟦4⟧Neymiş o?⟦5⟧Mask DeMasque'ın çaldığı öbür şeyleri ben bile duymuştum.⟦6⟧Hepsi dünyaca ünlü
 hazinelerdi.⟦7⟧"Emanon'un Gözyaşı" ya da
 "Bongora'nın Tacı" gibi...⟦8⟧"Kurain Kutsal Urnası" da ünlüdür!⟦9⟧ ...Değil mi,⟦10⟧⟦11⟧ Pearly!?⟦12⟧⟦13⟧Tabii ki!⟦14⟧
-Kurain Köyü'nde bilmeyen yoktur!⟦15⟧(Ne yapacağı belli olmayan bir hırsızla karşı karşıyayız galiba...)⟦16⟧
+Kurain Köyü'nde bilmeyen yoktur!⟦15⟧(Ne yapacağı belli olmayan bir hırsızla karşı karşıyayız sanırım...)⟦16⟧
 @@ 144
 ⟦1⟧Unutma!⟦2⟧ O amblemden kimseye bahsetmek yok.⟦3⟧ Tamam mı,⟦4⟧ dostum?⟦5⟧Hırsız bunlardan polise de yolluyor mu?⟦6⟧Hayır,⟦7⟧ hep kurbanlara yolluyor.
 ⟦8⟧Ama şimdiye kadar kurbanlar hep bize gelip yardım istiyordu.⟦9⟧⟦10⟧...Bu sefer istemediler mi yani?⟦11⟧⟦12⟧Aynen öyle,⟦13⟧ dostum.⟦14⟧Bakın!⟦15⟧
@@ -166,7 +166,7 @@ Tam 10 gün önce.⟦6⟧Polise gösterecektim...⟦7⟧ Ama o dedektif bırakma
 şey olacağı
 doğmuştu...⟦18⟧Önsezilerime güvenmeyi öğrendim!⟦19⟧Bodrum deposunda bile güvenlik kamerası olması bu yüzden mi?⟦20⟧⟦21⟧Evet.⟦22⟧ Lordly Tailor güvenliği çok ciddiye alır.⟦23⟧Hırsızlara "Sıkıysa gelin!"⟦24⟧ demenin bir yolu yani...⟦25⟧⟦26⟧⟦27⟧⟦28⟧(Dün gece "gelmiş" işte...⟦29⟧ Üstelik güzel bir hatırayla gitmiş.)⟦30⟧⟦31⟧
 @@ 153
-⟦1⟧Şey,⟦2⟧ bize Hazine Sergisi'nin güvenliğini biraz anlatır mısınız?⟦3⟧Hepsi benim suçum!⟦4⟧Bu üç beş parçaya "hazine sergisi" demem hataydı zaten...⟦5⟧Niye öyle diyorsunuz?⟦6⟧⟦7⟧
+⟦1⟧Şey,⟦2⟧ bize Hazine Sergisi'nin güvenliğini biraz anlatır mısınız?⟦3⟧Hepsi benim suçum!⟦4⟧Bu üç beş parçaya "hazine sergisi" demem hataydı zaten...⟦5⟧Neden öyle diyorsunuz?⟦6⟧⟦7⟧
 Çalınan urna epey önemli bir parça...⟦8⟧Belki ama ekspertizden çıkan gerçek değeri...⟦9⟧ Şey,⟦10⟧ neredeyse⟦11⟧⟦12⟧⟦13⟧ sıfır⟦14⟧.⟦15⟧Sıfır mı!?⟦16⟧Parıl parıl olana kadar
 parlattım...⟦17⟧Belki daha değerli gösteririm dedim!⟦18⟧A-Ama o urnada Usta Ami'nin ruhu var...⟦19⟧⟦20⟧Neyse,⟦21⟧ güvenliği tamamen Dedektif Atmey'e bıraktım.⟦22⟧Ama...⟦23⟧Beş gün önce Kurain'den türlü türlü başka parça gelmeye başladı.⟦24⟧⟦25⟧Aşağıdaki depoya bir sürü insan girip çıktı.⟦26⟧Belki de içlerinden biri kılık değiştirmiş Mask DeMasque'tı...!⟦27⟧⟦28⟧Hayır,⟦29⟧ buradan geçen herkesi bizzat kontrol ettim,⟦30⟧ mümkün değil.⟦31⟧(Adrian'ı tanıyorsam kahvaltıda ne yediklerine kadar kontrol etmiştir.)⟦32⟧⟦33⟧
 @@ 154
@@ -194,16 +194,16 @@ Tekniği'ni bulan kadının,⟦8⟧
 Ami Fey'in heykeli.⟦9⟧Fey yan ailesinin eğitim salonlarının birinden ödünç aldık.⟦10⟧Daha bu sabah geldi.⟦11⟧⟦12⟧Ami Fey'in Altın Heykeli
 Mahkeme Kaydı'na eklendi.⟦13⟧Elinde tuttuğu şu ürkütücü şey ne?⟦14⟧Bana ne soruyorsun!⟦15⟧⟦16⟧
 Ben nereden bileyim...?⟦17⟧...Eh,⟦18⟧ geleceğin Usta'sı SENSİN ya.⟦19⟧⟦20⟧Olabilir ama ben bu heykeli ilk kez görüyorum.⟦21⟧⟦22⟧O "şey" Kurain Shichishito'su.⟦23⟧⟦24⟧
-Törenlerde kullanılan bir kılıç.⟦25⟧Gerçek bir silah değil,⟦26⟧ o yüzden ağzı keskin değil.⟦27⟧...Tüh ya.⟦28⟧ Bir şeyler kesmek istiyordum!⟦29⟧⟦30⟧⟦31⟧Bana niye öyle bakıyorsun!?⟦32⟧
+Törenlerde kullanılan bir kılıç.⟦25⟧Gerçek bir silah değil,⟦26⟧ o yüzden ağzı keskin değil.⟦27⟧...Tüh ya.⟦28⟧ Bir şeyler kesmek istiyordum!⟦29⟧⟦30⟧⟦31⟧Bana neden öyle bakıyorsun!?⟦32⟧
 @@ 157
 ⟦1⟧Bay Nick,⟦2⟧ şu büyük kapı ne?⟦3⟧Asıl deponun kapısı galiba.⟦4⟧Arkada bir sürü büyük kutu falan var.⟦5⟧Sahi mi?⟦6⟧ Girelim!⟦7⟧
-Bakmak istiyorum!⟦8⟧Ah...⟦9⟧ Kusura bakmayın!⟦10⟧⟦11⟧Oraya görevliler dışında kimse giremiyor.⟦12⟧...Duydun mu, Nick?⟦13⟧ Biz görevli değilmişiz.⟦14⟧⟦15⟧Bana niye söylüyorsun?⟦16⟧
+Bakmak istiyorum!⟦8⟧Ah...⟦9⟧ Kusura bakmayın!⟦10⟧⟦11⟧Oraya görevliler dışında kimse giremiyor.⟦12⟧...Duydun mu, Nick?⟦13⟧ Biz görevli değilmişiz.⟦14⟧⟦15⟧Bana neden söylüyorsun?⟦16⟧
 @@ 158
 ⟦1⟧Güvenlik kamerası.⟦2⟧
 Depo kapısına bakıyor.⟦3⟧Kapıdan giren çıkan herkesin fotoğrafını çekiyor.⟦4⟧Eşeğini sağlam kazığa bağla,⟦5⟧ sonra Allah'a emanet et demişler.⟦6⟧
 @@ 159
 ⟦1⟧Ne kadar uzun zaman oldu,⟦2⟧ değil mi,⟦3⟧ Bay Wright?⟦4⟧Nick!⟦5⟧ Neler oluyor!?⟦6⟧
-Kim bu kadın!?⟦7⟧N-Niye bana parlıyorsun!?⟦8⟧⟦9⟧Ne?⟦10⟧Sinirlenirsem daha dramatik olur dedim.⟦11⟧ Hepsi bu.⟦12⟧Usta Maya!⟦13⟧⟦14⟧
+Kim bu kadın!?⟦7⟧N-Neden bana parlıyorsun!?⟦8⟧⟦9⟧Ne?⟦10⟧Sinirlenirsem daha dramatik olur dedim.⟦11⟧ Hepsi bu.⟦12⟧Usta Maya!⟦13⟧⟦14⟧
 Onu bu kadar kolay bırakmayın!⟦15⟧(Lütfen Maya,⟦16⟧ Pearls'ü daha da kızdıracak bir şey söyleme...)⟦17⟧En zor günümde Bay Wright yanımdaydı.⟦18⟧Şeydi...⟦19⟧ 7 ay önceki o olayda.⟦20⟧Hatırlıyorsunuz,⟦21⟧ değil mi?⟦22⟧
 "Nikel Samuray" davası.⟦23⟧Pek sayılmaz...⟦24⟧ Karanlık bir şarap mahzeninde kilitliydim ben...⟦25⟧ Unuttun mu,⟦26⟧ Nick?⟦27⟧Ondan sonra menajerliği bırakıp bu işe girdim.⟦28⟧⟦29⟧Zor olmuştur.⟦30⟧ Özür dilerim,⟦31⟧ Bayan Andrews.⟦32⟧ Biz olmasaydık...⟦33⟧⟦34⟧Hayır!⟦35⟧ Öyle demeyin!⟦36⟧⟦37⟧
 İyi ki yaşandı hepsi.⟦38⟧Sizin ve herkesin sayesinde bütün hayatımı değiştirdim.⟦39⟧⟦40⟧...Gerçekten minnettarım.⟦41⟧(Oh,⟦42⟧ rahatladım...)
@@ -230,7 +230,7 @@ düzenlediniz...?⟦4⟧Kurain Köyü'nün yardımcınız Maya'nın memleketi ol
 ⟦1⟧7 ay önce olanları nihayet geride bıraktım.⟦2⟧Şimdiki işimi çok seviyorum...⟦3⟧Doğrusu hepsini size borçluyum,⟦4⟧ Bay Wright.⟦5⟧⟦6⟧Yok,⟦7⟧ bir şey değil.⟦8⟧Bir de bu ufaklığa tabii.⟦9⟧⟦10⟧Ö-Öyle dediğiniz için teşekkür ederim!⟦11⟧⟦12⟧...⟦13⟧
 ⟦14⟧...Benim pek faydam olmadı galiba,⟦15⟧ ha?⟦16⟧H-Hayır,⟦17⟧ olur mu!⟦18⟧ HEPİNİZİN bana çok yardımı dokundu!⟦19⟧⟦20⟧⟦21⟧(Üstüne alınmasa keşke.⟦22⟧ O sıra pek "serbest" de değildi hani...)⟦23⟧
 @@ 165
-⟦1⟧Sizi 7 ay önce son gördüğümden beri değişmişsiniz.⟦2⟧S⟦3⟧-Sahi mi?⟦4⟧Evet,⟦5⟧ biraz irileşmişsiniz.⟦6⟧(Şimdi o söyleyince...)⟦7⟧⟦8⟧(Biraz kuvvetlendim galiba...)⟦9⟧Ne şapşalsın,⟦10⟧ Nick.
+⟦1⟧Sizi 7 ay önce son gördüğümden beri değişmişsiniz.⟦2⟧S⟦3⟧-Gerçekten mi?⟦4⟧Evet,⟦5⟧ biraz irileşmişsiniz.⟦6⟧(Şimdi o söyleyince...)⟦7⟧⟦8⟧(Biraz kuvvetlendim sanırım...)⟦9⟧Ne şapşalsın,⟦10⟧ Nick.
 ⟦11⟧
 @@ 166
 ⟦1⟧Kusura bakmayın,⟦2⟧ artık eskisi kadar çok insan tanımıyorum.⟦3⟧O yüzden bu kişi hakkında söyleyebileceğim bir şey yok.⟦4⟧
@@ -293,7 +293,7 @@ Ne olabilir acaba...?⟦25⟧
 ⟦1⟧Hey,⟦2⟧ Pearly,⟦3⟧ bu ne biliyor musun?⟦4⟧
 Bilgisayar!⟦5⟧"Bil-gi-sa-yar" mı...?⟦6⟧⟦7⟧
 Aa!⟦8⟧ Duymuştum onu!⟦9⟧
-Adı ne sevimli!⟦10⟧Güvenlik kamerasının görüntüleri bu bilgisayarda saklanıyor galiba.⟦11⟧Depoya biri girip çıkınca kamera fotoğrafını çekiyor.⟦12⟧⟦13⟧Dedektifin kurduğu "tuzak" bu olsa gerek.⟦14⟧Bakalım dün geceki kayıtları bulabilecek miyiz.⟦15⟧Belki Mask DeMasque'ın fotoğrafını bile buluruz!⟦16⟧Hmm,⟦17⟧ bakalım...⟦18⟧⟦19⟧
+Adı ne sevimli!⟦10⟧Güvenlik kamerasının görüntüleri bu bilgisayarda saklanıyor sanırım.⟦11⟧Depoya biri girip çıkınca kamera fotoğrafını çekiyor.⟦12⟧⟦13⟧Dedektifin kurduğu "tuzak" bu olsa gerek.⟦14⟧Bakalım dün geceki kayıtları bulabilecek miyiz.⟦15⟧Belki Mask DeMasque'ın fotoğrafını bile buluruz!⟦16⟧Hmm,⟦17⟧ bakalım...⟦18⟧⟦19⟧
 (Bu aletlerden de hiç anlamam ki...)⟦20⟧⟦21⟧...⟦22⟧Neyiniz var,⟦23⟧ Bay Nick?⟦24⟧
 Ter içinde kaldınız.⟦25⟧...Fotoğrafları nasıl
 açacağımı bilmiyorum...⟦26⟧Teknolojiden bu kadar anlamadığını bilmiyordum,⟦27⟧ Nick!⟦28⟧...Neyse,⟦29⟧ kamera kayıtlarının çıktısını almayı başardım en azından.⟦30⟧Eh, koşmadan önce emeklemek lazım,⟦31⟧ değil mi Nick?⟦32⟧⟦33⟧Evet,⟦34⟧ tabii...⟦35⟧ Neyse,⟦36⟧ kamera dün gece sadece⟦37⟧ bir kez⟦38⟧ çekim yapmış.⟦39⟧Kamera Verileri Mahkeme
@@ -305,7 +305,7 @@ dur, senin de fotoğrafını
 çeksin,⟦7⟧ Pearly.⟦8⟧Şey...⟦9⟧ Usta Maya...⟦10⟧
 Gülümseyeyim mi?⟦11⟧Yok.⟦12⟧ Suçlular için bu,⟦13⟧ bence korkunç bir surat yap!⟦14⟧B⟦15⟧-Böyle mi⟦16⟧...?⟦17⟧
 @@ 176
-⟦1⟧Bay Nick,⟦2⟧ şu büyük kapı ne?⟦3⟧Asıl deponun kapısı galiba.⟦4⟧Arkada bir sürü büyük kutu falan var.⟦5⟧Kutsal Urna'yı orada tutuyorlardı galiba.⟦6⟧Unutma,⟦7⟧ Maya.⟦8⟧
+⟦1⟧Bay Nick,⟦2⟧ şu büyük kapı ne?⟦3⟧Asıl deponun kapısı galiba.⟦4⟧Arkada bir sürü büyük kutu falan var.⟦5⟧Kutsal Urna'yı orada tutuyorlardı herhalde.⟦6⟧Unutma,⟦7⟧ Maya.⟦8⟧
 Bayan Andrews oraya giremeyeceğimizi söyledi.⟦9⟧
 @@ 177
 ⟦1⟧Şu zavallı tahta kutu...⟦2⟧Aaa!!⟦3⟧⟦4⟧
@@ -328,14 +328,14 @@ Burada,⟦17⟧ Lordly Tailor'da mı!?
 @@ 180
 ⟦1⟧Şey...⟦2⟧ Dün gece burada tam olarak ne oldu, anlatır mısınız?⟦3⟧Elbette.⟦4⟧ Hep derim ya,⟦5⟧ "aslar" arasında sır olmaz.⟦6⟧(Yağ çekerek hiçbir yere varamazsın,⟦7⟧ Pinokyo...)⟦8⟧Beni bu iş için ilk kez 20 gün önce aradılar.⟦9⟧10 gün önce de Mask DeMasque'ın kartviziti geldi...⟦10⟧⟦11⟧Ha?⟦12⟧ Kartvizit gelmeden ÖNCE mi tutuldunuz?⟦13⟧Evet.⟦14⟧ Beni tutan kişi pek titiz,⟦15⟧ pek tedbirlidir.⟦16⟧(Adrian bu işte...)⟦17⟧Beni tuttuktan sadece 10 gün sonra korktuğu başına geldi!⟦18⟧⟦19⟧Bir kartvizit geldi,⟦20⟧ değil mi?⟦21⟧Evet!⟦22⟧ Ben de As Dedektif olarak hırsıza tam burada,⟦23⟧ depoda tuzak kurdum.⟦24⟧⟦25⟧Ve onu bekledim...⟦26⟧ Tek başıma.
 ⟦27⟧Tek başınıza mı?⟦28⟧ ...Ama niye?⟦29⟧
-Niye polisten yardım istemediniz?⟦30⟧Gülünç!⟦31⟧ Hiçbir işe yaramayan o ahmaklar sürüsünden niye yardım isteyeyim?⟦32⟧(Ne yüzsüzlük.⟦33⟧
+Niye polisten yardım istemediniz?⟦30⟧Gülünç!⟦31⟧ Hiçbir işe yaramayan o ahmaklar sürüsünden neden yardım isteyeyim?⟦32⟧(Ne yüzsüzlük.⟦33⟧
 DeMasque'ı elinden kaçıran sensin sonuçta.)⟦34⟧⟦35⟧Ben hep tek başıma, gizlenerek çalışırım.⟦36⟧ Gözlerden uzakta.⟦37⟧...?⟦38⟧⟦39⟧
 "İzlenerek" mi...?⟦40⟧Aynen öyle!⟦41⟧⟦42⟧
 Buradaki nöbetçilerin bile benden haberi yoktu.⟦43⟧"Düşmanını kandırmak için önce dostunu kandır."⟦44⟧ Kendi atasözümdür!⟦45⟧⟦46⟧⟦47⟧Neyse,⟦48⟧ dün geceye dönelim...⟦49⟧Dediğim gibi,⟦50⟧ burada, depoda saklanıp hırsızı bekledim.⟦51⟧Ama yemin ederim...⟦52⟧
 O girişten tek bir Allah'ın kulu geçmedi!⟦53⟧Buna rağmen Kutsal Urna...⟦54⟧⟦55⟧⟦56⟧⟦57⟧ kayboldu⟦58⟧⟦59⟧!⟦60⟧A-Ama imkansız!⟦61⟧ Nasıl öylece kaybolur!?⟦62⟧⟦63⟧"Nasıl" mı?⟦64⟧⟦65⟧
 Saçmalamayın,⟦66⟧ Avukat Efendi.⟦67⟧Bunun cevabını bilsem burada olmazdım!⟦68⟧⟦69⟧(Kendi pususunu eline yüzüne bulaştıran birine göre pek burnu havada.)⟦70⟧⟦71⟧Yani dün gece o kapıdan kimse geçmediği halde...⟦72⟧...kıymetli urnamız⟦73⟧ burnunuzun dibinden⟦74⟧ kayboldu, öyle mi?⟦75⟧(B-Bu mümkün değil ki!)⟦76⟧⟦77⟧
 @@ 181
-⟦1⟧Bilgisayardaki kayıtlara göre...⟦2⟧...dün gece biri o büyük kapıdan geçmiş,⟦3⟧ değil mi?⟦4⟧Evet,⟦5⟧ galiba.⟦6⟧
+⟦1⟧Bilgisayardaki kayıtlara göre...⟦2⟧...dün gece biri o büyük kapıdan geçmiş,⟦3⟧ değil mi?⟦4⟧Evet,⟦5⟧ herhalde.⟦6⟧
 Kamera bir kez çekim yapmış.⟦7⟧⟦8⟧
 @@ 182
 ⟦1⟧O dedektif bu kamerayı yanında mı getirmiş acaba?⟦2⟧İyi soru!⟦3⟧
@@ -370,7 +370,7 @@ Bayağı ileri teknolojiymiş.⟦11⟧
 parçası gibi.⟦2⟧ Üstünde sadece
 "bur" okunuyor.⟦3⟧Aha!⟦4⟧ Buldum!⟦5⟧⟦6⟧
 Belki de "Ham⟦7⟧⟦8⟧bur⟦9⟧ger" yazıyordur!⟦10⟧Kim "Hamburger"i bu kadar kocaman yazar ki?⟦11⟧Belki "Dünya Hamburger Festivali" falan içindir?⟦12⟧⟦13⟧Pek sanmıyorum.⟦14⟧Aha!⟦15⟧ Buldum!⟦16⟧⟦17⟧
-Belki "Spa⟦18⟧⟦19⟧ge⟦20⟧tti" yazıyordur!⟦21⟧...Niye hep yemekten bahsediyorsun?⟦22⟧ Ha,⟦23⟧ doğru.⟦24⟧
+Belki "Spa⟦18⟧⟦19⟧ge⟦20⟧tti" yazıyordur!⟦21⟧...Neden hep yemekten bahsediyorsun?⟦22⟧ Ha,⟦23⟧ doğru.⟦24⟧
 Sen hep böylesin.⟦25⟧Neyse,⟦26⟧ burada "bur" yazıyor.⟦27⟧ "Spagetti" olamaz.⟦28⟧⟦29⟧Eh,⟦30⟧ belki yazım hatası yapmışlardır!⟦31⟧⟦32⟧
 "Spagetti Festivali" olabilir.⟦33⟧ Ne dersin?⟦34⟧⟦35⟧Bana uyar...⟦36⟧ Zaten senin mantığından daha dolaşık bir tek spagetti var.⟦37⟧⟦38⟧
 @@ 190

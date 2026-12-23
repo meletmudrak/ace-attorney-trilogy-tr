@@ -3,7 +3,7 @@
 7 Ocak, 12:52
 Wright & Co. Hukuk Bürosu⟦2⟧Sence bu sabahki duruşma
 nasıl geçti?⟦3⟧Sence nasıl geçti!?⟦4⟧Ortalık biraz karıştı.⟦5⟧
-Acaba bu bizim şansımızı bitirdi mi?⟦6⟧Evet,⟦7⟧ iş çığırından çıktı galiba.⟦8⟧ Bay Kudo'nun ifadesi hiç işimize yaramadı.⟦9⟧Üstelik artık kahveye zehri koyan garsonun kim olduğunu bile bilmiyoruz.⟦10⟧⟦11⟧Tek bildiğimiz ihtiyarın gördükleri...⟦12⟧ Önlük askılarıyla kurdele.⟦13⟧⟦14⟧Bir de kurbanın kulak zarı patlakken kulaklık taktığı.⟦15⟧Çok ağır bir çelişkit vakası bu.⟦16⟧O zaman doktorculuk oynayıp bir ilaç bulalım,⟦17⟧ ha?⟦18⟧Evet,⟦19⟧ Maggey'ye bir ilaç bulmamız lazım,⟦20⟧ yoksa teşhis ölümcül: suçlu!⟦21⟧
+Acaba bu bizim şansımızı bitirdi mi?⟦6⟧Evet,⟦7⟧ iş çığırından çıktı herhalde.⟦8⟧ Bay Kudo'nun ifadesi hiç işimize yaramadı.⟦9⟧Üstelik artık kahveye zehri koyan garsonun kim olduğunu bile bilmiyoruz.⟦10⟧⟦11⟧Tek bildiğimiz ihtiyarın gördükleri...⟦12⟧ Önlük askılarıyla kurdele.⟦13⟧⟦14⟧Bir de kurbanın kulak zarı patlakken kulaklık taktığı.⟦15⟧Çok ağır bir çelişkit vakası bu.⟦16⟧O zaman doktorculuk oynayıp bir ilaç bulalım,⟦17⟧ ha?⟦18⟧Evet,⟦19⟧ Maggey'ye bir ilaç bulmamız lazım,⟦20⟧ yoksa teşhis ölümcül: suçlu!⟦21⟧
 @@ 1
 ⟦1⟧Charley.⟦2⟧
 Çok dekoratif bir bitki.⟦3⟧Bir nevi hatıra ...⟦4⟧ Mia'dan yadigar.⟦5⟧⟦6⟧⟦7⟧Büro darmadağın olabilir ama bu ufaklığı sulamayı hiç unutmam.⟦8⟧⟦9⟧⟦10⟧
@@ -34,11 +34,11 @@ Ona şüphen olmasın.⟦6⟧⟦7⟧(Ondan önce işin aslını çözmemiz lazı
 ⟦1⟧Mia dün beni yine kurtardı.⟦2⟧Of!⟦3⟧ O pejmürde ihtiyar bana çok kaba davrandı!⟦4⟧Ne kadar harika olduğumu anlamadı.⟦5⟧ Anlasa öyle davranmazdı.⟦6⟧⟦7⟧Sen ne zaman bu kadar
 harika oldun?⟦8⟧
 @@ 10
-⟦1⟧Eee?⟦2⟧ Medyumluk eğitimin nasıl gidiyor?⟦3⟧Şey,⟦4⟧ biraz ara verdim...⟦5⟧ Şu aralar pek olmuyor da,⟦6⟧ anlarsın ya?⟦7⟧(Geçen yılki olayı hâlâ atlatamadı galiba...)⟦8⟧(O günden beri Maya'nın eğitim yaptığını hiç görmedim.)⟦9⟧(Mia "Bu aralar içi pek rahat değil" demişti...)⟦10⟧
+⟦1⟧Eee?⟦2⟧ Medyumluk eğitimin nasıl gidiyor?⟦3⟧Şey,⟦4⟧ biraz ara verdim...⟦5⟧ Şu aralar pek olmuyor da,⟦6⟧ anlarsın ya?⟦7⟧(Geçen yılki olayı hâlâ atlatamadı sanırım...)⟦8⟧(O günden beri Maya'nın eğitim yaptığını hiç görmedim.)⟦9⟧(Mia "Bu aralar içi pek rahat değil" demişti...)⟦10⟧
 @@ 11
 ⟦1⟧Bugün Gumshoe'ya çok üzüldüm.⟦2⟧Maggey'ye yardım etmeyi çok istedi ama onu hep köşeye sıkıştırdılar.⟦3⟧⟦4⟧Maggey çok kötü oldu, değil mi?⟦5⟧
 İhanete uğradığını mı düşünüyor acaba?⟦6⟧⟦7⟧Belki.⟦8⟧ Onu bir şekilde neşelendirelim.⟦9⟧ Sonuçta arkadaşımız.⟦10⟧⟦11⟧(Arkadaş mı?⟦12⟧ Hmm...⟦13⟧
-Hiç öyle düşünmemiştim ama öyle galiba.)⟦14⟧⟦15⟧
+Hiç öyle düşünmemiştim ama öyle herhalde.)⟦14⟧⟦15⟧
 @@ 12
 ⟦1⟧Bugün duruşmada bir sürü tuhaf çelişki çıktı ortaya,⟦2⟧ ha?⟦3⟧Evet,⟦4⟧ hem de durup dururken.⟦5⟧Onun için gidip Maggey'yle konuşalım, şu işi bir çözelim!⟦6⟧(Maggey kurbana kahvesini götürdüğünde...)⟦7⟧(...masada bir kişi daha vardı dedi.)⟦8⟧(Çözmemiz gereken en önemli çelişki herhalde bu...)⟦9⟧
 @@ 13
@@ -58,11 +58,11 @@ Tez yaz demedim ki...)⟦11⟧
 ⟦8⟧Belki de vardı!⟦9⟧
 Belki seninkini "çakma"sıyla değiştirdi!⟦10⟧Benim rozetim mi?⟦11⟧ Sahte mi!?⟦12⟧⟦13⟧ ...Ha ha ha...⟦14⟧⟦15⟧
 İyiydi,⟦16⟧ Maya...⟦17⟧⟦18⟧Niye öyle gergin güldün?⟦19⟧
-...Aha!⟦20⟧ Biliyordum!⟦21⟧ Rozetin sahiden sahte,⟦22⟧ değil mi Nick?⟦23⟧
+...Aha!⟦20⟧ Biliyordum!⟦21⟧ Rozetin cidden sahte,⟦22⟧ değil mi Nick?⟦23⟧
 @@ 18
 ⟦1⟧Ortalıkta sahte bir Nick dolaşıyor, inanamıyorum.⟦2⟧Evet,⟦3⟧ ben de.⟦4⟧
 Derdi ne?⟦5⟧
-Niye beni taklit ediyor?⟦6⟧Belki senden hoşlanmıyordur.⟦7⟧İnsanlar seni pek sevmiyor,⟦8⟧ Nick.⟦9⟧(Doğru ya...⟦10⟧ Savcıların benimle ilgili sevdiği tek şey beni hırpalamak...)⟦11⟧Ya da...⟦12⟧⟦13⟧
+Neden beni taklit ediyor?⟦6⟧Belki senden hoşlanmıyordur.⟦7⟧İnsanlar seni pek sevmiyor,⟦8⟧ Nick.⟦9⟧(Doğru ya...⟦10⟧ Savcıların benimle ilgili sevdiği tek şey beni hırpalamak...)⟦11⟧Ya da...⟦12⟧⟦13⟧
 Belki Maggey'yle bir derdi vardır.⟦14⟧(Yani sırf Maggey suçlu bulunsun diye mi benim kılığıma girdi?)⟦15⟧
 @@ 19
 ⟦1⟧Şu karalama...⟦2⟧ Kurban yazmış,⟦3⟧ değil mi?⟦4⟧Bu gazete olay gününden kaldığına göre öyle olmalı.⟦5⟧⟦6⟧⟦7⟧⟦8⟧Bir yerinde bir ipucu vardır kesin.⟦9⟧Etrafa gösterelim, belki bir şey bilen çıkar.⟦10⟧
@@ -78,7 +78,7 @@ Ben de Xin Eohp'la tanışmak istiyorum!⟦19⟧⟦20⟧
 @@ 22
 ⟦1⟧Zehir bu fincandaydı,⟦2⟧ değil mi?⟦3⟧Evet,⟦4⟧ kenarındaki leke de kurbanın onu sağ eliyle tuttuğunu gösteriyor.⟦5⟧Ama ihtiyar "sol eliyle aldı" diye yemin etti...⟦6⟧(Bay Kudo yanılmıyorsa bu çelişki nereden çıkıyor...?)⟦7⟧⟦8⟧
 @@ 23
-⟦1⟧Ben de bir ara piyango oynasam mı?⟦2⟧⟦3⟧Tabii,⟦4⟧ niye olmasın?⟦5⟧ Büyük ikramiye çıkarsa yarım milyon dolar kazanırsın.⟦6⟧⟦7⟧Eee,⟦8⟧ ne bekliyorsun,⟦9⟧ Nick?⟦10⟧ Bir tane al!⟦11⟧Hayatta olmaz!⟦12⟧ Piyango, matematiği kötü olanlardan alınan vergidir, bilmiyor musun!⟦13⟧Püf.⟦14⟧ İyi be.⟦15⟧ Hiç değilse adını yeni değiştirdiğim "Zenginliğe Giden Yollar"a yazarım!⟦16⟧Sonra Pearly'yi arayıp şunu da ekletirim:⟦17⟧ "Fırsat buldukça piyango bileti al."⟦18⟧
+⟦1⟧Ben de bir ara piyango oynasam mı?⟦2⟧⟦3⟧Tabii,⟦4⟧ neden olmasın?⟦5⟧ Büyük ikramiye çıkarsa yarım milyon dolar kazanırsın.⟦6⟧⟦7⟧Eee,⟦8⟧ ne bekliyorsun,⟦9⟧ Nick?⟦10⟧ Bir tane al!⟦11⟧Hayatta olmaz!⟦12⟧ Piyango, matematiği kötü olanlardan alınan vergidir, bilmiyor musun!⟦13⟧Püf.⟦14⟧ İyi be.⟦15⟧ Hiç değilse adını yeni değiştirdiğim "Zenginliğe Giden Yollar"a yazarım!⟦16⟧Sonra Pearly'yi arayıp şunu da ekletirim:⟦17⟧ "Fırsat buldukça piyango bileti al."⟦18⟧
 @@ 24
 ⟦1⟧"Yeni Kulak Burun
 Boğaz Kliniği".⟦2⟧
@@ -223,7 +223,7 @@ binadan çıkamaz.⟦22⟧Anlaşıldı!⟦23⟧(Kim bu kadın?⟦24⟧ Sapıtmı
 ⟦50⟧Çok havalı bunlar!⟦51⟧⟦52⟧
 Bana bir tane verseler hayır demem!⟦53⟧
 @@ 56
-⟦1⟧Vay!⟦2⟧ Ne dağınıklık!⟦3⟧Hepsi bahis bileti galiba.⟦4⟧Nasıl bahis bileti?⟦5⟧Hangi at kazanacak diye oynanandan.⟦6⟧ At yarışı bileti bunlar.⟦7⟧Vay be...⟦8⟧ Çekmeceleri bunlarla tıka basa dolu...⟦9⟧⟦10⟧(Ama hiçbiri kazanmamış galiba.)⟦11⟧⟦12⟧Glen Elg'in kaybeden at yarışı biletlerini topladın.⟦13⟧Bu kadar bilet sana... ne kazandırır?⟦14⟧ Geri dönüşümde bir dolar mı?⟦15⟧⟦16⟧Ölünün sırtından para kazanacak kadar parasız olduğunu bilmiyordum, Nick.⟦17⟧(Kanıt olarak alıyorum, Maya!)⟦18⟧
+⟦1⟧Vay!⟦2⟧ Ne dağınıklık!⟦3⟧Hepsi bahis bileti herhalde.⟦4⟧Nasıl bahis bileti?⟦5⟧Hangi at kazanacak diye oynanandan.⟦6⟧ At yarışı bileti bunlar.⟦7⟧Vay be...⟦8⟧ Çekmeceleri bunlarla tıka basa dolu...⟦9⟧⟦10⟧(Ama hiçbiri kazanmamış galiba.)⟦11⟧⟦12⟧Glen Elg'in kaybeden at yarışı biletlerini topladın.⟦13⟧Bu kadar bilet sana... ne kazandırır?⟦14⟧ Geri dönüşümde bir dolar mı?⟦15⟧⟦16⟧Ölünün sırtından para kazanacak kadar parasız olduğunu bilmiyordum, Nick.⟦17⟧(Kanıt olarak alıyorum, Maya!)⟦18⟧
 @@ 57
 ⟦1⟧Vay canına!⟦2⟧ Şu masaya bak,⟦3⟧ Nick!⟦4⟧
 ⟦5⟧Ne dağınıklık!⟦6⟧Bana gayet normal göründü.⟦7⟧Ama her şey böyle ortalığa saçılmışken iş yapılmaz ki.⟦8⟧Öyle mi dersin?⟦9⟧ Gerçek dahiler her şartta çalışır.⟦10⟧⟦11⟧...!⟦12⟧(Masanı topla demeye getiriyor.)⟦13⟧(Maya saçma sorular sormayı bırakınca toplarım...⟦14⟧ Acelesi yok yani.)⟦15⟧Hey!⟦16⟧
@@ -268,7 +268,7 @@ Topladınız mı?⟦19⟧Hayır,⟦20⟧ henüz değil.⟦21⟧⟦22⟧
 Önünüzdeki masa.⟦23⟧⟦24⟧İşinize yarayacak bir şey varsa alabilirsiniz.⟦25⟧⟦26⟧(Buralarda bir ipucu olabilir...)⟦27⟧
 @@ 63
 ⟦1⟧Yani bu virüsü Bay Elg yaptı,⟦2⟧ öyle mi?⟦3⟧⟦4⟧⟦5⟧"MC Bomber" virüsünü mü?⟦6⟧ Evet.⟦7⟧Dahiyane bir işti.⟦8⟧ Kötü anlamda tabii.⟦9⟧ Ama yine de dahiyane.⟦10⟧⟦11⟧Böyle bir şey⟦12⟧ karaborsada birkaç milyon dolar⟦13⟧ eder.⟦14⟧(Akıl alır gibi değil!⟦15⟧ Gumshoe bir kez olsun haklı çıktı!)⟦16⟧Takvimde işaretli olan tarih,⟦17⟧ 3 Aralık...⟦18⟧⟦19⟧ ...borcunu ödemesi için son gün⟦20⟧dü⟦21⟧.⟦22⟧MC Bomber Mahkeme Kaydı'nda
-güncellendi.⟦23⟧(Bu at yarışı biletlerine artık ihtiyacım yok galiba.)⟦24⟧Glen Elg'in kaybeden at yarışı biletlerini yere geri attın.⟦25⟧Çöp kutusu diye bir şey var,⟦26⟧ Nick!⟦27⟧
+güncellendi.⟦23⟧(Bu at yarışı biletlerine artık ihtiyacım yok sanırım.)⟦24⟧Glen Elg'in kaybeden at yarışı biletlerini yere geri attın.⟦25⟧Çöp kutusu diye bir şey var,⟦26⟧ Nick!⟦27⟧
 @@ 64
 ⟦1⟧Şey,⟦2⟧ Bay Elg...
 ⟦3⟧Çok iyi bir programcıydı.⟦4⟧
@@ -285,7 +285,7 @@ Bu delilik!⟦8⟧⟦9⟧Hayır,⟦10⟧ Maya,⟦11⟧ bu SPARDA.⟦12⟧
 Parolayı bilmezsek bize anlatmaz.⟦13⟧Parola mı?⟦14⟧ Hmm...⟦15⟧
 ⟦16⟧...⟦17⟧
 ⟦18⟧Susam!⟦19⟧...
-⟦20⟧"Susam" değilse annesinin kızlık soyadıdır.⟦21⟧ Hep öyle olur.⟦22⟧⟦23⟧Parola hep aynı şeyse parola koymanın ne anlamı var,⟦24⟧ Maya?⟦25⟧(Bu konuda konuşmak istemiyor galiba.)⟦26⟧Glen Elg'i sorsak daha iyi olur bence.⟦27⟧⟦28⟧
+⟦20⟧"Susam" değilse annesinin kızlık soyadıdır.⟦21⟧ Hep öyle olur.⟦22⟧⟦23⟧Parola hep aynı şeyse parola koymanın ne anlamı var,⟦24⟧ Maya?⟦25⟧(Bu konuda konuşmak istemiyor sanırım.)⟦26⟧Glen Elg'i sorsak daha iyi olur bence.⟦27⟧⟦28⟧
 Ne dersin?⟦29⟧
 @@ 66
 ⟦1⟧
@@ -307,7 +307,7 @@ gerektiriyor; böylece etkin⟦12⟧düğümlerdeki veri iletimi
 kaynak koda göre⟦13⟧ doğru
 paketlenebiliyor.⟦14⟧...Elbette.⟦15⟧Durum maalesef böyle.⟦16⟧
 Siz iyi insanlar hepsini anladınız mı?⟦17⟧⟦18⟧Zerre kadar anlamadım!⟦19⟧
-Neydi o abuk sabuk laflar?⟦20⟧Aynen programcımın açıkladığı gibi.⟦21⟧(Yanlış kanıtı seçtim galiba.)⟦22⟧Başka bir soru girmek
+Neydi o abuk sabuk laflar?⟦20⟧Aynen programcımın açıkladığı gibi.⟦21⟧(Yanlış kanıtı seçtim sanırım.)⟦22⟧Başka bir soru girmek
 ister misiniz?⟦23⟧
 @@ 69
 ⟦1⟧Bu ne?⟦2⟧Bir piyango bileti.⟦3⟧Olay yerinde, kurbanın masasında bunlardan bir yığın vardı.⟦4⟧Bunun konuyla ilgisi nedir?⟦5⟧Kurban,⟦6⟧ yani Bay Glen Elg...⟦7⟧...kumar oynardı,⟦8⟧ değil mi?⟦9⟧
@@ -316,7 +316,7 @@ ister misiniz?⟦23⟧
 zayıf kalıyor.)⟦6⟧Ama Bay Elg sadece piyango oynamıyordu,⟦7⟧⟦8⟧ değil mi?⟦9⟧
 @@ 71
 ⟦1⟧Herkes arada bir kumar
-oynamayı sever.⟦2⟧Ha?⟦3⟧Ama dikkatli olun!⟦4⟧Dikkat etmezseniz her şeyi kaybedersiniz --⟦5⟧ paranızı,⟦6⟧ insanların güvenini,⟦7⟧ vesaire.⟦8⟧(Bu olmadı galiba.)⟦9⟧
+oynamayı sever.⟦2⟧Ha?⟦3⟧Ama dikkatli olun!⟦4⟧Dikkat etmezseniz her şeyi kaybedersiniz --⟦5⟧ paranızı,⟦6⟧ insanların güvenini,⟦7⟧ vesaire.⟦8⟧(Bu olmadı herhalde.)⟦9⟧
 @@ 72
 ⟦1⟧Bu ne?⟦2⟧Bir yığın at yarışı bileti.⟦3⟧ Hepsi kaybetmiş.⟦4⟧Bu kadar biletle geri dönüşümden 1 dolar alırsınız.⟦5⟧⟦6⟧⟦7⟧Siz iyi insanlar çok,⟦8⟧ çok kötüsünüz.⟦9⟧ Başkasının derdinden para kazanmak ayıptır.⟦10⟧(...Burnuma ikiyüzlülük kokusu geliyor sanki?)⟦11⟧Peki bu biletlerin konuyla ilgisi nedir?⟦12⟧Kurban,⟦13⟧ yani Bay Glen Elg...⟦14⟧Kumar oynardı,⟦15⟧ değil mi?⟦16⟧Eldeki verilerden bu sonuç çıkmaz.⟦17⟧Herkes arada bir at yarışına gitmeyi sever.⟦18⟧(Evet ama herkes bu kadar bilet almaz!)⟦19⟧⟦20⟧
 @@ 73
@@ -324,7 +324,7 @@ oynamayı sever.⟦2⟧Ha?⟦3⟧Ama dikkatli olun!⟦4⟧Dikkat etmezseniz her 
 Ama daha bitirmedim.⟦5⟧Bay Elg sadece at yarışı oynamıyordu,⟦6⟧⟦7⟧ değil mi?⟦8⟧
 @@ 74
 ⟦1⟧Herkes arada bir kumar
-oynamayı sever.⟦2⟧Ha?⟦3⟧Ama dikkatli olun!⟦4⟧Dikkat etmezseniz her şeyi kaybedersiniz --⟦5⟧ paranızı,⟦6⟧ insanların güvenini,⟦7⟧ vesaire.⟦8⟧(Bu olmadı galiba.)⟦9⟧
+oynamayı sever.⟦2⟧Ha?⟦3⟧Ama dikkatli olun!⟦4⟧Dikkat etmezseniz her şeyi kaybedersiniz --⟦5⟧ paranızı,⟦6⟧ insanların güvenini,⟦7⟧ vesaire.⟦8⟧(Bu olmadı herhalde.)⟦9⟧
 @@ 75
 ⟦1⟧Piyango,⟦2⟧ at yarışı...⟦3⟧
 Bir sürü bilet almış,⟦4⟧ bir sürü de kaybetmiş.⟦5⟧Cüzdanı epey zarar görmüştür,⟦6⟧ sizce de öyle değil mi?⟦7⟧Belki de başını ciddi bir derde sokacak kadar!?⟦8⟧Hayııır⟦9⟧ııır!⟦10⟧Haklısınız.⟦11⟧
@@ -357,7 +357,7 @@ gerektiriyor; böylece etkin⟦12⟧düğümlerdeki veri iletimi
 kaynak koda göre⟦13⟧ doğru
 paketlenebiliyor.⟦14⟧...Elbette.⟦15⟧Durum maalesef böyle.⟦16⟧
 Siz iyi insanlar hepsini anladınız mı?⟦17⟧⟦18⟧Zerre kadar anlamadım!⟦19⟧
-Neydi o abuk sabuk laflar?⟦20⟧Aynen programcımın açıkladığı gibi.⟦21⟧(Yanlış kanıtı seçtim galiba.)⟦22⟧Glen'in çok arkadaşı vardı,⟦23⟧
+Neydi o abuk sabuk laflar?⟦20⟧Aynen programcımın açıkladığı gibi.⟦21⟧(Yanlış kanıtı seçtim sanırım.)⟦22⟧Glen'in çok arkadaşı vardı,⟦23⟧
 Bay Wright.⟦24⟧
 @@ 81
 ⟦1⟧Furio Tigre...⟦2⟧ "Tender Lender" diye bir tefeci bürosunun patronu.⟦3⟧"Tender Lender" mı, yani "Şefkatli Tefeci"!?⟦4⟧ İnsan iş yerine ad koymadan önce iki kere düşünür.⟦5⟧(Diyene bak!)⟦6⟧⟦7⟧

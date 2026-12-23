@@ -17,7 +17,7 @@ olduğunu sanmıyorum...)⟦47⟧Sihirbazlık nedir hiç bilmiyorsun,⟦48⟧ de
 olayın üstünden altı ay
 geçti...)⟦52⟧(Pearls'le de tam o zor günlerde tanışmıştım...)⟦53⟧(Neyse ki toparlandı, eski haline dönüyor.)⟦54⟧Ahh...⟦55⟧
 ⟦56⟧Gitme vakti.⟦57⟧Haklısın.⟦58⟧
-Son treni kaçırmamalıyız.⟦59⟧Pearls!⟦60⟧ Treni unutmamışsın!⟦61⟧Tabii ki unutmadım!⟦62⟧Ama herkesin "ekspres tren" dediği şey ne,⟦63⟧ pek anlamıyorum.⟦64⟧Hadi Nick...⟦65⟧ Sonra görüşürüz.⟦66⟧⟦67⟧Büroyu toplamana yardıma gelirim.⟦68⟧ Yeni yıla tertemiz girmeli.⟦69⟧Boşver.⟦70⟧ Sahiden.⟦71⟧Yılbaşında Bay Nick'e mi gideceksiniz?⟦72⟧Belki.⟦73⟧Yeni yılı özel biriyle geçireceğinize çok sevindim!⟦74⟧P-PEARLY!!⟦75⟧ Hadi!⟦76⟧
+Son treni kaçırmamalıyız.⟦59⟧Pearls!⟦60⟧ Treni unutmamışsın!⟦61⟧Tabii ki unutmadım!⟦62⟧Ama herkesin "ekspres tren" dediği şey ne,⟦63⟧ pek anlamıyorum.⟦64⟧Hadi Nick...⟦65⟧ Sonra görüşürüz.⟦66⟧⟦67⟧Büroyu toplamana yardıma gelirim.⟦68⟧ Yeni yıla tertemiz girmeli.⟦69⟧Boşver.⟦70⟧ Gerçekten.⟦71⟧Yılbaşında Bay Nick'e mi gideceksiniz?⟦72⟧Belki.⟦73⟧Yeni yılı özel biriyle geçireceğinize çok sevindim!⟦74⟧P-PEARLY!!⟦75⟧ Hadi!⟦76⟧
 Gitme vakti!⟦77⟧⟦78⟧⟦79⟧Mutlu yıllar, Bay Nick!
 ⟦80⟧("Mutlu yıllar"⟦81⟧...)⟦82⟧(Umarım sahiden öyle
 olur...)⟦83⟧
@@ -46,7 +46,7 @@ görüşürüz.⟦62⟧Ha?⟦63⟧ Ne?⟦64⟧Orada görüşürüz.⟦65⟧Büro
 Odaya renk katan bir bitki.⟦3⟧Şu odayı toplarken yardım etseydi bari.⟦4⟧
 @@ 3
 ⟦1⟧Ağır hukuk kitapları heybetle dizilmiş.⟦2⟧
-Sanki benimle alay ediyorlar.⟦3⟧Birkaçını sahafa versem fena olmaz...⟦4⟧Ama pek iyi bir fikir değil galiba.⟦5⟧
+Sanki benimle alay ediyorlar.⟦3⟧Birkaçını sahafa versem fena olmaz...⟦4⟧Ama pek iyi bir fikir değil sanırım.⟦5⟧
 @@ 4
 ⟦1⟧Pencerenin hemen dışında kocaman bir bina var.⟦2⟧Gatewater Oteli. Lüks,⟦3⟧ birinci sınıf bir otel.⟦4⟧⟦5⟧Kısa süre öncesine kadar sıradan bir iş oteliydi.⟦6⟧⟦7⟧⟦8⟧
 @@ 5
@@ -64,21 +64,21 @@ Köylünün teki çıkacağı kimin aklına gelirdi?⟦15⟧
 @@ 8
 ⟦1⟧Peki şimdi ne yapacağız?⟦2⟧Ha?⟦3⟧ Yapacak daha çok şey var!⟦4⟧Olay yerine gideriz,⟦5⟧
 tanıklarla konuşuruz,⟦6⟧ kanıt
-toplarız...⟦7⟧Evet.⟦8⟧ Haklısın galiba.⟦9⟧Daha ne olduğunu bile bilmiyoruz.⟦10⟧
+toplarız...⟦7⟧Evet.⟦8⟧ Haklısın herhalde.⟦9⟧Daha ne olduğunu bile bilmiyoruz.⟦10⟧
 @@ 9
 ⟦1⟧Dava kuracak kadar bilgimiz yok.⟦2⟧Bunu daha önce de duymuştum sanki.⟦3⟧Eh,⟦4⟧ bilgimiz ne zaman yetiyor ki!⟦5⟧Kabul et,⟦6⟧ ne olduğundan hiç haberin yok.⟦7⟧
 @@ 10
 ⟦1⟧Şey...⟦2⟧ Rozetin hala
 parlıyor.⟦3⟧ Az çok.⟦4⟧Biraz eskidi ama ona iyi bakmaya çalışıyorum.⟦5⟧⟦6⟧Bunu göstermeye bayılıyorsun,⟦7⟧ değil mi Nick?⟦8⟧Kim bilir kaç kere gösterdin bana?⟦9⟧(Haklı...⟦10⟧ Fırsat buldukça çıkarıp gösteriyorum.)⟦11⟧
 @@ 11
-⟦1⟧Bu silindir şapka uçacakmış gibi duruyor!!⟦2⟧Üstünde tüy var ya,⟦3⟧ ondan uçar sanıyorsun belki.⟦4⟧Haklısın!⟦5⟧Nick,⟦6⟧ bahse girerim böyle bir şapka sana da yakışır!⟦7⟧Tam ünlü dedektiflerin takacağı türden!⟦8⟧Evet...⟦9⟧ Galiba...⟦10⟧Ama...⟦11⟧ O koca kafayla şapkayı patlatırsın herhalde!⟦12⟧⟦13⟧
+⟦1⟧Bu silindir şapka uçacakmış gibi duruyor!!⟦2⟧Üstünde tüy var ya,⟦3⟧ ondan uçar sanıyorsun belki.⟦4⟧Haklısın!⟦5⟧Nick,⟦6⟧ bahse girerim böyle bir şapka sana da yakışır!⟦7⟧Tam ünlü dedektiflerin takacağı türden!⟦8⟧Evet...⟦9⟧ Sanırım...⟦10⟧Ama...⟦11⟧ O koca kafayla şapkayı patlatırsın herhalde!⟦12⟧⟦13⟧
 @@ 12
 ⟦1⟧Hmm...⟦2⟧Ne oldu,⟦3⟧ Maya?⟦4⟧Hangi afiş daha havalı?⟦5⟧
 Bu mu, Çelik Samuray'ınki mi?⟦6⟧İkisine de pek bayılmıyorum.⟦7⟧Hukuk bürosuna sihirbaz afişi asmak biraz garip olur.⟦8⟧(Mızraklı hurda yığınından daha garip olamaz ya!)⟦9⟧
 @@ 13
 ⟦1⟧Trilo çok coşkulu bir oyuncu,⟦2⟧ değil mi?⟦3⟧Durup dururken "Kıçsurat!"⟦4⟧
 diye bağırması tüylerimi diken diken ediyor.⟦5⟧⟦6⟧⟦7⟧Coşku konusunda ondan öğreneceğin çok şey var,⟦8⟧ Nick.⟦9⟧Hmm...⟦10⟧
-Galiba...⟦11⟧
+Sanırım...⟦11⟧
 @@ 14
 ⟦1⟧Buna bakınca insan
 düşünmeden edemiyor.⟦2⟧Ne gibi?⟦3⟧Ne kadar büyük bir medyum olursam olayım bu kadar para kazanamam.⟦4⟧⟦5⟧Yani derdin para mı?⟦6⟧İnsan bir kere yaşıyor!⟦7⟧
@@ -104,9 +104,9 @@ Ama...⟦10⟧Ne olur ne olmaz diye otobiyografimi yazacağım.⟦11⟧⟦12⟧O
 ⟦1⟧Bu kadar huysuz olmasa onunla iyi anlaşırdık bence...⟦2⟧⟦3⟧⟦4⟧Evet ama sorun da bu...⟦5⟧ Çok huysuz.⟦6⟧⟦7⟧Bir de o kırbaç...⟦8⟧
 Çok acıtıyor.⟦9⟧
 Çok acıtıyor.⟦10⟧Yine de biraz havalı.⟦11⟧
-Ben de bir kırbaç alabilirim.⟦12⟧Seni bir iki kere kırbaçlasam sana ilaç gibi gelir!⟦13⟧N-Niye ben!?⟦14⟧ N-Ne yaptım ki!?⟦15⟧⟦16⟧⟦17⟧
+Ben de bir kırbaç alabilirim.⟦12⟧Seni bir iki kere kırbaçlasam sana ilaç gibi gelir!⟦13⟧N-Neden ben!?⟦14⟧ N-Ne yaptım ki!?⟦15⟧⟦16⟧⟦17⟧
 @@ 20
-⟦1⟧Herkes Sirk Müdürü'nü severmiş...⟦2⟧Öyle söylüyorlar.⟦3⟧Bu kadar sevilen birini kim niye öldürsün?⟦4⟧Cinayetin sebebi yarın mahkemede mutlaka tartışılacak.⟦5⟧(Buna güvenebilirsin...)⟦6⟧
+⟦1⟧Herkes Sirk Müdürü'nü severmiş...⟦2⟧Öyle söylüyorlar.⟦3⟧Bu kadar sevilen birini kim neden öldürsün?⟦4⟧Cinayetin sebebi yarın mahkemede mutlaka tartışılacak.⟦5⟧(Buna güvenebilirsin...)⟦6⟧
 @@ 21
 ⟦1⟧Vantrilokluk ilginç bir meslek.⟦2⟧Ustalaşınca eğlencelidir herhalde.⟦3⟧Bir gün ben de denesem!⟦4⟧Başlıyorum!⟦5⟧"Merhaba h-h-herkese...⟦6⟧
 B-B-Ben Phoenix Wright."⟦7⟧"Kim, ne yalan söylerse söylesin,⟦8⟧ foyasını ortaya çıkarırım!"⟦9⟧Nasıl olmuş?⟦10⟧Dudaklarını bu kadar oynatmasan iyi olur.⟦11⟧E-Evet ...⟦12⟧ Belki bir uzmandan ders almalıyım.⟦13⟧⟦14⟧(Senin gitmen gereken başka bir eğitim yok mu,⟦15⟧ genç hanım...?)⟦16⟧
@@ -205,14 +205,14 @@ Bana da bulaştırdı!)⟦27⟧Ne oldu Nick?⟦28⟧ Canın sıkılmış.⟦29�
 ⟦1⟧Bu rozet de ne?⟦2⟧
 Yok etme numarasında mı kullanıyorsun?⟦3⟧Ben sihirbaz değilim,⟦4⟧ Max.⟦5⟧
 Avukatım.⟦6⟧Avukat mı?⟦7⟧⟦8⟧
-O zaman benimle niye vaktini harcıyorsun?⟦9⟧Vaktini harcamıyor! Max...⟦10⟧⟦11⟧
+O zaman benimle neden vaktini harcıyorsun?⟦9⟧Vaktini harcamıyor! Max...⟦10⟧⟦11⟧
 Sizi...⟦12⟧⟦13⟧Tamam! Tamam!⟦14⟧
 Sakin ol,⟦15⟧ tatlım...⟦16⟧Bence biraz fazla endişeleniyorsun...⟦17⟧*inleme*⟦18⟧
 @@ 35
 ⟦1⟧Ahh!⟦2⟧ Benim silindir şapkam!
 ⟦3⟧Dünyada bir eşi daha yok.⟦4⟧ En değerli varlıklarımdan biri.⟦5⟧Bu şapka başka yerde olduğumu kanıtlıyor...⟦6⟧Bunu nerede bulmuşlar?⟦7⟧
 Ha,⟦8⟧ tatlım?⟦9⟧Olay yerinde.⟦10⟧AHHHHHHHHHHHH!!!⟦11⟧B ...⟦12⟧ Ben...⟦13⟧ Benim hiçbir şeyden haberim yok!⟦14⟧⟦15⟧Iyy...⟦16⟧
-Max'in bu hali çok acınası...⟦17⟧(Max'in kafası iyice karıştı galiba...)⟦18⟧
+Max'in bu hali çok acınası...⟦17⟧(Max'in kafası iyice karıştı sanırım...)⟦18⟧
 @@ 36
 ⟦1⟧Bu...⟦2⟧
 Bu Sirk Müdürü.⟦3⟧...⟦4⟧⟦5⟧
@@ -238,7 +238,7 @@ Karışık işler...⟦10⟧
 ⟦2⟧28 Aralık
 Tutukevi
 Ziyaretçi Odası⟦3⟧...⟦4⟧Max burada değil.⟦5⟧Sorguda olmalı.⟦6⟧Eh...⟦7⟧
-Bir sihir numarası göreyim demiştim.⟦8⟧Birazdan gelir.⟦9⟧Öyle galiba.⟦10⟧
+Bir sihir numarası göreyim demiştim.⟦8⟧Birazdan gelir.⟦9⟧Öyle herhalde.⟦10⟧
 @@ 43
 ⟦1⟧Bu gardiyan ziyaretçi odasını gözetliyor.⟦2⟧Sıkılıyor mudur acaba?⟦3⟧
 Bu tarafa hiç bakmıyor...⟦4⟧
@@ -326,7 +326,7 @@ Benim için hiç fark etmez!!⟦12⟧
 Bu⟦10⟧ bir hafta önceye ait⟦11⟧.⟦12⟧...⟦13⟧Max!⟦14⟧Sözleşme görüşmeleri bir hafta önce bitmiş!⟦15⟧Ş⟦16⟧-Şa-Şah-Şahane!!⟦17⟧...⟦18⟧⟦19⟧
 Peki.⟦20⟧
 Sana doğruyu söyleyeceğim.⟦21⟧O gece...⟦22⟧ beni odasına Sirk Müdürü çağırdı!⟦23⟧Çağırdı mı?⟦24⟧
-Niye?⟦25⟧Kusura bakma tatlım...⟦26⟧
+Neden?⟦25⟧Kusura bakma tatlım...⟦26⟧
 O özel.⟦27⟧
 @@ 60
 ⟦1⟧(Sirk Müdürü çağırmış...⟦2⟧
@@ -346,7 +346,7 @@ Ama sen bunu zaten biliyordun, değil mi?⟦6⟧...!⟦7⟧
 ⟦1⟧Ne var tatlım?⟦2⟧Yere düşüp kırılmadı bu.⟦3⟧ Bu şişeyi şunun için kullandın...⟦4⟧
 @@ 64
 ⟦1⟧Yapma şunu... Lütfen... Tatlım...⟦2⟧...Ha?⟦3⟧Kendine gelmezsen o şişeyi senin kafana indiririm!⟦4⟧⟦5⟧(Yanlış ne yaptım?⟦6⟧ Hmm...⟦7⟧
-Yoldan çıktım galiba...)⟦8⟧Söyledim ya!⟦9⟧
+Yoldan çıktım sanırım...)⟦8⟧Söyledim ya!⟦9⟧
 Yere düştü, kırıldı.⟦10⟧(Bana gerçeği söylemeyecek!)⟦11⟧
 ⟦12⟧...⟦13⟧
 Max.⟦14⟧
@@ -393,7 +393,7 @@ Wo⟦69⟧-Wo⟦70⟧-Wo⟦71⟧-Woodman⟦72⟧...⟦73⟧Soyadınız Woodman m
 Ama h⟦81⟧-herkes b⟦82⟧-b⟦83⟧-bana
 B⟦84⟧-B⟦85⟧-B⟦86⟧-B⟦87⟧-B⟦88⟧-Ben diyor.⟦89⟧Ah...⟦90⟧ Evet evet evet...⟦91⟧
 Bu sizin takma adınız,⟦92⟧ değil mi?⟦93⟧Buna sahne adı
-derler galiba.⟦94⟧
+derler sanırım.⟦94⟧
 @@ 72
 ⟦1⟧Affedersiniz,⟦2⟧ Ben?⟦3⟧Ee...⟦4⟧ Evet?⟦5⟧
 ⟦6⟧Yani...⟦7⟧ Ben mi?⟦8⟧Cinayet hakkında.⟦9⟧
@@ -436,7 +436,7 @@ Ona bir şey soracaktım.⟦7⟧Hava soğuk...⟦8⟧ Çadıra gitmiştir herhal
 ⟦1⟧
 ⟦2⟧28 Aralık
 Lojman
-Meydanı⟦3⟧Burası sanatçıların kaldığı lojman galiba...⟦4⟧Sahi mi!?⟦5⟧ O şapşal palyaçoya burada rastlarız belki!⟦6⟧
+Meydanı⟦3⟧Burası sanatçıların kaldığı lojman herhalde...⟦4⟧Cidden mi!?⟦5⟧ O şapşal palyaçoya burada rastlarız belki!⟦6⟧
 Çok matrak adam!⟦7⟧⟦8⟧Ahhh!⟦9⟧ Siz ikiniz!⟦10⟧Ah...⟦11⟧
 Dedektif Gumshoe!⟦12⟧Hangi olay yerinde çalışsam ikiniz de hemen damlıyorsunuz, dostum.⟦13⟧ Nasıl oluyor bu?⟦14⟧Sen hep çalışıyorsun da ondan, Dedektif.⟦15⟧Ben de hep çalışmak istemem ama suçun mesai saati yok.⟦16⟧⟦17⟧Madem sirke geldim,⟦18⟧ bari aslan terbiyecisini, ip cambazını görseydim.⟦19⟧Ama nereye gitsem gösteri hep aynı...⟦20⟧⟦21⟧⟦22⟧Ceset.⟦23⟧ Hem de sahnenin ortasında.⟦24⟧Nick!⟦25⟧ Nick!⟦26⟧
 Dedektif dert yandı!!⟦27⟧Heh heh...⟦28⟧ Bu nadir bir şey.⟦29⟧

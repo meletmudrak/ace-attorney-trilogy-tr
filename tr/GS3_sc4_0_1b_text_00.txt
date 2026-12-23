@@ -47,7 +47,7 @@ yani "⟦28⟧⟦29⟧kilit tanık⟦30⟧la" konuşmam lazım...)⟦31⟧
 Godot?⟦2⟧
 Adını hiç duymadım.⟦3⟧Evet,⟦4⟧ yeni biri...⟦5⟧
 Siz gittikten sonra ortaya çıktı!⟦6⟧Daha çaylak ama kimse hakkında kötü bir şey söyleyemiyor.⟦7⟧⟦8⟧⟦9⟧Nasıl bir adam bu?⟦10⟧Savcı olalı çok olmadı ama iyidir,⟦11⟧ efendim.⟦12⟧ Çok iyi.⟦13⟧⟦14⟧⟦15⟧(Madem bu kadar iyi,⟦16⟧ adını neden hiç duymadım...?)⟦17⟧Bu davanın savcısı o mu?⟦18⟧Hem de nasıl!⟦19⟧⟦20⟧
-"Malum kişi" işin tam ortasında çünkü.⟦21⟧⟦22⟧"Malum kişi" mi?⟦23⟧Phoenix Wright,⟦24⟧ tabii ki!⟦25⟧Godot nedense Bay Wright'a fena takmış!⟦26⟧⟦27⟧Ya?⟦28⟧Evet,⟦29⟧ bir çeşit kini var galiba.⟦30⟧Peki bu kinin sebebi ne...?⟦31⟧Bilmem...⟦32⟧ Belki
+"Malum kişi" işin tam ortasında çünkü.⟦21⟧⟦22⟧"Malum kişi" mi?⟦23⟧Phoenix Wright,⟦24⟧ tabii ki!⟦25⟧Godot nedense Bay Wright'a fena takmış!⟦26⟧⟦27⟧Ya?⟦28⟧Evet,⟦29⟧ bir çeşit kini var herhalde.⟦30⟧Peki bu kinin sebebi ne...?⟦31⟧Bilmem...⟦32⟧ Belki
 maskesiyle dalga
 geçmiştir falan.⟦33⟧(Hiçbir şey anlamadım.⟦34⟧ Şu Godot'yu kendim araştırsam iyi olur.)⟦35⟧
 @@ 104
@@ -125,7 +125,7 @@ Bana "İyi ki Doğdun" şarkısını söyler misiniz?⟦10⟧K-Kes şunu!⟦11�
 ⟦1⟧Ah!⟦2⟧ Isıtmalı kedi yatağı!⟦3⟧⟦4⟧
 Ama kediler nerede?⟦5⟧...Onun adı "hibachi".⟦6⟧⟦7⟧
 Odayı ısıtmak için.⟦8⟧Ah!⟦9⟧ Şu eski püskü
-hasır frizbilere bakın!⟦10⟧Onlar "enza" denen bir tür "zabuton" minderi!⟦11⟧⟦12⟧...⟦13⟧Niye bana bu kadar yükleniyorsunuz?⟦14⟧
+hasır frizbilere bakın!⟦10⟧Onlar "enza" denen bir tür "zabuton" minderi!⟦11⟧⟦12⟧...⟦13⟧Neden bana bu kadar yükleniyorsunuz?⟦14⟧
 Ha,⟦15⟧ Bay Edgeworth?⟦16⟧ Niye?⟦17⟧Çünkü yeni bir şey öğrenmek sana iyi gelebilir,⟦18⟧ Dedektif!⟦19⟧
 @@ 123
 ⟦1⟧(Odanın köşesinde de enza minderleri var.)⟦2⟧...O yığının altından çıkan⟦3⟧ beyaz kağıt⟦4⟧ da ne...?⟦5⟧Hmm...⟦6⟧ Bilmem ki.⟦7⟧Bir bakar mısın,⟦8⟧ Dedektif Gumshoe?⟦9⟧E⟦10⟧-Evet,⟦11⟧ efendim!⟦12⟧Buyurun,⟦13⟧ Bay Edgeworth!
@@ -180,7 +180,7 @@ Benim de biraz eğitim yapmam lazım galiba...⟦11⟧⟦12⟧
 @@ 131
 ⟦1⟧...Ooooh!⟦2⟧B-Böyle...⟦3⟧ korkunç bir şey nasıl olur...?⟦4⟧⟦5⟧⟦6⟧Hepsi...⟦7⟧ Hepsi...⟦8⟧⟦9⟧
 Hepsi benim suçum!⟦10⟧⟦11⟧Yapmayın,⟦12⟧ teyze...⟦13⟧
-Bütün suçu kendinize yüklemeyin.⟦14⟧Sus!⟦15⟧ Sen ne bilirsin ki!?⟦16⟧...Of.⟦17⟧ Korkunçsunuz!⟦18⟧Şu aptal sakalınla, şu aptal eski paltonla...⟦19⟧Keşke sen kaybolsaydın!⟦20⟧...⟦21⟧...Niye hıncını benden çıkarıyor ki?⟦22⟧(Öfkesi biraz...⟦23⟧ yapmacık geldi bana.)⟦24⟧
+Bütün suçu kendinize yüklemeyin.⟦14⟧Sus!⟦15⟧ Sen ne bilirsin ki!?⟦16⟧...Of.⟦17⟧ Korkunçsunuz!⟦18⟧Şu aptal sakalınla, şu aptal eski paltonla...⟦19⟧Keşke sen kaybolsaydın!⟦20⟧...⟦21⟧...Neden hıncını benden çıkarıyor ki?⟦22⟧(Öfkesi biraz...⟦23⟧ yapmacık geldi bana.)⟦24⟧
 @@ 132
 ⟦1⟧Dün gece Maya'yla İç Tapınak'taki Eğitim Salonu'na gittik dediniz.⟦2⟧Orada Iris'i hiç gördünüz mü?⟦3⟧Tabii gördüm.⟦4⟧Ona 10'da yatma çanını çaldıktan sonra yanımıza gel demiştim.⟦5⟧Yani Iris sahiden İç Tapınak'a geldi mi?⟦6⟧⟦7⟧Tabii ki geldi.⟦8⟧
 Iris hep iyi,⟦9⟧ söz dinleyen bir kızdır.⟦10⟧Sonra Usta Maya'nın eğitime başlamasına Iris yardım etti.⟦11⟧⟦12⟧(Ama bu, Iris'in anlattığına hiç uymuyor...)⟦13⟧(⟦14⟧İç Tapınak'a hiç gitmedim⟦15⟧ demişti!)⟦16⟧Ne derler...⟦17⟧⟦18⟧
@@ -206,7 +206,7 @@ Beni hep şaşırtıyorsunuz!⟦26⟧(Bunu ortalıkta göstermeyecektim...)⟦27
 ⟦1⟧Bu resim var ya...⟦2⟧Aa, şuna bak!⟦3⟧
 Pek s-e-k-s-i çıkmışım,⟦4⟧ değil mi!?⟦5⟧Şey,⟦6⟧ ah...⟦7⟧ E-Evet.⟦8⟧ Kesinlikle.⟦9⟧⟦10⟧Yakın zamana kadar böyle dergilerden uzak dururduk.⟦11⟧⟦12⟧Ama bu sefer sebeplerimiz vardı...⟦13⟧Öyle mi?⟦14⟧
 ⟦15⟧Mesela--?⟦16⟧Ha ha ha ha ha!!!⟦17⟧⟦18⟧
-Eh,⟦19⟧ dünya bu güzel yüzden niye mahrum kalsın ki!?⟦20⟧
+Eh,⟦19⟧ dünya bu güzel yüzden neden mahrum kalsın ki!?⟦20⟧
 @@ 138
 ⟦1⟧Ha...⟦2⟧ Aaa!⟦3⟧
 ⟦4⟧Vay,⟦5⟧ vay,⟦6⟧ vay...⟦7⟧

@@ -10,7 +10,7 @@ planı anlatın!⟦24⟧
 ⟦25⟧-- Plan --⟦26⟧...Bütün plan benim
 ölümümle başladı.⟦27⟧Morgan Fey'in kendi kızını yeni Usta yapmak için kurduğu aptalca bir plan.⟦28⟧⟦29⟧Ama işe yaraması için...⟦30⟧⟦31⟧
 önce Maya Fey'in ölmesi lazımdı.⟦32⟧Maya'yı ben öldürecektim, suç da Iris'in üstüne kalacaktı.⟦33⟧Plan ters gitti...⟦34⟧⟦35⟧
-ama yine de başarılı oldu galiba.⟦36⟧Y-Yani bu demek ki...⟦37⟧ S-Sen gerçekten...⟦38⟧⟦39⟧⟦40⟧⟦41⟧Bir dakika!⟦42⟧
+ama yine de başarılı oldu herhalde.⟦36⟧Y-Yani bu demek ki...⟦37⟧ S-Sen gerçekten...⟦38⟧⟦39⟧⟦40⟧⟦41⟧Bir dakika!⟦42⟧
 ⟦43⟧Az önce, plan Maya Fey'i öldürmekti mi dedin...?⟦44⟧Evet.⟦45⟧ Bir itirazın mı var...?⟦46⟧Bize masal anlatma!⟦47⟧⟦48⟧
 Böyle bir şey--⟦49⟧Ağzını topla,⟦50⟧ Trite!⟦51⟧Bir derdin varsa çapraz sorguda çözersin!⟦52⟧ ...Kurallarımdan biridir.⟦53⟧⟦54⟧⟦55⟧Bay Godot haklı!⟦56⟧⟦57⟧
 Bu arada...⟦58⟧ benim de kurallarımdan biri!⟦59⟧(Maya'yı öldürmek mi...?⟦60⟧
@@ -27,7 +27,7 @@ Bu arada...⟦58⟧ benim de kurallarımdan biri!⟦59⟧(Maya'yı öldürmek mi
 @@ 4
 ⟦1⟧Maya'yı ben öldürecektim, suç da Iris'in üstüne kalacaktı.⟦2⟧
 @@ 5
-⟦1⟧Plan ters gitti... ama yine de başarılı oldu galiba.⟦2⟧
+⟦1⟧Plan ters gitti... ama yine de başarılı oldu herhalde.⟦2⟧
 @@ 7
 ⟦1⟧(İnanamıyorum!⟦2⟧
 ⟦3⟧Maya'yı öldürecekmiş...)⟦4⟧(Sakin
@@ -49,7 +49,7 @@ Pearl Fey'i.⟦36⟧Çok büyük bir ruhsal güçle doğdu.⟦37⟧
 ...Ne yazık ona.⟦38⟧Morgan Fey bütün kırık hayallerini o zavallı çocuğun sırtına yükledi.⟦39⟧Hepsi kendi kanı ana aile olsun diye kurduğu o acınacak hayaller yüzünden.⟦40⟧
 @@ 13
 ⟦1⟧Maya'nın ölmesi mi gerekiyordu!?⟦2⟧⟦3⟧
-Ama niye!?⟦4⟧Bizim kanımız ana aile olsun,⟦5⟧ Pearl de yeni Usta olsun diye...⟦6⟧...şimdiki Usta'nın kalan çocuklarını ortadan kaldırmak lazımdı.⟦7⟧Ama Pearls böyle bir plana hayatta evet demez!⟦8⟧⟦9⟧Maya'ya tapar o...
+Ama neden!?⟦4⟧Bizim kanımız ana aile olsun,⟦5⟧ Pearl de yeni Usta olsun diye...⟦6⟧...şimdiki Usta'nın kalan çocuklarını ortadan kaldırmak lazımdı.⟦7⟧Ama Pearls böyle bir plana hayatta evet demez!⟦8⟧⟦9⟧Maya'ya tapar o...
 ⟦10⟧...Ne acı.⟦11⟧ Hâlâ anlamadın,⟦12⟧ değil mi?⟦13⟧Pearl'ün ne istediğinin bir önemi yoktu.⟦14⟧Pearl, Morgan'ın zerre umurunda değildi.⟦15⟧Onun tek derdi Usta'lık makamıydı.⟦16⟧
 O kadar.⟦17⟧B⟦18⟧-Bu çok saçma...!⟦19⟧Amacına ulaşmak için her şeyi, herkesi feda ederdi.⟦20⟧Kızının hayatını...⟦21⟧⟦22⟧
 tabii Maya Fey'in hayatını da.⟦23⟧⟦24⟧(İnsan bunu nasıl yapar...?)⟦25⟧
@@ -70,13 +70,13 @@ Kutsal Mağara'da mahsur!⟦15⟧Öyle mi...?⟦16⟧Yine aptal gibi iyimsersin.
 ⟦5⟧Güldürme beni.⟦6⟧Doğduğum günden öldüğüm güne kadar kimseye yardım etmedim ben!⟦7⟧⟦8⟧Kendim için yaşadım,⟦9⟧ sonunda kendim için öldüm.⟦10⟧ Bunu anlamışsındır sanıyordum.⟦11⟧⟦12⟧⟦13⟧(Demek aslında Morgan'la iş birliği yapmıyormuş...)⟦14⟧(Morgan'ı da planını da⟦15⟧ kendi amacı için⟦16⟧ kullanıyormuş!)⟦17⟧Tek istediğim Maya Fey'i
 öldürmekti.⟦18⟧İntikam almanın
 aklıma gelen tek yolu
-buydu...⟦19⟧(⟦20⟧İntikam⟦21⟧ mı...?)⟦22⟧(O kanıtı göstermekten başka çarem yok galiba...)⟦23⟧
+buydu...⟦19⟧(⟦20⟧İntikam⟦21⟧ mı...?)⟦22⟧(O kanıtı göstermekten başka çarem yok sanırım...)⟦23⟧
 @@ 17
 ⟦1⟧Tek bir şeyi bilmek istiyorum...⟦2⟧Morgan Fey'in planına sen ne diyordun?⟦3⟧Söyledim ya.⟦4⟧ Aptalca bir plandı.⟦5⟧⟦6⟧⟦7⟧Hiçbir anlamı yoktu,⟦8⟧ onun açgözlülüğünden başka bir işe yaramıyordu...⟦9⟧...Evet.⟦10⟧
 ⟦11⟧Övünülecek bir şey
-olmadığı kesin.⟦12⟧Madem öyle düşünüyordun,⟦13⟧ niye ona yardım ettin!?⟦14⟧Niye yaptın bunu...?⟦15⟧⟦16⟧
-Maya'yı niye öldürecektin!?⟦17⟧...⟦18⟧Senin gibi iyi kalpli,⟦19⟧ yumuşak huylu biri bunu anlamaz tabii...⟦20⟧Benim gibi biri niye öyle bir kadına yardım etsin, aklın almaz.⟦21⟧O zaman söyle!⟦22⟧
-Niye!?⟦23⟧Belli değil mi?⟦24⟧
+olmadığı kesin.⟦12⟧Madem öyle düşünüyordun,⟦13⟧ neden ona yardım ettin!?⟦14⟧Neden yaptın bunu...?⟦15⟧⟦16⟧
+Maya'yı neden öldürecektin!?⟦17⟧...⟦18⟧Senin gibi iyi kalpli,⟦19⟧ yumuşak huylu biri bunu anlamaz tabii...⟦20⟧Benim gibi biri niye öyle bir kadına yardım etsin, aklın almaz.⟦21⟧O zaman söyle!⟦22⟧
+Neden!?⟦23⟧Belli değil mi?⟦24⟧
 Ben o kadın gibi değilim.⟦25⟧Ben sadece kendi çıkarım için hareket ederim.⟦26⟧Ona yardım ettim çünkü...⟦27⟧⟦28⟧
 kendim için istedim.⟦29⟧Kendi keyfim için!
 ⟦30⟧Ne dediniz...!?⟦31⟧(Demek bu kadının,⟦32⟧ Dahlia Hawthorne'un...)⟦33⟧(...Maya'nın ölmesini istemek için⟦34⟧ kendi⟦35⟧ sebebi vardı...!?)⟦36⟧
@@ -143,7 +143,7 @@ Rahibe Iris.⟦370⟧Ha...?⟦371⟧Öyle şaşırma.⟦372⟧...Onu dün oraya 
 elediğinde..."⟦422⟧"...geriye ne kalırsa⟦423⟧ gerçek⟦424⟧ odur."⟦425⟧...Ne kadar inanılmaz görünse de.⟦426⟧N...⟦427⟧⟦428⟧
 Nasıl yani,⟦429⟧ Savcı Godot...?⟦430⟧Bu tanığa göre...⟦431⟧...Maya Fey kendini Eagle
 Nehri'ne attı.⟦432⟧Ama...⟦433⟧⟦434⟧
-gerçek sahiden bu mu?⟦435⟧...!⟦436⟧Hatırla,⟦437⟧ bu kadın demin demişti ki...⟦438⟧...⟦439⟧bahçede cinayet
+gerçek gerçekten bu mu?⟦435⟧...!⟦436⟧Hatırla,⟦437⟧ bu kadın demin demişti ki...⟦438⟧...⟦439⟧bahçede cinayet
 işlenirken
 köprü çoktan yanıyordu⟦440⟧.⟦441⟧Yani Maya kendini
 nehre
@@ -175,7 +175,7 @@ atmadığını da artık
 biliyoruz.⟦56⟧...Doğru.⟦57⟧Böylece akla ilk gelen ihtimallerin hepsi elendi.⟦58⟧Şimdi,⟦59⟧ inanılmaz görünse de,⟦60⟧ olabileceği⟦61⟧ bir yer daha⟦62⟧ var.⟦63⟧N...⟦64⟧ Ne...!?⟦65⟧Neymiş bu bahsettiğiniz⟦66⟧ ihtimal⟦67⟧...?⟦68⟧
 @@ 22
 ⟦1⟧B-Blöf yapıyor,⟦2⟧ belli!⟦3⟧O zaman cesedi
-nerede?⟦4⟧(Nihayet...⟦5⟧ Taşlar yerine oturuyor galiba...)⟦6⟧(Normalde⟦7⟧ yaşayanlar⟦8⟧⟦9⟧ ölülere⟦10⟧ ceza veremez...)⟦11⟧(Ama bence Dahlia Hawthorne'a⟦12⟧⟦13⟧ en ağır cezayı⟦14⟧ vermenin bir yolu var.)⟦15⟧...Söyleyeyim mi,⟦16⟧
+nerede?⟦4⟧(Nihayet...⟦5⟧ Taşlar yerine oturuyor herhalde...)⟦6⟧(Normalde⟦7⟧ yaşayanlar⟦8⟧⟦9⟧ ölülere⟦10⟧ ceza veremez...)⟦11⟧(Ama bence Dahlia Hawthorne'a⟦12⟧⟦13⟧ en ağır cezayı⟦14⟧ vermenin bir yolu var.)⟦15⟧...Söyleyeyim mi,⟦16⟧
 Bayan Hawthorne?⟦17⟧Maya'nın tam şu an nerede olduğunu söyleyeyim mi!?⟦18⟧⟦19⟧
 Maya Fey...⟦20⟧
 
@@ -221,7 +221,7 @@ Maya Fey⟦16⟧!⟦17⟧N...⟦18⟧
 ⟦19⟧NEE⟦20⟧EEE⟦21⟧EEE⟦22⟧!?⟦23⟧A-Ama bu nasıl olur!?⟦24⟧⟦25⟧Bu tanık,⟦26⟧⟦27⟧ Dahlia Hawthorne,⟦28⟧ amacım ne demişti, hatırlayın!⟦29⟧Amacım⟦30⟧ Maya Fey'i öldürmek⟦31⟧ demişti.⟦32⟧Evet,⟦33⟧ doğru.⟦34⟧Ama Maya, kendini öldürmeye çalışan⟦35⟧ birinin ruhunu çağırırsa⟦36⟧...!⟦37⟧...⟦38⟧Ha...!⟦39⟧⟦40⟧
 Eee,⟦41⟧ dede?⟦42⟧
 Ne olurdu?⟦43⟧...⟦44⟧
-⟦45⟧Y⟦46⟧-Yoksa...?⟦47⟧Nihayet anladınız galiba,⟦48⟧ Sayın Yargıç.⟦49⟧B-Ben anlamadım ama!⟦50⟧ Ne saçmalıyorsun sen!?⟦51⟧⟦52⟧⟦53⟧⟦54⟧Maya'nın seni niye çağırdığını anlatıyorum...⟦55⟧Tek bir sebebi var.
+⟦45⟧Y⟦46⟧-Yoksa...?⟦47⟧Nihayet anladınız sanırım,⟦48⟧ Sayın Yargıç.⟦49⟧B-Ben anlamadım ama!⟦50⟧ Ne saçmalıyorsun sen!?⟦51⟧⟦52⟧⟦53⟧⟦54⟧Maya'nın seni neden çağırdığını anlatıyorum...⟦55⟧Tek bir sebebi var.
 ⟦56⟧Kendini⟦57⟧ senden⟦58⟧ korumak için!⟦59⟧Kendini...⟦60⟧ ...benden mi...⟦61⟧⟦62⟧
 korumak için?⟦63⟧Evet.⟦64⟧ Cinayet gecesi senin tek bir derdin vardı.⟦65⟧⟦66⟧
 
@@ -244,7 +244,7 @@ Bir şey gün gibi ortadaydı.
 ⟦188⟧Ve o da...?⟦189⟧Seni serbest bırakamazdık, bunu biliyordum.⟦190⟧Serbest⟦191⟧ mi...?⟦192⟧⟦193⟧
 Nasıl yani?⟦194⟧Zamanla yarışıyorduk,⟦195⟧⟦196⟧ ben de Maya'nın yapması gereken iki şeyi yazdım.⟦197⟧Dahlia Hawthorne'u⟦198⟧ bir an önce çağıracak...⟦199⟧...⟦200⟧yardım gelene kadar da kendini Kutsal Mağara'ya⟦201⟧ kilitleyecekti.⟦202⟧(Demek o kilidi Maya takmış...)⟦203⟧Evet ama neden bu iki şeyi yapmasını istedin?⟦204⟧⟦205⟧Bunu yapmasaydı...⟦206⟧...Yoksa Dahlia Hawthorne'u⟦207⟧ başka biri çağıracaktı⟦208⟧.⟦209⟧⟦210⟧Pearl Fey⟦211⟧.⟦212⟧P⟦213⟧-Pearls mü?⟦214⟧Evet.⟦215⟧ Pearl planı tam anlamamıştı.⟦216⟧Tek yaptığı,⟦217⟧ annesi Morgan Fey'in talimatlarına uymaya çalışmaktı.⟦218⟧Dahlia Hawthorne'un ruhunu çağırabilseydi...⟦219⟧...en hafif tabirle,⟦220⟧ işler çok kötü olurdu.⟦221⟧... ... ...⟦222⟧⟦223⟧
 ...Demek öyle olmuş.⟦224⟧Dahlia Hawthorne,⟦225⟧ Pearl Fey'in bedeniyle...⟦226⟧...Maya'yı ne olursa olsun öldürürdü.
-⟦227⟧E-Evet,⟦228⟧ en baştan beri niyeti oymuş anlaşılan.⟦229⟧⟦230⟧B-Bu ne cüret!?⟦231⟧ B-Bunu unutmayacağım...!⟦232⟧⟦233⟧⟦234⟧⟦235⟧Niye kabul etmiyorsun?⟦236⟧⟦237⟧
+⟦227⟧E-Evet,⟦228⟧ en baştan beri niyeti oymuş anlaşılan.⟦229⟧⟦230⟧B-Bu ne cüret!?⟦231⟧ B-Bunu unutmayacağım...!⟦232⟧⟦233⟧⟦234⟧⟦235⟧Neden kabul etmiyorsun?⟦236⟧⟦237⟧
 ...Dahlia Hawthorne.⟦238⟧O küçük planın koca bir fiyaskoydu.⟦239⟧⟦240⟧Evet...⟦241⟧ Utanç yığınına bir fiyasko daha eklendi,⟦242⟧ değil mi?⟦243⟧"Bir daha" da ne⟦244⟧⟦245⟧ demek⟦246⟧!?⟦247⟧Düşün,⟦248⟧ Dahlia.⟦249⟧⟦250⟧
 Eski suçlarını hatırlıyor musun?⟦251⟧Hiçbiri başarılı olmadı.⟦252⟧⟦253⟧
 Hepsi fiyaskoyla bitti.⟦254⟧Ne...!?⟦255⟧ Bu ne cüret...!⟦256⟧11 yıl önce...⟦257⟧Sahte kaçırma...⟦258⟧
@@ -257,7 +257,7 @@ Ama artık komik değil.⟦285⟧Sen...!⟦286⟧ Sil şu kendini beğenmiş sı
 karşında dururken!⟦294⟧...Grr...⟦295⟧Mmm...⟦296⟧Nnnn...⟦297⟧
 ⟦298⟧Grrr...⟦299⟧ Ahh!⟦300⟧M...⟦301⟧ M...⟦302⟧ Mia F...⟦303⟧ F...⟦304⟧ Fey⟦305⟧
 ⟦306⟧Mia Fey!⟦307⟧ Mia Fey!⟦308⟧ MIA FEEEEY!⟦309⟧Seni...⟦310⟧ Seni...⟦311⟧ kız kurusu!!
-⟦312⟧Maya Fey'i yemin ettiğim gibi öldürecektim!⟦313⟧Sen şu diken kafalı ahmağı hapse tıktırsaydın...⟦314⟧...ben de asılmayacaktım!⟦315⟧......⟦316⟧Doğru.⟦317⟧...!⟦318⟧Ama nihayet anladın galiba,⟦319⟧ Dahlia Hawthorne.⟦320⟧...Beni asla yenemezsin.
+⟦312⟧Maya Fey'i yemin ettiğim gibi öldürecektim!⟦313⟧Sen şu diken kafalı ahmağı hapse tıktırsaydın...⟦314⟧...ben de asılmayacaktım!⟦315⟧......⟦316⟧Doğru.⟦317⟧...!⟦318⟧Ama nihayet anladın sanırım,⟦319⟧ Dahlia Hawthorne.⟦320⟧...Beni asla yenemezsin.
 ⟦321⟧N-Ne...!?⟦322⟧ Ne dedin sen!?⟦323⟧⟦324⟧Diri, ölü,⟦325⟧ ikisinin arası,⟦326⟧⟦327⟧ hiç fark etmez.⟦328⟧
 Beni asla yenemezsin.⟦329⟧Ben var oldukça sen hep kaybedeceksin,⟦330⟧ sonsuza dek!⟦331⟧⟦332⟧Grrr...⟦333⟧ Grrrr...⟦334⟧ Grrrrr...⟦335⟧...Duruşmada demin ne dediğini hatırlıyorum.⟦336⟧Bize, bana ceza veremezsiniz demiştin...⟦337⟧...çünkü zaten
 ⟦338⟧ölüydün⟦339⟧.⟦340⟧Ne olmuş ona!?⟦341⟧Sonra da dedin ki...⟦342⟧"Beden ölse bile ruh,⟦343⟧⟦344⟧ yani⟦345⟧⟦346⟧ benlik⟦347⟧ yaşamaya devam eder...⟦348⟧ sonsuza dek."⟦349⟧...Çok doğru,⟦350⟧ Dahlia.⟦351⟧İşte hiç kaçamayacağın⟦352⟧ ceza⟦353⟧ da bu.⟦354⟧...!⟦355⟧Sonsuza dek Dahlia Hawthorne olarak kalacaksın.⟦356⟧⟦357⟧Hiçbir şeyi kazanamayan, zavallı,⟦358⟧ acınacak,⟦359⟧⟦360⟧ güçsüz bir yaratık olarak...⟦361⟧Bundan kaçışın yok.⟦362⟧ Kurtulma umudun da yok.⟦363⟧⟦364⟧İdam edildiğin
@@ -292,7 +292,7 @@ Doğru...⟦523⟧Sonuçta öldürülen, Dahlia'yı çağıran ruh medyumuydu...
 ⟦530⟧onu kim öldürdü⟦531⟧?⟦532⟧Kimin yaptığını hâlâ bilmiyoruz!⟦533⟧⟦534⟧⟦535⟧B-Bitmedi mi yani!?⟦536⟧⟦537⟧Başka biri suçlu bulunmadıkça sanık hâlâ sanıktır.⟦538⟧⟦539⟧Suçsuz olduğunu gösteren bir kanıt olmadan onu bırakamayız.⟦540⟧O⟦541⟧-Olamaz...⟦542⟧Ama...⟦543⟧⟦544⟧
 Bu mahkeme yeni bir ifadeye hazır değil ki...⟦545⟧İddia makamı son tanığını
 çağırmaya hazır!⟦546⟧S-Son...⟦547⟧⟦548⟧ tanık⟦549⟧ mı!?⟦550⟧Bu tanık bütün sırrı
-aydınlatacak...⟦551⟧"⟦552⟧Misty Fey'i kim öldürdü?⟦553⟧" sırrını!⟦554⟧...Hmm,⟦555⟧ demek öyle!⟦556⟧...⟦557⟧Bu sahiden doğru mu...⟦558⟧
+aydınlatacak...⟦551⟧"⟦552⟧Misty Fey'i kim öldürdü?⟦553⟧" sırrını!⟦554⟧...Hmm,⟦555⟧ demek öyle!⟦556⟧...⟦557⟧Bu gerçekten doğru mu...⟦558⟧
 Sayın Savcı?⟦559⟧...⟦560⟧Tabii ki doğru...⟦561⟧⟦562⟧
 Bayan Avukat.⟦563⟧Pekâlâ o halde...⟦564⟧Bu son tanık kim?
 ⟦565⟧Ha...!⟦566⟧

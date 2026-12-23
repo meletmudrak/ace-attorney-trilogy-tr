@@ -45,7 +45,7 @@ Doktor'la sanık girdi.⟦2⟧
 @@ 11
 ⟦1⟧(Ah!⟦2⟧ Anlattıkları tutarlı...)⟦3⟧(Daha kötüsü, olay yerinde ben de onunlaydım...)⟦4⟧(ben olsam ben de aynısını anlatırdım...)⟦5⟧
 @@ 12
-⟦1⟧İçeri sahiden sadece o iki kişi mi girdi!?⟦2⟧Ne saçmalıyorsun sen!?⟦3⟧ Sen de oradaydın ya!?⟦4⟧⟦5⟧Ugh.⟦6⟧Buna sen cevap versene.⟦7⟧ Gerçekten sadece o iki kişi miydi?⟦8⟧...Evet.⟦9⟧ Odaya sadece Dr. Grey'le Maya girdi...⟦10⟧D-Durun!⟦11⟧ Savunma kendi müvekkilinin aleyhine ifade veremez!⟦12⟧⟦13⟧Neyse millet,⟦14⟧ Ruh Çağırma Odası'na sadece ikisi girdi,⟦15⟧ anladınız mı?⟦16⟧⟦17⟧
+⟦1⟧İçeri gerçekten sadece o iki kişi mi girdi!?⟦2⟧Ne saçmalıyorsun sen!?⟦3⟧ Sen de oradaydın ya!?⟦4⟧⟦5⟧Ugh.⟦6⟧Buna sen cevap versene.⟦7⟧ Gerçekten sadece o iki kişi miydi?⟦8⟧...Evet.⟦9⟧ Odaya sadece Dr. Grey'le Maya girdi...⟦10⟧D-Durun!⟦11⟧ Savunma kendi müvekkilinin aleyhine ifade veremez!⟦12⟧⟦13⟧Neyse millet,⟦14⟧ Ruh Çağırma Odası'na sadece ikisi girdi,⟦15⟧ anladınız mı?⟦16⟧⟦17⟧
 @@ 17
 ⟦1⟧Ama bunu baştan beri biliyordun,⟦2⟧ değil mi?⟦3⟧
 ...Tanık,⟦4⟧ devam et.⟦5⟧
@@ -94,7 +94,7 @@ Dünkü çocuk değilim ben!⟦7⟧⟦8⟧Bir kere o kapıyı çarpıp açan sen
 @@ 56
 ⟦1⟧Peki ...⟦2⟧ döşemenin altı?⟦3⟧ Oraya baktın mı?⟦4⟧⟦5⟧O kadar da cahil değilim, bilesin!⟦6⟧Ha?⟦7⟧...⟦8⟧
 N-Ne diyorsun sen?⟦9⟧Bana "ne diyorsun sen" deme!⟦10⟧⟦11⟧Döşemenin altı mı?⟦12⟧⟦13⟧
-Yok artık!⟦14⟧ Oraya böcek bile sığmaz!⟦15⟧Hevesini kırmak istemem ama döşemenin altında gizli geçit yoktu.⟦16⟧⟦17⟧(Ah...⟦18⟧ Evet,⟦19⟧ biraz uçtum galiba...)⟦20⟧⟦21⟧
+Yok artık!⟦14⟧ Oraya böcek bile sığmaz!⟦15⟧Hevesini kırmak istemem ama döşemenin altında gizli geçit yoktu.⟦16⟧⟦17⟧(Ah...⟦18⟧ Evet,⟦19⟧ biraz uçtum sanırım...)⟦20⟧⟦21⟧
 @@ 62
 ⟦1⟧(Ah!⟦2⟧ Tahmin ettiğim gibi,⟦3⟧ ifadesinde hiçbir sorun yok!)⟦4⟧(Yanındaydım,⟦5⟧ doğruyu söylediğini biliyorum...)⟦6⟧Yeter.⟦7⟧Bayan Hart'ın ifadesinde bir sorun yok gibi.⟦8⟧Olay sırasında Ruh Çağırma Odası'nda sadece iki kişi vardı:⟦9⟧⟦10⟧kurban⟦11⟧ Dr. Turner Grey⟦12⟧ ve sanık⟦13⟧⟦14⟧ Maya Fey⟦15⟧.⟦16⟧Hmm...⟦17⟧Fotoğraftan sanığın yüzü seçilmiyor.⟦18⟧Ama şartlara bakılırsa bu kişi ancak sanık olabilir.⟦19⟧⟦20⟧⟦21⟧(Ne yapacağım!?⟦22⟧
 Böyle bırakırsam...)⟦23⟧Ne oldu,⟦24⟧ Bay Wright?⟦25⟧⟦26⟧
@@ -105,7 +105,7 @@ Bir şey söyleyecek gibisiniz...⟦27⟧(Yanlış bir hamle yaparsam Yargıç'�
 @@ 64
 ⟦1⟧...Peki Bay Wright.⟦2⟧ Mahkemeye bir kanıt gösterin lütfen.⟦3⟧Fotoğraftaki kişinin Maya Fey olmadığını kanıtlayın!⟦4⟧
 @@ 65
-⟦1⟧İşte kanıtınız!⟦2⟧...⟦3⟧Bir⟦4⟧ sorun mu var?⟦5⟧Yok,⟦6⟧ tonlamama çalışayım dedim.⟦7⟧⟦8⟧"İtiraz!"la "Yanılıyorsunuz!"⟦9⟧ karışınca nasıl duyuluyor diye merak ettim.⟦10⟧⟦11⟧Bay Wright.⟦12⟧ Kusura bakmayın ama mantığınızı anlayamadım.⟦13⟧⟦14⟧(Tüh.⟦15⟧ Pek inandırıcı olamadım galiba...)⟦16⟧
+⟦1⟧İşte kanıtınız!⟦2⟧...⟦3⟧Bir⟦4⟧ sorun mu var?⟦5⟧Yok,⟦6⟧ tonlamama çalışayım dedim.⟦7⟧⟦8⟧"İtiraz!"la "Yanılıyorsunuz!"⟦9⟧ karışınca nasıl duyuluyor diye merak ettim.⟦10⟧⟦11⟧Bay Wright.⟦12⟧ Kusura bakmayın ama mantığınızı anlayamadım.⟦13⟧⟦14⟧(Tüh.⟦15⟧ Pek inandırıcı olamadım sanırım...)⟦16⟧
 ⟦17⟧
 @@ 66
 ⟦1⟧Peki,⟦2⟧ Bay Wright?⟦3⟧Yok bir şey,⟦4⟧ Sayın Yargıç...⟦5⟧Akıllıca,⟦6⟧ Phoenix Wright.⟦7⟧Bunun Maya Fey olmadığını kanıtlama sevdasından vazgeçmelisin.⟦8⟧(Vazgeçtim diyen kim!)⟦9⟧(Sadece elimde doğru kanıt yok...)⟦10⟧Yeter!⟦11⟧(B-Bu kadar mı...?⟦12⟧ Elimden bu kadarı mı geldi...?)⟦13⟧⟦14⟧Suçsuz kararı çıkmayacağı artık açık.⟦15⟧Söylemiştim.⟦16⟧⟦17⟧

@@ -120,11 +120,11 @@ kanıt üretmesi gerekmez.⟦25⟧Anlıyorum...⟦26⟧(Ema'yı harekete geçire
 rahatsız eden bir şey var.)⟦28⟧
 @@ 10
 ⟦1⟧Aklıma takılan bir şey var,
-Ema.⟦2⟧Nedir?⟦3⟧O sırada⟦4⟧ Lana'nın odasında⟦5⟧ olduğunu söyledin, değil mi?⟦6⟧Evet.⟦7⟧Seri bir katil niye oraya koşsun ki?⟦8⟧Üstelik...⟦9⟧
+Ema.⟦2⟧Nedir?⟦3⟧O sırada⟦4⟧ Lana'nın odasında⟦5⟧ olduğunu söyledin, değil mi?⟦6⟧Evet.⟦7⟧Seri bir katil neden oraya koşsun ki?⟦8⟧Üstelik...⟦9⟧
 peşinde bir savcı varken?⟦10⟧Ha, bunda gizemli bir şey yok.⟦11⟧Joe Darke o gün sorguya
 alınmıştı.⟦12⟧Sorguya mı alınmıştı?⟦13⟧
 Yani polis mi almıştı?⟦14⟧Tabii.⟦15⟧ Bu olay Emniyet'te
-yaşandı.⟦16⟧Sorgunun ortasında kaçmaya çalıştı ve ablamın odasına daldı.⟦17⟧Ama niye ta ablanın odasına kadar koştu?⟦18⟧Çünkü dedektif büroları ve
+yaşandı.⟦16⟧Sorgunun ortasında kaçmaya çalıştı ve ablamın odasına daldı.⟦17⟧Ama neden ta ablanın odasına kadar koştu?⟦18⟧Çünkü dedektif büroları ve
 sorgu odası asansörün
 tam karşısındaydı.⟦19⟧...⟦20⟧Asansörün karşısında mı?⟦21⟧Ama Lana ⟦22⟧Başsavcı⟦23⟧ değil miydi?⟦24⟧Hayır, aptal!⟦25⟧
 ⟦26⟧Söylemedim mi?⟦27⟧İki yıl önce...⟦28⟧
@@ -167,14 +167,14 @@ görme yeteneği de değil.⟦13⟧
 ⟦1⟧Eminim siz de bir "Avukatlar
 Kralı" kalkanına sevinirdiniz,
 değil mi?⟦2⟧Biz savunma avukatları dağınık,
-tanınmayan bir topluluğuz.⟦3⟧Yine de...⟦4⟧ Kupa kalkanı niye kırık acaba?⟦5⟧Tuhaf, değil mi?⟦6⟧(Bu davayla ilgisi olduğunu
+tanınmayan bir topluluğuz.⟦3⟧Yine de...⟦4⟧ Kupa kalkanı neden kırık acaba?⟦5⟧Tuhaf, değil mi?⟦6⟧(Bu davayla ilgisi olduğunu
 sanmıyorum ama...)⟦7⟧
 @@ 15
 ⟦1⟧Bayan Starr'ın ifadesine
 göre...⟦2⟧ablan cinayetten hemen sonra
 telefonunu kullanmış...⟦3⟧ ⟦4⟧seni
 aramış, değil mi?⟦5⟧A-Ama...!⟦6⟧ Hemen kapattı.⟦7⟧⟦8⟧⟦9⟧Bağlantı da kötüydü.⟦10⟧
-Hiçbir şey duyamadım.⟦11⟧(Yeraltı otoparkıydı galiba...)⟦12⟧Gerçi "atkı" gibi bir şey
+Hiçbir şey duyamadım.⟦11⟧(Yeraltı otoparkıydı sanırım...)⟦12⟧Gerçi "atkı" gibi bir şey
 demişti...⟦13⟧Ama dediğim gibi, hemen
 kapattı.⟦14⟧
 @@ 16
@@ -183,7 +183,7 @@ yerinde bulunduğunu
 kanıtlıyor!)⟦7⟧(Bu suçla bir şekilde ilgisi
 var...⟦8⟧ ama nasıl?)⟦9⟧
 @@ 17
-⟦1⟧Bu niye arabanın egzoz borusundaymış?⟦2⟧Eski bir davanın kanıtı,
+⟦1⟧Bu neden arabanın egzoz borusundaymış?⟦2⟧Eski bir davanın kanıtı,
 değil mi?⟦3⟧Evet...⟦4⟧ SL-9 Olayı.⟦5⟧
 Anlaşılan çözülmüş.⟦6⟧(Bu bıçak kanıt nakli günü
 çalınmış...)⟦7⟧(Belki şu "⟦8⟧SL-9 Olayı⟦9⟧ "na bir göz atmalıyım...)⟦10⟧
@@ -221,7 +221,7 @@ Goodman'ın kanıt dolabında
 bulunmuştu.)⟦7⟧(Yani...)⟦8⟧Bunun öbür olayla bir ilgisi var...⟦9⟧
 @@ 22
 ⟦1⟧Bu tornavida Edgeworth'un odasındaydi, değil mi?⟦2⟧Evet.⟦3⟧ Suçla ilgisi olmadığını
-söylemişti.⟦4⟧...⟦5⟧O zaman niye taşıyıp duruyoruz?⟦6⟧Hey, bana sorma!⟦7⟧ Burada
+söylemişti.⟦4⟧...⟦5⟧O zaman neden taşıyıp duruyoruz?⟦6⟧Hey, bana sorma!⟦7⟧ Burada
 kararları ben vermiyorum!⟦8⟧(Hatırladığım kadarıyla...)⟦9⟧(Edgeworth'a göre Emniyet
 Müdürü Gant bunu Savcılığa
 götürmesini istemiş.)⟦10⟧
@@ -321,7 +321,7 @@ cinayet işlenmedi.⟦18⟧Doğru olmadığını söyle,
 Lana!⟦19⟧
 Tanığın...⟦20⟧ Bayan Starr'ın
 söyledikleri!⟦21⟧Dedektif Goodman'ı bıçakla
-vurduğunla ilgili!⟦22⟧...⟦23⟧Lana!⟦24⟧ Anlamıyorum!⟦25⟧Niye bize söylemiyorsun?⟦26⟧Ema...⟦27⟧
+vurduğunla ilgili!⟦22⟧...⟦23⟧Lana!⟦24⟧ Anlamıyorum!⟦25⟧Neden bize söylemiyorsun?⟦26⟧Ema...⟦27⟧
 ⟦28⟧Bu ⟦29⟧yalnızca beni ilgilendirmiyor.⟦30⟧(Lana'yı daha önce hiç bu
 kadar sarsılmış görmemiştim...)⟦31⟧
 @@ 35
@@ -435,10 +435,10 @@ değil.)⟦7⟧Özür dilerim.⟦8⟧Bildiğinizi sandığınız şu şeyleri bi
 ortaktık.⟦2⟧Onu dedektif olarak
 takdir ediyordum.⟦3⟧Saygıdeğer biri olduğunu
 varsayarsak, bana bir şey
-söyleyin...⟦4⟧Niye suçlarını gizlemeye çalışsın?⟦5⟧⟦6⟧Onun "⟦7⟧suçları⟦8⟧" mı...?⟦9⟧Siz ve Edgeworth, yaptıklarınız
+söyleyin...⟦4⟧Neden suçlarını gizlemeye çalışsın?⟦5⟧⟦6⟧Onun "⟦7⟧suçları⟦8⟧" mı...?⟦9⟧Siz ve Edgeworth, yaptıklarınız
 için bir soruşturma kurulunun
 önüne çıkarılacaksınız.⟦10⟧Özellikle kanıt gizleme ve
-sahtecilik yüzünden.⟦11⟧Tabii bunlar ciddi suçlar...⟦12⟧Ama niye Emniyet Müdürü Gant'ın adı hiç anılmadı?⟦13⟧Müdür Gant mı...?⟦14⟧Edgeworth sahteciliğin
+sahtecilik yüzünden.⟦11⟧Tabii bunlar ciddi suçlar...⟦12⟧Ama neden Emniyet Müdürü Gant'ın adı hiç anılmadı?⟦13⟧Müdür Gant mı...?⟦14⟧Edgeworth sahteciliğin
 ardındaki gerçeği bilmiyordu.⟦15⟧Kanıta müdahale edebilecek
 tek kişi...⟦16⟧Bendim.⟦17⟧O soruşturmanın ikinci
 komutanı olduğum için
@@ -450,7 +450,7 @@ kanıt mı istiyorsunuz?⟦2⟧
 ⟦3⟧İşte burada!⟦4⟧O "kanıt" birinin suç işlediğini gösteriyor,⟦5⟧ama bu Müdür değil.⟦6⟧
 @@ 46
 ⟦1⟧Bunları az önce Müdür'ün odasındaki bir kasada buldum.⟦2⟧Bu çömlek parçasını ve bu kumaş parçasını.⟦3⟧⟦4⟧Bunların ne olduğunu biliyor musunuz?⟦5⟧
-Bunlar SL-9 Olayı'ndan kanıtlar!⟦6⟧⟦7⟧Ben...⟦8⟧Kanıtı gizleyen kişi Müdür Gant'ın ta kendisiydi.⟦9⟧Şimdi söyleyin!⟦10⟧ Niye onun yerine bütün suçu üstleniyorsunuz!?⟦11⟧⟦12⟧.⟦13⟧.⟦14⟧.⟦15⟧
+Bunlar SL-9 Olayı'ndan kanıtlar!⟦6⟧⟦7⟧Ben...⟦8⟧Kanıtı gizleyen kişi Müdür Gant'ın ta kendisiydi.⟦9⟧Şimdi söyleyin!⟦10⟧ Neden onun yerine bütün suçu üstleniyorsunuz!?⟦11⟧⟦12⟧.⟦13⟧.⟦14⟧.⟦15⟧
 ⟦16⟧Haklısınız, Bay Wright.⟦17⟧Tahmin ettiğiniz gibi.⟦18⟧ Müdür'ün emirlerine
 karşı gelemem...⟦19⟧cinayetten suçlu bulunmak
 pahasına bile.⟦20⟧Neden olmasın?⟦21⟧Lütfen, Bay Wright.⟦22⟧ Size
@@ -479,7 +479,7 @@ titretti.⟦33⟧Bu yüzden ⟦34⟧elimi
 kesmiş oldum.⟦35⟧Sağ elinizdeki ⟦36⟧sargının
 nedeni bu mu?⟦37⟧Evet. ⟦38⟧Kurbanın ayakkabılarına
 da kan bulaşmış sanırım.⟦39⟧Ve sonra...⟦40⟧tam bıçağı sapladığım anda
-beni gördü.⟦41⟧(Bayan Starr, ha...)⟦42⟧Niye Darke'ın bıçağını gizlemek niye bu kadar önemliydi?⟦43⟧⟦44⟧
+beni gördü.⟦41⟧(Bayan Starr, ha...)⟦42⟧Neden Darke'ın bıçağını gizlemek neden bu kadar önemliydi?⟦43⟧⟦44⟧
 @@ 48
 ⟦1⟧İki yıl önce Darke davasını
 nihayet kapatmak çok zahmetli
@@ -497,7 +497,7 @@ yaptığım görüşmelerden biri
 beni tedirgin etmişti.⟦23⟧Tedirgin mi?⟦24⟧Doğrusu, Müdür Gant'ın o emirleri verdikten sonra⟦25⟧ilk yaptığım iş bir telefon
 görüşmesi yapmak oldu.⟦26⟧Birini aradım: ⟦27⟧Devriye
 Jake Marshall'ı⟦28⟧.⟦29⟧Marshall'ı mı?⟦30⟧⟦31⟧
-Onu niye aradınız ki?⟦32⟧SL-9 Olayı'nın baş dedektifi öldürülmüştü.⟦33⟧Bu gerçeğin gizli kalmasını
+Onu neden aradınız ki?⟦32⟧SL-9 Olayı'nın baş dedektifi öldürülmüştü.⟦33⟧Bu gerçeğin gizli kalmasını
 istedim ve yardıma ihtiyacım
 vardı.⟦34⟧Güvenebileceğim tek kişi oydu.⟦35⟧Ya da en azından o zaman
 güvenebileceğimi sanıyordum.⟦36⟧Ama onunla konuştuktan sonra kendi başına bir maceraya atılmış...⟦37⟧⟦38⟧⟦39⟧Ha!⟦40⟧ Yani...⟦41⟧Davanın ölmesini istemedi,
@@ -534,7 +534,7 @@ sorgu için.⟦13⟧"Gönüllü" bir ifade...⟦14⟧
 ⟦15⟧ama hepimiz geri
 dönmeyeceğimi biliyoruz.⟦16⟧Üzgünüm ama bugün kanıt odasına
 giremezsin, ahbap.⟦17⟧Ama Bay Marshall...⟦18⟧⟦19⟧
-Niye yaptınız?⟦20⟧Maden arayıcıları niye batıya gider?⟦21⟧Gerçeğini bilmem gereken bir
+Niye yaptınız?⟦20⟧Maden arayıcıları neden batıya gider?⟦21⟧Gerçeğini bilmem gereken bir
 dava varsa, o da buydu.⟦22⟧Teslim olmadan önce, Bay
 Marshall...⟦23⟧bize ne olduğunu anlatır mısınız?⟦24⟧Hıh...⟦25⟧⟦26⟧
 Anlaşılan bugün biftekli öğle yemeği yiyemeyeceğim.⟦27⟧
@@ -562,7 +562,7 @@ bin kere söyledim...⟦3⟧Müdür'ün odasına giriş yasak!⟦4⟧Ama yok, �
 girmeden duramadın,
 değil m⟦7⟧i!?⟦8⟧Kovulursam artık umurumda
 değil demiştin sanki.⟦9⟧Evet ama böyle olacağını
-bilseydim,⟦10⟧onu asla söylemezdim!⟦11⟧(Müdür Gant'ın odasında sakladığı kanıtı gördüğüme göre...)⟦12⟧(Galiba taşlar nihayet yerine oturuyor...)⟦13⟧(Ama o niye bunca zamandır ürkütücü biçimde sessiz kaldı...?)⟦14⟧Neyse, beni dinliyor musun!?⟦15⟧Müdür'le yine aram
+bilseydim,⟦10⟧onu asla söylemezdim!⟦11⟧(Müdür Gant'ın odasında sakladığı kanıtı gördüğüme göre...)⟦12⟧(Sanırım taşlar nihayet yerine oturuyor...)⟦13⟧(Ama o niye bunca zamandır ürkütücü biçimde sessiz kaldı...?)⟦14⟧Neyse, beni dinliyor musun!?⟦15⟧Müdür'le yine aram
 düzelsin diye uğraşacağım!⟦16⟧Görüşürüz, dostum!⟦17⟧Ondan sonra Ema'dan haber aldım.⟦18⟧
 Polisin ona bazı sorular
 sormak istediğini söyledi,⟦19⟧bu yüzden günün geri kalanında
@@ -598,7 +598,7 @@ elini daldırdığını bulmak
 için iyidir.⟦7⟧Bence çoğu aile bunu ekstra
 yardım olmadan da bulur.⟦8⟧
 @@ 58
-⟦1⟧Bay Wright!⟦2⟧ Devriye arabalarının niye siyah beyaz boyandığını biliyor musunuz?⟦3⟧Hiç bilmiyorum. Niye?⟦4⟧Bence pandadan
+⟦1⟧Bay Wright!⟦2⟧ Devriye arabalarının niye siyah beyaz boyandığını biliyor musunuz?⟦3⟧Hiç bilmiyorum. Neden?⟦4⟧Bence pandadan
 esinlenilmişler!⟦5⟧Panda mı...?⟦6⟧Bilimsel kanıtım yok tabii.⟦7⟧ Sadece bir teori.⟦8⟧Şey...⟦9⟧ bu teoriyi nasıl
 çıkardığını sorsam olur mu?⟦10⟧Okul gezisindeyken oldu!⟦11⟧ Bir devriye arabası gördüm ve
 birden aklıma geldi!⟦12⟧Hayvanat bahçesinden yeni

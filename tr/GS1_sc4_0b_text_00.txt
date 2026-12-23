@@ -78,7 +78,7 @@ işe yaramıyor mu?⟦13⟧Olabilir...⟦14⟧ Ama bunun "bilim"le ne ilgisi var
 @@ 67
 ⟦1⟧Goodman'ın Kimliği
 Mahkeme Kaydı'na eklendi.⟦2⟧Bulduğumuz her kanıtı
-mutlaka inceleyelim!⟦3⟧(Bundan sonra tetikte olmalıyım galiba...)⟦4⟧⟦5⟧
+mutlaka inceleyelim!⟦3⟧(Bundan sonra tetikte olmalıyım sanırım...)⟦4⟧⟦5⟧
 @@ 68
 ⟦1⟧Affedersiniz?⟦2⟧İkiniz de hazır mısınız?⟦3⟧Biz mi?⟦4⟧(Bu da ne?
 ⟦5⟧Yoksa o...)⟦6⟧S-Siz öğle yemeği mi satıyorsunuz?⟦7⟧ Burada mı?⟦8⟧
@@ -276,7 +276,7 @@ Giriş⟦3⟧Off...⟦4⟧
 30 dakika sürdü... hem
 trafik o kadar kötü değildi.⟦8⟧Emniyet Müdürlüğü demek...⟦9⟧
 Ben sadece yandaki Cinayet
-Masası'na gelmiştim... ⟦10⟧Hm?⟦11⟧Durun, o da ne?⟦12⟧Rahatsız edici!⟦13⟧ Niye öyle dalgalanıyor?⟦14⟧Ha, dur biliyorum.⟦15⟧ Bu
+Masası'na gelmiştim... ⟦10⟧Hm?⟦11⟧Durun, o da ne?⟦12⟧Rahatsız edici!⟦13⟧ Neden öyle dalgalanıyor?⟦14⟧Ha, dur biliyorum.⟦15⟧ Bu
 "Mavi Porsuk."⟦16⟧Onu polisin maskotu
 yapmaya çalışıyorlar.⟦17⟧Vay, Bay Wright!⟦18⟧
 Polis işlerini ne iyi biliyorsunuz!⟦19⟧Yine de bir yerden
@@ -284,14 +284,14 @@ tanıdık geliyor...⟦20⟧Mavi Porsuk'u boş verin!⟦21⟧
 ⟦22⟧Yanındaki kim!?⟦23⟧Biri Mavi Porsuk'la dans ediyor galiba...⟦24⟧Ah ah.⟦25⟧
 Beni fark etti.⟦26⟧Çok hızlı
 koşarak ⟦27⟧buraya geliyor...⟦28⟧Ş-Ş-Ş-Şey,⟦29⟧ dostum!⟦30⟧ N-N-N-Neler yapıyorsun burada!?⟦31⟧⟦32⟧⟦33⟧⟦34⟧⟦35⟧⟦36⟧Asıl o benim repliğim,
-Dedektif Gumshoe.⟦37⟧Hem orada niye dans ediyordun?⟦38⟧Ne!?⟦39⟧ Şey, yani...⟦40⟧(En azından meşgul
+Dedektif Gumshoe.⟦37⟧Hem orada neden dans ediyordun?⟦38⟧Ne!?⟦39⟧ Şey, yani...⟦40⟧(En azından meşgul
 görünmüyor.⟦41⟧ Bilgi almak için
 bulunmaz fırsat!)⟦42⟧Hey!⟦43⟧ Şunu bilesin ki çok
 meşgul bir adamım, dostum.⟦44⟧
 @@ 91
 ⟦1⟧...⟦2⟧İşte bu konuda
 bildiklerim bu kadar.⟦3⟧Resmen davanın
-başında değilim, biliyorsun.⟦4⟧Teşekkürler!⟦5⟧Davaya niye bakmıyorsun, Dedektif Gumshoe?⟦6⟧Davaya bakan adamla
+başında değilim, biliyorsun.⟦4⟧Teşekkürler!⟦5⟧Davaya neden bakmıyorsun, Dedektif Gumshoe?⟦6⟧Davaya bakan adamla
 tanıştık... adı neydi?⟦7⟧ Hani
 otoparktaki adam...⟦8⟧Memur Marshall'dır o.⟦9⟧Onu bizzat Emniyet Müdürü atadı...⟦10⟧Memur Marshall...⟦11⟧
 ⟦12⟧Vahşi Batı şerifi falan
@@ -344,7 +344,7 @@ girdiğini bulmak için iyi.⟦7⟧Bence çoğu aile bunu
 ekstra yardım olmadan da
 çözebilir.⟦8⟧
 @@ 96
-⟦1⟧Bay Wright!⟦2⟧ Devriye arabalarının niye siyah beyaz boyandığını biliyor musunuz?⟦3⟧Hiç fikrim yok.⟦4⟧ Niye?⟦5⟧Bence, bir pandaya
+⟦1⟧Bay Wright!⟦2⟧ Devriye arabalarının niye siyah beyaz boyandığını biliyor musunuz?⟦3⟧Hiç fikrim yok.⟦4⟧ Neden?⟦5⟧Bence, bir pandaya
 benzetilerek tasarlanmışlar!⟦6⟧Panda mı...?⟦7⟧Bilimsel kanıtım yok
 tabii.⟦8⟧ Sadece bir teori.⟦9⟧Şey... bu teoriyi nasıl
 bulduğunu sorsam
@@ -419,7 +419,7 @@ yerinden sorumlu...⟦29⟧
 ⟦1⟧Yani... bu kimlik kartı
 kurbana mı aitti?⟦2⟧Benim gibi o da
 bir dedektifti.⟦3⟧Dedektif Bruce Goodman.⟦4⟧Hmm...⟦5⟧
-⟦6⟧Sence de tuhaf değil mi?⟦7⟧Yani kurbanın kimlik kartı niye bulduğumuz yerde yerde duruyordu?⟦8⟧Şey, Dedektif Goodman
+⟦6⟧Sence de tuhaf değil mi?⟦7⟧Yani kurbanın kimlik kartı neden bulduğumuz yerde yerde duruyordu?⟦8⟧Şey, Dedektif Goodman
 dün Emniyet'te
 olmalıydı.⟦9⟧İki yıl önce baktığı bir dava
 için kanıt devri vardı.⟦10⟧Kanıt devri⟦11⟧...
@@ -483,14 +483,14 @@ yapılıyor... korkutucu!⟦3⟧Sadece sen kartını
 sürekli düşürdüğün için
 korkutucu, Dedektif Gumshoe.⟦4⟧Ben de gizli numaramı
 çok unutuyorum.⟦5⟧ Korkutucu!⟦6⟧Ama... ama sonuçta ben benim!⟦7⟧
-⟦8⟧Bunda ne yanlış olabilir ki!?⟦9⟧(Bu konuşmanın dışında kalacağım galiba.)⟦10⟧
+⟦8⟧Bunda ne yanlış olabilir ki!?⟦9⟧(Bu konuşmanın dışında kalacağım sanırım.)⟦10⟧
 @@ 106
 ⟦1⟧Hey, işte bu!⟦2⟧Bu, Bay Edgeworth'un dün
 aldığı "Savcılar Kralı"
 ödülü!⟦3⟧Ödül töreninde miydin,
 Dedektif Gumshoe?⟦4⟧Elbette, dostum!⟦5⟧
 Ben de çalışkanlık ödülü
-aldım.⟦6⟧Ah... ⟦7⟧tebrikler.⟦8⟧Merak ediyordum, ödül niye bir kalkan?⟦9⟧Ve... niye kırık?⟦10⟧Oh, bir sebebi var.⟦11⟧Şey...⟦12⟧
+aldım.⟦6⟧Ah... ⟦7⟧tebrikler.⟦8⟧Merak ediyordum, ödül niye bir kalkan?⟦9⟧Ve... neden kırık?⟦10⟧Oh, bir sebebi var.⟦11⟧Şey...⟦12⟧
 ⟦13⟧Sana sonra anlatırım.⟦14⟧(Anlaşılan unutmuş.)⟦15⟧Ama Bay Edgeworth'un o ödülü
 kazanmasıyla gurur duydum.⟦16⟧Savcılıktaki bunca şüpheciye
 rağmen.⟦17⟧("Şüpheciler" mi? Söylentilerden
@@ -516,7 +516,7 @@ Savcılık
 Yeraltı Otoparkı⟦3⟧(Soruşturma hala devam
 ediyor gibi...)⟦4⟧Dükkana dönmem lazım...⟦5⟧Kusura bakma... Güneş batana dek bu çukurda tıkılı kalacağım galiba.⟦6⟧O zaman bu gece rüyalarımda
 buluşuruz, bebeğim.⟦7⟧Oh!⟦8⟧
-⟦9⟧Hala burada mısınız?⟦10⟧Ah,⟦11⟧ m-merhaba.⟦12⟧Niye şaşırdınız?⟦13⟧⟦14⟧
+⟦9⟧Hala burada mısınız?⟦10⟧Ah,⟦11⟧ m-merhaba.⟦12⟧Neden şaşırdınız?⟦13⟧⟦14⟧
 Söylememiş miydim...?⟦15⟧Cinayet Masası'nda da bir
 erkek arkadaşım var.⟦16⟧(Güvenlik görevlisine ne oldu!?)⟦17⟧Hey!⟦18⟧ Ne oldu,
 Bambina?⟦19⟧Sürüsünü kaybetmiş buzağıya dönmüşsün!⟦20⟧⟦21⟧(Jake Marshall...)⟦22⟧(Bir olay yerinin başına
@@ -556,7 +556,7 @@ bırakıp hepsini alır.⟦4⟧Silahşorun kanlı kanunu!⟦5⟧Kendime not: yet
 kavgaları düelloyla
 çözülür.⟦6⟧(Bir cinayet davasına bir ceset yeter, sağ ol.)⟦7⟧
 @@ 113
-⟦1⟧Bu da ne?⟦2⟧⟦3⟧ Not galiba.⟦4⟧⟦5⟧Bakın! Üzerine bir şey
+⟦1⟧Bu da ne?⟦2⟧⟦3⟧ Not herhalde.⟦4⟧⟦5⟧Bakın! Üzerine bir şey
 yazılmış!⟦6⟧Haklısın.⟦7⟧ Bakalım... "6-7S 12/2"...⟦8⟧Üstündeki kağıtta basılı
 bir isim var...
 "Goodman."⟦9⟧(Belki öldürüldüğünde
@@ -575,7 +575,7 @@ olabileceğini düşünemiyorum...⟦4⟧(Bunda ne bilimsel var ki!?)⟦5⟧
 Bir bakalım mı?⟦6⟧
 ⟦7⟧
 @@ 120
-⟦1⟧Bir dakika, vazgeçelim.⟦2⟧Ne!?⟦3⟧ Niye olmasın?⟦4⟧ Yani, kimin olduğunu merak etmiyor musunuz?⟦5⟧Dedektiflerden biri düşürmüştür herhalde.⟦6⟧Yapmayın!⟦7⟧ Hiçbir dedektif
+⟦1⟧Bir dakika, vazgeçelim.⟦2⟧Ne!?⟦3⟧ Neden olmasın?⟦4⟧ Yani, kimin olduğunu merak etmiyor musunuz?⟦5⟧Dedektiflerden biri düşürmüştür herhalde.⟦6⟧Yapmayın!⟦7⟧ Hiçbir dedektif
 bu kadar aptal olamaz!⟦8⟧(Bilmem.⟦9⟧ Aklıma özellikle bir
 dedektif geliyor.)⟦10⟧
 @@ 121
@@ -623,7 +623,7 @@ memurunu çileden çıkardım...)⟦46⟧Cep Telefonu Mahkeme
 Kaydı'na eklendi.⟦47⟧
 @@ 127
 ⟦1⟧Cesedin bulunduğu araba
-galiba bu.⟦2⟧(Bagajın kilidi kırılmış galiba.)⟦3⟧Suç, Savcılığın yeraltı
+herhalde bu.⟦2⟧(Bagajın kilidi kırılmış galiba.)⟦3⟧Suç, Savcılığın yeraltı
 otoparkında işlendi.⟦4⟧Ceset, emrimdeki kişinin
 arabasının bagajında
 bulundu.⟦5⟧Epey lüks bir araba. Sanki "Yakacak param var" diye bağırıyor.⟦6⟧Evet. Savcılar iyi para
@@ -675,7 +675,7 @@ olabilir misiniz?⟦7⟧Bruce Goodman...⟦8⟧
 ⟦9⟧Dedektifti, değil mi?⟦10⟧Vay vay, ne de hırçın bir
 buzağıymışsın.⟦11⟧Dedektif Goodman buracıkta
 17:15'te bıçaklandı...⟦12⟧Gülümseyen Madonna bana
-hikayeyi anlattı...⟦13⟧(Tanık Bayan Angel Starr'ı kastediyor galiba.)⟦14⟧Göğse tek bıçak darbesi.
+hikayeyi anlattı...⟦13⟧(Tanık Bayan Angel Starr'ı kastediyor herhalde.)⟦14⟧Göğse tek bıçak darbesi.
 Kusursuz bir iş.⟦15⟧İşte otopsi raporu
 burada.⟦16⟧Goodman'ın Otopsi Raporu
 Mahkeme Kaydı'na eklendi.⟦17⟧Ablamın kurbanla bir ilgisi var mıydı?⟦18⟧Tuhaf ⟦19⟧bunu söylemen,
@@ -765,10 +765,10 @@ Ah, şu yaşlı çoban köpeği mi?⟦7⟧Hmm... ⟦8⟧Doğum günü partisi fa
 mı veriyor?⟦9⟧Ha?⟦10⟧Bakın, "tavsiye" mektubu
 yazması gereken yerde...⟦11⟧
 ⟦12⟧"davet" yazıyor.⟦13⟧Ah...⟦14⟧
-Yanlış yazmış galiba.⟦15⟧(Dur, ben niye bu kadar savunmaya geçtim!?)⟦16⟧Sorun değil.⟦17⟧ Bu mektubun Dedektif
+Yanlış yazmış sanırım.⟦15⟧(Dur, ben niye bu kadar savunmaya geçtim!?)⟦16⟧Sorun değil.⟦17⟧ Bu mektubun Dedektif
 Gumshoe'dan geldiğini kan
 testinden iyi kanıtlıyor.⟦18⟧Seni içeri almam iyi
-olacak galiba. ⟦19⟧T-Teşekkürler,⟦20⟧ Memur Marshall!⟦21⟧(Ah, doğru... O bir
+olacak herhalde. ⟦19⟧T-Teşekkürler,⟦20⟧ Memur Marshall!⟦21⟧(Ah, doğru... O bir
 "devriye memuru", "dedektif"
 değil...)⟦22⟧(Aklıma gelmişken...)⟦23⟧Hey, bir dakika!⟦24⟧Olay yerini bir dedektif ya da daha rütbeli biri yönetmez mi?⟦25⟧Peki o zaman, millet.⟦26⟧
 ⟦27⟧İpuçları çağırıyor!

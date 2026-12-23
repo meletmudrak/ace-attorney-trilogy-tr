@@ -26,7 +26,7 @@ benim!⟦129⟧Ha ha!⟦130⟧ Umarım küçük gösterimi beğenmişsinizdir!�
 Ho ho ho⟦137⟧ hi hi⟦138⟧ hi!⟦139⟧Evet,⟦140⟧ Bay Godot...⟦141⟧ Bay Atmey'in durumu nasıl?⟦142⟧⟦143⟧⟦144⟧Hâlâ bekleme odasında,⟦145⟧
 deli gibi
 gülüyor,⟦146⟧ Sayın Yargıç.⟦147⟧Keşke bu şakaya ben de onun kadar gülebilsem.⟦148⟧Pekala,⟦149⟧ mesele çözüldü sanırım.⟦150⟧Az kalsın masum bir delikanlının sicilini lekeliyordum.⟦151⟧Hem de "hırsız" damgasıyla!⟦152⟧Nick,⟦153⟧ haklıymışsın
-demek!⟦154⟧(Evet!⟦155⟧ Bay DeLite sahiden hırsız değilmiş galiba!)⟦156⟧Mahkeme sanık,⟦157⟧
+demek!⟦154⟧(Evet!⟦155⟧ Bay DeLite sahiden hırsız değilmiş sanırım!)⟦156⟧Mahkeme sanık,⟦157⟧
 Bay Ron DeLite'ı...⟦158⟧Yanılıyorsunuz!⟦159⟧⟦160⟧
 Yanılıyorsunuz diyorum!⟦161⟧⟦162⟧
 Şey,⟦163⟧ yani...⟦164⟧⟦165⟧⟦166⟧Tam yanlış da sayılmaz,⟦167⟧⟦168⟧ doğru değil diyelim,⟦169⟧ demek istediğim oydu⟦170⟧(Olamaz...⟦171⟧ Yoksa...⟦172⟧
@@ -80,13 +80,13 @@ Hırsızların bile aile durumu karışık olabiliyor demek.⟦13⟧⟦14⟧(Ne 
 Konu dağılacak gibi...⟦16⟧ Yine.)⟦17⟧
 ⟦18⟧
 @@ 9
-⟦1⟧Peki gerçeği karınızdan niye saklıyorsunuz?⟦2⟧Şey...⟦3⟧ Bir kere,⟦4⟧ zaten bana inanmaz...⟦5⟧İkincisi...⟦6⟧ Dessie'nin nefret ettiği tek bir şey varsa...⟦7⟧⟦8⟧⟦9⟧...o da⟦10⟧ suçlular⟦11⟧.⟦12⟧O halde neden hırsızlığa başladınız ki?⟦13⟧⟦14⟧Şey,⟦15⟧ Dessie alışverişe bayılır.⟦16⟧ Tam bir alışveriş bağımlısıdır...⟦17⟧Ama o hayatımın aşkı,⟦18⟧ Sayın Yargıç.⟦19⟧ Ben de "Dessie bağımlısıyım" işte...⟦20⟧Hmm...⟦21⟧⟦22⟧
+⟦1⟧Peki gerçeği karınızdan neden saklıyorsunuz?⟦2⟧Şey...⟦3⟧ Bir kere,⟦4⟧ zaten bana inanmaz...⟦5⟧İkincisi...⟦6⟧ Dessie'nin nefret ettiği tek bir şey varsa...⟦7⟧⟦8⟧⟦9⟧...o da⟦10⟧ suçlular⟦11⟧.⟦12⟧O halde neden hırsızlığa başladınız ki?⟦13⟧⟦14⟧Şey,⟦15⟧ Dessie alışverişe bayılır.⟦16⟧ Tam bir alışveriş bağımlısıdır...⟦17⟧Ama o hayatımın aşkı,⟦18⟧ Sayın Yargıç.⟦19⟧ Ben de "Dessie bağımlısıyım" işte...⟦20⟧Hmm...⟦21⟧⟦22⟧
 Aile durumunuz gerçekten karışıkmış.⟦23⟧...Tamam,⟦24⟧ yeter.⟦25⟧
 Lütfen ifadenize devam edin.⟦26⟧ Yalvarırım.⟦27⟧
 @@ 10
 ⟦1⟧(Kirli çamaşırlarını daha fazla karıştırmanın alemi yok...)⟦2⟧Şey,⟦3⟧ şimdilik ifadenize devam edin.⟦4⟧
 @@ 11
-⟦1⟧Şey...⟦2⟧ Kanıtı BİZE siz gösterecektiniz diye biliyordum.⟦3⟧Hani takıntılı bir hayran değil de gerçek Mask DeMasque olduğunuza dair.⟦4⟧⟦5⟧Ama bu haksızlık.⟦6⟧ Bütün zor işi niye ben yapıyoooruuum!?⟦7⟧⟦8⟧⟦9⟧⟦10⟧⟦11⟧⟦12⟧⟦13⟧(Belki de bu akıl almaz iddia bu sefer sizden geldiği içindir.)⟦14⟧⟦15⟧Hadi,⟦16⟧ Nick!⟦17⟧ Bay DeLite'ın
+⟦1⟧Şey...⟦2⟧ Kanıtı BİZE siz gösterecektiniz diye biliyordum.⟦3⟧Hani takıntılı bir hayran değil de gerçek Mask DeMasque olduğunuza dair.⟦4⟧⟦5⟧Ama bu haksızlık.⟦6⟧ Bütün zor işi neden ben yapıyoooruuum!?⟦7⟧⟦8⟧⟦9⟧⟦10⟧⟦11⟧⟦12⟧⟦13⟧(Belki de bu akıl almaz iddia bu sefer sizden geldiği içindir.)⟦14⟧⟦15⟧Hadi,⟦16⟧ Nick!⟦17⟧ Bay DeLite'ın
 bu suçu işleyemeyeceğini
 biliyorsun!⟦18⟧Havalı hukuk diploması olan sensin!⟦19⟧ İşe yarasın artık!⟦20⟧Ron'un Mask DeMasque olmasının⟦21⟧ imkansız olduğuna dair bir kanıt lazım⟦22⟧...⟦23⟧Eh,⟦24⟧ öyle bir kanıtın olsaydı hâlâ burada olmazdık,⟦25⟧ değil mi...?⟦26⟧⟦27⟧(Şimdilik strateji değiştirsem mi acaba...)⟦28⟧⟦29⟧(Bay DeLite'ın⟦30⟧ urnayı
 çalamayacağını göstermeyi
@@ -113,7 +113,7 @@ S-Sizi hiç bu kadar kızgın görmemiştim!⟦6⟧⟦7⟧...Şaşırmadım.⟦8
 Öfke acizlerin son sığınağıdır.⟦10⟧(Kızgın değil de kendimden emindim aslında...)⟦11⟧O halde görelim şu kanıtı.⟦12⟧⟦13⟧Müvekkilinizin suç gecesi nerede olduğunu gösteren kanıtı mahkemeye sunun!⟦14⟧
 @@ 15
 ⟦1⟧İşte kanıt!⟦2⟧Ha...!⟦3⟧⟦4⟧
-Haklıymışım galiba.⟦5⟧
+Haklıymışım sanırım.⟦5⟧
 ...Bay Trite.⟦6⟧Adam ne kadar acizse suçu o kadar başkasına atar!⟦7⟧⟦8⟧Sayın Savcı benim "aciz" olduğumu kanıtlamaya pek meraklı nedense...⟦9⟧⟦10⟧Çünkü gerçekten acizsiniz!⟦11⟧
 "Kanıtınız" da öyle!⟦12⟧(Tüh.⟦13⟧ Yanılmışım...⟦14⟧
 Yine.)⟦15⟧Aha!⟦16⟧ Mazeretim yok demiştim size!⟦17⟧
@@ -129,7 +129,7 @@ Bu Mask DeMasque.⟦4⟧Evet ama önemli bir şeyin eksik olduğunu unutma.⟦5�
 ⟦1⟧Broş koptuğunda fark etmediniz mi?⟦2⟧Ha!?⟦3⟧⟦4⟧
 Ş-Şey...⟦5⟧ Çalışırken hep biraz gergin olurum.⟦6⟧⟦7⟧(Broşun arkasında biraz kumaş kalmış.)⟦8⟧(O kadar kolay kopacağını sanmıyorum...)⟦9⟧Evet ama...⟦10⟧ Bunun konuyla ne ilgisi var,⟦11⟧ anlamadım.⟦12⟧Şu an⟦13⟧ Bay DeLite'ın hırsız
 olmadığını
-kanıtlamaya⟦14⟧ çalışıyoruz,⟦15⟧ değil mi?⟦16⟧Evet,⟦17⟧ galiba öyle.⟦18⟧
+kanıtlamaya⟦14⟧ çalışıyoruz,⟦15⟧ değil mi?⟦16⟧Evet,⟦17⟧ sanırım öyle.⟦18⟧
 ⟦19⟧(Şu ifadeyi bir daha
 dinleyeyim.)⟦20⟧
 @@ 19
@@ -139,7 +139,7 @@ En azından içeriğine bakılırsa öyle.⟦14⟧Ş⟦15⟧-Şantaj mı...?⟦1
 ⟦25⟧Bu da⟦26⟧⟦27⟧ güvenlik kamerasının fotoğrafı çektiği saatler⟦28⟧⟦29⟧⟦30⟧ demek!⟦31⟧Yani sanık gece saat 1'de KB Güvenlik'teyse...⟦32⟧...sapasağlam bir mazereti var demektir!⟦33⟧⟦34⟧⟦35⟧Hayııır⟦36⟧ııır!⟦37⟧Üstelik Lordly Tailor'la KB Güvenlik'in arasını düşünürsek...⟦38⟧⟦39⟧...arabayla 30 dakika sürer!⟦40⟧⟦41⟧
 (En azından Larry'ye göre...)⟦42⟧Eee,⟦43⟧ Bay Godot!?⟦44⟧
 Söyleyecek bir şeyiniz var mı?⟦45⟧Şu kahveyi de içmeyin artık!⟦46⟧...Hadi,⟦47⟧ Bay Hırsız.⟦48⟧⟦49⟧
-Bu adama yenilme!⟦50⟧ Söyle ona niye yanıldığını!⟦51⟧⟦52⟧⟦53⟧⟦54⟧Bana "hırsız" diyen bir tek siz varsınız,⟦55⟧ Bay Godot...⟦56⟧⟦57⟧...Peki,⟦58⟧ deneyeceğim!⟦59⟧⟦60⟧
+Bu adama yenilme!⟦50⟧ Söyle ona neden yanıldığını!⟦51⟧⟦52⟧⟦53⟧⟦54⟧Bana "hırsız" diyen bir tek siz varsınız,⟦55⟧ Bay Godot...⟦56⟧⟦57⟧...Peki,⟦58⟧ deneyeceğim!⟦59⟧⟦60⟧
 Y-Yapacağım!⟦61⟧ Yapacağım!⟦62⟧⟦63⟧...Bay DeLite'ı iyice gaza getirdi...⟦64⟧Evet,⟦65⟧ okulun ilk gününe giden çocuk gibi...⟦66⟧Bay Wright!⟦67⟧
 ⟦68⟧O şantaj mektubunu
 aldığım doğru.⟦69⟧Ama...⟦70⟧Oraya gidip⟦71⟧ gitmediğim⟦72⟧ ise bambaşka bir hikaye...⟦73⟧ değil mi?⟦74⟧Ah,⟦75⟧ şey,⟦76⟧ fazla dramatik olduysa kusura bakmayın...⟦77⟧ Ne dediğimi ben de bilmiyorum galiba⟦78⟧⟦79⟧Ha...!⟦80⟧⟦81⟧
@@ -160,8 +160,8 @@ E-Evet.⟦8⟧ B-Benim.⟦9⟧ B-Bir yerde kaybetmiştim!⟦10⟧⟦11⟧⟦12�
 Bu önemli bir⟦21⟧ kanıt⟦22⟧.⟦23⟧"Kanıt" mı...?⟦24⟧Bay DeLite...⟦25⟧ Cüzdanınızı
 kaybettiğinizi ilk ne
 zaman fark ettiniz?⟦26⟧Şey,⟦27⟧ bir bakalım...⟦28⟧⟦29⟧
-Suç gecesiydi galiba...⟦30⟧Ama Dessie'yle akşam yemeğine çıktığımızda yanımdaydı.⟦31⟧Bu cüzdan⟦32⟧⟦33⟧ saat 1:00⟦34⟧ sularında KB Güvenlik'te bulundu.⟦35⟧Ne...!?⟦36⟧ Ciddi olamazsınız!?⟦37⟧⟦38⟧⟦39⟧Evet...⟦40⟧ Ciddiyim.⟦41⟧Bu,⟦42⟧ Bay DeLite'ın o gece gerçekten KB Güvenlik'te olduğunu kanıtlar!⟦43⟧⟦44⟧⟦45⟧Hayııır⟦46⟧ııır!⟦47⟧Ha...!⟦48⟧Ne acı...⟦49⟧⟦50⟧
-Romantikler burunlarının dibindeki gerçeği göremez.⟦51⟧...Ha?⟦52⟧ Bu ne demek?⟦53⟧Bay DeLite cüzdanını niye KB Güvenlik'te düşürmüş?⟦54⟧
+Suç gecesiydi herhalde...⟦30⟧Ama Dessie'yle akşam yemeğine çıktığımızda yanımdaydı.⟦31⟧Bu cüzdan⟦32⟧⟦33⟧ saat 1:00⟦34⟧ sularında KB Güvenlik'te bulundu.⟦35⟧Ne...!?⟦36⟧ Ciddi olamazsınız!?⟦37⟧⟦38⟧⟦39⟧Evet...⟦40⟧ Ciddiyim.⟦41⟧Bu,⟦42⟧ Bay DeLite'ın o gece gerçekten KB Güvenlik'te olduğunu kanıtlar!⟦43⟧⟦44⟧⟦45⟧Hayııır⟦46⟧ııır!⟦47⟧Ha...!⟦48⟧Ne acı...⟦49⟧⟦50⟧
+Romantikler burunlarının dibindeki gerçeği göremez.⟦51⟧...Ha?⟦52⟧ Bu ne demek?⟦53⟧Bay DeLite cüzdanını neden KB Güvenlik'te düşürmüş?⟦54⟧
 Ne işi varmış orada?⟦55⟧Belki de karısı düşürmüştür,⟦56⟧ sahte mazeret olsun diye!⟦57⟧⟦58⟧⟦59⟧Kusura bakmayın ama Bay DeLite onu herhalde bunu çıkarırken düşürdü!⟦60⟧⟦61⟧KB Güvenlik'te⟦62⟧ CEO'nun odasını⟦63⟧ açan anahtar kart.⟦64⟧CEO'nun...⟦65⟧ odasını mı?⟦66⟧Ne oldu?⟦67⟧
 Hazırcevaplığınız tükendi mi?⟦68⟧Gerçek şu ki Bay DeLite o gece saat 1 sularında CEO'nun odasına girdi!⟦69⟧⟦70⟧⟦71⟧
 @@ 23
@@ -172,12 +172,12 @@ E-Evet.⟦8⟧ B-Benim.⟦9⟧ B-Bir yerde kaybetmiştim!⟦10⟧⟦11⟧⟦12�
 Bu önemli bir⟦21⟧ kanıt⟦22⟧.⟦23⟧"Kanıt" mı...?⟦24⟧Bay DeLite...⟦25⟧ Cüzdanınızı
 kaybettiğinizi ilk ne
 zaman fark ettiniz?⟦26⟧Şey,⟦27⟧ bir bakalım...⟦28⟧⟦29⟧
-Suç gecesiydi galiba...⟦30⟧Ama Dessie'yle akşam yemeğine çıktığımızda yanımdaydı.⟦31⟧Bu cüzdan⟦32⟧⟦33⟧ saat 1:00⟦34⟧ sularında KB Güvenlik'te bulundu.⟦35⟧Ne...!?⟦36⟧ Ciddi olamazsınız!?⟦37⟧⟦38⟧Evet...⟦39⟧ Ciddiyim.⟦40⟧Bu,⟦41⟧ Bay DeLite'ın o gece gerçekten KB Güvenlik'te olduğunu kanıtlar!⟦42⟧⟦43⟧⟦44⟧Hayııır⟦45⟧ııır!⟦46⟧Yani sanık gece saat 1'de KB Güvenlik'teyse...⟦47⟧...yani sapasağlam bir mazereti var!⟦48⟧⟦49⟧⟦50⟧⟦51⟧Hayııııır!⟦52⟧Üstelik Lordly Tailor'la KB Güvenlik'in arasını düşünürsek...⟦53⟧⟦54⟧...arabayla 30 dakika sürer!⟦55⟧⟦56⟧
+Suç gecesiydi herhalde...⟦30⟧Ama Dessie'yle akşam yemeğine çıktığımızda yanımdaydı.⟦31⟧Bu cüzdan⟦32⟧⟦33⟧ saat 1:00⟦34⟧ sularında KB Güvenlik'te bulundu.⟦35⟧Ne...!?⟦36⟧ Ciddi olamazsınız!?⟦37⟧⟦38⟧Evet...⟦39⟧ Ciddiyim.⟦40⟧Bu,⟦41⟧ Bay DeLite'ın o gece gerçekten KB Güvenlik'te olduğunu kanıtlar!⟦42⟧⟦43⟧⟦44⟧Hayııır⟦45⟧ııır!⟦46⟧Yani sanık gece saat 1'de KB Güvenlik'teyse...⟦47⟧...yani sapasağlam bir mazereti var!⟦48⟧⟦49⟧⟦50⟧⟦51⟧Hayııııır!⟦52⟧Üstelik Lordly Tailor'la KB Güvenlik'in arasını düşünürsek...⟦53⟧⟦54⟧...arabayla 30 dakika sürer!⟦55⟧⟦56⟧
 (En azından Larry'ye göre...)⟦57⟧Eee,⟦58⟧ Bay Godot!?⟦59⟧
 Söyleyecek bir şeyiniz var mı?⟦60⟧Şu kahveyi de içmeyin artık!⟦61⟧...Hadi,⟦62⟧ Bay Hırsız.⟦63⟧⟦64⟧
-Bu adama yenilme!⟦65⟧ Söyle ona niye yanıldığını!⟦66⟧⟦67⟧⟦68⟧Bana "hırsız" diyen bir tek siz varsınız,⟦69⟧ Bay Godot...⟦70⟧⟦71⟧...Peki,⟦72⟧ deneyeceğim!⟦73⟧⟦74⟧
+Bu adama yenilme!⟦65⟧ Söyle ona neden yanıldığını!⟦66⟧⟦67⟧⟦68⟧Bana "hırsız" diyen bir tek siz varsınız,⟦69⟧ Bay Godot...⟦70⟧⟦71⟧...Peki,⟦72⟧ deneyeceğim!⟦73⟧⟦74⟧
 Y-Yapacağım!⟦75⟧ Yapacağım!⟦76⟧⟦77⟧...Bay DeLite'ı iyice gaza getirdi...⟦78⟧Evet,⟦79⟧ okulun ilk gününe giden çocuk gibi...⟦80⟧Bakın,⟦81⟧ bu düpedüz saçmalık!⟦82⟧
-Ben cüzdanımı KB Güvenlik'te niye düşüreyim!?⟦83⟧Biri bilerek koymuştur,⟦84⟧ soygunda değil de oradaymışım gibi GÖRÜNSÜN diye.⟦85⟧"Bilerek koymuş" ha?⟦86⟧⟦87⟧
+Ben cüzdanımı KB Güvenlik'te neden düşüreyim!?⟦83⟧Biri bilerek koymuştur,⟦84⟧ soygunda değil de oradaymışım gibi GÖRÜNSÜN diye.⟦85⟧"Bilerek koymuş" ha?⟦86⟧⟦87⟧
 Artık iyice zorluyor...⟦88⟧Bay DeLite.⟦89⟧Bunu kullanmak için cüzdanınızı çıkardınız,⟦90⟧ o sırada düşürdünüz,⟦91⟧ değil mi?⟦92⟧KB Güvenlik'te⟦93⟧ CEO'nun odasını⟦94⟧ açan anahtar kart.⟦95⟧Hayııır!⟦96⟧Ha...!⟦97⟧⟦98⟧
 Fena deneme değildi,⟦99⟧ Bay Trite...⟦100⟧Ama ne yazık ki ufak bir şeyi atladın.⟦101⟧⟦102⟧N⟦103⟧-Neyi...?⟦104⟧"⟦105⟧Sebep⟦106⟧" tabii ki!⟦107⟧Bu hırsızın gecenin bir yarısı KB Güvenlik'te ne işi var!?⟦108⟧⟦109⟧⟦110⟧Hmm...⟦111⟧ Eee,⟦112⟧ Bay Wright?⟦113⟧
 Biraz daha kanıt gerekiyor sanırım.⟦114⟧(Grrr!⟦115⟧ Bu salak çocuk...!)⟦116⟧
@@ -199,7 +199,7 @@ SEEESSİZLİK!!⟦15⟧Demek urna çalınırken sanık KB Güvenlik'teymiş...�
 şirketinin CEO'su şantaj
 yapıyordu diyorsun...⟦26⟧Peki...⟦27⟧ Bu CEO'yu hiç araştırdın mı?⟦28⟧⟦29⟧Ha!?⟦30⟧⟦31⟧
 Şey,⟦32⟧ ee...⟦33⟧
-Hayır...⟦34⟧ Araştırmadım galiba.⟦35⟧Kanıtsız birini şantajla suçlamak,⟦36⟧ ha? Buna ne desem bilemedim...⟦37⟧("Ne desem bilemedim" ha...?⟦38⟧ Ben sana ne diyeceğimi biliyorum da...)⟦39⟧Hmm...⟦40⟧ Haklısınız.⟦41⟧
+Hayır...⟦34⟧ Araştırmadım sanırım.⟦35⟧Kanıtsız birini şantajla suçlamak,⟦36⟧ ha? Buna ne desem bilemedim...⟦37⟧("Ne desem bilemedim" ha...?⟦38⟧ Ben sana ne diyeceğimi biliyorum da...)⟦39⟧Hmm...⟦40⟧ Haklısınız.⟦41⟧
 Ben de ne desem bilemedim...⟦42⟧Sanığın⟦43⟧ CEO'nun odasına girdiğini⟦44⟧ iddia ediyorsun...⟦45⟧...ama bunu doğrulayacak en az bir⟦46⟧ tanık⟦47⟧ lazım,⟦48⟧ Bay Wright.⟦49⟧Nick!⟦50⟧ Şu CEO'yu bulmamız gerekecek galiba...⟦51⟧Hayır,⟦52⟧ CEO'yu bulmamıza
 hiç gerek yok.⟦53⟧O ne demek,⟦54⟧ Bay Trite?⟦55⟧
 @@ 28
@@ -214,7 +214,7 @@ biri⟦3⟧ var.⟦4⟧Anahtar kartın o gece saat 1'de⟦5⟧ kullanıldığın
 Pek hatırlayamadım...⟦8⟧Ama fotoğrafını görmek bile midemi bulandırdı.⟦9⟧İki yıl önceki davayı hatırlamıyor galiba...⟦10⟧O anıyı bilerek silmiştir herhalde.⟦11⟧Neyse,⟦12⟧ bu adam o gece KB Güvenlik'te nöbetteydi.⟦13⟧Öyle mi...?⟦14⟧Bahsettiğimiz anahtar kart da bu.⟦15⟧⟦16⟧⟦17⟧Evet.⟦18⟧ Çalıştığım binada bu anahtar kartları kullanıyoruz.⟦19⟧Seri numarasına bakılırsa bu⟦20⟧⟦21⟧ CEO'nun odasının⟦22⟧ kartı.⟦23⟧O odaya bu kartla giriliyor,⟦24⟧ kartı her kullandığında da bir⟦25⟧ kayıt⟦26⟧ kalıyor.⟦27⟧Evet,⟦28⟧ odaya kim, ne zaman girmiş, hepsi görünüyor.⟦29⟧Hmm⟦30⟧...⟦31⟧Gördüğünüz gibi KB Güvenlik'in CEO'sunu araştırmaya gerek yok!⟦32⟧⟦33⟧Anahtar kart kayıtlarına bakmak bile gerçeği öğrenmeye yeter!⟦34⟧⟦35⟧⟦36⟧⟦37⟧Bvaa⟦38⟧aaa⟦39⟧h..⟦40⟧.!⟦41⟧Eee,⟦42⟧ Bay Godot?⟦43⟧KB Güvenlik'in CEO'su Kane Bullard.⟦44⟧Kendisine ulaşamadım ama...⟦45⟧⟦46⟧Anahtar kart kayıtlarını aldım.⟦47⟧⟦48⟧
 ...Buyur.⟦49⟧P-Peki ne yazıyor!?⟦50⟧⟦51⟧Her anahtar kartın kendi seri numarası var, her kullanım ayrıntısıyla kaydediliyor.⟦52⟧Bu kayıtlara göre...⟦53⟧ kart suç günü⟦54⟧⟦55⟧⟦56⟧ gece saat 1'de⟦57⟧ kullanılmış.⟦58⟧Anahtar Kart Mahkeme
 Kaydı'nda güncellendi.⟦59⟧Ama o zaman...⟦60⟧ bu⟦61⟧ fotoğraftaki⟦62⟧ Mask DeMasque, Bay DeLite olamaz!⟦63⟧Ha...!⟦64⟧⟦65⟧
-Haklısın galiba.⟦66⟧İki dakikada iyi bir kahve bile demlenmez...⟦67⟧Yani...⟦68⟧ O halde...!⟦69⟧Ron DeLite suç anında⟦70⟧ KB Güvenlik CEO'sunun odasındaydı⟦71⟧.⟦72⟧...Savcılık bu⟦73⟧⟦74⟧⟦75⟧ gerçeği⟦76⟧ kabul ediyor.⟦77⟧Yani sanığın Mask DeMasque olması imkansız.⟦78⟧⟦79⟧Evet!⟦80⟧ Başardın,⟦81⟧ Nick!⟦82⟧...Bu kadarı yeter!⟦83⟧Az kalsın masum bir delikanlının sicilini lekeliyordum.⟦84⟧Hem de "hırsız" damgasıyla!⟦85⟧...⟦86⟧N-Ne oldu,⟦87⟧ Sayın Yargıç?⟦88⟧⟦89⟧Hüküm vermeye hazırım...⟦90⟧ Ama önce,⟦91⟧⟦92⟧ başka itirazınız var mı?⟦93⟧⟦94⟧Hayır,⟦95⟧ Sayın Yargıç!⟦96⟧Hrpmh...!⟦97⟧Ihhh...⟦98⟧...Pekala.⟦99⟧Mahkeme sanık,⟦100⟧
+Haklısın herhalde.⟦66⟧İki dakikada iyi bir kahve bile demlenmez...⟦67⟧Yani...⟦68⟧ O halde...!⟦69⟧Ron DeLite suç anında⟦70⟧ KB Güvenlik CEO'sunun odasındaydı⟦71⟧.⟦72⟧...Savcılık bu⟦73⟧⟦74⟧⟦75⟧ gerçeği⟦76⟧ kabul ediyor.⟦77⟧Yani sanığın Mask DeMasque olması imkansız.⟦78⟧⟦79⟧Evet!⟦80⟧ Başardın,⟦81⟧ Nick!⟦82⟧...Bu kadarı yeter!⟦83⟧Az kalsın masum bir delikanlının sicilini lekeliyordum.⟦84⟧Hem de "hırsız" damgasıyla!⟦85⟧...⟦86⟧N-Ne oldu,⟦87⟧ Sayın Yargıç?⟦88⟧⟦89⟧Hüküm vermeye hazırım...⟦90⟧ Ama önce,⟦91⟧⟦92⟧ başka itirazınız var mı?⟦93⟧⟦94⟧Hayır,⟦95⟧ Sayın Yargıç!⟦96⟧Hrpmh...!⟦97⟧Ihhh...⟦98⟧...Pekala.⟦99⟧Mahkeme sanık,⟦100⟧
 Bay Ron DeLite'ı...⟦101⟧Duruşma bitmiştir!⟦102⟧
 @@ 31
 ⟦1⟧
@@ -245,7 +245,7 @@ yaptım,⟦90⟧ Ronnie!
 Kane Bullard'ın cesedi
 bulundu.⟦115⟧Kane Bullard mı...?⟦116⟧⟦117⟧
 Bu adı nereden biliyorum ben?⟦118⟧O...⟦119⟧ KB Güvenlik'in CEO'su değil mi?⟦120⟧Dur.⟦121⟧ C-⟦122⟧⟦123⟧Cesedi⟦124⟧ mi...!?⟦125⟧Tahmini ölüm saati 12 Ekim, gece 1.⟦126⟧12 Ekim, gece 1⟦127⟧ mi...?⟦128⟧⟦129⟧
-Y-Yoksa!?⟦130⟧⟦131⟧...Aynen öyle,⟦132⟧ amigo.⟦133⟧Ucuz, küçük bir urna çalınırken...⟦134⟧...KB Güvenlik'in CEO'su öldürülüyormuş.⟦135⟧İ-İyi de...⟦136⟧ Siz niye buradasınız?⟦137⟧⟦138⟧Hadi ama.⟦139⟧ Çoktan
+Y-Yoksa!?⟦130⟧⟦131⟧...Aynen öyle,⟦132⟧ amigo.⟦133⟧Ucuz, küçük bir urna çalınırken...⟦134⟧...KB Güvenlik'in CEO'su öldürülüyormuş.⟦135⟧İ-İyi de...⟦136⟧ Siz neden buradasınız?⟦137⟧⟦138⟧Hadi ama.⟦139⟧ Çoktan
 çözmüşsündür,⟦140⟧ değil mi
 amigo?⟦141⟧ Yoksa...⟦142⟧Bugün sana verdiğim o bilgiyi hemen unuttun mu?⟦143⟧⟦144⟧⟦145⟧("⟦146⟧Yardım ettiğim"⟦147⟧ mi?⟦148⟧ Ne!?)⟦149⟧12 Ekim'de,⟦150⟧ gece saat 1'de...⟦151⟧Ron DeLite, CEO'nun odasındaydı...⟦152⟧ ...Yani⟦153⟧⟦154⟧⟦155⟧ cinayet mahallinde⟦156⟧.⟦157⟧O şantaj mektubunu alınca⟦158⟧⟦159⟧ öfkeden deliye dönmüştür⟦160⟧.⟦161⟧N-Ne diyorsunuz!?⟦162⟧ Öfke mi...?⟦163⟧⟦164⟧⟦165⟧Hadi ama!⟦166⟧ Bilmiyordum deme sakın!⟦167⟧Ron DeLite bir zamanlar⟦168⟧ KB Güvenlik'te⟦169⟧ çalışıyordu...⟦170⟧Profesyonel güvenlik görevlisiydi.⟦171⟧(KB Güvenlik'te mi çalışıyordu!?)⟦172⟧Onu hırsızlıktan kurtaran mazeret...⟦173⟧...boynuna geçen ilmik olacak.⟦174⟧⟦175⟧
 Bir nevi "⟦176⟧ters mazeret⟦177⟧".⟦178⟧Olamaz...⟦179⟧Hırsız olamaz çünkü cinayet işlenirken cinayet mahallindeydi!⟦180⟧⟦181⟧⟦182⟧H-Hayır!⟦183⟧ B-Bu yalan!⟦184⟧ Doğru olamaz!⟦185⟧⟦186⟧⟦187⟧Ah!⟦188⟧ Ahhhh!⟦189⟧⟦190⟧

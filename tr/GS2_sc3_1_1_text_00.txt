@@ -20,7 +20,7 @@ Yargıç,⟦16⟧ bir ricam var.⟦17⟧Şey,⟦18⟧ evet,⟦19⟧ tabii.⟦20�
 Nedir?⟦21⟧Eminim salondaki herkes aynı şeyi merak ediyor,⟦22⟧kurbanla ilişkimi öğrenmek istiyordur.⟦23⟧Ne de olsa geçenlerde haftalık bir "dergide" konu oldu...⟦24⟧⟦25⟧Ah,⟦26⟧ yok,⟦27⟧ ne dediğinizi hiç anlamadım.⟦28⟧ "Dedikodu Diyarı" diye bir şey duymadım...⟦29⟧(Yargıç karşı tarafın tanığı olsaydı bana hiç iş kalmazdı...)⟦30⟧⟦31⟧Neyse,⟦32⟧ acaba bize kurbanla
 ilişkinizi anlatır
 mısınız?⟦33⟧Evet,⟦34⟧ Bay Corrida'yla görüşüyordum.⟦35⟧Matt'le Juan arasındaki rekabeti de biliyordum...⟦36⟧Ama bu, Juan'la benim
-aramdaki özel bir meseleydi.⟦37⟧Hmm,⟦38⟧ demek "oltaya gelme" meselesi...⟦39⟧ "İlişki" miydi yoksa?⟦40⟧ Balık tutmayı özledim...⟦41⟧Ama ben ...⟦42⟧ Ama onu ben öldürmedim.⟦43⟧⟦44⟧⟦45⟧Sizi bununla suçlayan yok.⟦46⟧Buna itiraz edecek biri var galiba.⟦47⟧...!⟦48⟧Kurbanla ilişkinizi anladık,⟦49⟧ Bayan Andrews.⟦50⟧Pekala.⟦51⟧ Tanık,⟦52⟧ lütfen mahkemeye ifade verin:⟦53⟧Cesedi bulduğunuzda ne oldu?⟦54⟧
+aramdaki özel bir meseleydi.⟦37⟧Hmm,⟦38⟧ demek "oltaya gelme" meselesi...⟦39⟧ "İlişki" miydi yoksa?⟦40⟧ Balık tutmayı özledim...⟦41⟧Ama ben ...⟦42⟧ Ama onu ben öldürmedim.⟦43⟧⟦44⟧⟦45⟧Sizi bununla suçlayan yok.⟦46⟧Buna itiraz edecek biri var herhalde.⟦47⟧...!⟦48⟧Kurbanla ilişkinizi anladık,⟦49⟧ Bayan Andrews.⟦50⟧Pekala.⟦51⟧ Tanık,⟦52⟧ lütfen mahkemeye ifade verin:⟦53⟧Cesedi bulduğunuzda ne oldu?⟦54⟧
 
 ⟦55⟧―― Cesedi Bulduğumda ――⟦56⟧Gösteri başlamak üzereydi,⟦57⟧ ben de Matt'i odasından almaya gittim.⟦58⟧Sonra Juan'ın odasına gittim.⟦59⟧⟦60⟧Cesedi oradaydı.⟦61⟧⟦62⟧
 Ben...⟦63⟧ Şoktaydım...⟦64⟧Gördüğüm manzara,⟦65⟧ doğal olarak, olay yeri fotoğrafındakinin aynısıydı.⟦66⟧Bayılacak gibi oldum,⟦67⟧ kendime bir bardak meyve suyu doldurdum.⟦68⟧Kendinize meyve suyu mu doldurdunuz...?⟦69⟧Evet.⟦70⟧ Ne yazık ki olay yerinde bir şeye dokunulmaması gerektiğini unuttum...⟦71⟧⟦72⟧Bir tek onun yerini değiştirip olay yerini bozdum...⟦73⟧Şarap kadehindeki parmak izleri de o zaman oldu,⟦74⟧ Sayın Yargıç.⟦75⟧Anlıyorum.⟦76⟧Peki,⟦77⟧ Bay Wright,⟦78⟧ çapraz sorguya başlayabilirsiniz.⟦79⟧Phoenix.⟦80⟧Bu kadın çok soğukkanlı,⟦81⟧ üstüne bir de zeki.⟦82⟧Evet...⟦83⟧ Biliyorum.⟦84⟧Böyle birini yakalamak için onunla kafa kafaya çarpışma.⟦85⟧⟦86⟧Ritmini bozmalısın.⟦87⟧Ritmini mi bozayım...?⟦88⟧Beklemediği bir şey olunca dengesi kolay bozulan bir kadın,⟦89⟧o yüzden hiç beklemediği anda saldır.⟦90⟧Bir gevşedin mi dava orada biter.⟦91⟧ Anladın mı?⟦92⟧
@@ -51,7 +51,7 @@ düştü.⟦2⟧
 Dil bilgisinden mi kaldın?⟦25⟧
 Tanık devam edebilir.⟦26⟧
 @@ 18
-⟦1⟧Oraya niye gittiniz peki...?⟦2⟧Juan dostluk gösterisinde öbür Kahramanlarla sahneye çıkacaktı.⟦3⟧⟦4⟧(Demek dostluğun da "gösterisi" oluyormuş...)⟦5⟧⟦6⟧
+⟦1⟧Oraya neden gittiniz peki...?⟦2⟧Juan dostluk gösterisinde öbür Kahramanlarla sahneye çıkacaktı.⟦3⟧⟦4⟧(Demek dostluğun da "gösterisi" oluyormuş...)⟦5⟧⟦6⟧
 ⟦7⟧
 @@ 19
 ⟦1⟧Tek sebep bu mu?⟦2⟧Pardon?⟦3⟧
@@ -101,14 +101,14 @@ ilgisi yok!⟦57⟧...⟦58⟧Öyle olabilir,⟦59⟧ a-ama...⟦60⟧(Ah,⟦61�
 ⟦68⟧
 @@ 33
 ⟦1⟧Şey,⟦2⟧ kılıf boştu,⟦3⟧ bilmemiz gereken de bu kadar herhalde...⟦4⟧Anlıyorum.⟦5⟧Dur!⟦6⟧ Phoenix!⟦7⟧
-Az önce sana ne dedim?⟦8⟧Önemli olan ritmini bozman.⟦9⟧Beklemediği anda saldıracaksın!⟦10⟧Pekala,⟦11⟧ o zaman başka bir konuya geçelim...⟦12⟧Aslında,⟦13⟧ Sayın Yargıç,⟦14⟧ fikrimi değiştirdim.⟦15⟧ Tanık kılıf hakkında ifade versin.⟦16⟧N-N-Fikrinizi neden ŞİMDİ değiştiriyorsunuz!?⟦17⟧⟦18⟧⟦19⟧(Yargıcın ritmini bozdum galiba...⟦20⟧ Şimdi asıl iş başlıyor...⟦21⟧ *yutkunur*)⟦22⟧
+Az önce sana ne dedim?⟦8⟧Önemli olan ritmini bozman.⟦9⟧Beklemediği anda saldıracaksın!⟦10⟧Pekala,⟦11⟧ o zaman başka bir konuya geçelim...⟦12⟧Aslında,⟦13⟧ Sayın Yargıç,⟦14⟧ fikrimi değiştirdim.⟦15⟧ Tanık kılıf hakkında ifade versin.⟦16⟧N-N-Fikrinizi neden ŞİMDİ değiştiriyorsunuz!?⟦17⟧⟦18⟧⟦19⟧(Yargıcın ritmini bozdum sanırım...⟦20⟧ Şimdi asıl iş başlıyor...⟦21⟧ *yutkunur*)⟦22⟧
 @@ 34
 ⟦1⟧Boş gitar kılıfı...⟦2⟧Bence bu, yapbozun kilit parçası!⟦3⟧Ha!⟦4⟧ Böyle bir şeye medet umulur mu!⟦5⟧ Ama söz konusu sensin tabii...⟦6⟧(Bunu yaptığıma ben de
 inanamıyorum...)⟦7⟧Pekala.⟦8⟧
 Dinleyelim bakalım...⟦9⟧ Şimdilik.⟦10⟧Bayan Andrews,⟦11⟧ lütfen mahkemeye gitar kılıfını anlatın.⟦12⟧Evet,⟦13⟧ Sayın Yargıç.⟦14⟧
 
 ⟦15⟧―― Gitar Kılıfı ――⟦16⟧Biraz sersemlemiştim, pek net hatırlamıyorum.⟦17⟧Gitar kılıfını herhalde ...⟦18⟧ vazoyu devirdikten sonra açtım.⟦19⟧⟦20⟧Ama önemli değil, değil mi?⟦21⟧
-Kılıf zaten boştu.⟦22⟧⟦23⟧Kılıfı niye açtığımı da...⟦24⟧
+Kılıf zaten boştu.⟦22⟧⟦23⟧Kılıfı neden açtığımı da...⟦24⟧
 ben de bilmiyorum.⟦25⟧Hmm...⟦26⟧ Pek önemli bir nokta değilmiş.⟦27⟧Boşa giden zamana o kadar alıştım ki artık neredeyse ...⟦28⟧ huzur veriyor.⟦29⟧⟦30⟧Şey,⟦31⟧ neyse,⟦32⟧ ben hemen
 çapraz sorguya
 başlayayım...⟦33⟧Hıh.⟦34⟧ "Neyse" deyip konuyu değiştirmek, zayıf adamın kaçış yoludur.⟦35⟧
@@ -126,13 +126,13 @@ başlayayım...⟦33⟧Hıh.⟦34⟧ "Neyse" deyip konuyu değiştirmek, zayıf 
 ⟦1⟧Hadi,⟦2⟧ Phoenix.⟦3⟧ Şimdi peşini bırakamayız.⟦4⟧Bırakmaya niyetim yoktu ama...⟦5⟧⟦6⟧Şu an en zayıf anında,⟦7⟧ bu
 bizim fırsatımız!⟦8⟧(Evet,⟦9⟧ ona karşı bir silahımız olsaydı...)⟦10⟧Mahkeme Kaydı'nda bir yerde o silah da vardır,⟦11⟧ eminim.⟦12⟧
 @@ 40
-⟦1⟧Az önce anlattıklarınızı net hatırlıyor musunuz?⟦2⟧⟦3⟧...⟦4⟧Şey,⟦5⟧ bakın...⟦6⟧Gitar kılıfını siz mi açtınız, emin misiniz?⟦7⟧...⟦8⟧...⟦9⟧O...⟦10⟧Cevap versin mi vermesin mi, biri söylesin diye bekliyor...⟦11⟧(Bağımlı yanı ortaya çıkıyor galiba...)⟦12⟧Ee,⟦13⟧ Bayan Andrews...?⟦14⟧E...⟦15⟧Evet,⟦16⟧ bendim...⟦17⟧
+⟦1⟧Az önce anlattıklarınızı net hatırlıyor musunuz?⟦2⟧⟦3⟧...⟦4⟧Şey,⟦5⟧ bakın...⟦6⟧Gitar kılıfını siz mi açtınız, emin misiniz?⟦7⟧...⟦8⟧...⟦9⟧O...⟦10⟧Cevap versin mi vermesin mi, biri söylesin diye bekliyor...⟦11⟧(Bağımlı yanı ortaya çıkıyor herhalde...)⟦12⟧Ee,⟦13⟧ Bayan Andrews...?⟦14⟧E...⟦15⟧Evet,⟦16⟧ bendim...⟦17⟧
 @@ 41
-⟦1⟧Demek gitar kılıfını siz açtınız?⟦2⟧⟦3⟧E-Evet ...⟦4⟧ Yani,⟦5⟧ belki...⟦6⟧⟦7⟧⟦8⟧...⟦9⟧Gitar kılıfını niye açtınız?⟦10⟧Ha?⟦11⟧Bay Corrida'nın cesedi karşınızdaydı,⟦12⟧ değil mi?⟦13⟧Bence önce yardım çağırırdınız,⟦14⟧ gitar kılıfını açmazdınız.⟦15⟧Tanık kaç kere söyledi,⟦16⟧ cesedi bulunca⟦17⟧"sersemlemiş" durumdaydı.⟦18⟧Hmm...⟦19⟧Belki de...⟦20⟧Belki de parlak kırmızı
+⟦1⟧Demek gitar kılıfını siz açtınız?⟦2⟧⟦3⟧E-Evet ...⟦4⟧ Yani,⟦5⟧ belki...⟦6⟧⟦7⟧⟦8⟧...⟦9⟧Gitar kılıfını neden açtınız?⟦10⟧Ha?⟦11⟧Bay Corrida'nın cesedi karşınızdaydı,⟦12⟧ değil mi?⟦13⟧Bence önce yardım çağırırdınız,⟦14⟧ gitar kılıfını açmazdınız.⟦15⟧Tanık kaç kere söyledi,⟦16⟧ cesedi bulunca⟦17⟧"sersemlemiş" durumdaydı.⟦18⟧Hmm...⟦19⟧Belki de...⟦20⟧Belki de parlak kırmızı
 gitara bir şey oldu mu diye
 merak ettim.⟦21⟧"Acaba katil mi aldı" diye düşündüm.⟦22⟧⟦23⟧(Parlak kırmızı gitardan ona ne ki...?)⟦24⟧Ama konuya dönersek...⟦25⟧⟦26⟧
 @@ 42
-⟦1⟧Sahiden boş muydu?⟦2⟧...?⟦3⟧Belki siz kılıfı açtığınızda⟦4⟧gitar hala içindeydi diye düşündüm.⟦5⟧Kaç yıldır avukatsınız, Bay Wright!?⟦6⟧ Biraz profesyonel olun.⟦7⟧⟦8⟧Parlak kırmızı gitar
+⟦1⟧Gerçekten boş muydu?⟦2⟧...?⟦3⟧Belki siz kılıfı açtığınızda⟦4⟧gitar hala içindeydi diye düşündüm.⟦5⟧Kaç yıldır avukatsınız, Bay Wright!?⟦6⟧ Biraz profesyonel olun.⟦7⟧⟦8⟧Parlak kırmızı gitar
 stüdyoda bulundu.⟦9⟧Biraz dikkat etsen duruşmalar yarı sürede biter.⟦10⟧Evet,⟦11⟧ daha dikkatli
 olun,⟦12⟧ Bay Wright!⟦13⟧Özür dilerim...⟦14⟧
 @@ 43
@@ -142,7 +142,7 @@ olun,⟦12⟧ Bay Wright!⟦13⟧Özür dilerim...⟦14⟧
 İnce bir eldiven takmıştım, neredeyse eminim.⟦26⟧Hmm...⟦27⟧ Anlıyorum...⟦28⟧Eh,⟦29⟧ Bay Wright. Tanık olay yerinde eldivenliymiş.⟦30⟧
 ⟦31⟧
 @@ 45
-⟦1⟧Hmm,⟦2⟧ galiba öyle...⟦3⟧
+⟦1⟧Hmm,⟦2⟧ herhalde öyle...⟦3⟧
 Mantıklı da.⟦4⟧Hıh.⟦5⟧
 Senin fikirlerin hep yarı pişmiş.⟦6⟧Beyin kullanılmak içindir,⟦7⟧ tıp öğrencileri keserken güzel dursun diye değil.⟦8⟧(Fikirlerimi biraz daha pişireyim...)⟦9⟧
 @@ 46
@@ -287,7 +287,7 @@ Bu düğmede kurbanın kanı var.⟦15⟧Yani kostümden koparıldı...⟦16⟧
 Peki ne zaman?⟦17⟧Bıçak kurbana saplandıktan⟦18⟧
 sonra...⟦19⟧Aynen!⟦20⟧ Demek ki...⟦21⟧Bu düğme kurbanın son boğuşmasında koparılmış olamaz,⟦22⟧çünkü kurban o boğuşmada⟦23⟧ boğularak öldürüldü⟦24⟧!⟦25⟧Ah...⟦26⟧Doğru,⟦27⟧ Bayan Andrews.⟦28⟧Bu düğme boğuşma sırasında kopmuş olamaz.⟦29⟧Kurban öldükten sonra üstünden bilerek koparıldı!⟦30⟧⟦31⟧⟦32⟧⟦33⟧Sessizlik!⟦34⟧ Sessizlik!⟦35⟧⟦36⟧
 B-Bu ne de--⟦37⟧⟦38⟧Bu ne demek,⟦39⟧ Wright!?⟦40⟧Düğme kurban öldükten sonra koparıldıysa ne olmuş yani?⟦41⟧Bu neyi değiştirir!?⟦42⟧Size basit bir soru
-sorayım,⟦43⟧ Bay Edgeworth.⟦44⟧Düğme niye koparıldı?⟦45⟧⟦46⟧
+sorayım,⟦43⟧ Bay Edgeworth.⟦44⟧Düğme neden koparıldı?⟦45⟧⟦46⟧
 Neye yaradı?⟦47⟧Ne "amaç"...?⟦48⟧Artık biliyoruz ki bu düğme
 boğuşmada kopmadı.⟦49⟧Demek katil onu bilerek, zaman ayırıp kopardı.⟦50⟧Yani katilin⟦51⟧ aklında bir şey vardı⟦52⟧, değil mi?⟦53⟧⟦54⟧...⟦55⟧
 @@ 84

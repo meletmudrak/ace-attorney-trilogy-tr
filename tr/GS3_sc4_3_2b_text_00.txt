@@ -60,7 +60,7 @@ Doğru mu bu!?⟦56⟧Plandaki görevim, kimsenin Maya Fey'e zarar vermemesini s
 kadar...⟦64⟧ Trite.⟦65⟧Ha...?⟦66⟧Hiç şüphe yok.⟦67⟧
 Çok iyi bir savunma avukatısın.⟦68⟧Ama...⟦69⟧ gerisini kendin halledeceksin.⟦70⟧Bu olaya yol açan geçmiş aydınlandı.⟦71⟧Geriye tek bir soru
 kalıyor,⟦72⟧ Bay Wright.⟦73⟧
-⟦74⟧"Kurbanı kim öldürdü?"⟦75⟧Şu an sadece iki şüpheli var.⟦76⟧Maya Fey...⟦77⟧Üzülerek söylüyorum ki... biri sizsiniz,⟦78⟧⟦79⟧ Bay Godot!⟦80⟧⟦81⟧Pekala,⟦82⟧ Trite...⟦83⟧Sen sahiden işinin ehliysen...
+⟦74⟧"Kurbanı kim öldürdü?"⟦75⟧Şu an sadece iki şüpheli var.⟦76⟧Maya Fey...⟦77⟧Üzülerek söylüyorum ki... biri sizsiniz,⟦78⟧⟦79⟧ Bay Godot!⟦80⟧⟦81⟧Pekala,⟦82⟧ Trite...⟦83⟧Sen gerçekten işinin ehliysen...
 ⟦84⟧...bitir şu işi, kökünden.⟦85⟧Bize bunu tek başına bitirebileceğini göster,⟦86⟧ hiç şüphe kalmasın!⟦87⟧H-Hayır,⟦88⟧ Nick...!⟦89⟧ N-Ne olur yapma!⟦90⟧⟦91⟧⟦92⟧⟦93⟧M...⟦94⟧ Maya...⟦95⟧Ben...⟦96⟧ Her şeyi duydum.⟦97⟧Ablamdan...⟦98⟧
 Revirde...!⟦99⟧İşte bu yüzden!⟦100⟧ Bu yüzden...⟦101⟧⟦102⟧
 Bay Godot'yu korumam lazım...⟦103⟧...⟦104⟧Yapamam...⟦105⟧
@@ -73,13 +73,13 @@ Artık hazırım,⟦137⟧ Nick...⟦138⟧Pekala,⟦139⟧ küçük hanım...�
 Bayılmadan önceki anları anlatın bize.⟦142⟧Cinayet anında tam olarak
 ne oldu!?⟦143⟧
 
-⟦144⟧-- Cinayet Anı --⟦145⟧...Olaydan hemen önce kırmızı ışıklar gördüm galiba.⟦146⟧ Üç tane.⟦147⟧⟦148⟧Yardım isteyeyim dedim ama...⟦149⟧
+⟦144⟧-- Cinayet Anı --⟦145⟧...Olaydan hemen önce kırmızı ışıklar gördüm sanırım.⟦146⟧ Üç tane.⟦147⟧⟦148⟧Yardım isteyeyim dedim ama...⟦149⟧
 tam o sırada üstüme kan sıçradı!⟦150⟧⟦151⟧Ama ölmemişti...⟦152⟧⟦153⟧
 Arkasındaki düşmana karşılık verdi.⟦154⟧⟦155⟧⟦156⟧Birden kırmızı ışıklar söndü,⟦157⟧ her yer karanlığa gömüldü.⟦158⟧...Tam o anda korkunç bir çığlık duydum!⟦159⟧⟦160⟧⟦161⟧Hemen ardından...⟦162⟧
 Dahlia yığıldı, ben de bayıldım.⟦163⟧Bu⟦164⟧ kırmızı ışıklar⟦165⟧...⟦166⟧⟦167⟧
 Hani görmediydin onları!⟦168⟧Ö⟦169⟧-Özür dilerim...⟦170⟧Gördüm sandım ama sonra birden kayboldular...⟦171⟧⟦172⟧Ha...!⟦173⟧⟦174⟧
 Her şey kırılır,⟦175⟧ Trite...⟦176⟧ En iyi teoriler bile.⟦177⟧...⟦178⟧Misty Fey'i kim bıçakladı?⟦179⟧
-Hâlâ kanıtlayamıyorsun galiba.⟦180⟧(Maya bu sefer doğruyu
+Hâlâ kanıtlayamıyorsun herhalde.⟦180⟧(Maya bu sefer doğruyu
 söylüyor,⟦181⟧ biliyorum...)⟦182⟧(Gerisi bana kalmış!)
 ⟦183⟧...Pekala,⟦184⟧ Bay Wright!⟦185⟧Tanığın son çapraz
 sorgusuna başlayın!⟦186⟧
@@ -127,7 +127,7 @@ maskesinden geliyorduysa...)⟦10⟧(Boğuşmanın tam ortasında da⟦11⟧ sö
 pili bitti⟦22⟧.⟦23⟧
 Öyle mi,⟦24⟧ Trite?⟦25⟧Ya da o⟦26⟧ toplu iğne başı kadar kırmızı ışıklar⟦27⟧ bozuluverdi.⟦28⟧(O sırada asıl ne oldu!?)⟦29⟧
 @@ 16
-⟦1⟧"Tam o anda" derken?⟦2⟧⟦3⟧Yani⟦4⟧ kırmızı ışıklar söndüğünde⟦5⟧ mi?⟦6⟧...Evet,⟦7⟧ aynen.⟦8⟧O anda duyduğun çığlık Dahlia Hawthorne'un muydu?⟦9⟧⟦10⟧...⟦11⟧Sanmıyorum.⟦12⟧Neredeyse eminim...⟦13⟧...bir erkek sesiydi.⟦14⟧N-N-Ne...⟦15⟧ Neeeeeee!?⟦16⟧⟦17⟧⟦18⟧⟦19⟧Y-Yani çığlığı atan...⟦20⟧ katil miydi!?⟦21⟧⟦22⟧⟦23⟧⟦24⟧Öyle olmalı.⟦25⟧Hmm...⟦26⟧ Hmmm...⟦27⟧ Hmmmm...!⟦28⟧Bence...⟦29⟧...Dahlia Hawthorne kılıcı alıp katile saldırmış olmalı.⟦30⟧⟦31⟧Katil de acıyla çığlık attı,⟦32⟧ öyle mi?⟦33⟧Sonra katil kılıcı geri alıp son darbeyi vurdu...⟦34⟧ galiba.⟦35⟧⟦36⟧...Evet,⟦37⟧ Bay Wright?⟦38⟧Bana mantıklı geliyor...⟦39⟧(Mantıklı gibi ama yine de bir tuhaflık var...)⟦40⟧⟦41⟧
+⟦1⟧"Tam o anda" derken?⟦2⟧⟦3⟧Yani⟦4⟧ kırmızı ışıklar söndüğünde⟦5⟧ mi?⟦6⟧...Evet,⟦7⟧ aynen.⟦8⟧O anda duyduğun çığlık Dahlia Hawthorne'un muydu?⟦9⟧⟦10⟧...⟦11⟧Sanmıyorum.⟦12⟧Neredeyse eminim...⟦13⟧...bir erkek sesiydi.⟦14⟧N-N-Ne...⟦15⟧ Neeeeeee!?⟦16⟧⟦17⟧⟦18⟧⟦19⟧Y-Yani çığlığı atan...⟦20⟧ katil miydi!?⟦21⟧⟦22⟧⟦23⟧⟦24⟧Öyle olmalı.⟦25⟧Hmm...⟦26⟧ Hmmm...⟦27⟧ Hmmmm...!⟦28⟧Bence...⟦29⟧...Dahlia Hawthorne kılıcı alıp katile saldırmış olmalı.⟦30⟧⟦31⟧Katil de acıyla çığlık attı,⟦32⟧ öyle mi?⟦33⟧Sonra katil kılıcı geri alıp son darbeyi vurdu...⟦34⟧ herhalde.⟦35⟧⟦36⟧...Evet,⟦37⟧ Bay Wright?⟦38⟧Bana mantıklı geliyor...⟦39⟧(Mantıklı gibi ama yine de bir tuhaflık var...)⟦40⟧⟦41⟧
 ⟦42⟧
 @@ 17
 ⟦1⟧Bence tam olarak böyle oldu.⟦2⟧Tabii ki.⟦3⟧ Benim çıkarımlarım neredeyse her zaman kesin doğrudur.⟦4⟧⟦5⟧

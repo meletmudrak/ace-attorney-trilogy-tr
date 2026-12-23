@@ -195,7 +195,7 @@ konuştunuz.⟦2⟧Evet. ⟦3⟧
 ⟦4⟧Bu davanın en korkutucu
 tarafı da bu.⟦5⟧Ve Dedektif Goodman'a
 gördüklerinizi anlattınız mı?⟦6⟧Evet, ama...⟦7⟧o sırada kelimeler
-ağzımdan çıkmadı.⟦8⟧Bu yüzden bir resim çizdim.⟦9⟧(Bir resim...⟦10⟧ Evet, bunu daha önce söylemişti galiba.)⟦11⟧Eee, Bay Wright?⟦12⟧ Yeterince
+ağzımdan çıkmadı.⟦8⟧Bu yüzden bir resim çizdim.⟦9⟧(Bir resim...⟦10⟧ Evet, bunu daha önce söylemişti herhalde.)⟦11⟧Eee, Bay Wright?⟦12⟧ Yeterince
 duydunuz mu?⟦13⟧
 ⟦14⟧
 @@ 23
@@ -338,13 +338,13 @@ gösterseniz belki daha hızlı
 olur.⟦3⟧Bu resmin hangi kısmı...⟦4⟧
 ⟦5⟧otopsi raporuyla çelişiyor?⟦6⟧
 @@ 38
-⟦1⟧Şey, galiba şurası...⟦2⟧⟦3⟧
+⟦1⟧Şey, sanırım şurası...⟦2⟧⟦3⟧
 Şey,⟦4⟧ şu kısım burası?⟦5⟧⟦6⟧Hmm...⟦7⟧ Bunda ne tuhaf olduğunu
 göremiyorum.⟦8⟧Çünkü ⟦9⟧çizim⟦10⟧ tam bir
 ⟦11⟧rezalet!⟦12⟧...⟦13⟧...⟦14⟧...⟦15⟧⟦16⟧
 Bay Wright...⟦17⟧ Nasıl yaparsınız...⟦18⟧
 *burnunu çeker*⟦19⟧Masum bir kızı ağlatmak idam
-cezasını gerektirmeli.⟦20⟧(Suçu başkalarına yıkma diyor galiba...)⟦21⟧Neyse. Savunma dersini aldığı
+cezasını gerektirmeli.⟦20⟧(Suçu başkalarına yıkma diyor herhalde...)⟦21⟧Neyse. Savunma dersini aldığı
 sürece sorun yok.⟦22⟧(Şu otopsi raporuna ve bu
 resme bir daha bakmalıyım!)⟦23⟧
 @@ 39
@@ -370,7 +370,7 @@ vücudunda bulundu.⟦42⟧Önceden kırılmış olsaydı,⟦43⟧
 geliyor?⟦48⟧Bıçağın ucu şüphesiz
 kurbanın vücudunda
 bulundu!⟦49⟧Tek olası açıklama ⟦50⟧tanığın hafızasının
-yanılması!⟦51⟧Ben de ona doğru hatırlıyor musun diye defalarca sordum.⟦52⟧O sırada sinirlenmiştiniz galiba.⟦53⟧Ama o doğru hatırladığından
+yanılması!⟦51⟧Ben de ona doğru hatırlıyor musun diye defalarca sordum.⟦52⟧O sırada sinirlenmiştiniz sanırım.⟦53⟧Ama o doğru hatırladığından
 emindi!⟦54⟧Ama... ⟦55⟧bu tutarsızlığı açıklamanın
 başka yolu yok!⟦56⟧Acele etmeyin, Bay Edgeworth.⟦57⟧
 ⟦58⟧Başka bir açıklama daha var.⟦59⟧Şimdiden unuttunuz mu?⟦60⟧Şu "⟦61⟧sahte kanıt⟦62⟧" denen küçük şeyi?⟦63⟧Ateşle oynuyorsunuz, Wright...⟦64⟧Tek söylediğim,⟦65⟧bu kırık bıçak ucunun
@@ -398,7 +398,7 @@ imkansız!)⟦15⟧
 @@ 41
 ⟦1⟧Tanık gördüğünden bu kadar eminse...⟦2⟧bu, basit bir gözlem hatasıyla
 açıklanamaz.⟦3⟧Bay Wright...⟦4⟧O anda...⟦5⟧⟦6⟧
-Ema sahiden kırık bir bıçak gördü!⟦7⟧Öyleyse,⟦8⟧bu "öbür" kırık bıçağı biliyorsunuz herhalde?⟦9⟧Öyleyse buyurun, bizi
+Ema gerçekten kırık bir bıçak gördü!⟦7⟧Öyleyse,⟦8⟧bu "öbür" kırık bıçağı biliyorsunuz herhalde?⟦9⟧Öyleyse buyurun, bizi
 aydınlatın.⟦10⟧
 @@ 42
 ⟦1⟧(Cinayet silahı cinayetten
@@ -429,7 +429,7 @@ giderken bu bıçağı çekti.⟦34⟧Savcı olduğu için tabanca
 taşımıyordu.⟦35⟧Bu⟦36⟧ kı⟦37⟧rık bı⟦38⟧çak bu tehlikeli durumdaki tek
 silahıydı.⟦39⟧Ama bu...⟦40⟧
 ⟦41⟧Bu ola⟦42⟧maz!⟦43⟧Öyle mi?⟦44⟧
-Niye olmasın, Bay Edgeworth?⟦45⟧Çünkü Savcılar Kralı ödülünün
+Neden olmasın, Bay Edgeworth?⟦45⟧Çünkü Savcılar Kralı ödülünün
 bıçağı cinayet silahıysa...⟦46⟧o zaman katil ile kurban
 ⟦47⟧yer değiştirmiş⟦48⟧ olur!⟦49⟧Nasıl yani?⟦50⟧Demek istediğim...⟦51⟧Bıçak kaldıran bu adam...
 ⟦52⟧aslında ⟦53⟧Savcı
@@ -492,8 +492,8 @@ sanıyorum.⟦3⟧Siz... "sanıyor" musunuz?⟦4⟧Sadece gölgeleri görüyordu
 kesintisi,⟦6⟧Savcılık raporlarında da
 kayıtlı.⟦7⟧Yani siz...⟦8⟧
 @@ 52
-⟦1⟧Niye bu kadar tehlikeli bir şey yaptınız!?⟦2⟧Başka ne yapabilirdim!?⟦3⟧O adam Bay Marshall'ı
-bıçaklamak üzereydi!⟦4⟧(Bıçağı tutan Darke'tı, bundan emin galiba...)⟦5⟧Ama az önce varsaydığımız
+⟦1⟧Neden bu kadar tehlikeli bir şey yaptınız!?⟦2⟧Başka ne yapabilirdim!?⟦3⟧O adam Bay Marshall'ı
+bıçaklamak üzereydi!⟦4⟧(Bıçağı tutan Darke'tı, bundan emin sanırım...)⟦5⟧Ama az önce varsaydığımız
 gibi,⟦6⟧bıçağı tutan Bay Marshall'dı.⟦7⟧Şey,⟦8⟧ ben o sırada bunu
 bilmiyordum!⟦9⟧O Darke denen herif beni
 yere itince,⟦10⟧tek düşündüğüm şuydu:
@@ -551,7 +551,7 @@ gelmesine yardımcı oluyor...⟦6⟧Ama ne gördüğümü biliyorum!⟦7⟧ Uyd
 Porsuk daha hayal bile
 edilmemişti.)⟦2⟧(Yine de gölgesini gördüğünden
 emin!)⟦3⟧Bayanlar ve baylar...⟦4⟧Savunmanın inancına göre iki
-yıl önceki o kader gününde...⟦5⟧sahiden Mavi Porsuk'a benzeyen bir şey vardı...⟦6⟧Şu an⟦7⟧ tam da ⟦8⟧bu
+yıl önceki o kader gününde...⟦5⟧gerçekten Mavi Porsuk'a benzeyen bir şey vardı...⟦6⟧Şu an⟦7⟧ tam da ⟦8⟧bu
 odada⟦9⟧ duran bir şey!⟦10⟧Bay Wright...!⟦11⟧Bu odada mı?⟦12⟧
 ⟦13⟧Pekala, Bay Wright.⟦14⟧Tanık o anda ne gördü?⟦15⟧Lütfen bu gizemli "Mavi
 Porsuk" benzerini gösterin!⟦16⟧
@@ -564,7 +564,7 @@ açıdan!)⟦12⟧
 @@ 59
 ⟦1⟧Gizemli "Mavi Porsuk"
 aslında...⟦2⟧ ⟦3⟧buydu!⟦4⟧Ama bu⟦5⟧...⟦6⟧
-⟦7⟧Şey, bu tam olarak nedir?⟦8⟧Bir çeşit çömlek galiba.⟦9⟧⟦10⟧Ama Bay Wright!⟦11⟧ Bu Mavi Porsuk'a hiç benzemiyor!⟦12⟧Sahiden benzemiyor.⟦13⟧ Bu haliyle sıradan bir çömlek.⟦14⟧Ancak...⟦15⟧
+⟦7⟧Şey, bu tam olarak nedir?⟦8⟧Bir çeşit çömlek herhalde.⟦9⟧⟦10⟧Ama Bay Wright!⟦11⟧ Bu Mavi Porsuk'a hiç benzemiyor!⟦12⟧Gerçekten benzemiyor.⟦13⟧ Bu haliyle sıradan bir çömlek.⟦14⟧Ancak...⟦15⟧
 ⟦16⟧Ya bakış açımızı
 değiştirirsek?⟦17⟧Bakış açımızı mı...?⟦18⟧(Onlara bu çömleğe bakılacak ⟦19⟧doğru
 açıyı göstermeliyim!)⟦20⟧

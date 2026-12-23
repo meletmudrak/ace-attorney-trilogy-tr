@@ -38,7 +38,7 @@ nefret ederim.⟦2⟧Önemsiz bir mesele,⟦3⟧ o yüzden.⟦4⟧Ö⟦5⟧-Öz�
 @@ 117
 ⟦1⟧
 
-⟦2⟧-- Niye Tuzak Kurdunuz? --⟦3⟧Cinayeti niye Bay Engarde'ın üstüne yıktınız, söyler misiniz?⟦4⟧Kaç kere söyledim.⟦5⟧
+⟦2⟧-- Niye Tuzak Kurdunuz? --⟦3⟧Cinayeti neden Bay Engarde'ın üstüne yıktınız, söyler misiniz?⟦4⟧Kaç kere söyledim.⟦5⟧
 Katil Matt sandım, o yüzden.⟦6⟧(Hayır,⟦7⟧ sebep bu değil!⟦8⟧ Bay Engarde'la kişisel bir meseleniz var, biliyorum.)⟦9⟧Bayan Andrews.⟦10⟧ Duymadım sanıyorsunuz ama az önce bir şey söylediniz.⟦11⟧⟦12⟧"⟦13⟧⟦14⟧İntikam⟦15⟧" dediniz.⟦16⟧
 @@ 118
 ⟦1⟧Yani Matt'ten intikam aldım,⟦2⟧ sebep bu, öyle mi diyorsunuz?⟦3⟧N-Ne saçma şey.⟦4⟧ Benim ...⟦5⟧
@@ -48,7 +48,7 @@ kadın...)⟦10⟧(Geçmişinde⟦11⟧ ona⟦12⟧ intikam⟦13⟧
 aldıracak bir şey ya da biri⟦14⟧
 var...)⟦15⟧
 @@ 119
-⟦1⟧Matt'e yardım mı ediyorsunuz, zarar mı veriyorsunuz...?⟦2⟧Ha?⟦3⟧ Ne demek istiyorsunuz?⟦4⟧Şu gelişigüzel kanıt gösterme huyunuzu diyorum.⟦5⟧ Pek seviyorsunuz da.⟦6⟧H-Hiç öyle yapmak istemedim!⟦7⟧⟦8⟧O halde bir daha yapmayın.⟦9⟧(Yine fena batırdım galiba...)⟦10⟧
+⟦1⟧Matt'e yardım mı ediyorsunuz, zarar mı veriyorsunuz...?⟦2⟧Ha?⟦3⟧ Ne demek istiyorsunuz?⟦4⟧Şu gelişigüzel kanıt gösterme huyunuzu diyorum.⟦5⟧ Pek seviyorsunuz da.⟦6⟧H-Hiç öyle yapmak istemedim!⟦7⟧⟦8⟧O halde bir daha yapmayın.⟦9⟧(Yine fena batırdım sanırım...)⟦10⟧
 @@ 120
 ⟦1⟧C⟦2⟧-Celeste...⟦3⟧İnsanı böyle kinlendirecek,⟦4⟧ intikama itecek tek bir şey olabilir.⟦5⟧O da⟦6⟧ Bayan Inpax'ın intiharı⟦7⟧.⟦8⟧N⟦9⟧-Ne demeye
 çalışıyorsunuz?⟦10⟧Celeste⟦11⟧ Juan'ın⟦12⟧ menajeriydi.⟦13⟧...⟦14⟧İntihar notunu saklayan da⟦15⟧⟦16⟧ yine Juan'dı⟦17⟧.⟦18⟧Bunun⟦19⟧ Matt'le⟦20⟧ ne ilgisi var?⟦21⟧Haklısınız.⟦22⟧ Ondan bahsetmediniz ...⟦23⟧ Henüz.⟦24⟧Ama Bay Engarde'dan nefret ettiğinize göre...⟦25⟧onun⟦26⟧ Bayan Inpax'la⟦27⟧ ve⟦28⟧ intiharıyla⟦29⟧ bir⟦30⟧ ilgisi⟦31⟧ olmalı.⟦32⟧
@@ -76,7 +76,7 @@ Celeste" yazıyor.⟦24⟧Sevgiliydiler,⟦25⟧ değil mi?⟦26⟧Keşke o kada
 Gönlünü eğlendirdi,⟦29⟧ sonra da ... bir kenara attı.⟦30⟧Bu çok korkunç...⟦31⟧Matt'in imajı iyi, dürüst bir adam olması üzerine kurulu.⟦32⟧Bir skandal bunu yıkardı.⟦33⟧Celeste iyi yürekliydi,⟦34⟧ o yüzden sessizce Worldwide Stüdyoları'na geçti.⟦35⟧⟦36⟧Juan'la da orada tanıştı.⟦37⟧⟦38⟧Onunla çok mutluydu,⟦39⟧ Matt'le olduğundan bile mutlu.⟦40⟧Celeste'le Juan o kadar yakışıyorlardı ki evlenmeye karar verdiler.⟦41⟧Sonra birden her şey iptal oldu.⟦42⟧⟦43⟧Juan'ın evlilikten vazgeçtiği gece Celeste ...⟦44⟧ Canına kıydı.⟦45⟧⟦46⟧⟦47⟧⟦48⟧⟦49⟧⟦50⟧⟦51⟧Matt'e o yüzden tuzak kurdum.⟦52⟧⟦53⟧
 Hem Celeste'in hem kendi intikamım için.⟦54⟧
 @@ 126
-⟦1⟧Juan'ın niye vazgeçtiğini siz bile tahmin edersiniz,⟦2⟧ değil mi?⟦3⟧Matt, Celeste'le ilişkisini Juan'a ...⟦4⟧ "itiraf etmiş".⟦5⟧⟦6⟧Anladım ...⟦7⟧ Demek öyle olmuş.⟦8⟧Ama...⟦9⟧Peki Bay Corrida niye düğünü iptal etmiş ki!?⟦10⟧Hiç anlamıyorum...⟦11⟧Herhalde o beş para etmez erkeklik gururu yüzünden.⟦12⟧Juan'la Matt hep amansız rakiptiler.⟦13⟧Matt evlilik duyurusunu bekledi, sonra gerçeği Juan'ın yüzüne vurdu.⟦14⟧Juan'ın canını en çok yakacağı anı kolladı.⟦15⟧Zavallı Bayan Inpax!⟦16⟧...Bununla da kalmadı.⟦17⟧Celeste o gün bir intihar notu bıraktı,⟦18⟧ neredeyse eminim.⟦19⟧O notta Matt'in yaptığı bütün rezillikleri tek tek yazdı...⟦20⟧⟦21⟧⟦22⟧Matt ona bir daha zarar veremesin diye de ...⟦23⟧ ölmeyi seçti.⟦24⟧⟦25⟧⟦26⟧Juan cesedi bulunca da notu sakladı.⟦27⟧⟦28⟧⟦29⟧A-Ama niye böyle bir şey yapsın!?⟦30⟧⟦31⟧Çok basit.⟦32⟧Juan o notun Matt'e karşı
+⟦1⟧Juan'ın neden vazgeçtiğini siz bile tahmin edersiniz,⟦2⟧ değil mi?⟦3⟧Matt, Celeste'le ilişkisini Juan'a ...⟦4⟧ "itiraf etmiş".⟦5⟧⟦6⟧Anladım ...⟦7⟧ Demek öyle olmuş.⟦8⟧Ama...⟦9⟧Peki Bay Corrida neden düğünü iptal etmiş ki!?⟦10⟧Hiç anlamıyorum...⟦11⟧Herhalde o beş para etmez erkeklik gururu yüzünden.⟦12⟧Juan'la Matt hep amansız rakiptiler.⟦13⟧Matt evlilik duyurusunu bekledi, sonra gerçeği Juan'ın yüzüne vurdu.⟦14⟧Juan'ın canını en çok yakacağı anı kolladı.⟦15⟧Zavallı Bayan Inpax!⟦16⟧...Bununla da kalmadı.⟦17⟧Celeste o gün bir intihar notu bıraktı,⟦18⟧ neredeyse eminim.⟦19⟧O notta Matt'in yaptığı bütün rezillikleri tek tek yazdı...⟦20⟧⟦21⟧⟦22⟧Matt ona bir daha zarar veremesin diye de ...⟦23⟧ ölmeyi seçti.⟦24⟧⟦25⟧⟦26⟧Juan cesedi bulunca da notu sakladı.⟦27⟧⟦28⟧⟦29⟧A-Ama neden böyle bir şey yapsın!?⟦30⟧⟦31⟧Çok basit.⟦32⟧Juan o notun Matt'e karşı
 güçlü bir silah olduğunu
 anladı.⟦33⟧Hele o "bahar meltemi gibi ferah" imajını yerle bir ederdi.⟦34⟧Her neyse...⟦35⟧Gururu incinen Juan intikam peşine düştü.⟦36⟧⟦37⟧İntikam ...⟦38⟧
 Yine o kelime.⟦39⟧Juan o notta yazanları herkese açıklayacaktı.⟦40⟧Tabii Matt'e en çok zarar vereceği anda.⟦41⟧⟦42⟧O an da gösteriden sonraki basın toplantısıydı...⟦43⟧⟦44⟧Hepsini biliyorum,⟦45⟧ çünkü
@@ -140,8 +140,8 @@ Sanki ben görmek istemezdim!⟦30⟧(Vay!⟦31⟧ Uzaylı sonunda gerçek niyet
 @@ 141
 ⟦1⟧Demek Juan'la o menajeri merak ediyorsun,⟦2⟧ ha?⟦3⟧⟦4⟧⟦5⟧İkisi pek yakışırmış birbirine,⟦6⟧ öyle duydum.⟦7⟧⟦8⟧⟦9⟧Ha?⟦10⟧Juan o menajere kollarını ardına kadar açmış diyorlar.⟦11⟧⟦12⟧⟦13⟧"O menajer" mi ...?⟦14⟧ Kimi diyorsunuz?⟦15⟧⟦16⟧Bilmiyor musun?⟦17⟧ Juan'ın menajeri olan kadını.⟦18⟧Canına kıydı,⟦19⟧ yazık oldu...⟦20⟧Ha,⟦21⟧ Bayan Celeste Inpax'ı diyorsunuz ...⟦22⟧ Bayan Andrews'un ustası,⟦23⟧ değil mi?⟦24⟧⟦25⟧Evet,⟦26⟧ evet,⟦27⟧ o işte!⟦28⟧Şu Celeste kızı.⟦29⟧⟦30⟧Evlenecekti⟦31⟧ kız.⟦32⟧⟦33⟧E-Evlenecek miydi?⟦34⟧ Yani ...⟦35⟧ Yani⟦36⟧⟦37⟧⟦38⟧ Bay Corrida'yla mı⟦39⟧?⟦40⟧*of* Siz gençler de hiçbir şey bilmiyorsunuz!⟦41⟧⟦42⟧⟦43⟧O Celeste,⟦44⟧ evleneceklerini açıkladıktan üç gün⟦45⟧ sonra canına kıydı!⟦46⟧(⟦47⟧Evleneceklerini açıkladıktan üç gün sonra mı!? Nasıl...!?)⟦48⟧⟦49⟧⟦50⟧
 @@ 142
-⟦1⟧Bayan Inpax niye canına kıysın!?⟦2⟧
-Evlenecekmiş ya!⟦3⟧Şey,⟦4⟧ çünkü...⟦5⟧bıraktı çünkü kızı,⟦6⟧ Juan yani.⟦7⟧⟦8⟧Ne!?⟦9⟧A-Ama ...⟦10⟧ Evleneceklerdi,⟦11⟧ değil mi?⟦12⟧ Birbirlerine söz vermişlerdi,⟦13⟧ değil mi?⟦14⟧⟦15⟧⟦16⟧Koskoca bir duyuru töreni yaptılar ...⟦17⟧ Ama...⟦18⟧Üç gün sonra ...⟦19⟧ Juan birden evlilikten vazgeçti.⟦20⟧⟦21⟧B⟦22⟧-Bu doğru mu?⟦23⟧Haftalık dergilerde yazıyordu.⟦24⟧A-Ama niye!?⟦25⟧ Niye böyle bir şey yapmış!?⟦26⟧⟦27⟧Ne yazık ki dergilerde orası yazmıyordu.⟦28⟧⟦29⟧...Anlıyorum.⟦30⟧Juan'ın vazgeçtiği gece o menajer,⟦31⟧ Celeste,⟦32⟧ canına kıydı.⟦33⟧⟦34⟧Ne korkunç...⟦35⟧İkisinin arasında ne geçti acaba...?⟦36⟧
+⟦1⟧Bayan Inpax neden canına kıysın!?⟦2⟧
+Evlenecekmiş ya!⟦3⟧Şey,⟦4⟧ çünkü...⟦5⟧bıraktı çünkü kızı,⟦6⟧ Juan yani.⟦7⟧⟦8⟧Ne!?⟦9⟧A-Ama ...⟦10⟧ Evleneceklerdi,⟦11⟧ değil mi?⟦12⟧ Birbirlerine söz vermişlerdi,⟦13⟧ değil mi?⟦14⟧⟦15⟧⟦16⟧Koskoca bir duyuru töreni yaptılar ...⟦17⟧ Ama...⟦18⟧Üç gün sonra ...⟦19⟧ Juan birden evlilikten vazgeçti.⟦20⟧⟦21⟧B⟦22⟧-Bu doğru mu?⟦23⟧Haftalık dergilerde yazıyordu.⟦24⟧A-Ama neden!?⟦25⟧ Niye böyle bir şey yapmış!?⟦26⟧⟦27⟧Ne yazık ki dergilerde orası yazmıyordu.⟦28⟧⟦29⟧...Anlıyorum.⟦30⟧Juan'ın vazgeçtiği gece o menajer,⟦31⟧ Celeste,⟦32⟧ canına kıydı.⟦33⟧⟦34⟧Ne korkunç...⟦35⟧İkisinin arasında ne geçti acaba...?⟦36⟧
 @@ 143
 ⟦1⟧Senin gibi serserilere
 söyleyecek bir şeyim yok!⟦2⟧(Of...⟦3⟧ Ağzını istiridye gibi kapattı...)⟦4⟧Lütfen!⟦5⟧
@@ -228,7 +228,7 @@ En azından öyle düşünüyordu.⟦14⟧Juan bir şekilde öyle büyük bir⟦
 @@ 166
 ⟦1⟧Ben ...⟦2⟧ Avukatlık gücünüze inanıyorum,⟦3⟧ Bay Nick.⟦4⟧Bize bir mucize yaratacağınızı biliyorum.⟦5⟧("Mucize" derken suçsuz kararını kastediyor herhalde...)⟦6⟧⟦7⟧(Haksız da değil.⟦8⟧ Bu işin altından ancak mucizeyle kalkarım.)⟦9⟧
 @@ 167
-⟦1⟧Niye ...⟦2⟧ O adam niye Usta Maya'yı kaçırdı...?⟦3⟧⟦4⟧Niye onun yerine beni kaçırmadı!?⟦5⟧⟦6⟧Yeter,⟦7⟧ Pearls!⟦8⟧⟦9⟧
+⟦1⟧Neden ...⟦2⟧ O adam niye Usta Maya'yı kaçırdı...?⟦3⟧⟦4⟧Niye onun yerine beni kaçırmadı!?⟦5⟧⟦6⟧Yeter,⟦7⟧ Pearls!⟦8⟧⟦9⟧
 Öyle şeyler söyleme!⟦10⟧O zaman da Maya üzülürdü,⟦11⟧ eminim.⟦12⟧⟦13⟧Tıpkı şu an senin üzüldüğün gibi,⟦14⟧ Pearls.⟦15⟧H⟦16⟧-Haklısınız...⟦17⟧
 @@ 168
 ⟦1⟧Bu davada çok şey öğrendim.⟦2⟧Mesela birini gözetlemek istersen böyle aletler varmış.⟦3⟧⟦4⟧⟦5⟧Ama aslında gözetlemek için yapılmış bir alet değil o.⟦6⟧⟦7⟧Bir aletin ne işe yarayacağına onu kullanan karar verir.⟦8⟧...⟦9⟧
@@ -257,7 +257,7 @@ var mı!?⟦11⟧O gürül gürül akan suyun altında arınmam lazım!⟦12⟧K
 ⟦1⟧O-Ona sahiden güvenebilir miyiz?⟦2⟧⟦3⟧Bu adama ...⟦4⟧ Bay Engarde'a...?
 ⟦5⟧...⟦6⟧(B-Bilmiyorum ...⟦7⟧ Bunu kendime bile söyleyemiyorum.)⟦8⟧⟦9⟧(Onunla bir kere daha görüşmeliyiz!⟦10⟧ Emin olmanın tek yolu bu!)⟦11⟧
 @@ 177
-⟦1⟧Bayan Andrews niye ...⟦2⟧ Bay Engarde'a niye tuzak kurdu,⟦3⟧ Bay Nick?⟦4⟧(Bay Engarde'a bir kini var...)⟦5⟧(Ama niye?⟦6⟧ Onu hala bulamadık...)⟦7⟧Gidip ona soralım,⟦8⟧ tamam mı?⟦9⟧
+⟦1⟧Bayan Andrews neden ...⟦2⟧ Bay Engarde'a neden tuzak kurdu,⟦3⟧ Bay Nick?⟦4⟧(Bay Engarde'a bir kini var...)⟦5⟧(Ama niye?⟦6⟧ Onu hala bulamadık...)⟦7⟧Gidip ona soralım,⟦8⟧ tamam mı?⟦9⟧
 @@ 178
 ⟦1⟧Bu kişi Bayan Andrews'un ustasıydı ...⟦2⟧⟦3⟧⟦4⟧ Canına kıymıştı⟦5⟧,⟦6⟧ değil mi?⟦7⟧(Evet.⟦8⟧ Bay Corrida da onun intihar notunu sakladı...)⟦9⟧(Bayan Andrews,⟦10⟧ notu geri almak için Bay Corrida'ya yaklaştı...)⟦11⟧(Peki o not şimdi nerede?)⟦12⟧⟦13⟧
 @@ 179
@@ -323,7 +323,7 @@ diyorsunuz?⟦26⟧Düğünü iptal edilmiş diye bir şeyler duyduk...⟦27⟧E
 Bana onu sorsanıza!?⟦35⟧ Hadi,⟦36⟧ sorun!⟦37⟧(Bay Powers öyle coştu ki neredeyse çevresine elektrik saçıyor...)⟦38⟧
 @@ 192
 ⟦1⟧Hey,⟦2⟧ şunu duydunuz mu?⟦3⟧Celeste intihar notu
-bırakmış!⟦4⟧Juan da gidip onu saklamış diyorlar...⟦5⟧Onu bugün mahkemede duyduk.⟦6⟧(Ama not bıraktığına dair bir kanıt yoktu...)⟦7⟧Bence şöyle.⟦8⟧⟦9⟧O notta⟦10⟧ kötü⟦11⟧ bir şey yazıyordu.⟦12⟧Juan için kötü yani.⟦13⟧⟦14⟧Bay Corrida için kötü mü?⟦15⟧Niye öyle düşünüyorsunuz?⟦16⟧Şey,⟦17⟧ Celeste ölmeden önce birkaç arkadaşıyla konuşmuş.⟦18⟧⟦19⟧"Galiba çok sinsi bir adama denk geldim..."⟦20⟧ demiş.⟦21⟧"Çok sinsi bir adam" mı ...?⟦22⟧⟦23⟧
+bırakmış!⟦4⟧Juan da gidip onu saklamış diyorlar...⟦5⟧Onu bugün mahkemede duyduk.⟦6⟧(Ama not bıraktığına dair bir kanıt yoktu...)⟦7⟧Bence şöyle.⟦8⟧⟦9⟧O notta⟦10⟧ kötü⟦11⟧ bir şey yazıyordu.⟦12⟧Juan için kötü yani.⟦13⟧⟦14⟧Bay Corrida için kötü mü?⟦15⟧Neden öyle düşünüyorsunuz?⟦16⟧Şey,⟦17⟧ Celeste ölmeden önce birkaç arkadaşıyla konuşmuş.⟦18⟧⟦19⟧"Galiba çok sinsi bir adama denk geldim..."⟦20⟧ demiş.⟦21⟧"Çok sinsi bir adam" mı ...?⟦22⟧⟦23⟧
 Bay Corrida'yı mı kastetmiş?⟦24⟧Eh,⟦25⟧ tarife uyan başkası yok,⟦26⟧ değil mi?⟦27⟧Bu da intihar notunu saklamak için gayet iyi bir sebep!⟦28⟧Anladım ...⟦29⟧ İyi bilgi bu.⟦30⟧ Teşekkürler.⟦31⟧⟦32⟧R⟦33⟧-Rica ederim!⟦34⟧(Bay Engarde'la Bayan Andrews,⟦35⟧ ikisi de şu an tutukevinde.)⟦36⟧⟦37⟧(Eminim hala bilmediğim bir şeyler var...)⟦38⟧⟦39⟧(İkisine de her şeyi
 anlattırmalıyım!)⟦40⟧
 @@ 193

@@ -152,7 +152,7 @@ Bu kadar basit mi?⟦13⟧...⟦14⟧Tabii ki bu kadar basit!⟦15⟧Nick!⟦16�
 Bu bataktan çıkmanın tek yolu...)⟦20⟧(⟦21⟧Altı ay önce ne olduğunu kanıtlamak!)⟦22⟧⟦23⟧
 @@ 48
 ⟦1⟧Altı ay önce bir olay
-yaşandı...⟦2⟧Ne olduğunu mahkemeye göstermeye hazırım!⟦3⟧...Salak!⟦4⟧Durun!⟦5⟧ Bunun bu davayla ilgisi var mı, emin misiniz!?⟦6⟧Var,⟦7⟧ Sayın Yargıç!⟦8⟧Her şey altı ay önce başladı!⟦9⟧⟦10⟧⟦11⟧⟦12⟧Sahi mi,⟦13⟧ Nick?⟦14⟧Ben...⟦15⟧ Şey...⟦16⟧ Öyle galiba.⟦17⟧Madem öyle,⟦18⟧ çabuk anlatın.⟦19⟧Notta bahsedilen şu "⟦20⟧kesin kanıt⟦21⟧" ne?⟦22⟧Ben de çok merak ediyorum!⟦23⟧(Cevap veremezsem yargıç blöf yaptığımı sanacak!)⟦24⟧⟦25⟧
+yaşandı...⟦2⟧Ne olduğunu mahkemeye göstermeye hazırım!⟦3⟧...Salak!⟦4⟧Durun!⟦5⟧ Bunun bu davayla ilgisi var mı, emin misiniz!?⟦6⟧Var,⟦7⟧ Sayın Yargıç!⟦8⟧Her şey altı ay önce başladı!⟦9⟧⟦10⟧⟦11⟧⟦12⟧Sahi mi,⟦13⟧ Nick?⟦14⟧Ben...⟦15⟧ Şey...⟦16⟧ Öyle sanırım.⟦17⟧Madem öyle,⟦18⟧ çabuk anlatın.⟦19⟧Notta bahsedilen şu "⟦20⟧kesin kanıt⟦21⟧" ne?⟦22⟧Ben de çok merak ediyorum!⟦23⟧(Cevap veremezsem yargıç blöf yaptığımı sanacak!)⟦24⟧⟦25⟧
 @@ 49
 ⟦1⟧Altı ay önceki olayın "⟦2⟧kesin kanıtı⟦3⟧" aslında...⟦4⟧
 @@ 50
@@ -233,7 +233,7 @@ Kanıt.⟦148⟧Max'in büstünü Sirk Müdürü'nün kafasına ben bıraktıysa
 Bir şey yapman lazım...!⟦171⟧(Bu⟦172⟧ son adım ... Bunu başarırsam davayı kazanırım!)⟦173⟧⟦174⟧⟦175⟧⟦176⟧
 ⟦177⟧
 @@ 60
-⟦1⟧(Acro'nun odasını aramaya değer belki ama...)⟦2⟧⟦3⟧N-Niye onun odasını aramıyorsun!?⟦4⟧⟦5⟧...Demek sonunda anladın.⟦6⟧⟦7⟧"Von Karma Mutlak Adaleti" ne demek, artık biliyorsun...⟦8⟧Galiba...⟦9⟧Senden de bu beklenirdi.⟦10⟧ Hiç açık vermezsin.⟦11⟧
+⟦1⟧(Acro'nun odasını aramaya değer belki ama...)⟦2⟧⟦3⟧N-Niye onun odasını aramıyorsun!?⟦4⟧⟦5⟧...Demek sonunda anladın.⟦6⟧⟦7⟧"Von Karma Mutlak Adaleti" ne demek, artık biliyorsun...⟦8⟧Sanırım...⟦9⟧Senden de bu beklenirdi.⟦10⟧ Hiç açık vermezsin.⟦11⟧
 @@ 61
 ⟦1⟧Savunma,⟦2⟧ tanık Ken Dingling'in odasının aranmasını istiyor!⟦3⟧⟦4⟧⟦5⟧⟦6⟧Hıh...⟦7⟧Yine ne var?⟦8⟧...Demek hala anlamadın.⟦9⟧⟦10⟧"Von Karma Mutlak Adaleti" ne demek, artık öğrenmeliydin...⟦11⟧Y⟦12⟧-Yani...?⟦13⟧
 @@ 62
@@ -346,7 +346,7 @@ Bir daha hiç gelmeyecekler!!⟦46⟧Şimdi ...⟦47⟧ Şimdi herkes dağılaca
 Bana bir şey söyleyin!⟦52⟧N-Ne bilmek istiyorsun,⟦53⟧ Regina?⟦54⟧⟦55⟧Acro en sonda bir şey söyledi...⟦56⟧...⟦57⟧ Henüz gidemezdim...⟦58⟧...Yani Acro...⟦59⟧benden intikam mı alacak!?⟦60⟧
 ⟦61⟧
 @@ 77
-⟦1⟧Öyle galiba...⟦2⟧⟦3⟧
+⟦1⟧Öyle herhalde...⟦2⟧⟦3⟧
 Ama elden ne gelir?⟦4⟧Ona çok kötü şeyler yaptın,⟦5⟧ Regina.⟦6⟧Uvvaaahh...⟦7⟧
 ⟦8⟧VAAAA⟦9⟧AAAAAAAAAHHHHHHH!!⟦10⟧H-Haklısın ...!⟦11⟧ Beni hiç affetmeyecek,⟦12⟧ değil mi!?⟦13⟧⟦14⟧⟦15⟧(Eyvah!⟦16⟧
 Regina'yı iyice yıktım galiba...)⟦17⟧Zavallı Regina...⟦18⟧

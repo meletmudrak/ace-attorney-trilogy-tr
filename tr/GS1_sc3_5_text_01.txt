@@ -123,7 +123,7 @@ ama bu doğru!⟦9⟧Ugh...⟦10⟧
 ⟦11⟧...almak zorundaydı...⟦12⟧(Alması şart mıydı...?⟦13⟧
 Katil mi?⟦14⟧ Bu ne demek?)⟦15⟧      ...fazla normal
       düşünüyorsun... deli gibi
-      düşün...⟦16⟧     ...mermi niye alındı diye düşünme...⟦17⟧      ...mermi niye alınmak ZORUNDAYDI diye düşün...⟦18⟧Bay Wright?⟦19⟧E-Evet,⟦20⟧ Sayın Yargıç!⟦21⟧⟦22⟧
+      düşün...⟦16⟧     ...mermi neden alındı diye düşünme...⟦17⟧      ...mermi neden alınmak ZORUNDAYDI diye düşün...⟦18⟧Bay Wright?⟦19⟧E-Evet,⟦20⟧ Sayın Yargıç!⟦21⟧⟦22⟧
 (Ne yaptığımı ben de bilmiyorum...)⟦23⟧⟦24⟧E-Ee,⟦25⟧ şey, katil mermiyi olay yerinden almaya niyetli değildi.⟦26⟧Ama... ii,⟦27⟧ katil o mermiyi
 almak ZORUNDAYDI.⟦28⟧"Zorundaydı" mı, Bay Wright?⟦29⟧
 Nasıl yani?⟦30⟧Şey, mesela...⟦31⟧(Mesela NE!?)⟦32⟧Şey, belki mermi, ii...⟦33⟧⟦34⟧
@@ -186,7 +186,7 @@ Savcı mı?⟦35⟧ Tam şuracada
 duran adam mı?⟦36⟧Bah.⟦37⟧Siz...⟦38⟧ itiraz etmiyor musunuz?⟦39⟧Hıh.⟦40⟧Gerek görmüyorum.⟦41⟧
 Bu saçma çıkışı itirazımla neden onurlandırayım?⟦42⟧Çünkü olaydan bir gün sonra
 birkaç aylığına tatile
-çıktınız!⟦43⟧Üstelik ⟦44⟧kusursuz sicil⟦45⟧ ile övünüyorsunuz!⟦46⟧Hiçbir sebep olmadan niye böyle uzun bir tatile çıkarsınız!?⟦47⟧Yani tatile, olaydaki "⟦48⟧yaramı⟦49⟧" iyileştirmek için mi çıkmışım?⟦50⟧Büyüleyici!⟦51⟧Kanıtlayın.⟦52⟧Ameliyat olmam gerekirdi,
+çıktınız!⟦43⟧Üstelik ⟦44⟧kusursuz sicil⟦45⟧ ile övünüyorsunuz!⟦46⟧Hiçbir sebep olmadan neden böyle uzun bir tatile çıkarsınız!?⟦47⟧Yani tatile, olaydaki "⟦48⟧yaramı⟦49⟧" iyileştirmek için mi çıkmışım?⟦50⟧Büyüleyici!⟦51⟧Kanıtlayın.⟦52⟧Ameliyat olmam gerekirdi,
 değil mi?⟦53⟧ Nerede bıçak altına
 yattım, Bay Wright!?⟦54⟧Beni ameliyat eden doktoru
 getirin!⟦55⟧ Tanıklık
@@ -376,7 +376,7 @@ bir güzel anı!⟦17⟧...⟦18⟧Demek sonunda bitti,
 Edgeworth.⟦19⟧...⟦20⟧Wright.⟦21⟧Evet?⟦22⟧...⟦23⟧Ben...⟦24⟧
 ⟦25⟧Bunu nasıl söyleyeceğimi
 bilemiyorum. Hmph~⟦26⟧Biliyorum!⟦27⟧ Biliyorum!⟦28⟧
-⟦29⟧"Teşekkür ederim" de.⟦30⟧Ben... ⟦31⟧Anlıyorum.⟦32⟧...⟦33⟧T-⟦34⟧teşekkür ederim, Wright. B-bir daha demem~⟦35⟧R-Rica ederim.⟦36⟧⟦37⟧Bundan daha iyisini
+⟦29⟧"Teşekkür ederim" de.⟦30⟧Ben... ⟦31⟧Anlıyorum.⟦32⟧...⟦33⟧T-⟦34⟧teşekkür ederim, Wright. B-bir daha demem~ B-bir daha demem~⟦35⟧R-Rica ederim.⟦36⟧⟦37⟧Bundan daha iyisini
 yapabilirdin bence!⟦38⟧Nngh...⟦39⟧ Ö-⟦40⟧özür dilerim...⟦41⟧
 Bu tür şeylerde iyi
 değilim. Hmph~⟦42⟧Öğrenecek çok şeyin var,

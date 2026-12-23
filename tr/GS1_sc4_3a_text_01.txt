@@ -4,11 +4,11 @@
 Bölge Mahkemesi
 2 Numaralı Sanık Bekleme Odası⟦3⟧...⟦4⟧Sizi durduran yok, değil mi, Bay Wright?⟦5⟧Ha?⟦6⟧ Nasıl yani?⟦7⟧Jake Marshall'ı çağırttınız.⟦8⟧Anlaşılan her şeyi çözmüşsünüz.⟦9⟧Şey...⟦10⟧⟦11⟧
 (Hiçbir şeyi çözmüş değilim...)⟦12⟧Lana...⟦13⟧Her şeyi bilen sensin!⟦14⟧Ema...⟦15⟧Sen her zaman her şeyi bilirsin!⟦16⟧⟦17⟧
-Niye bize söylemiyorsun!?⟦18⟧Bay Wright seni korumak için
+Neden bize söylemiyorsun!?⟦18⟧Bay Wright seni korumak için
 elinden geleni yapıyor!⟦19⟧Be.⟦20⟧.. ⟦21⟧Onun "korumasını" istediğimi
 hatırlamıyorum.⟦22⟧Nasıl bu kadar soğuk olabiliyorsun...⟦23⟧Bize güvenmiyor musun?⟦24⟧
 ⟦25⟧Güvenmiyor musun...⟦26⟧ ⟦27⟧bana?⟦28⟧...⟦29⟧Umarım ⟦30⟧bir şeyi bölmüyorumdur,
-dostlar.⟦31⟧...⟦32⟧...⟦33⟧Ah...⟦34⟧ ⟦35⟧Bölmüşüm galiba.⟦36⟧
+dostlar.⟦31⟧...⟦32⟧...⟦33⟧Ah...⟦34⟧ ⟦35⟧Bölmüşüm herhalde.⟦36⟧
 ⟦37⟧Sonra gelirim.⟦38⟧Dur! ⟦39⟧Dedektif Gumshoe!⟦40⟧
 ⟦41⟧Ne var?⟦42⟧Sende de ne yüz var, dostum! Görev başındaki bir dedektifi koşturup duruyorsun,⟦43⟧üstüne bir de beni buraya
 çağırıyorsun...⟦44⟧ Cenazelerde
@@ -25,7 +25,7 @@ getirttim.⟦95⟧Buyurun.⟦96⟧ Okumakta fayda olabilir.⟦97⟧Siz, bir baş
 ilgili hiçbir şeye bulaşmak
 istemezsin.⟦102⟧.⟦103⟧.⟦104⟧.⟦105⟧Ne?⟦106⟧ Eşyalarını getirdim,
 şimdi de beni görmezden mi
-geleceksin?⟦107⟧E-Ema!?⟦108⟧ Ama niye...⟦109⟧⟦110⟧Burada niye senin adın var?⟦111⟧Ne?⟦112⟧ Orada benim adım mı var!?⟦113⟧
+geleceksin?⟦107⟧E-Ema!?⟦108⟧ Ama neden...⟦109⟧⟦110⟧Burada neden senin adın var?⟦111⟧Ne?⟦112⟧ Orada benim adım mı var!?⟦113⟧
 ⟦114⟧Bilmiyorum⟦115⟧...⟦116⟧ ⟦117⟧Yoksa...⟦118⟧Hayır, olamaz...⟦119⟧⟦120⟧ Lana!⟦121⟧⟦122⟧
 Bu "⟦123⟧SL-9 Olayı⟦124⟧"...⟦125⟧
 Yani...⟦126⟧...⟦127⟧Polisin dosyaladığı

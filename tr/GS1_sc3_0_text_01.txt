@@ -2,7 +2,7 @@
 ⟦1⟧
 25 Aralık
 Emniyet Müdürlüğü
-Cinayet Masası⟦2⟧...⟦3⟧Dedektif Gumshoe hala o toplantıda galiba.⟦4⟧Hey!⟦5⟧Geldiğin için sağ ol, dostum⟦6⟧!⟦7⟧Dedektif Gumshoe!⟦8⟧Toplantıyı yeni bitirdik.⟦9⟧
+Cinayet Masası⟦2⟧...⟦3⟧Dedektif Gumshoe hala o toplantıda herhalde.⟦4⟧Hey!⟦5⟧Geldiğin için sağ ol, dostum⟦6⟧!⟦7⟧Dedektif Gumshoe!⟦8⟧Toplantıyı yeni bitirdik.⟦9⟧
 İyisiyle kötüsüyle...⟦10⟧(Kötü haberler alacağımızı
 hissediyorum...)⟦11⟧
 @@ 87
@@ -40,7 +40,7 @@ Kaydı'na eklendi.⟦5⟧Teşekkürler.⟦6⟧...⟦7⟧Nick?⟦8⟧Ha?⟦9⟧Ba
 bir yerde tanıştığım gibi
 bir his var içimde.⟦18⟧...⟦19⟧
 @@ 91
-⟦1⟧...⟦2⟧(Maya düşüncelere dalmış.)⟦3⟧Bir şey hatırladın mı?⟦4⟧...⟦5⟧(Hayır galiba.)⟦6⟧
+⟦1⟧...⟦2⟧(Maya düşüncelere dalmış.)⟦3⟧Bir şey hatırladın mı?⟦4⟧...⟦5⟧(Hayır sanırım.)⟦6⟧
 @@ 92
 ⟦1⟧Umarım işine yarar,
 dostum.⟦2⟧Sağ ol, Dedektif.⟦3⟧
@@ -62,7 +62,7 @@ Cinayet Masası⟦2⟧Neler⟦3⟧ oluyor ⟦4⟧burada!?⟦5⟧Iyk!⟦6⟧N-Ne 
 buraya geldi...⟦9⟧"Bay Wright'ın söylediklerini
 duyunca sizinle konuşmaya
 geldim" diyor!⟦10⟧Bu da ne böyle, dostum!?⟦11⟧(Lotta Hart...)⟦12⟧Niye etrafta başka tanıklar bulup duruyorsun!?⟦13⟧Bay Edgeworth'a idam cezası
-mı aldırmak istiyorsun, dostum!?⟦14⟧H-Hayır,⟦15⟧ hiç öyle değil...⟦16⟧Yani...⟦17⟧ kadın sahiden bir şey görmüş.⟦18⟧ Elimden bir şey gelmez.⟦19⟧Kanıt gizleyecek halim yok!⟦20⟧Şey...⟦21⟧Sen benim işimi beğenmiyor musun?⟦22⟧⟦23⟧Hayır efendim! ⟦24⟧
+mı aldırmak istiyorsun, dostum!?⟦14⟧H-Hayır,⟦15⟧ hiç öyle değil...⟦16⟧Yani...⟦17⟧ kadın gerçekten bir şey görmüş.⟦18⟧ Elimden bir şey gelmez.⟦19⟧Kanıt gizleyecek halim yok!⟦20⟧Şey...⟦21⟧Sen benim işimi beğenmiyor musun?⟦22⟧⟦23⟧Hayır efendim! ⟦24⟧
 @@ 96
 ⟦1⟧Peki...⟦2⟧ Bayan Hart ne dedi?⟦3⟧Bay Edgeworth'un tabancayı
 ateşlediğini gördüğünü söylüyor.⟦4⟧N⟦5⟧e⟦6⟧!?⟦7⟧Kanıtlamak için fotoğrafı
@@ -277,7 +277,7 @@ Buraya niye "Gourd Gölü" diyorlar?⟦6⟧A.⟦7⟧Eskiden burada kabak
 yetiştirirlermiş.⟦8⟧Vay!⟦9⟧ Yok artık!⟦10⟧Ben gölün yukarıdan bakınca
 kabağa benzediği için
 sanıyordum!⟦11⟧Bilirsin, kum saati
-gibi bir şekil? ⟦12⟧Göl sahiden kabak şeklinde.⟦13⟧ Ama tesadüf işte.⟦14⟧A.⟦15⟧
+gibi bir şekil? ⟦12⟧Göl gerçekten kabak şeklinde.⟦13⟧ Ama tesadüf işte.⟦14⟧A.⟦15⟧
 Tamam.⟦16⟧
 @@ 126
 ⟦1⟧Samurai Dog'lar aklımdan çıkmıyor...⟦2⟧Üstelik "Orijinal" Samurai Dogs.⟦3⟧Dostum, ürününe ilk "orijinal"
@@ -286,7 +286,7 @@ ekleyiversene?⟦5⟧Hey, iyi fikir!⟦6⟧(Ne yaptım ben...?)⟦7⟧
 @@ 127
 ⟦1⟧Pahalı görünen bir kamera
 göle bakıyor.⟦2⟧Yanında büyük bir mikrofon
-ve mavi bir plastik örtü var.⟦3⟧Hmm.⟦4⟧ Kameraya bir bilgisayar bağlı galiba.⟦5⟧
+ve mavi bir plastik örtü var.⟦3⟧Hmm.⟦4⟧ Kameraya bir bilgisayar bağlı herhalde.⟦5⟧
 @@ 128
 ⟦1⟧Tabelada "⟦2⟧Kamp Yapmak Yasak⟦3⟧"
 yazıyor.⟦4⟧Çadır kurmak için

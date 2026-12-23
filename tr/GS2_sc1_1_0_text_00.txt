@@ -118,7 +118,7 @@ Ne oldu?⟦53⟧
 @@ 42
 ⟦1⟧(Şu Von Karma!⟦2⟧ Kararı tek bu ifadeyle aldıracağını sanıyor!)⟦3⟧(Pekala, bir şekilde büyük bir çelişki bulup onu yakalayacağım!)⟦4⟧
 @@ 43
-⟦1⟧Bunu önceki ifadende niye söylemedin!?⟦2⟧Şey...⟦3⟧ Bugün biraz korkutucusun,⟦4⟧ biliyor musun,⟦5⟧ dostum?⟦6⟧Lütfen Bay Wright...⟦7⟧ Mahkememde böyle tavırlara gerek yok...⟦8⟧⟦9⟧⟦10⟧...⟦11⟧T-Tamam.⟦12⟧ Yeter ki bana öyle bakma...⟦13⟧⟦14⟧⟦15⟧
+⟦1⟧Bunu önceki ifadende neden söylemedin!?⟦2⟧Şey...⟦3⟧ Bugün biraz korkutucusun,⟦4⟧ biliyor musun,⟦5⟧ dostum?⟦6⟧Lütfen Bay Wright...⟦7⟧ Mahkememde böyle tavırlara gerek yok...⟦8⟧⟦9⟧⟦10⟧...⟦11⟧T-Tamam.⟦12⟧ Yeter ki bana öyle bakma...⟦13⟧⟦14⟧⟦15⟧
 @@ 44
 ⟦1⟧Maya'nın...⟦2⟧ kostümü mü?⟦3⟧Evet.⟦4⟧ Tutukladığımızda üstünde bu vardı.⟦5⟧(Maya...⟦6⟧ Bugün de üstünde ruh çağırma kostümü var...)⟦7⟧(Başka bir şey giymesi yasak mı...?)⟦8⟧
 @@ 46
@@ -126,7 +126,7 @@ Ne oldu?⟦53⟧
 Devam edelim.⟦15⟧Ah,⟦16⟧ evet,⟦17⟧ Bayan von Karma haklı...⟦18⟧(Of...⟦19⟧ Yargıç bile ondan yana artık!)⟦20⟧(Ama burada boyumdan büyük işe kalkışırsam ...⟦21⟧ Ne yapmalıyım!?)⟦22⟧⟦23⟧
 ⟦24⟧
 @@ 47
-⟦1⟧(Bayan von Karma birden niye itiraz etti?)⟦2⟧(Durup dururken böyle bir itiraz savurduysa bir sebebi vardır...)⟦3⟧(Bu kostümde bir şey var, eminim...!)⟦4⟧(Daha dikkatli bakmalıyım!)⟦5⟧Bay Wright.⟦6⟧Bayan von Karma'nın mantığı kusursuz.⟦7⟧ Orada açık bulamazsınız.⟦8⟧(Ah!⟦9⟧ Vaktim doldu galiba.⟦10⟧ Peki,⟦11⟧ şu kostüm...)⟦12⟧
+⟦1⟧(Bayan von Karma birden niye itiraz etti?)⟦2⟧(Durup dururken böyle bir itiraz savurduysa bir sebebi vardır...)⟦3⟧(Bu kostümde bir şey var, eminim...!)⟦4⟧(Daha dikkatli bakmalıyım!)⟦5⟧Bay Wright.⟦6⟧Bayan von Karma'nın mantığı kusursuz.⟦7⟧ Orada açık bulamazsınız.⟦8⟧(Ah!⟦9⟧ Vaktim doldu herhalde.⟦10⟧ Peki,⟦11⟧ şu kostüm...)⟦12⟧
 ⟦13⟧
 @@ 48
 ⟦1⟧(Üstüne gidip de bir şey bulamazsam felaket olur...)⟦2⟧⟦3⟧Haklısınız,⟦4⟧ Sayın Yargıç.⟦5⟧
@@ -219,10 +219,10 @@ göster bana!⟦16⟧
 @@ 71
 ⟦1⟧(Açıklamasında mutlaka bir aksaklık var!)⟦2⟧("Kız⟦3⟧ araya biraz mesafe koyup son darbeyi indirmeye davrandı.")⟦4⟧⟦5⟧("⟦6⟧Saldıracağı sırada da doktor ateş etti.")⟦7⟧⟦8⟧⟦9⟧(Bununla çelişen bir kanıt olmalı!)⟦10⟧
 @@ 72
-⟦1⟧Şuna bak!⟦2⟧Bunu bana niye gösteriyorsun,⟦3⟧ dostum?⟦4⟧Savcı von Karma'nın açıklamasıyla bu kanıt...⟦5⟧...çelişmiyor!⟦6⟧...Ha?⟦7⟧Haha,⟦8⟧ kafanı biraz daha çalıştırman lazım,⟦9⟧ dostum.⟦10⟧(Of...⟦11⟧ Herkesin önünde Gumshoe'dan ders yemek çok utanç verici...)⟦12⟧⟦13⟧⟦14⟧Hadi ama!⟦15⟧ Çalıştır şu kafanı!⟦16⟧
+⟦1⟧Şuna bak!⟦2⟧Bunu bana neden gösteriyorsun,⟦3⟧ dostum?⟦4⟧Savcı von Karma'nın açıklamasıyla bu kanıt...⟦5⟧...çelişmiyor!⟦6⟧...Ha?⟦7⟧Haha,⟦8⟧ kafanı biraz daha çalıştırman lazım,⟦9⟧ dostum.⟦10⟧(Of...⟦11⟧ Herkesin önünde Gumshoe'dan ders yemek çok utanç verici...)⟦12⟧⟦13⟧⟦14⟧Hadi ama!⟦15⟧ Çalıştır şu kafanı!⟦16⟧
 @@ 73
 ⟦1⟧Mantığını yıkan kanıt işte bu.⟦2⟧⟦3⟧O ne?⟦4⟧
-Bir paravan mı?⟦5⟧Lütfen bu paravandaki "⟦6⟧delik⟦7⟧"e dikkat edin.⟦8⟧Aaah!⟦9⟧Neden bahsettiğimi anladın galiba.⟦10⟧Kim?⟦11⟧ Nerede?⟦12⟧ Ne?⟦13⟧Bay Wright!⟦14⟧
+Bir paravan mı?⟦5⟧Lütfen bu paravandaki "⟦6⟧delik⟦7⟧"e dikkat edin.⟦8⟧Aaah!⟦9⟧Neden bahsettiğimi anladın herhalde.⟦10⟧Kim?⟦11⟧ Nerede?⟦12⟧ Ne?⟦13⟧Bay Wright!⟦14⟧
 Açıklamanızı⟦15⟧ lütfen!⟦16⟧(Bu ikisi sahiden bu kadar
 anlayışsız mı...?)⟦17⟧Kurşun önce sanığın
 kolundan,⟦18⟧ sonra paravandan geçti.⟦19⟧Yerden yaklaşık⟦20⟧ 20 santim⟦21⟧ yükseklikte...⟦22⟧ Bu da şu demek!⟦23⟧Atış yapıldığında,⟦24⟧
@@ -231,7 +231,7 @@ Maya...⟦25⟧ Yani,⟦26⟧ sanık,⟦27⟧saldırmaya hazırlanmıyordu,⟦28
 ⟦1⟧O sırada sanık şu bölgedeydi.⟦2⟧⟦3⟧
 @@ 75
 ⟦1⟧Burada!⟦2⟧Paravanın arkasında mı...?⟦3⟧Ah!⟦4⟧Kurbanla saldırgan boğuşuyordu,⟦5⟧ değil mi?⟦6⟧O zaman saldırgan ta orada ne yapıyordu!?⟦7⟧Şey...⟦8⟧Üstelik saldırgan paravanın arkasındaysa⟦9⟧⟦10⟧kurban nereye ateş edeceğini nereden bilecekti?⟦11⟧
-Bu imkansız!⟦12⟧...⟦13⟧Evet,⟦14⟧ galiba öyle...⟦15⟧Bay Wright!⟦16⟧(Off,⟦17⟧ fena çuvalladım...)⟦18⟧(Olan oldu.⟦19⟧ Şimdi Maya o an neredeydi,⟦20⟧ onu düşünmeliyim.)⟦21⟧
+Bu imkansız!⟦12⟧...⟦13⟧Evet,⟦14⟧ herhalde öyle...⟦15⟧Bay Wright!⟦16⟧(Off,⟦17⟧ fena çuvalladım...)⟦18⟧(Olan oldu.⟦19⟧ Şimdi Maya o an neredeydi,⟦20⟧ onu düşünmeliyim.)⟦21⟧
 @@ 76
 ⟦1⟧Şu civarda bir yerde!⟦2⟧...⟦3⟧?⟦4⟧(Aman.⟦5⟧ Yargıç'ın suratı sanki çok kötü bir ağız kokusu almış gibi buruştu...)⟦6⟧Şey...⟦7⟧ Yani⟦8⟧...⟦9⟧
 ⟦10⟧Yani,⟦11⟧ demek istediğim...⟦12⟧Dur!⟦13⟧ Bu sabah dişlerimi fırçalamayı unutmuşum ...⟦14⟧ Bir gidip ağzımı çalkalayayım.⟦15⟧⟦16⟧⟦17⟧Şey,⟦18⟧ tabii...⟦19⟧O arada siz de her şeyi bir daha düşünün,⟦20⟧ Bay Wright!⟦21⟧⟦22⟧(Ah,⟦23⟧ tabii ki...⟦24⟧

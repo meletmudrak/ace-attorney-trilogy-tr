@@ -224,7 +224,7 @@ heyecanlanmamayı öğrendim!⟦20⟧
 ⟦1⟧Bayan Skye acil durum
 telefonunu kullanmaya çalıştı...⟦2⟧ ama arızalıydı.⟦3⟧Bu olgunun önemi ne?⟦4⟧Hiç.⟦5⟧ Dolayısıyla Bayan Starr'ın
 bu konuda yalan söylemesi
-anlamsız olurdu!⟦6⟧Yalan söylemek anlamsız...⟦7⟧ Anlıyorum!⟦8⟧Ama diyelim tanık sahiden Bayan Skye'ın acil durum telefonunu kullandığını gördü.⟦9⟧Bu şu demek olur...⟦10⟧Bayan Starr cinayeti ⟦11⟧başka bir yerden⟦12⟧ gördü!⟦13⟧Başka bir yerden mi!?⟦14⟧İşte ⟦15⟧bu, duyduğum en anlamsız
+anlamsız olurdu!⟦6⟧Yalan söylemek anlamsız...⟦7⟧ Anlıyorum!⟦8⟧Ama diyelim tanık gerçekten Bayan Skye'ın acil durum telefonunu kullandığını gördü.⟦9⟧Bu şu demek olur...⟦10⟧Bayan Starr cinayeti ⟦11⟧başka bir yerden⟦12⟧ gördü!⟦13⟧Başka bir yerden mi!?⟦14⟧İşte ⟦15⟧bu, duyduğum en anlamsız
 yalan!⟦16⟧Yalanıma anlamsız demeden önce...⟦17⟧
 ⟦18⟧en ⟦19⟧azından anlatmama izin verin!⟦20⟧Zeki söz ustamız Bay Wright'a
 bir soru sorayım.⟦21⟧Tanık tam olarak neredeydi⟦22⟧
@@ -270,7 +270,7 @@ Siz bir zamanlar dedektiftiniz!⟦37⟧
 Bunu en iyi sizin bilmeniz gerekir!⟦38⟧Geri dönmeyeceğim.⟦39⟧Suçlular cezalandırılacak.⟦40⟧Adaletin yerini bulması için
 gerekeni yapacağım.⟦41⟧(Suçlular...⟦42⟧ Bayan Skye'dan mı
 bahsediyor...?)⟦43⟧Şey, Bay Wright?⟦44⟧ Bu size tuhaf
-gelmiyor mu?⟦45⟧Bayan Starr niye yalan söyledi?⟦46⟧⟦47⟧
+gelmiyor mu?⟦45⟧Bayan Starr neden yalan söyledi?⟦46⟧⟦47⟧
 Hiç mantıklı değil!⟦48⟧Ha?⟦49⟧Suçu güvenlik odasından
 gördüğünü söyleyebilirdi.⟦50⟧Hiçbir şeyi değiştirmezdi!⟦51⟧Aynen öyle!⟦52⟧Bu fotoğraf her şeyi anlatıyor!⟦53⟧
 ⟦54⟧Kurbanı bıçaklayan sanıktı!⟦55⟧Bu ⟦56⟧gerçek hala ⟦57⟧geçerli!⟦58⟧"Hala geçerli" mi?⟦59⟧
@@ -335,7 +335,7 @@ var mı...?)⟦70⟧
 @@ 41
 ⟦1⟧(Bu işe çatal-kaşığımı sokmadan
 önce daha fazla kanıt lazım
-galiba...)⟦2⟧Vay! Havyar!⟦3⟧
+herhalde...)⟦2⟧Vay! Havyar!⟦3⟧
 ⟦4⟧Ah...⟦5⟧ ⟦6⟧nasıl ⟦7⟧da ⟦8⟧gözlerimi
 karıncalandırıyor!⟦9⟧Bay ⟦10⟧Wright!⟦11⟧Havyarın ham gücüne karşı
 hiçbir kanıt kazanamaz!
@@ -430,7 +430,7 @@ geleceğin dalgası!⟦7⟧(Hmm...⟦8⟧ ⟦9⟧belki şu kanıtı
 ⟦10⟧biraz daha yakından
 "incelemeliyim"...)⟦11⟧
 @@ 49
-⟦1⟧O beş dakikayı niye sakladınız?⟦2⟧Diyelim ki, insanların sadece
+⟦1⟧O beş dakikayı neden sakladınız?⟦2⟧Diyelim ki, insanların sadece
 sonuca bakmasını istedim.⟦3⟧Sonuca... mı?⟦4⟧Kaç kez söylemem gerek?⟦5⟧Başsavcı'nın kurbanı bıçakladığını
 kendi gözlerimle gördüm!⟦6⟧Bununla kıyaslanınca...⟦7⟧
 ⟦8⟧Beş dakikalık bir "boşluk"
@@ -516,7 +516,7 @@ bize gösterin! ⟦13⟧
 @@ 56
 ⟦1⟧Bu kanıttaki
 sorun... ⟦2⟧burada!⟦3⟧Nerede?⟦4⟧Ii...⟦5⟧O parmağı al da kendi
-kafana doğrult, Bay Wright.⟦6⟧(Hmm...⟦7⟧ o değilmiş galiba.)⟦8⟧
+kafana doğrult, Bay Wright.⟦6⟧(Hmm...⟦7⟧ o değilmiş sanırım.)⟦8⟧
 @@ 57
 ⟦1⟧Bay Wright, ⟦2⟧bu konuda
 bilimsel olalım!⟦3⟧
@@ -653,7 +653,7 @@ Sizce de öyle değil mi?⟦4⟧Bay Wright, yaşça büyüğünüz
 olarak size bir öğüt
 vereyim...⟦5⟧Bir şeyi işaret ederken en
 azından gözlerinizi açık
-tutmayı unutmayın, olur mu?⟦6⟧Blöfünüzü kimse yutmadı diyor galiba,⟦7⟧ Bay Wright!⟦8⟧Gözlerinizi açın, Bay Wright!⟦9⟧
+tutmayı unutmayın, olur mu?⟦6⟧Blöfünüzü kimse yutmadı diyor herhalde,⟦7⟧ Bay Wright!⟦8⟧Gözlerinizi açın, Bay Wright!⟦9⟧
 Bilimsel düşünün!
 ⟦10⟧
 @@ 64
@@ -670,7 +670,7 @@ bez parçası nedir?⟦28⟧Hıh!⟦29⟧
 ⟦31⟧sarkıyorsa ne olmuş!⟦32⟧Bunun bu davayla ne ilgisi var?⟦33⟧⟦34⟧
 Hiç!⟦35⟧ Ama hiç!⟦36⟧Üzgünüm, Bayan Starr...⟦37⟧
 ⟦38⟧Ama o kadar kolay
-olmayacak!⟦39⟧Aslında bunun davada niye önemli olduğunu zaten kendiniz söylediniz...⟦40⟧İfadenizde bunu açıkça
+olmayacak!⟦39⟧Aslında bunun davada neden önemli olduğunu zaten kendiniz söylediniz...⟦40⟧İfadenizde bunu açıkça
 söylediniz!!!⟦41⟧N-⟦42⟧ne!?⟦43⟧
 @@ 65
 ⟦1⟧Bay Wright'ın aklından

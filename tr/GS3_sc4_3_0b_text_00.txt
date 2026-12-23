@@ -74,7 +74,7 @@ Dikkatli bak, iyi düşün!)⟦9⟧Laurice Deauxnim'in çizdiği bu resim...⟦1
 @@ 13
 ⟦1⟧Bu resim tek bir şeyi kanıtlıyor!⟦2⟧⟦3⟧
 ...Koca bir hiçi!⟦4⟧⟦5⟧...⟦6⟧Yıllardır yargıçlık yapıyorum...⟦7⟧Ama kanıtının çürük olduğunu bu kadar pişkince söyleyen avukat hiç görmedim!⟦8⟧Tuhaf ama içim açıldı doğrusu.⟦9⟧Devir değişiyor,⟦10⟧ Sayın Yargıç.⟦11⟧⟦12⟧
-...Hani derler ya,⟦13⟧ sen de epey ihtiyarladın,⟦14⟧ ihtiyar.⟦15⟧(...Benim ömrümden de bir şeyler gitti galiba.)⟦16⟧İzin ver de ihtiyarlamanı hızlandırayım,⟦17⟧ Trite!⟦18⟧⟦19⟧⟦20⟧⟦21⟧⟦22⟧
+...Hani derler ya,⟦13⟧ sen de epey ihtiyarladın,⟦14⟧ ihtiyar.⟦15⟧(...Benim ömrümden de bir şeyler gitti herhalde.)⟦16⟧İzin ver de ihtiyarlamanı hızlandırayım,⟦17⟧ Trite!⟦18⟧⟦19⟧⟦20⟧⟦21⟧⟦22⟧
 @@ 14
 ⟦1⟧Pekala!⟦2⟧⟦3⟧
 Tanık ifadesine devam etsin!⟦4⟧...Peki,⟦5⟧ Sayın Yargıç.⟦6⟧
@@ -99,8 +99,8 @@ Neyse,⟦12⟧ şimdi ne yapacağım...?)⟦13⟧
 ⟦14⟧
 @@ 20
 ⟦1⟧Her şeyi baştan düşünmeye
-karar verdim.⟦2⟧Akıllıca olur.⟦3⟧Niye avukat olduğunu mu?⟦4⟧
-Belki niye doğduğunu da bir düşünürsün!⟦5⟧Yok,⟦6⟧ yok!⟦7⟧ O kadar geriye gitmeyeceğim...⟦8⟧
+karar verdim.⟦2⟧Akıllıca olur.⟦3⟧Neden avukat olduğunu mu?⟦4⟧
+Belki neden doğduğunu da bir düşünürsün!⟦5⟧Yok,⟦6⟧ yok!⟦7⟧ O kadar geriye gitmeyeceğim...⟦8⟧
 @@ 21
 ⟦1⟧Sayın Yargıç!⟦2⟧ Lütfen
 bana bir şans daha verin!⟦3⟧(Fena sıkıştım...⟦4⟧⟦5⟧
@@ -127,7 +127,7 @@ gelmeyecek bir sevgiliyi
 bekliyordu.⟦61⟧Bekledi, bekledi,⟦62⟧ sonunda uzandı.⟦63⟧...Ama tam o sırada!⟦64⟧
 Gökten yıldırım düştü, köprüyü ateşe verdi!⟦65⟧Şimdi düşünün,⟦66⟧⟦67⟧ Laurice o sırada nasıl duruyordu?⟦68⟧⟦69⟧⟦70⟧Sırtüstü yatıyordu,⟦71⟧ manzara da aklında öyle kaldı.⟦72⟧...⟦73⟧⟦74⟧⟦75⟧ Sırtüstü yatıyordu⟦76⟧ demek...?⟦77⟧
 Ne ilgisi var, anlamadım...⟦78⟧Ama var,⟦79⟧ Sayın Yargıç.⟦80⟧Resimdeki teller işte bu yüzden aşağı ineceğine⟦81⟧ yukarı çıkıyor⟦82⟧...⟦83⟧Aaaa⟦84⟧aah!⟦85⟧Ah...⟦86⟧ Olamaz...!⟦87⟧Laurice Deauxnim olayı⟦88⟧ sırtüstü yatarken⟦89⟧,⟦90⟧ yüzü yukarı dönükken gördü.⟦91⟧Yani gördüğü manzara...⟦92⟧⟦93⟧...aslında⟦94⟧ baş aşağıydı⟦95⟧⟦96⟧!⟦97⟧O zaman...!⟦98⟧⟦99⟧
-Bu resim aslında...⟦100⟧Nihayet anladınız galiba,⟦101⟧ Sayın Yargıç.⟦102⟧Laurice Deauxnim'in resmine böyle bakılır!⟦103⟧Aslında böyle görünmesi lazım!⟦104⟧Kurbanın cesedi köprünün⟦105⟧ üstünde uçmuyordu⟦106⟧!⟦107⟧Aslında⟦108⟧ altında sallanıyordu⟦109⟧!⟦110⟧...Aynen öyle!⟦111⟧⟦112⟧
+Bu resim aslında...⟦100⟧Nihayet anladınız sanırım,⟦101⟧ Sayın Yargıç.⟦102⟧Laurice Deauxnim'in resmine böyle bakılır!⟦103⟧Aslında böyle görünmesi lazım!⟦104⟧Kurbanın cesedi köprünün⟦105⟧ üstünde uçmuyordu⟦106⟧!⟦107⟧Aslında⟦108⟧ altında sallanıyordu⟦109⟧!⟦110⟧...Aynen öyle!⟦111⟧⟦112⟧
 Tıpkı bir⟦113⟧⟦114⟧ sarkaç⟦115⟧ gibi!⟦116⟧Saç⟦117⟧maaa⟦118⟧aaa⟦119⟧lık!⟦120⟧Sessizlik!⟦121⟧ Sessizlik!⟦122⟧ Sessiz--⟦123⟧Neler söylüyorsunuz siz!⟦124⟧⟦125⟧
 Sarkaç mı!?⟦126⟧...Köprü cayır cayır
 yanıyordu.⟦127⟧ Karşıya
@@ -180,13 +180,13 @@ Belki de senin kazanma şansındı, çürüyordu?⟦9⟧(Böyle her şeyi birbir
 Bana öyle dik dik bakmayın lütfen.⟦17⟧ Tüylerim ürperiyor.⟦18⟧
 @@ 40
 ⟦1⟧Bu sadece siz olabilirsiniz...⟦2⟧
-⟦3⟧Rahibe Iris.⟦4⟧Ha...?⟦5⟧Aaaaah!⟦6⟧ Ama ben...⟦7⟧ Ben...⟦8⟧⟦9⟧⟦10⟧⟦11⟧...Niye bu kadar şaşırdınız, anlamıyorum.⟦12⟧Ceset Dusky Köprüsü'nden ancak kar motosikletiyle taşınabilir.⟦13⟧Ama Rahibe Bikini o beliyle bir cesedi asla kaldıramaz.⟦14⟧⟦15⟧...Bunu bir tek siz yapabilirdiniz.⟦16⟧Trite.⟦17⟧
+⟦3⟧Rahibe Iris.⟦4⟧Ha...?⟦5⟧Aaaaah!⟦6⟧ Ama ben...⟦7⟧ Ben...⟦8⟧⟦9⟧⟦10⟧⟦11⟧...Neden bu kadar şaşırdınız, anlamıyorum.⟦12⟧Ceset Dusky Köprüsü'nden ancak kar motosikletiyle taşınabilir.⟦13⟧Ama Rahibe Bikini o beliyle bir cesedi asla kaldıramaz.⟦14⟧⟦15⟧...Bunu bir tek siz yapabilirdiniz.⟦16⟧Trite.⟦17⟧
 Tanığın ifadesini hiç mi
 dinlemedin...?⟦18⟧Cinayet gecesi bu küçük tatlı şey...⟦19⟧⟦20⟧...ana kız kan banyosundan sonra İç Tapınak'ın bahçesini temizliyordu.⟦21⟧Unutmadım.⟦22⟧
 Ama siz unutmuş olmayın,⟦23⟧ Bay Godot?⟦24⟧Bu tanığı Hazakura Tapınağı'nda da gördüler...⟦25⟧...kurbanın cesedine
 saygısızlık ederken.⟦26⟧Hmm...⟦27⟧Tuhaf, çok tuhaf...⟦28⟧⟦29⟧
 Sanki...⟦30⟧...sanık o gece aynı anda⟦31⟧⟦32⟧ iki ayrı yerdeymiş⟦33⟧ gibi!⟦34⟧...Rahibe Iris.⟦35⟧
-Size bir şey sorayım...⟦36⟧İlk ifadenizde bunu niye söylemediniz?⟦37⟧⟦38⟧N-Neyi söylemedim?⟦39⟧⟦40⟧⟦41⟧Sarkacı⟦42⟧ tabii ki.⟦43⟧⟦44⟧Bir görgü tanığının çizdiği bu resimle...⟦45⟧⟦46⟧Cesedin yanmış köprüyle nasıl taşındığını gösterdim.⟦47⟧Yani bunun olduğu artık kesin,⟦48⟧ sizin de zaten bilmeniz gerekirdi.⟦49⟧H-Hayır...!⟦50⟧ Benim...⟦51⟧⟦52⟧
+Size bir şey sorayım...⟦36⟧İlk ifadenizde bunu neden söylemediniz?⟦37⟧⟦38⟧N-Neyi söylemedim?⟦39⟧⟦40⟧⟦41⟧Sarkacı⟦42⟧ tabii ki.⟦43⟧⟦44⟧Bir görgü tanığının çizdiği bu resimle...⟦45⟧⟦46⟧Cesedin yanmış köprüyle nasıl taşındığını gösterdim.⟦47⟧Yani bunun olduğu artık kesin,⟦48⟧ sizin de zaten bilmeniz gerekirdi.⟦49⟧H-Hayır...!⟦50⟧ Benim...⟦51⟧⟦52⟧
 Hiç haberim yoktu!⟦53⟧⟦54⟧S-Sarkaç falan bilmiyordum!⟦55⟧⟦56⟧⟦57⟧⟦58⟧Ama siz yardım etmeden ceset karşıya geçirilemezdi!⟦59⟧Yani bilmeniz gerekirdi!⟦60⟧Hatta bütün bunlardan habersiz olmanız imkansız...⟦61⟧⟦62⟧...tabii en baştan beri Iris değilseniz.⟦63⟧⟦64⟧Ne...!?⟦65⟧N-Nasıl böyle dersiniz,⟦66⟧ Bay Wright...?⟦67⟧⟦68⟧Ne...!?⟦69⟧
 ⟦70⟧Bu ne saçmalık böyle?⟦71⟧Sen...⟦72⟧ Sen bu tanık⟦73⟧ Hazakura Tapınağı'ndan Iris değil⟦74⟧ mi diyorsun...?⟦75⟧C-Ciddi misin,⟦76⟧ Trite...!?⟦77⟧⟦78⟧Yani...⟦79⟧ Demek istiyorsunuz ki...⟦80⟧⟦81⟧
 B-Bu kadın...⟦82⟧⟦83⟧(O gece cesedi Iris'ten başka kimse alamazdı!)⟦84⟧(Şimdi anladım...⟦85⟧ Bu duruşma boyunca niye⟦86⟧ midemin bulandığını⟦87⟧ anladım.)⟦88⟧(Dünden beri niye bambaşka birine döndüğünü de...)⟦89⟧(...cinayeti niye⟦90⟧ Maya'ya⟦91⟧ yıkmaya çalıştığını da...)
@@ -234,7 +234,7 @@ değiştirmiş⟦198⟧ olmalılar.)⟦199⟧Eee,⟦200⟧ Bay Wright?⟦201⟧I
 ⟦8⟧Yüzündeki o ifadeye
 bayılıyorum!⟦9⟧Belki o eski dağ kulübesine gidip inzivaya çekilmelisin?⟦10⟧Anlaşılan yer değiştirecek fırsatları olmamış.⟦11⟧(Hayır!⟦12⟧ Burada pes edersem bir daha aynaya bakamam...)⟦13⟧⟦14⟧(Biraz zorlama olsa da bir şey bulmam lazım!)⟦15⟧⟦16⟧
 @@ 45
-⟦1⟧...Sayın Yargıç!⟦2⟧Bir fırsatları olmuştu galiba.⟦3⟧Öyle mi?⟦4⟧ Açıklayın...⟦5⟧Dün birkaç dakika Iris'in nerede olduğunu⟦6⟧⟦7⟧⟦8⟧ kimse bilmiyordu⟦9⟧.⟦10⟧Bilmiyor muydu...?⟦11⟧⟦12⟧
+⟦1⟧...Sayın Yargıç!⟦2⟧Bir fırsatları olmuştu sanırım.⟦3⟧Öyle mi?⟦4⟧ Açıklayın...⟦5⟧Dün birkaç dakika Iris'in nerede olduğunu⟦6⟧⟦7⟧⟦8⟧ kimse bilmiyordu⟦9⟧.⟦10⟧Bilmiyor muydu...?⟦11⟧⟦12⟧
 Nasıl yani?⟦13⟧Demek istediğim...⟦14⟧Iris bir süre başında kimse olmadan serbestçe dolaşabildi.⟦15⟧⟦16⟧
 @@ 46
 ⟦1⟧Peki,⟦2⟧ kimdi o!?⟦3⟧Cinayet şüphelisini kim öyle serbest bırakır!?⟦4⟧(Özür dilerim...⟦5⟧ İsteyerek yapmadın, biliyorum...⟦6⟧ Senin suçun değildi...)⟦7⟧Iris'e serbestçe dolaşma fırsatını veren kişi...⟦8⟧
@@ -248,7 +248,7 @@ Hmm...⟦11⟧D⟦12⟧-Deprem!⟦13⟧Eyvah!⟦14⟧⟦15⟧
 ⟦21⟧Sıvıştı!⟦22⟧Hemen İç Tapınak'a
 gittik.⟦23⟧ Doğru,⟦24⟧ Iris zaten oradaydı.⟦25⟧Ancak...⟦26⟧...o sırada çoktan yer değiştirmişlerdi.⟦27⟧Eğitim Salonu'na vardığımda beni karşılayan⟦28⟧⟦29⟧ Dahlia Hawthorne'du⟦30⟧!⟦31⟧B-Bu kadarı yeter,⟦32⟧ Bay Wright!⟦33⟧⟦34⟧Bakın buraya!⟦35⟧Aklı başında hiçbir yargıç "ruh çağırma" diye bir şeyi ciddiye almaz...⟦36⟧...Sus.⟦37⟧Görüşmeyeli uzun zaman oldu...⟦38⟧
 ⟦39⟧Bay Yargıç.⟦40⟧...!⟦41⟧
-⟦42⟧B⟦43⟧-Bu ses...!⟦44⟧Bir daha sormam lazım galiba.⟦45⟧...⟦46⟧...Güzel bir hanımla tanışınca önce adını,⟦47⟧ mesleğini soracaksın.⟦48⟧Kurallarımdan biridir.⟦49⟧Dahlia Hawthorne.⟦50⟧⟦51⟧
+⟦42⟧B⟦43⟧-Bu ses...!⟦44⟧Bir daha sormam lazım sanırım.⟦45⟧...⟦46⟧...Güzel bir hanımla tanışınca önce adını,⟦47⟧ mesleğini soracaksın.⟦48⟧Kurallarımdan biridir.⟦49⟧Dahlia Hawthorne.⟦50⟧⟦51⟧
 Şu anki mesleğim mi?⟦52⟧⟦53⟧
 Temelli emekliyim.⟦54⟧...⟦55⟧Ha...!⟦56⟧Demek artık kimliğini saklamaya uğraşmayacaksın?⟦57⟧⟦58⟧...Niye uğraşayım?⟦59⟧
 Ben öldüm zaten.⟦60⟧⟦61⟧Bana ceza vermek için yapabileceğiniz hiçbir şey yok!⟦62⟧N-Ne oluyor burada...?⟦63⟧⟦64⟧(Dahlia Hawthorne...)⟦65⟧(Bir daha karşılaşacağımız hiç aklıma gelmezdi.⟦66⟧ Hele böyle...)⟦67⟧(Ama bu sefer bu işi bitireceğim!⟦68⟧ Onun için de,⟦69⟧⟦70⟧ kendim için de...)⟦71⟧⟦72⟧

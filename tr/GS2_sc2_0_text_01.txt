@@ -33,7 +33,7 @@ Kaydı'na eklendi.⟦17⟧Max'in simgeleri pelerin,⟦18⟧ silindir şapka ve b
 O surat doğuştan olmasın?⟦7⟧Yok ...⟦8⟧ Keşke biraz daha dinç olsam...⟦9⟧⟦10⟧...⟦11⟧Şu an sadece yorgunum.⟦12⟧⟦13⟧Eh,⟦14⟧ yapacak bir şey yok,⟦15⟧ yorgun kalmaya devam!⟦16⟧Haklısın!⟦17⟧(İyi ki hiç karışmadım...)⟦18⟧
 @@ 87
 ⟦1⟧Ruh medyumu olmak az şey değil...⟦2⟧Hem de bu yaşta!⟦3⟧
-Helal olsun!!⟦4⟧Aslında ruh çağırmaya biraz ara vermeyi düşünüyorum.⟦5⟧⟦6⟧Sahi mi?⟦7⟧Geçen seferki gibi bir şey daha yaşamak istemiyorum.⟦8⟧
+Helal olsun!!⟦4⟧Aslında ruh çağırmaya biraz ara vermeyi düşünüyorum.⟦5⟧⟦6⟧Gerçekten mi?⟦7⟧Geçen seferki gibi bir şey daha yaşamak istemiyorum.⟦8⟧
 @@ 88
 ⟦1⟧Bu sefer yandın,⟦2⟧ dostum!⟦3⟧Ah...⟦4⟧ Öyle mi?⟦5⟧Günde 1000 şaklatma çalışıyor,⟦6⟧ dostum.⟦7⟧Şaklatma mı?⟦8⟧
 Dur... Yoksa kırbacı mı...⟦9⟧Evet.⟦10⟧
@@ -66,7 +66,7 @@ YANIMA!⟦54⟧Grrrr⟦55⟧rrrrr...⟦56⟧(Hala buradayım...⟦57⟧
 Korkuttuk sizi, değil mi?⟦66⟧Regent çok tatlı bir kaplandır!⟦67⟧⟦68⟧
 Değil mi!?⟦69⟧...⟦70⟧...⟦71⟧Ne oldu?⟦72⟧
 İkinizin de sesi çıkmıyor.⟦73⟧"Ne oldu" mu!?⟦74⟧N-Nick...⟦75⟧ Az kalsın ölüyordu!!⟦76⟧⟦77⟧Yok canım!⟦78⟧ Bir yeri çizilmedi bile!⟦79⟧⟦80⟧Bu ufaklık insanı pek ısırmaz.⟦81⟧Hem kaç kişi vahşi bir kaplanla oynayabiliyor ki?⟦82⟧⟦83⟧⟦84⟧Düşünsene,⟦85⟧ aslında çok şanslısın!⟦86⟧Ha!?⟦87⟧Sen de öyle düşünüyorsun,⟦88⟧ değil mi?⟦89⟧...⟦90⟧
-Galiba...⟦91⟧N-N-N-Ne demek galiba!?⟦92⟧ Niye ona hak veriyorsun?⟦93⟧⟦94⟧⟦95⟧Yaşasın!!⟦96⟧
+Sanırım...⟦91⟧N-N-N-Ne demek herhalde!?⟦92⟧ Niye ona hak veriyorsun?⟦93⟧⟦94⟧⟦95⟧Yaşasın!!⟦96⟧
 Kostümün...⟦97⟧Ee?⟦98⟧Çok tatlı!⟦99⟧
 Ben de ondan giymek istiyorum!!⟦100⟧K-Kostümden mi?⟦101⟧ Benimkini mi diyorsun...?⟦102⟧⟦103⟧⟦104⟧Bir kere giysem olur,⟦105⟧ değil mi?⟦106⟧Şey...⟦107⟧
 Olur herhalde...⟦108⟧GERÇEKTEN Mİ!?⟦109⟧⟦110⟧
@@ -81,7 +81,7 @@ Ben de...⟦128⟧
 ⟦1⟧Regina...⟦2⟧
 Dün gece olanlar hakkında ne biliyorsun?⟦3⟧Cinayeti mi soruyorsun...?⟦4⟧Evet.⟦5⟧Babam öldürüldü.⟦6⟧Anladım...⟦7⟧⟦8⟧
 (Dur!⟦9⟧ Az önce ne dedi!?)⟦10⟧Yani...⟦11⟧ Sirk Müdürü
-senin...⟦12⟧Evet.⟦13⟧ Babamdı.⟦14⟧Çok üzüldüm, başın sağ olsun...⟦15⟧Sen niye üzülüyorsun ki?⟦16⟧Ha?⟦17⟧Neyse...⟦18⟧ Dün gece herkes
+senin...⟦12⟧Evet.⟦13⟧ Babamdı.⟦14⟧Çok üzüldüm, başın sağ olsun...⟦15⟧Sen neden üzülüyorsun ki?⟦16⟧Ha?⟦17⟧Neyse...⟦18⟧ Dün gece herkes
 burada çalışıyordu.⟦19⟧Baban da mı?⟦20⟧Evet.⟦21⟧ Herkes buradaydı.⟦22⟧
 Saat 22:00 gibi bitirdik.⟦23⟧Sonra herkes dağıldı.⟦24⟧ Burada bir tek ben kaldım.⟦25⟧⟦26⟧Neden öyle yaptın?⟦27⟧Regent'la oynuyordum.⟦28⟧(Regent mı...⟦29⟧ Demek o canavarla birlikteymiş...)⟦30⟧⟦31⟧O sırada polis geldi.⟦32⟧ Beni oraya götürdüklerinde babam ölmüştü.⟦33⟧⟦34⟧(Babası daha yeni öldürülmüş biri için fazla neşeli...)⟦35⟧⟦36⟧(Keşke bize babası⟦37⟧ hakkında biraz daha bir şey anlatsa...)⟦38⟧⟦39⟧
 @@ 93
@@ -136,7 +136,7 @@ Sen bir ruh medyumusun,
 değil mi?⟦3⟧Evet!⟦4⟧⟦5⟧
 Ama daha öğreniyorum.⟦6⟧Çok eğlencelidir herhalde!⟦7⟧Bence sen de bizimle sirkte çalış!⟦8⟧Ha?⟦9⟧⟦10⟧
 Medyum olarak mı?⟦11⟧Evet!⟦12⟧
-Herkes sana bayılır!⟦13⟧Sahi mi!?⟦14⟧⟦15⟧
+Herkes sana bayılır!⟦13⟧Cidden mi!?⟦14⟧⟦15⟧
 Bana bayılırlarmış!⟦16⟧(Bence kibarlıktan diyor.)⟦17⟧
 @@ 103
 ⟦1⟧Vay!⟦2⟧
@@ -219,11 +219,11 @@ Nick!⟦17⟧ İstiyorum!⟦18⟧Bense buradan gitmek istiyorum...⟦19⟧
 Max'in maaşı bu kağıtta yazıyor.⟦7⟧VAY CANIM!⟦8⟧N⟦9⟧-Ne var?⟦10⟧Bir sihirbazın...⟦11⟧ ...⟦12⟧⟦13⟧
 ...bu kadar kazandığını bilmiyordum!⟦14⟧(Neredeyse düşüp bayılacak...)⟦15⟧Ne kadar!?⟦16⟧
 Ne kadar!?⟦17⟧
-⟦18⟧O-O-O KADAR MI!?⟦19⟧İnanılmaz,⟦20⟧ değil mi?⟦21⟧Hem de nasıl.⟦22⟧(Max'in maaş pazarlığından kalma kağıt bu galiba...)⟦23⟧(Sirk Müdürü imzalayıp
+⟦18⟧O-O-O KADAR MI!?⟦19⟧İnanılmaz,⟦20⟧ değil mi?⟦21⟧Hem de nasıl.⟦22⟧(Max'in maaş pazarlığından kalma kağıt bu herhalde...)⟦23⟧(Sirk Müdürü imzalayıp
 tarih atmış...)⟦24⟧Ne oldu,⟦25⟧ Nick?⟦26⟧Max'e zam yapılmış...⟦27⟧Ama bu belge⟦28⟧ bir hafta önceye⟦29⟧ ait!⟦30⟧Sirk Müdürü'nün Evrakları
 Mahkeme Kaydı'na eklendi.⟦31⟧
 @@ 115
-⟦1⟧Burada ne çok afiş var, değil mi?⟦2⟧Sahiden öyle.⟦3⟧Bu kadar afişin içinde bir tanesi eksilse kimse anlamaz,⟦4⟧ değil mi?⟦5⟧Maya...⟦6⟧
+⟦1⟧Burada ne çok afiş var, değil mi?⟦2⟧Gerçekten öyle.⟦3⟧Bu kadar afişin içinde bir tanesi eksilse kimse anlamaz,⟦4⟧ değil mi?⟦5⟧Maya...⟦6⟧
 Bizim dürüst tarafta olmamız gerekiyor.⟦7⟧Ama...⟦8⟧ Ama...⟦9⟧ Bir tane aldığımı sen bile fark etmedin!⟦10⟧(Ahh ...⟦11⟧ Birini yürütmüş bile!)⟦12⟧⟦13⟧Hehe!⟦14⟧ Hehe!⟦15⟧Senden adam olmaz,⟦16⟧ biliyor musun?⟦17⟧Max G. Tanıtım Afişi
 Mahkeme Kaydı'na eklendi.⟦18⟧
 @@ 116
@@ -255,7 +255,7 @@ demişti.⟦13⟧Nick?⟦14⟧
 ⟦1⟧(Bu ne? ...⟦2⟧ Meyve suyu şişesi falan mı?)⟦3⟧Ahh...⟦4⟧
 Dikkat et Nick!⟦5⟧ Yerler kırık cam dolu!⟦6⟧Hmm...⟦7⟧ Yerin ortasında kırık bir şişe duruyor.⟦8⟧Bir anlamı var mıdır sence?⟦9⟧...⟦10⟧
 "Orada ilginç bir şey
-olmalı-Gotti."⟦11⟧Ha?⟦12⟧Geri dönüp onunla konuşmamız gerekecek galiba.⟦13⟧Onunla mı?⟦14⟧Kırık Şişe Mahkeme
+olmalı-Gotti."⟦11⟧Ha?⟦12⟧Geri dönüp onunla konuşmamız gerekecek herhalde.⟦13⟧Onunla mı?⟦14⟧Kırık Şişe Mahkeme
 Kaydı'na eklendi.⟦15⟧
 @@ 121
 ⟦1⟧
@@ -339,7 +339,7 @@ Sen kim oluyorsun da bana kukla diyorsun!?⟦79⟧⟦80⟧
 ⟦1⟧
 ⟦2⟧28 Aralık
 Lojman - 1. Kat
-Moe'nun Odası⟦3⟧Burası kimin odası acaba.⟦4⟧Kapıda "Moe" yazıyor.⟦5⟧İçeride değil galiba...⟦6⟧Vay...⟦7⟧
+Moe'nun Odası⟦3⟧Burası kimin odası acaba.⟦4⟧Kapıda "Moe" yazıyor.⟦5⟧İçeride değil sanırım...⟦6⟧Vay...⟦7⟧
 Burası darmadağın!⟦8⟧(Benim odam daha kötüdür herhalde...)⟦9⟧Neyse...⟦10⟧ Vazgeçtim.⟦11⟧⟦12⟧
 Sonra yine geliriz.⟦13⟧
 @@ 131

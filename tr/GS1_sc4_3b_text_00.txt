@@ -322,7 +322,7 @@ Anlaşılan tek-⟦38⟧Dur⟦39⟧ bakalım!⟦40⟧
 ⟦41⟧Üzgünüm, ahbap...⟦42⟧ ⟦43⟧ama yanlış
 adamı yakaladın.⟦44⟧...⟦45⟧Dolabım açıldıysa ne olmuş?⟦46⟧Bu, dolabı⟦47⟧ benim açtığım
 anlamına gelmez!⟦48⟧...⟦49⟧Katil bir şey saklayacaktı, bir dolap açıp içine koydu.⟦50⟧Benimkini seçmesi benim
-suçum değil!⟦51⟧...⟦52⟧...⟦53⟧Niye herkes bana aranan bir adammışım gibi bakıyor?⟦54⟧(Bu adam sadece aptalı
+suçum değil!⟦51⟧...⟦52⟧...⟦53⟧Neden herkes bana aranan bir adammışım gibi bakıyor?⟦54⟧(Bu adam sadece aptalı
 oynamıyor...)⟦55⟧(Bilmiyor!)⟦56⟧Şey, tadınızı kaçırmak
 istemem,⟦57⟧ama o dolabı açabilecek tek
 kişi sizsiniz.⟦58⟧Öyle mi?⟦59⟧
@@ -389,7 +389,7 @@ kartını göstermesini
 istedim, efendim!⟦23⟧Evet? ⟦24⟧Dedektif Goodman
 nasıl karşılık verdi?⟦25⟧Bana ⟦26⟧aniden ⟦27⟧bir ⟦28⟧bıçak
 ⟦29⟧çekti!⟦30⟧Memurun hikayesinde beni
-düşündüren bir şey vardı.⟦31⟧Adamın kimlik kartı olsaydı, niye göstermedi?⟦32⟧Evet, kanıt odasına girmek
+düşündüren bir şey vardı.⟦31⟧Adamın kimlik kartı olsaydı, neden göstermedi?⟦32⟧Evet, kanıt odasına girmek
 için ona ihtiyacı vardı,⟦33⟧ yani
 yanında olmalıydı.⟦34⟧Cevap basit.⟦35⟧
 ⟦36⟧Gösteremezdi.⟦37⟧!⟦38⟧Gördüğünüz gibi, ⟦39⟧Dedektif
@@ -522,7 +522,7 @@ değildi.)⟦16⟧(Bu kadar önemsemesinin
 nedeni ne?)⟦17⟧O gün son şansımdı.⟦18⟧
 ⟦19⟧İşte bu yüzden ben...⟦20⟧
 @@ 52
-⟦1⟧Niye Dedektif Goodman kılığına girdiniz?⟦2⟧Goodman kanıt naklini
+⟦1⟧Neden Dedektif Goodman kılığına girdiniz?⟦2⟧Goodman kanıt naklini
 yapıyormuş gibi
 göstermeseydim...⟦3⟧Kanıt çalmaktan tutuklanırdım,
 bu da beni hiçbir yere
@@ -600,7 +600,7 @@ istemediği bir şey.⟦11⟧Ne oldu?⟦12⟧Bilmiyorum.⟦13⟧ Bulmaya çalı�
 sorabilir miyim?⟦3⟧Sor bakalım, ahbap.⟦4⟧ Özgür
 bir ülke.⟦5⟧Yalnız unutma,⟦6⟧
 ⟦7⟧cevap verip vermemeye karar
-vermekte de özgürüm.⟦8⟧Bunu niye yaptınız?⟦9⟧Bir dedektifin kimliğini
+vermekte de özgürüm.⟦8⟧Bunu neden yaptınız?⟦9⟧Bir dedektifin kimliğini
 çalmak, bir polis memurunu
 yaralamak...⟦10⟧Bu ⟦11⟧hiç de ⟦12⟧küçük⟦13⟧ bir suç değil!⟦14⟧Üstelik siz de bir
 memursunuz.⟦15⟧Bunun ciddi sonuçları

@@ -13,9 +13,9 @@ O halde çapraz sorgunuza devam edin.⟦8⟧⟦9⟧
 ifadenin değiştirilmesini
 istiyor.⟦4⟧Pekala.⟦5⟧Tanık!⟦6⟧ İfadenizi son söylediklerinize göre değiştirin lütfen.⟦7⟧⟦8⟧
 @@ 82
-⟦1⟧Yani o gün başka bir sebebiniz yok muydu?⟦2⟧⟦3⟧Evet,⟦4⟧ n'olmuş?⟦5⟧O zaman giderken piyango biletini niye almadınız?⟦6⟧⟦7⟧Niye olacak lan!?⟦8⟧ Şuradaki dört göz yüzünden!⟦9⟧(Maggey yüzünden mi!?)⟦10⟧O yarım milyon dolarlık bileti git dört göze sor!⟦11⟧⟦12⟧⟦13⟧O bileti öyle istiyodu ki...
+⟦1⟧Yani o gün başka bir sebebiniz yok muydu?⟦2⟧⟦3⟧Evet,⟦4⟧ n'olmuş?⟦5⟧O zaman giderken piyango biletini neden almadınız?⟦6⟧⟦7⟧Neden olacak lan!?⟦8⟧ Şuradaki dört göz yüzünden!⟦9⟧(Maggey yüzünden mi!?)⟦10⟧O yarım milyon dolarlık bileti git dört göze sor!⟦11⟧⟦12⟧⟦13⟧O bileti öyle istiyodu ki...
 ⟦14⟧...Elg'in kahvesini zehirledi.⟦15⟧Tabii, tabii!⟦16⟧
-Son zamanlarda sözleriniz pek su götürüyor,⟦17⟧ Bay Tigre.⟦18⟧Unutma, Trite,⟦19⟧ bu tanık sahiden olay yerindeydi.⟦20⟧⟦21⟧Yaptığım bazı anlaşmalara kanun pek sıcak bakmıyo.⟦22⟧Aynasızlar gelince orda olamazdım,⟦23⟧ tüydüm.⟦24⟧A⟦25⟧-Anlıyorum...⟦26⟧Sayın Yargıç!⟦27⟧ Tanığın son sözleri iki fincan kahveye değer.⟦28⟧Eee,⟦29⟧ Bay Wright?⟦30⟧ İfade böyle kalsın mı,⟦31⟧ değiştirilsin mi?⟦32⟧
+Son zamanlarda sözleriniz pek su götürüyor,⟦17⟧ Bay Tigre.⟦18⟧Unutma, Trite,⟦19⟧ bu tanık gerçekten olay yerindeydi.⟦20⟧⟦21⟧Yaptığım bazı anlaşmalara kanun pek sıcak bakmıyo.⟦22⟧Aynasızlar gelince orda olamazdım,⟦23⟧ tüydüm.⟦24⟧A⟦25⟧-Anlıyorum...⟦26⟧Sayın Yargıç!⟦27⟧ Tanığın son sözleri iki fincan kahveye değer.⟦28⟧Eee,⟦29⟧ Bay Wright?⟦30⟧ İfade böyle kalsın mı,⟦31⟧ değiştirilsin mi?⟦32⟧
 ⟦33⟧
 @@ 83
 ⟦1⟧(İfade böyle kalırsa bir yere varamam...)⟦2⟧Sayın Yargıç,⟦3⟧ savunma
@@ -94,7 +94,7 @@ Anlat bakalım hepimize,⟦4⟧ Trite.⟦5⟧Bay Tigre sanığa tuzak kurmak iç
 ⟦1⟧Eee?⟦2⟧⟦3⟧
 Bunun ne ilgisi var,⟦4⟧ Trite?⟦5⟧Şey...⟦6⟧⟦7⟧
 Bu,⟦8⟧ şey...⟦9⟧ küçük bir girişti sadece...⟦10⟧Neye giriş?
-⟦11⟧Bütün bunlar savunmanın bir oyunuymuş demek ki.⟦12⟧Hayır!⟦13⟧ Durun!⟦14⟧Bay Tigre sahiden bir numara yaptı!⟦15⟧
+⟦11⟧Bütün bunlar savunmanın bir oyunuymuş demek ki.⟦12⟧Hayır!⟦13⟧ Durun!⟦14⟧Bay Tigre gerçekten bir numara yaptı!⟦15⟧
 Hem de kocaman!⟦16⟧
 @@ 96
 ⟦1⟧Yeter!⟦2⟧Duruşmayı daha fazla uzatmaya gerek görmüyorum.⟦3⟧Sanık hakkında karar vermek için ek süreye de gerek yok.⟦4⟧Bu dava son derece açık.⟦5⟧

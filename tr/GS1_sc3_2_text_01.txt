@@ -206,7 +206,7 @@ okul değiştirdi.)⟦11⟧(DL-6 yüzünden mi...?)⟦12⟧Nick!⟦13⟧
 olduğunu buldum!⟦15⟧A-Ah,⟦16⟧ sağ ol!⟦17⟧DL-6 Olayı'nda neyi merak ediyorsan söyle yeter!⟦18⟧Ben doğru dosyayı
 getireyim!⟦19⟧
 @@ 143
-⟦1⟧DL-6'da neler olduğunu artık genel hatlarıyla biliyorum galiba.⟦2⟧Ama bunun Edgeworth'u nasıl etkilediğini hala bilmiyorum...⟦3⟧Nick.⟦4⟧Bütün dosyayı mı
+⟦1⟧DL-6'da neler olduğunu artık genel hatlarıyla biliyorum sanırım.⟦2⟧Ama bunun Edgeworth'u nasıl etkilediğini hala bilmiyorum...⟦3⟧Nick.⟦4⟧Bütün dosyayı mı
 alacağız?⟦5⟧ Çok fazla!⟦6⟧ Hiçbirini dışarı çıkaramayız.⟦7⟧H-⟦8⟧haklısın.⟦9⟧Sadece işimize yarayacak
 olanları alsak nasıl olur...⟦10⟧DL-6 Dava Dosyası Mahkeme Kaydı'na eklendi.⟦11⟧Olur.⟦12⟧Burada bulacağımız bu kadar herhalde.⟦13⟧Geriye yalnızca yarınki
 duruşma kaldı...⟦14⟧Acaba "Baba" mahkemede
@@ -373,7 +373,7 @@ bir yer seçmiş.⟦5⟧
 ⟦1⟧Örtünün üstünde yiyecek ve
 birkaç dergi var.⟦2⟧Bu soğukta kamp yapmak her yiğidin harcı değil.⟦3⟧
 @@ 165
-⟦1⟧Acaba yanında niye bir kamp ocağı getirmiş?⟦2⟧Hemen yukarıda bir market
+⟦1⟧Acaba yanında neden bir kamp ocağı getirmiş?⟦2⟧Hemen yukarıda bir market
 var...⟦3⟧Herhalde doğa ruhuna
 girmek istemiş.⟦4⟧
 @@ 166
@@ -405,11 +405,11 @@ bulacağımı sanmıyorum.⟦3⟧
 @@ 171
 ⟦1⟧İskelede yüzen birkaç
 tekne var.⟦2⟧Cinayet bu iskeledeki
-bir teknede işlendi...⟦3⟧Anlaşılan polis o gece kullanılan asıl tekneyi alıp götürmüş.⟦4⟧İskelede bir tekne daha alacak yer var sahiden.⟦5⟧
+bir teknede işlendi...⟦3⟧Anlaşılan polis o gece kullanılan asıl tekneyi alıp götürmüş.⟦4⟧İskelede bir tekne daha alacak yer var gerçekten.⟦5⟧
 @@ 172
 ⟦1⟧İskelede yüzen birkaç
 tekne var.⟦2⟧Cinayet bu iskeledeki
-bir teknede işlendi...⟦3⟧Anlaşılan polis o gece kullanılan asıl tekneyi alıp götürmüş.⟦4⟧İskelede bir tekne daha alacak yer var sahiden.⟦5⟧
+bir teknede işlendi...⟦3⟧Anlaşılan polis o gece kullanılan asıl tekneyi alıp götürmüş.⟦4⟧İskelede bir tekne daha alacak yer var gerçekten.⟦5⟧
 @@ 174
 ⟦1⟧Bak Nick, masasının üstünde
 elektrikli battaniye var!⟦2⟧ Çok sıcak görünüyor!⟦3⟧Harika fikir, bunu bizim
@@ -451,7 +451,7 @@ balığı.⟦5⟧Tabii!⟦6⟧ Kendi arka bahçende balık tutmanın ne keyfi va
 da var.⟦2⟧Hıhı.⟦3⟧
 Çalışmıyor ama.⟦4⟧Sahi mi?⟦5⟧Çöplükten almıştım
 zaten.⟦6⟧ Çalışmaması
-gayet normal.⟦7⟧O zaman...⟦8⟧ niye tutuyorsun?⟦9⟧Bilmem.⟦10⟧ Orada
+gayet normal.⟦7⟧O zaman...⟦8⟧ neden tutuyorsun?⟦9⟧Bilmem.⟦10⟧ Orada
 güzel duruyor.⟦11⟧Yazın onun yerine
 mini buzdolabı koyuyorum.⟦12⟧Bozuk mini buzdolabı mı?⟦13⟧Tabii.⟦14⟧ Onu da çöplükten
 buldum.⟦15⟧Aklı başında hiç kimse
@@ -462,7 +462,7 @@ sağlam bir soğutucuyu
 da var.⟦2⟧Hıhı.⟦3⟧
 Çalışmıyor ama.⟦4⟧Sahi mi?⟦5⟧Çöplükten almıştım
 zaten.⟦6⟧ Çalışmaması
-gayet normal.⟦7⟧O zaman...⟦8⟧ niye tutuyorsun?⟦9⟧Bilmem.⟦10⟧ Orada
+gayet normal.⟦7⟧O zaman...⟦8⟧ neden tutuyorsun?⟦9⟧Bilmem.⟦10⟧ Orada
 güzel duruyor.⟦11⟧Yazın onun yerine
 mini buzdolabı koyuyorum.⟦12⟧Bozuk mini buzdolabı mı?⟦13⟧Tabii.⟦14⟧ Onu da çöplükten
 buldum.⟦15⟧Aklı başında hiç kimse

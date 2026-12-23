@@ -162,10 +162,10 @@ Tanıklar onlardı.⟦13⟧Sanığı orada,⟦14⟧ cesedin yanında donakalmı�
 @@ 23
 ⟦1⟧Demek yüzünü,⟦2⟧ hatta adını bile bilmiyordunuz.⟦3⟧⟦4⟧⟦5⟧Evet!⟦6⟧⟦7⟧
 Şey,⟦8⟧ hayır...⟦9⟧ Yani...⟦10⟧ Demek istiyorum ki...⟦11⟧⟦12⟧⟦13⟧⟦14⟧Hangisi?⟦15⟧ Onu tanıyor muydunuz,⟦16⟧ tanımıyor muydunuz?⟦17⟧*hapşu*⟦18⟧
-⟦19⟧*hapşu* *hapşu*⟦20⟧Bana bakın!⟦21⟧ Bütün gün hapşırıp sorudan kaçamazsınız!⟦22⟧⟦23⟧Ee...⟦24⟧ Şey...⟦25⟧ Adını biliyordum galiba.⟦26⟧⟦27⟧⟦28⟧⟦29⟧⟦30⟧(B-Bu yeni çıktı!⟦31⟧ Niye daha önce söylemedi...?)⟦32⟧⟦33⟧Ee...⟦34⟧ Eskiden Dollie'yle çıktığını duymuştum.⟦35⟧⟦36⟧Bu "Dollie" kimmiş?⟦37⟧Ah evet,⟦38⟧ Dollie dediği,⟦39⟧ sanığın sevgilisi Bayan Dahlia Hawthorne.⟦40⟧Ha,⟦41⟧ anlıyorum.⟦42⟧⟦43⟧
+⟦19⟧*hapşu* *hapşu*⟦20⟧Bana bakın!⟦21⟧ Bütün gün hapşırıp sorudan kaçamazsınız!⟦22⟧⟦23⟧Ee...⟦24⟧ Şey...⟦25⟧ Adını biliyordum sanırım.⟦26⟧⟦27⟧⟦28⟧⟦29⟧⟦30⟧(B-Bu yeni çıktı!⟦31⟧ Neden daha önce söylemedi...?)⟦32⟧⟦33⟧Ee...⟦34⟧ Eskiden Dollie'yle çıktığını duymuştum.⟦35⟧⟦36⟧Bu "Dollie" kimmiş?⟦37⟧Ah evet,⟦38⟧ Dollie dediği,⟦39⟧ sanığın sevgilisi Bayan Dahlia Hawthorne.⟦40⟧Ha,⟦41⟧ anlıyorum.⟦42⟧⟦43⟧
 Ah,⟦44⟧ gençlik aşkları...⟦45⟧ Ne buruk bir tattır...⟦46⟧⟦47⟧⟦48⟧Ama hakkında bildiğim bu kadar!⟦49⟧
 @@ 25
-⟦1⟧Bay Wright,⟦2⟧ ifadenizde şöyle dediniz:⟦3⟧"Adamı doğru düzgün tanımazdım bile..."⟦4⟧D-Doğru!⟦5⟧ Yani ben niye--⟦6⟧⟦7⟧Ama bu işte bir tuhaflık var.
+⟦1⟧Bay Wright,⟦2⟧ ifadenizde şöyle dediniz:⟦3⟧"Adamı doğru düzgün tanımazdım bile..."⟦4⟧D-Doğru!⟦5⟧ Yani ben neden--⟦6⟧⟦7⟧Ama bu işte bir tuhaflık var.
 ⟦8⟧Madem pek tanımıyordunuz...
 ⟦9⟧...kurbana niye "burnu havada İngiliz özentisi" dediniz!?⟦10⟧...⟦11⟧...⟦12⟧...⟦13⟧
 ⟦14⟧*hapşu*⟦15⟧Evet,⟦16⟧ Bay Wright!?⟦17⟧Ah!⟦18⟧ Hayır!⟦19⟧ Ben yapmadım!⟦20⟧
@@ -182,7 +182,7 @@ Burada bir⟦43⟧ çelişki⟦44⟧ var!⟦45⟧B⟦46⟧-Bay Grossberg!⟦47�
 ⟦56⟧Mahkeme Kaydı⟦57⟧'nı dikkatle
 incele!)⟦58⟧
 @@ 27
-⟦1⟧Bay Wright,⟦2⟧ ifadenizde şöyle dediniz:⟦3⟧"Adamı doğru düzgün tanımazdım bile..."⟦4⟧D-Doğru!⟦5⟧ Yani ben niye--⟦6⟧⟦7⟧⟦8⟧Ama bu işte bir tuhaflık var.
+⟦1⟧Bay Wright,⟦2⟧ ifadenizde şöyle dediniz:⟦3⟧"Adamı doğru düzgün tanımazdım bile..."⟦4⟧D-Doğru!⟦5⟧ Yani ben neden--⟦6⟧⟦7⟧⟦8⟧Ama bu işte bir tuhaflık var.
 ⟦9⟧Madem pek tanımıyordunuz...
 ⟦10⟧...kurbana niye "burnu havada İngiliz özentisi" dediniz!?⟦11⟧Iı,⟦12⟧ şey,⟦13⟧ aslında...⟦14⟧
 @@ 28
@@ -193,12 +193,12 @@ L-L-L- Lütfen affedin beni!⟦33⟧ Vaaa aaaa aaaa aaaah!!⟦34⟧⟦35⟧⟦36
 Müvekkilimizi ağlattın!⟦41⟧Ağlasın!⟦42⟧ Göğsündeki o "P" zaten "Phoenix"in P'si falan değil!⟦43⟧Bir de ona güvenmiştim!⟦44⟧
 Bay Wright'ın her yanı yalanmış!⟦45⟧Hi,⟦46⟧ hi,⟦47⟧ hi,⟦48⟧ hi.⟦49⟧⟦50⟧
 Etkileyici bir çapraz sorguydu.⟦51⟧...!⟦52⟧Sanığın yalanlarını benim yerime ortaya döktüğün için sağ ol.⟦53⟧Bu adamın olay yerine öyle "tesadüfen" rastlamadığı gayet açık!⟦54⟧⟦55⟧Ahhh...⟦56⟧(Eyvah...⟦57⟧
-Fazla mı ileri gittim?)⟦58⟧Bu arada,⟦59⟧ Bay Wright.⟦60⟧Epey üşütmüşsünüz galiba.⟦61⟧ İlaç aldınız mı?⟦62⟧Şey...⟦63⟧ Evet,⟦64⟧ aldım biraz ama...⟦65⟧⟦66⟧⟦67⟧Aldığınız ilaç şu reçetesiz satılan "Coldkiller X" miydi?⟦68⟧⟦69⟧⟦70⟧Evet,⟦71⟧ aynen o!⟦72⟧
+Fazla mı ileri gittim?)⟦58⟧Bu arada,⟦59⟧ Bay Wright.⟦60⟧Epey üşütmüşsünüz sanırım.⟦61⟧ İlaç aldınız mı?⟦62⟧Şey...⟦63⟧ Evet,⟦64⟧ aldım biraz ama...⟦65⟧⟦66⟧⟦67⟧Aldığınız ilaç şu reçetesiz satılan "Coldkiller X" miydi?⟦68⟧⟦69⟧⟦70⟧Evet,⟦71⟧ aynen o!⟦72⟧
 Nezleyi şıp diye keser!⟦73⟧
 ⟦74⟧Hey,⟦75⟧ bir saniye...
 ⟦76⟧Coldkiller X hayranı olduğumu nereden bildiniz...?⟦77⟧Hi,⟦78⟧ hi,⟦79⟧ hi,⟦80⟧ hi...⟦81⟧⟦82⟧
 O ilaç şu an yanınızda mı acaba?⟦83⟧Şey...⟦84⟧⟦85⟧
-Aslında galiba bir yerde kaybettim...⟦86⟧⟦87⟧(Kaybetmiş mi?⟦88⟧⟦89⟧
+Aslında herhalde bir yerde kaybettim...⟦86⟧⟦87⟧(Kaybetmiş mi?⟦88⟧⟦89⟧
 Bunun davayla ne ilgisi var ki...?)⟦90⟧Bay Wright...⟦91⟧Nezle ilacınızın şu an nerede olduğunu söyleyeyim mi?⟦92⟧⟦93⟧Ha...?⟦94⟧Sayın Yargıç!⟦95⟧ Size olay yerinden bir fotoğraf daha göstermek istiyorum!⟦96⟧B-Bu da ne!⟦97⟧ Kurbanın elindeki...⟦98⟧⟦99⟧⟦100⟧⟦101⟧O⟦102⟧ Coldkiller X⟦103⟧...!⟦104⟧E-Evet ama benim evimde bile bir şişe Coldkiller X var!⟦105⟧⟦106⟧⟦107⟧Kusura bakma ama o savunma sökmez.⟦108⟧⟦109⟧Bu Coldkiller X şişesinin kime ait olduğu belli.⟦110⟧Çünkü üstü Bay Wright'ın⟦111⟧ parmak izleriyle⟦112⟧ dolu!⟦113⟧N⟦114⟧-⟦115⟧Ne!?⟦116⟧Bay Swallow,⟦117⟧ Bay Wright'ın onu öldüreceğini sezince düşürdüğü ilaç şişesini almış olmalı...⟦118⟧⟦119⟧...ve avucunda saklamış.⟦120⟧Bunu yapmasının tek sebebi olabilir:⟦121⟧
 Katilinin Phoenix Wright olduğunu göstermek!⟦122⟧⟦123⟧⟦124⟧⟦125⟧⟦126⟧Sessizlik!⟦127⟧ Salonda sessizlik!⟦128⟧Sayın Yargıç!⟦129⟧⟦130⟧
 Bu fotoğrafla şişeyi kanıt olarak sunmak istiyorum!⟦131⟧Pekala.⟦132⟧⟦133⟧
@@ -258,15 +258,15 @@ Biraz daha ayrıntı mı istesem?)⟦22⟧
 Ders o saatte bitiyor.⟦5⟧Ama sürekli deney yaptıkları için pek fark etmiyor.⟦6⟧⟦7⟧Deney mi...?⟦8⟧Evet.⟦9⟧ Eczacılıkçılar hep laboratuvarda bir şeyler kaynatıyor.⟦10⟧(Eh,⟦11⟧ en azından saat konusunda haklı galiba.)⟦12⟧Tanık,⟦13⟧ ifadenize devam edin.⟦14⟧
 @@ 40
 ⟦1⟧Bize Eczacılık Bölümü'nü biraz daha anlatır mısınız?⟦2⟧Tabii.⟦3⟧ Gerçi ben de o kadar bilmiyorum.⟦4⟧⟦5⟧Az önceki ifadenizde ilginç bir şey söylediniz.⟦6⟧⟦7⟧Bölümde⟦8⟧ yüksek voltajla⟦9⟧ çalışan garip makineler olduğunu söylediniz.⟦10⟧Doğru.⟦11⟧
-Çok da tehlikeli duruyorlar.⟦12⟧Voltajları standart değil,⟦13⟧ o yüzden her yerde yüksek voltaj kabloları var.⟦14⟧"Yüksek voltaj kabloları"...⟦15⟧Evet,⟦16⟧ binanın dört bir yanında elektrik direkleri var.⟦17⟧Yüksek voltaj kabloları çatının üstünden geçiyor.⟦18⟧(Sonunda bir yere varıyoruz galiba...!)⟦19⟧⟦20⟧
+Çok da tehlikeli duruyorlar.⟦12⟧Voltajları standart değil,⟦13⟧ o yüzden her yerde yüksek voltaj kabloları var.⟦14⟧"Yüksek voltaj kabloları"...⟦15⟧Evet,⟦16⟧ binanın dört bir yanında elektrik direkleri var.⟦17⟧Yüksek voltaj kabloları çatının üstünden geçiyor.⟦18⟧(Sonunda bir yere varıyoruz sanırım...!)⟦19⟧⟦20⟧
 ⟦21⟧
 @@ 42
 ⟦1⟧Peki ne konuştunuz?⟦2⟧Şey...⟦3⟧ *hapşu* *öhö* Bir ara yine takılalım falan dedik işte.⟦4⟧⟦5⟧⟦6⟧("Bir ara yine takılalım" mı?⟦7⟧
 Keşke doğru olsa.)⟦8⟧
 @@ 43
 ⟦1⟧Yani geri döndüm diyorsunuz...⟦2⟧Şey,⟦3⟧ evet.⟦4⟧
-Cesedi o zaman buldum.⟦5⟧Evet ama en başta niye geri döndünüz?⟦6⟧ Ona kızgın değil miydiniz?⟦7⟧⟦8⟧Şey,⟦9⟧ d-doğru,⟦10⟧ kızgındım.⟦11⟧⟦12⟧...⟦13⟧O zaman niye,⟦14⟧ Bay Wright?⟦15⟧
-Niye geri döndünüz oraya?⟦16⟧...⟦17⟧Şey...⟦18⟧⟦19⟧
+Cesedi o zaman buldum.⟦5⟧Evet ama en başta neden geri döndünüz?⟦6⟧ Ona kızgın değil miydiniz?⟦7⟧⟦8⟧Şey,⟦9⟧ d-doğru,⟦10⟧ kızgındım.⟦11⟧⟦12⟧...⟦13⟧O zaman neden,⟦14⟧ Bay Wright?⟦15⟧
+Neden geri döndünüz oraya?⟦16⟧...⟦17⟧Şey...⟦18⟧⟦19⟧
 Belki barışırız diye düşündüm.⟦20⟧...⟦21⟧...⟦22⟧...⟦23⟧...⟦24⟧
 ⟦25⟧*hapşu* *hapşu*⟦26⟧(Salonun havasına bakılırsa...⟦27⟧ Buna inanan yok.)⟦28⟧⟦29⟧
 @@ 44

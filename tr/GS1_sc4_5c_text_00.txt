@@ -129,7 +129,7 @@ ama yine de başkaları için
 sormam gerekebilir...)⟦13⟧
 ⟦14⟧
 @@ 27
-⟦1⟧Ama niye öyle yaptınız!?⟦2⟧Aman Bay Wright.⟦3⟧ ⟦4⟧Siz
+⟦1⟧Ama neden öyle yaptınız!?⟦2⟧Aman Bay Wright.⟦3⟧ ⟦4⟧Siz
 bile çıkarabilirsiniz.⟦5⟧...⟦6⟧Pekala, bunu da tanığın ifadesine ekleyelim!⟦7⟧Bayan Skye'ın bıçağı
 uydurma sebebi!⟦8⟧
 @@ 28
@@ -224,7 +224,7 @@ temizlemek.⟦2⟧
 ⟦1⟧İfadesinde daha fazla
 çelişki⟦2⟧
 ⟦3⟧ortaya çıktı.⟦4⟧Ablanız amma direniyor.⟦5⟧Sizi çok önemsiyor olmalı.⟦6⟧Yine de bunu doğru yoldan
-yapmıyor...⟦7⟧...!⟦8⟧(Sonunda ifadesindeki çelişkileri çözdüm galiba.)⟦9⟧(Her şeyi tersine çevirecek
+yapmıyor...⟦7⟧...!⟦8⟧(Sonunda ifadesindeki çelişkileri çözdüm sanırım.)⟦9⟧(Her şeyi tersine çevirecek
 son bir⟦10⟧
 "olasılık" var!)⟦11⟧
 @@ 38
@@ -247,7 +247,7 @@ kaybederdiniz.⟦13⟧Acele etmiş olmalısınız.⟦14⟧Öyleydim.⟦15⟧Kims
 etmem gerektiğini biliyordum.⟦16⟧Bu epey şaşırtıcı...⟦17⟧
 @@ 40
 ⟦1⟧Bu hareketiniz ⟦2⟧gerçekte
-ne olduğunu ortaya koyuyor.⟦3⟧Nasıl yani?⟦4⟧Darke'ın Savcı Marshall'ı öldürdüğüne sahiden inansaydınız,⟦5⟧kanı silmezdiniz.⟦6⟧...⟦7⟧O durumda başka ⟦8⟧ne
+ne olduğunu ortaya koyuyor.⟦3⟧Nasıl yani?⟦4⟧Darke'ın Savcı Marshall'ı öldürdüğüne gerçekten inansaydınız,⟦5⟧kanı silmezdiniz.⟦6⟧...⟦7⟧O durumda başka ⟦8⟧ne
 yapabilirdim ki?⟦9⟧Lana...⟦10⟧Sadece birkaç anım vardı.⟦11⟧Parçaları toplamaktan başka
 bir şey yapmaya vaktim
 yoktu.⟦12⟧
@@ -291,7 +291,7 @@ vardığında, ⟦45⟧çömlek zaten
 kırıktı.⟦46⟧Ah, o⟦47⟧...⟦48⟧Kırık bir çömleğe ⟦49⟧isim yazılmış
 olması imkansız.⟦50⟧Başka ⟦51⟧bir kişi ⟦52⟧tanıktan⟦53⟧ önce
 ⟦54⟧olay yerini ⟦55⟧keşfetmiş!⟦56⟧Umarım bu "kişi"nin Müdür Gant olduğunu ima etmiyorsunuz.⟦57⟧⟦58⟧
-O sırada, aşağıda⟦59⟧Darke'ı arıyordu.⟦60⟧ Ayrıca ilk o oradaysa bile,⟦61⟧ çömleği neden kırsın?⟦62⟧⟦63⟧Asıl soru şu: Eğer oraya ilk vardıysa, bunu niye iki yıl boyunca sakladı!?⟦64⟧.⟦65⟧.⟦66⟧.⟦67⟧Peki,⟦68⟧ Sayın⟦69⟧ Yargıç?⟦70⟧
+O sırada, aşağıda⟦59⟧Darke'ı arıyordu.⟦60⟧ Ayrıca ilk o oradaysa bile,⟦61⟧ çömleği neden kırsın?⟦62⟧⟦63⟧Asıl soru şu: Eğer oraya ilk vardıysa, bunu neden iki yıl boyunca sakladı!?⟦64⟧.⟦65⟧.⟦66⟧.⟦67⟧Peki,⟦68⟧ Sayın⟦69⟧ Yargıç?⟦70⟧
 Bize ⟦71⟧bunu ⟦72⟧cevaplar⟦73⟧ mısınız!?⟦74⟧N⟦75⟧n⟦76⟧n⟦77⟧n⟦78⟧n...⟦79⟧
 N⟦80⟧NN⟦81⟧NG⟦82⟧HA⟦83⟧AAAAAA!⟦84⟧N⟦85⟧o⟦86⟧o⟦87⟧o⟦88⟧o⟦89⟧o⟦90⟧o⟦91⟧o⟦92⟧o⟦93⟧o⟦94⟧o⟦95⟧o⟦96⟧o!⟦97⟧Dur bir dakika, ⟦98⟧burada yargılanan
 ben değilim!⟦99⟧Damon Gant olay yerine
@@ -404,7 +404,7 @@ kimin öldürdüğünü gösteren
 kanıt!⟦10⟧
 @@ 51
 ⟦1⟧(Hayır...⟦2⟧ Yapamam!
-Onu henüz gösteremem!)⟦3⟧Niye olmasın?⟦4⟧
+Onu henüz gösteremem!)⟦3⟧Neden olmasın?⟦4⟧
 Hangi kanıtı göstereceğinizi biliyorsunuz!⟦5⟧Bay Wright.⟦6⟧Emin değilseniz, ⟦7⟧iyice bir daha
 düşünün...⟦8⟧O kanıtı ⟦9⟧lehinize nasıl
 kullanabilirsiniz?⟦10⟧
@@ -430,7 +430,7 @@ kanıtım yok.⟦3⟧Ne!?⟦4⟧
 ⟦5⟧Yal⟦6⟧an!⟦7⟧Şef Gant?⟦8⟧Sen... ⟦9⟧kasamı açtın!
 ⟦10⟧İçindekini ⟦11⟧aldığını
 biliyorum!⟦12⟧O ⟦13⟧kesin ⟦14⟧kanıtı!⟦15⟧Neden bahsettiğinizi
-bilmiyorum.⟦16⟧Bay Wright!⟦17⟧ Niye onlara göstermiyorsunuz?⟦18⟧Onu beraber ⟦19⟧bulduk!⟦20⟧Ha, anladım.⟦21⟧ Çünkü ⟦22⟧gerçeği
+bilmiyorum.⟦16⟧Bay Wright!⟦17⟧ Neden onlara göstermiyorsunuz?⟦18⟧Onu beraber ⟦19⟧bulduk!⟦20⟧Ha, anladım.⟦21⟧ Çünkü ⟦22⟧gerçeği
 biliyorsun, değil mi?⟦23⟧Kimin parmak izlerinin
 üzerinde olduğunu biliyorsun. ⟦24⟧Bu yüzden
 sunmuyorsun!⟦25⟧Neden bahsediyorsunuz,⟦26⟧ Müdür Gant!?⟦27⟧Anlayamadın mı? ⟦28⟧Şu fotoğrafa

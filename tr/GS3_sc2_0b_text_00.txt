@@ -6,7 +6,7 @@ Tres Bien⟦2⟧Vay!⟦3⟧⟦4⟧
 Belki de burada kimse yoktur.⟦18⟧Saçmalama,⟦19⟧ Maya.⟦20⟧
 Burası restoran,⟦21⟧ üstelik açık.⟦22⟧MERHABAAA!⟦23⟧
 KİMSE YOK MU?⟦24⟧...⟦25⟧İnanmıyorum!⟦26⟧
-Sahiden kimse yok!⟦27⟧Harika!⟦28⟧
+Gerçekten kimse yok!⟦27⟧Harika!⟦28⟧
 Dalalım içeri!⟦29⟧Kimse yoksa ne istersek alırız!⟦30⟧⟦31⟧(Evet,⟦32⟧ alırız herhalde...)⟦33⟧
 @@ 97
 ⟦1⟧
@@ -23,7 +23,7 @@ Yorgunsunuz,⟦52⟧ non?⟦53⟧Size,⟦54⟧ mösyö,⟦55⟧ şunu
 Oui,⟦60⟧ oui!⟦61⟧La naneyle la adaçayı da koyayım, kokusu exceptionnel olsun!⟦62⟧Bu canlandırıcı karışım içinizdeki o leziz güzelliği ortaya çıkaracak,⟦63⟧ mösyö!⟦64⟧⟦65⟧G-Güzelliğim mi!?⟦66⟧⟦67⟧⟦68⟧Alors.⟦69⟧ Buyurun oturun,⟦70⟧ size la günün menüsünü getireyim!⟦71⟧Şey,⟦72⟧ biz yemeğe gelmedik.⟦73⟧ Avukatız biz.⟦74⟧Mais bien sur!⟦75⟧ Onu biliyorum,⟦76⟧⟦77⟧ mösyö.⟦78⟧⟦79⟧Siz la Phoenix Wright'sınız,⟦80⟧
 non?⟦81⟧Şey,⟦82⟧ evet...⟦83⟧
 Beni tanıyor musunuz?⟦84⟧Mais,⟦85⟧ oui oui!⟦86⟧ Benimle flört eden adamı asla unutmam!⟦87⟧⟦88⟧
-Hele mahkemede!⟦89⟧(Esrarengiz Xin Eohp'umuz onu da çapraz sorguya çekmiş galiba...)⟦90⟧Bu davayla ilgili herkes "beni" tanıyor anlaşılan.⟦91⟧Xin Eohp insanlarda nasıl bir izlenim bırakmış,⟦92⟧ merak etmiyor musun?⟦93⟧Kendimi bir daha tanıtayım.⟦94⟧ Ben Jean Armstrong.⟦95⟧ Enchante!⟦96⟧
+Hele mahkemede!⟦89⟧(Esrarengiz Xin Eohp'umuz onu da çapraz sorguya çekmiş herhalde...)⟦90⟧Bu davayla ilgili herkes "beni" tanıyor anlaşılan.⟦91⟧Xin Eohp insanlarda nasıl bir izlenim bırakmış,⟦92⟧ merak etmiyor musun?⟦93⟧Kendimi bir daha tanıtayım.⟦94⟧ Ben Jean Armstrong.⟦95⟧ Enchante!⟦96⟧
 @@ 98
 ⟦1⟧Şey,⟦2⟧ Bay Armstrong...⟦3⟧Size bir şey daha sorabilir miyim?⟦4⟧Kurbanın oturduğu masa...⟦5⟧O masada başka biri de var mıydı?
 ⟦6⟧...⟦7⟧Onu gidip kendisine sormanız lazım.⟦8⟧Ha?⟦9⟧ "Ona" mı?⟦10⟧La ihtiyar bütün gün la parkta oturur.⟦11⟧La p-park mı?⟦12⟧ Ha,⟦13⟧ park!⟦14⟧ Hangi park?⟦15⟧⟦16⟧⟦17⟧La restoranın arkasındaki.⟦18⟧
@@ -42,7 +42,7 @@ Kaydı'na eklendi.⟦42⟧(Cinayet gününden bir gazete...⟦43⟧ Kesin bir ip
 @@ 101
 ⟦1⟧Dergilik moda dergileriyle dolu.⟦2⟧ Hepsi de Fransızca.⟦3⟧Sen de arada biraz daha "şık" bir şeyler giysene,⟦4⟧ Maya.⟦5⟧⟦6⟧Evet.⟦7⟧ O Paris elbiseleri bana çok yakışır,⟦8⟧ değil mi?⟦9⟧(O spor gazetesini bu dergiliğin arkasında bulmuştuk...)⟦10⟧(Onunla ilgili ne varsa öğrenmem lazım...)⟦11⟧
 @@ 102
-⟦1⟧Dergilik moda dergileriyle dolu.⟦2⟧ Hepsi de Fransızca.⟦3⟧Bay Armstrong gazete almıyor galiba.⟦4⟧Buranın havasına pek uymazdı zaten,⟦5⟧ değil mi?⟦6⟧⟦7⟧Sen de şu dergilerdeki gibi "şık" şeyler giysene,⟦8⟧ Maya.⟦9⟧Evet.⟦10⟧ O Paris elbiseleri bana çok yakışır,⟦11⟧ değil mi?⟦12⟧(O spor gazetesini bu dergiliğin arkasında bulmuştuk...)⟦13⟧(Onunla ilgili ne varsa öğrenmem lazım...)⟦14⟧
+⟦1⟧Dergilik moda dergileriyle dolu.⟦2⟧ Hepsi de Fransızca.⟦3⟧Bay Armstrong gazete almıyor herhalde.⟦4⟧Buranın havasına pek uymazdı zaten,⟦5⟧ değil mi?⟦6⟧⟦7⟧Sen de şu dergilerdeki gibi "şık" şeyler giysene,⟦8⟧ Maya.⟦9⟧Evet.⟦10⟧ O Paris elbiseleri bana çok yakışır,⟦11⟧ değil mi?⟦12⟧(O spor gazetesini bu dergiliğin arkasında bulmuştuk...)⟦13⟧(Onunla ilgili ne varsa öğrenmem lazım...)⟦14⟧
 @@ 103
 ⟦1⟧Restoranın girişi.⟦2⟧Kapıda Fransızca bir tabela asılı.⟦3⟧"Açık" ya da "Kapalı" yazıyordur herhalde.⟦4⟧⟦5⟧İkisinden biri olmalı,⟦6⟧
 ama Fransızcaya Fransız kaldığımdan bilemiyorum. (İng. jack: hiçbir şey)⟦7⟧
@@ -58,9 +58,9 @@ yalama,⟦6⟧ tamam mı,⟦7⟧ Maya?⟦8⟧Niye yalayayım?⟦9⟧
 Kedi miyim ben!⟦10⟧⟦11⟧(Niye gözümün önüne geliyor o zaman?)⟦12⟧
 @@ 107
 ⟦1⟧Bu masa güzel kurulmuş.⟦2⟧
-Tek eksiği müşteri.⟦3⟧Bu ne çiçeği sence,⟦4⟧ Nick?⟦5⟧Bakalım...⟦6⟧Şey,⟦7⟧ laleye benzemiyor,⟦8⟧ ayçiçeği de değil galiba...⟦9⟧⟦10⟧Hadi ya.⟦11⟧ Onu ben de söylerdim.⟦12⟧Benim bildiğim çiçekler bu kadar.⟦13⟧ Avukatım ben yahu,⟦14⟧ botanikçi değil!⟦15⟧⟦16⟧⟦17⟧
+Tek eksiği müşteri.⟦3⟧Bu ne çiçeği sence,⟦4⟧ Nick?⟦5⟧Bakalım...⟦6⟧Şey,⟦7⟧ laleye benzemiyor,⟦8⟧ ayçiçeği de değil herhalde...⟦9⟧⟦10⟧Hadi ya.⟦11⟧ Onu ben de söylerdim.⟦12⟧Benim bildiğim çiçekler bu kadar.⟦13⟧ Avukatım ben yahu,⟦14⟧ botanikçi değil!⟦15⟧⟦16⟧⟦17⟧
 @@ 108
-⟦1⟧Vay!⟦2⟧ Dışarısı bembeyaz, masal gibi.⟦3⟧Sahi mi!?⟦4⟧
+⟦1⟧Vay!⟦2⟧ Dışarısı bembeyaz, masal gibi.⟦3⟧Cidden mi!?⟦4⟧
 Süper!⟦5⟧ Kara bayılırım!⟦6⟧⟦7⟧
 Bakayım!⟦8⟧Ha?⟦9⟧ Beyaz falan değil.⟦10⟧
 Kar bile yağmıyor.⟦11⟧Kandırdım!⟦12⟧
@@ -82,7 +82,7 @@ aromaterapistim.⟦39⟧Arama terapisti mi?⟦40⟧La aromaterapi uzmanı.⟦41�
 La narin çiçek kokularıyla la ruhu yatıştırma sanatı.⟦43⟧(Narin mi?⟦44⟧ Az önceki şişenin kokusu hiç de öyle değildi...)⟦45⟧
 @@ 111
 ⟦1⟧Olay hakkında bildiklerinizi anlatır mısınız?⟦2⟧⟦3⟧Bien.⟦4⟧
-Hatırlamak beni üzüyor ama çok iyi hatırlıyorum.⟦5⟧⟦6⟧Üstünden bir aydan fazla geçti.⟦7⟧(Evet,⟦8⟧ Maggey ceza alalı bir ay oldu galiba...)⟦9⟧Eh.⟦10⟧ Geçen ayın üçüydü.⟦11⟧
+Hatırlamak beni üzüyor ama çok iyi hatırlıyorum.⟦5⟧⟦6⟧Üstünden bir aydan fazla geçti.⟦7⟧(Evet,⟦8⟧ Maggey ceza alalı bir ay oldu sanırım...)⟦9⟧Eh.⟦10⟧ Geçen ayın üçüydü.⟦11⟧
 Öğlen biri biraz geçiyordu.⟦12⟧Kahve içmeye gelen bir adam birden fenalaştı.⟦13⟧Kahvesindeki zehirden mi?⟦14⟧Bildiğim la gerçek bu.⟦15⟧
 Kahvesini götüren de Maggey'ydi.⟦16⟧Ben la mutfaktaydım.⟦17⟧⟦18⟧
 Birinin yığıldığını duydum.⟦19⟧Ne oldu diye çıktığımda çoktan sandalyesine yığılmıştı.⟦20⟧⟦21⟧Ölmüş müydü?⟦22⟧Mon dieu!⟦23⟧ Oui!⟦24⟧ Ölmüştü!⟦25⟧
@@ -125,7 +125,7 @@ Ah, oui,⟦11⟧ oui!⟦12⟧ Çok yakışıklıydınız.⟦13⟧⟦14⟧⟦15�
 ⟦1⟧Ooh la la!⟦2⟧ Ne güzel gülüşün var,⟦3⟧ benim petite lalem!⟦4⟧⟦5⟧⟦6⟧Kimin,⟦7⟧ benim mi?⟦8⟧Oui.⟦9⟧ La gülüş biz kızlar için en önemli şey,⟦10⟧ n'est-ce pas?⟦11⟧Şey...⟦12⟧ Tabii!⟦13⟧İş istersen burası senin,⟦14⟧ kıymetlim!⟦15⟧⟦16⟧
 @@ 119
 ⟦1⟧Matmazel Maya!⟦2⟧ Restoranımı
-nasıl buluyorsun?⟦3⟧Artık alıştım sayılır...⟦4⟧Ama galiba benim artık...⟦5⟧Ooh la la,⟦6⟧ non!⟦7⟧ Hemen ayrılıyor musun?⟦8⟧⟦9⟧⟦10⟧Bu, tarihin en kısa çalışma rekoru olur!⟦11⟧
+nasıl buluyorsun?⟦3⟧Artık alıştım sayılır...⟦4⟧Ama herhalde benim artık...⟦5⟧Ooh la la,⟦6⟧ non!⟦7⟧ Hemen ayrılıyor musun?⟦8⟧⟦9⟧⟦10⟧Bu, tarihin en kısa çalışma rekoru olur!⟦11⟧
 @@ 120
 ⟦1⟧Mon dieu!⟦2⟧
 Ne güzellik!⟦3⟧O benim ablam!
@@ -164,7 +164,7 @@ Tadına baksana!⟦50⟧(Istakoz,⟦51⟧ ha?⟦52⟧
 Peki...⟦53⟧
 Yarasın bana...)⟦54⟧...⟦55⟧
 ⟦56⟧Öğk!⟦57⟧Eee?⟦58⟧Aç mısın,⟦59⟧ Maya?
-⟦60⟧Kurt gibi açım!⟦61⟧Al.⟦62⟧ Senin olsun.⟦63⟧Sahi mi!?⟦64⟧...⟦65⟧
+⟦60⟧Kurt gibi açım!⟦61⟧Al.⟦62⟧ Senin olsun.⟦63⟧Cidden mi!?⟦64⟧...⟦65⟧
 ⟦66⟧Öğk!⟦67⟧Unutma,⟦68⟧ Maya.⟦69⟧ Ben para basmıyorum,⟦70⟧ o tabağı silip süpüreceksin!⟦71⟧...⟦72⟧Ş-Şimdi hatırladım!⟦73⟧ Tuvaletleri temizleyecektim!⟦74⟧⟦75⟧Hey!⟦76⟧(Kimse tuvalet temizlemeye bu kadar koşa koşa gitmez!)⟦77⟧Tres Bien Öğle Menüsü Mahkeme
 Kaydı'na eklendi.⟦78⟧O kadar güzel malzemeden bu kadar kötü yemek nasıl çıkar?⟦79⟧Hey,⟦80⟧ Nick...⟦81⟧ Mutfağa bir baksak mı?⟦82⟧(Mutfak,⟦83⟧ ha?⟦84⟧
 Fena fikir değil.)⟦85⟧
@@ -178,7 +178,7 @@ sürü biblo var.⟦2⟧Bay Armstrong hepsini tek tek kendi toplamıştır kesin
 @@ 129
 ⟦1⟧Zehirlenmenin olduğu masa bu olmalı.⟦2⟧ Leke zaten her şeyi anlatıyor.⟦3⟧Etrafı hâlâ polis şeridiyle çevrili.⟦4⟧Soruşturma hâlâ sürüyor herhalde.⟦5⟧
 @@ 130
-⟦1⟧Bay Armstrong çok titiz galiba.⟦2⟧ Masayı çoktan hazırlamış.⟦3⟧Bir de yemekler yenebilseydi...⟦4⟧
+⟦1⟧Bay Armstrong çok titiz sanırım.⟦2⟧ Masayı çoktan hazırlamış.⟦3⟧Bir de yemekler yenebilseydi...⟦4⟧
 @@ 131
 ⟦1⟧Dışarısı epey soğuk görünüyor.⟦2⟧Ama huzurlu.⟦3⟧ Yılbaşı telaşı bitti,⟦4⟧ insanlar rahatladı, ne güzel.⟦5⟧
 @@ 132
@@ -197,7 +197,7 @@ istiyorsun?
 ⟦5⟧Gerçekçi ol,⟦6⟧ Maya!⟦7⟧
 Tadı böyle olan bir yemeğe bu fiyat şaka gibi!⟦8⟧⟦9⟧Ama İkiz-T menü bu.⟦10⟧
 Adı üstünde, fiyatı sabit.⟦11⟧Benimki 45 dolardı ama.⟦12⟧⟦13⟧Çünkü sen lüks Kırk-Beş
-menüsünü yedin.⟦14⟧Şimdi anladım...⟦15⟧ Buraya niye kimse gelmiyor!⟦16⟧Evet.⟦17⟧ Şef sorunun ne olduğunun farkında mı acaba?⟦18⟧
+menüsünü yedin.⟦14⟧Şimdi anladım...⟦15⟧ Buraya neden kimse gelmiyor!⟦16⟧Evet.⟦17⟧ Şef sorunun ne olduğunun farkında mı acaba?⟦18⟧
 @@ 135
 ⟦1⟧Hmm,⟦2⟧ Maggey ne demişti?⟦3⟧"Mutfakta da şefin bütün büyük sırlarını görürsün!"⟦4⟧⟦5⟧Mutfakta mı?⟦6⟧
 Mmm.⟦7⟧ Kulağa leziz geliyor!
@@ -221,12 +221,12 @@ Tres Bien⟦2⟧Bugünkü araştırmayı artık bitirelim galiba.⟦3⟧Garsonlu
 mı?⟦4⟧Evet.⟦5⟧ Hem restorana kimse gelmedi...⟦6⟧⟦7⟧Ooh la la!⟦8⟧ Matmazel Maya!⟦9⟧ Non!⟦10⟧ Beni böyle nasıl bırakırsın!?⟦11⟧⟦12⟧⟦13⟧Ö⟦14⟧-Özür dilerim...⟦15⟧(Aklıma geldi de.)⟦16⟧(Bay Armstrong'da bir iki, belki de üç Psiko-Kilit vardı,⟦17⟧ değil mi?)⟦18⟧(Onları kırmam lazım...)⟦19⟧Bay Armstrong.⟦20⟧Kusura bakmayın ama sizinle bir şey daha konuşmak istiyorum...⟦21⟧⟦22⟧Volontiers!⟦23⟧
 ⟦24⟧Elbette!⟦25⟧
 @@ 139
-⟦1⟧Dergilik moda dergileriyle dolu.⟦2⟧ Hepsi de Fransızca.⟦3⟧Bay Armstrong gazete almıyor galiba.⟦4⟧Buranın havasına pek uymazdı zaten,⟦5⟧ değil mi?⟦6⟧⟦7⟧Sen de şu dergilerdeki gibi "şık" şeyler giysene,⟦8⟧ Maya.⟦9⟧Evet.⟦10⟧ O Paris elbiseleri bana çok yakışır,⟦11⟧ değil mi?⟦12⟧(O spor gazetesini bu dergiliğin arkasında bulmuştuk...)⟦13⟧(Onunla ilgili ne varsa öğrenmem lazım...)⟦14⟧
+⟦1⟧Dergilik moda dergileriyle dolu.⟦2⟧ Hepsi de Fransızca.⟦3⟧Bay Armstrong gazete almıyor herhalde.⟦4⟧Buranın havasına pek uymazdı zaten,⟦5⟧ değil mi?⟦6⟧⟦7⟧Sen de şu dergilerdeki gibi "şık" şeyler giysene,⟦8⟧ Maya.⟦9⟧Evet.⟦10⟧ O Paris elbiseleri bana çok yakışır,⟦11⟧ değil mi?⟦12⟧(O spor gazetesini bu dergiliğin arkasında bulmuştuk...)⟦13⟧(Onunla ilgili ne varsa öğrenmem lazım...)⟦14⟧
 @@ 140
 ⟦1⟧Maggey kahveyi kurbana götürünce...⟦2⟧...bir şey oldu mu?⟦3⟧M-Mösyö...⟦4⟧ Ben konuşamam...⟦5⟧⟦6⟧Maggey tanımadığı bir adamın kahvesine durup dururken zehir koymaz.⟦7⟧Suçluysa kurbanla aralarında bir şey geçmiş olmalı.⟦8⟧⟦9⟧N-Non.⟦10⟧ Hiçbir şey yoktu.⟦11⟧
 Eminim.⟦12⟧⟦13⟧(Bir şekilde...)⟦14⟧(Bu adam bildiği her şeyi dökülecek.)⟦15⟧
 @@ 141
-⟦1⟧Bay Armstrong.⟦2⟧Kurbanda⟦3⟧ yarım milyon dolar kazanan bir piyango bileti⟦4⟧ vardı dediniz.⟦5⟧Onda öyle bir bilet olduğunu nereden bildiniz?⟦6⟧La adam...⟦7⟧ Kulaklıkla la radyo dinliyordu.⟦8⟧(Hmm,⟦9⟧ Maggey de böyle bir şey demişti.)⟦10⟧⟦11⟧La kazanan numara la haberlerde açıklandı galiba.⟦12⟧⟦13⟧Birden patladı!⟦14⟧ "Evet!⟦15⟧⟦16⟧
+⟦1⟧Bay Armstrong.⟦2⟧Kurbanda⟦3⟧ yarım milyon dolar kazanan bir piyango bileti⟦4⟧ vardı dediniz.⟦5⟧Onda öyle bir bilet olduğunu nereden bildiniz?⟦6⟧La adam...⟦7⟧ Kulaklıkla la radyo dinliyordu.⟦8⟧(Hmm,⟦9⟧ Maggey de böyle bir şey demişti.)⟦10⟧⟦11⟧La kazanan numara la haberlerde açıklandı herhalde.⟦12⟧⟦13⟧Birden patladı!⟦14⟧ "Evet!⟦15⟧⟦16⟧
 Yarım milyon!"⟦17⟧ diye bağırdı.⟦18⟧⟦19⟧Peki bilet?⟦20⟧Oui.⟦21⟧ Bütün biletlerini la masaya yaymıştı.⟦22⟧Ben...⟦23⟧ Paraya o kadar ihtiyacım vardı ki ben de...⟦24⟧⟦25⟧Kahvesine⟦26⟧ zehir⟦27⟧ mi koydunuz?
 ⟦28⟧Non,⟦29⟧ non,⟦30⟧ non,⟦31⟧ non,⟦32⟧ non!⟦33⟧⟦34⟧
 Ah,⟦35⟧ non,⟦36⟧ sizi yaramaz!⟦37⟧Biletlerinden birini aldım sadece.⟦38⟧Ne?⟦39⟧La kurban yığıldı,⟦40⟧ Maggey de
@@ -242,7 +242,7 @@ O değildi...⟦11⟧Bu kadarı yeter.⟦12⟧Ha?⟦13⟧AAAA⟦14⟧AAAA⟦15�
 Herkesin güldüğü küçük, tatlı bir kız.⟦28⟧Ama o zaman tek şüpheli Maggey olmamalı...⟦29⟧⟦30⟧⟦31⟧Ondaki⟦32⟧ yanlış biletti⟦33⟧.⟦34⟧...Ne?⟦35⟧Bay Armstrong⟦36⟧ kazanan biletin güzel komşusunu⟦37⟧ kapmış.⟦38⟧Yani...⟦39⟧ aldığı bilet⟦40⟧ beş para etmez miydi⟦41⟧?⟦42⟧Tam öyle değil.⟦43⟧
 Bir şey kazanmış.⟦44⟧
 Bir dolar.⟦45⟧Gördünüz mü!⟦46⟧ Ben sadece güzel bir yüzüm!⟦47⟧ Güzelliğim de olmasa hiçbir şeyim yok!⟦48⟧⟦49⟧Peki...⟦50⟧Peki kazanan bilete ne oldu?⟦51⟧
-Asıl çalmak istediğine.⟦52⟧⟦53⟧Sahi.⟦54⟧ Ona ne oldu?⟦55⟧Fragman izleyip filmin tadını kaçırmayı sevmem,⟦56⟧ o yüzden...⟦57⟧...yarın film nasıl bitiyor, bekleyip göreceğiz,⟦58⟧ değil mi?⟦59⟧Nngh...⟦60⟧Voila!⟦61⟧ Hadi!⟦62⟧ La küçük,⟦63⟧⟦64⟧ güzel kuş beyinliye gülün siz!⟦65⟧(Bu nota artık ihtiyacım yok galiba.)⟦66⟧Victor'un Notu çöpe
+Asıl çalmak istediğine.⟦52⟧⟦53⟧Sahi.⟦54⟧ Ona ne oldu?⟦55⟧Fragman izleyip filmin tadını kaçırmayı sevmem,⟦56⟧ o yüzden...⟦57⟧...yarın film nasıl bitiyor, bekleyip göreceğiz,⟦58⟧ değil mi?⟦59⟧Nngh...⟦60⟧Voila!⟦61⟧ Hadi!⟦62⟧ La küçük,⟦63⟧⟦64⟧ güzel kuş beyinliye gülün siz!⟦65⟧(Bu nota artık ihtiyacım yok sanırım.)⟦66⟧Victor'un Notu çöpe
 atıldı.⟦67⟧Yeni bir gizemimiz var.⟦68⟧ Kazanan bilet nereye gitti?⟦69⟧⟦70⟧İçime kötü bir şey doğuyor.⟦71⟧Neyse,⟦72⟧ her neyse.⟦73⟧Maggey daha fazla acı çekmesin. Hele bir kez daha,⟦74⟧ asla.⟦75⟧
 
              Devam edecek.⟦76⟧
@@ -276,16 +276,16 @@ Her şeyi itiraf ediyorum!⟦14⟧
 Yeter ki canımı yakmayın!⟦15⟧Ha?⟦16⟧⟦17⟧
 (Bu yeni bir dünya rekoru olmalı!)⟦18⟧Bir⟦19⟧ piyango biletiydi⟦20⟧.⟦21⟧Piyango bileti mi?⟦22⟧Burada ölen la adamın bir piyango bileti vardı.⟦23⟧Yarım milyon dolarlık!⟦24⟧Y⟦25⟧-YARIM MİLYON MU!?⟦26⟧Oui.⟦27⟧
 Ama la olaydan sonra bilet...⟦28⟧⟦29⟧Sırra⟦30⟧ kadem bastı⟦31⟧!
-⟦32⟧(Bilet⟦33⟧ kayıp mı⟦34⟧...?)⟦35⟧La savcı "Maggey'nin sebebi buydu" dedi.⟦36⟧O yarım milyonluk bileti almak için adamı zehirlemiş dediler.⟦37⟧Bunu niye daha önce söylemediniz?⟦38⟧Mais,⟦39⟧ alors...⟦40⟧Piyango biletini benden saklamaya çalıştınız.⟦41⟧⟦42⟧Niye⟦43⟧ olduğunu öğrenmek istiyorum!⟦44⟧Non,⟦45⟧ mösyö!⟦46⟧ Benden şüphe mi ediyorsunuz?⟦47⟧
+⟦32⟧(Bilet⟦33⟧ kayıp mı⟦34⟧...?)⟦35⟧La savcı "Maggey'nin sebebi buydu" dedi.⟦36⟧O yarım milyonluk bileti almak için adamı zehirlemiş dediler.⟦37⟧Bunu neden daha önce söylemediniz?⟦38⟧Mais,⟦39⟧ alors...⟦40⟧Piyango biletini benden saklamaya çalıştınız.⟦41⟧⟦42⟧Neden⟦43⟧ olduğunu öğrenmek istiyorum!⟦44⟧Non,⟦45⟧ mösyö!⟦46⟧ Benden şüphe mi ediyorsunuz?⟦47⟧
 Ne biliyorsam itiraf ettim ya!⟦48⟧
 @@ 150
-⟦1⟧Bay Armstrong.⟦2⟧Yarım milyonluk piyango bileti...⟦3⟧ Galiba kimin aldığını biliyorum.⟦4⟧Bence kazanan bileti bu kişi çaldı.⟦5⟧
+⟦1⟧Bay Armstrong.⟦2⟧Yarım milyonluk piyango bileti...⟦3⟧ Sanırım kimin aldığını biliyorum.⟦4⟧Bence kazanan bileti bu kişi çaldı.⟦5⟧
 @@ 151
 ⟦1⟧Ee?⟦2⟧ Ne dersiniz?⟦3⟧a va?⟦4⟧Affedersiniz?⟦5⟧Anlamı:⟦6⟧ "Nasılsınız?"⟦7⟧Ha.⟦8⟧ Şey...⟦9⟧ İyiyim,⟦10⟧ sağ olun.⟦11⟧Bien.⟦12⟧ Sevindim.⟦13⟧...⟦14⟧(Bu Psiko-Kilitlerle işim pek iyi gitmiyor ama...)⟦15⟧Zavallı Maggey,⟦16⟧ la şeytana uydu,⟦17⟧ non?⟦18⟧(Hayır!⟦19⟧ Bunu Maggey yapsa sen niye benden bir şey saklayasın!)⟦20⟧⟦21⟧
 @@ 152
 ⟦1⟧Bay Armstrong!⟦2⟧
 Bence o kişi büyük ihtimalle sizsiniz.⟦3⟧Aaaaaaaaaaaaaaaah!⟦4⟧(Yuh!⟦5⟧ Onun gibi biri için bile çok tiz bir çığlıktı...)⟦6⟧⟦7⟧Mais pourquoi moi!?⟦8⟧⟦9⟧
-Niye ben!?⟦10⟧ Kanıtınız yok ki!⟦11⟧
+Neden ben!?⟦10⟧ Kanıtınız yok ki!⟦11⟧
 @@ 153
 ⟦1⟧Ben Mask☆DeMasque değilim!⟦2⟧
 Başkasının malını çalacak biri hiç değilim.⟦3⟧Kusura bakmayın Bay Armstrong ama elimdeki kanıt öyle demiyor.⟦4⟧⟦5⟧⟦6⟧⟦7⟧Buyurun:⟦8⟧ daha önce hırsızlık yaptığınızın kanıtı!⟦9⟧
@@ -293,7 +293,7 @@ Başkasının malını çalacak biri hiç değilim.⟦3⟧Kusura bakmayın Bay A
 ⟦1⟧Oui.⟦2⟧ Ördek güzel olabilir.⟦3⟧ Terrine mi yapsam?⟦4⟧⟦5⟧Pardon?⟦6⟧La öğle menüsünü düşünüyordum.⟦7⟧
 Terrine de canard.⟦8⟧
 Ne dersiniz?⟦9⟧K-Kulağa çok hoş geliyor...⟦10⟧⟦11⟧Alors.⟦12⟧ Au revoir,⟦13⟧ mösyö.⟦14⟧
-Gidip la malzemeleri alayım.⟦15⟧(Kanıtım biraz topal ördek çıktı galiba...)⟦16⟧
+Gidip la malzemeleri alayım.⟦15⟧(Kanıtım biraz topal ördek çıktı sanırım...)⟦16⟧
 @@ 155
 ⟦1⟧Bu ne!?⟦2⟧ Bir şiir mi?⟦3⟧⟦4⟧
 Ah mösyö,⟦5⟧ beni ne iyi tanıyorsunuz!⟦6⟧ Şiire bayılırım!⟦7⟧⟦8⟧Lütfen okuyun.⟦9⟧ Biraz da duygu katın.⟦10⟧⟦11⟧"Sabıkalı, kötü bir adam...⟦12⟧⟦13⟧
@@ -312,7 +312,7 @@ Fransızca.⟦10⟧⟦11⟧Hadi,⟦12⟧ mösyö.⟦13⟧ Beraber söyleyelim.�
 @@ 159
 ⟦1⟧Hem bu seferki la küçük bir biblo değildi,⟦2⟧ oui?⟦3⟧ 500.000 dolardı!⟦4⟧⟦5⟧⟦6⟧Mais,⟦7⟧ non!⟦8⟧
 Niye çalayım?⟦9⟧
-O kadar paraya ihtiyacım yok.⟦10⟧Sahiden mi?⟦11⟧Ah,⟦12⟧ mösyö.⟦13⟧
+O kadar paraya ihtiyacım yok.⟦10⟧Gerçekten mi?⟦11⟧Ah,⟦12⟧ mösyö.⟦13⟧
 Ne oldu?⟦14⟧Başınız epey ciddi bir dertte, öyle değil mi?⟦15⟧Acilen de yüklü bir paraya ihtiyacınız var?⟦16⟧
 @@ 160
 ⟦1⟧Ee,⟦2⟧ Bay Armstrong!?⟦3⟧Mais,⟦4⟧ mösyö.⟦5⟧ Derdi olan ben değilim.⟦6⟧ Sizsiniz,⟦7⟧ non?⟦8⟧Ha?⟦9⟧Une petite question...⟦10⟧N⟦11⟧-Ne?⟦12⟧"Küçük bir soru" demek.⟦13⟧ Hadi,⟦14⟧⟦15⟧ benimle birlikte!⟦16⟧⟦17⟧Une petite question.⟦18⟧Ün pöti kestane.⟦19⟧Bravo,⟦20⟧ mösyö!⟦21⟧ Ah,⟦22⟧ bir rüyasınız!⟦23⟧ Mükemmel!⟦24⟧(Aynı telden çalmıyoruz...⟦25⟧ aynı sazdan bile çalmıyoruz...)⟦26⟧Hepsi bu mu...?⟦27⟧
@@ -328,7 +328,7 @@ Meşhur Tres Bien
 mutfağı!⟦4⟧Aslında ben de ilk kez giriyorum.⟦5⟧⟦6⟧...Burada tuhaf bir hava var,⟦7⟧⟦8⟧ orası kesin.⟦9⟧⟦10⟧Bay Armstrong birazdan döner,⟦11⟧ hızlı bakalım!⟦12⟧ Hadi,⟦13⟧ hadi!⟦14⟧
 @@ 163
 ⟦1⟧İşte BUNA ayna derim!⟦2⟧Burada süslenip püsleniyor herhalde.⟦3⟧Tuvalet masasında bir kitap var.⟦4⟧⟦5⟧
-"⟦6⟧Claurice Armstrong'dan Uyku Öncesi Okumalar⟦7⟧".⟦8⟧Pulitzer'lik bir şeye benzemiyor,⟦9⟧ değil mi?⟦10⟧Yazdığı şiirleri⟦11⟧ toplamış⟦12⟧ galiba.⟦13⟧Şiir mi?⟦14⟧ Süper!⟦15⟧
+"⟦6⟧Claurice Armstrong'dan Uyku Öncesi Okumalar⟦7⟧".⟦8⟧Pulitzer'lik bir şeye benzemiyor,⟦9⟧ değil mi?⟦10⟧Yazdığı şiirleri⟦11⟧ toplamış⟦12⟧ sanırım.⟦13⟧Şiir mi?⟦14⟧ Süper!⟦15⟧
 Birini okusana!⟦16⟧En iyi Fransız aksanınla...⟦17⟧ coşkuyla!⟦18⟧ Tamam mı?⟦19⟧Tamam,⟦20⟧ şey...⟦21⟧ Al bir tane. Öhöm!⟦22⟧ Adı "⟦23⟧⟦24⟧Printemps⟦25⟧".⟦26⟧"O iki kişi,⟦27⟧ sanki film oyuncusu.⟦28⟧
 Kahveler hâlâ içilmemiş.⟦29⟧ Tatlı sözler çabuk bitti o hüzünlü pazar sabahı.⟦30⟧ Budala kokteyl öyle lezzetli ki.⟦31⟧⟦32⟧ Çayından son yudumu al, ne yapacağımı biliyorum.⟦33⟧ Yalan söylemeliyim sana.⟦34⟧
 Mecburum."⟦35⟧Ha?⟦36⟧ Bu kadar mı!?⟦37⟧Evet.⟦38⟧ Al sana şiir.
@@ -351,7 +351,7 @@ Ne keskin!⟦11⟧Bunlardan birinin cheesecake kesişini görmek isterdim.⟦12�
 ⟦1⟧Mmm.⟦2⟧ Mis gibi kokuyor.⟦3⟧
 O tencerede bir şeyler fokurduyor.⟦4⟧Balzamik soslu ıstakoz ve deniz kulağı frikasesidir o.⟦5⟧Demin yediğim şey değil mi o?⟦6⟧Olabilir...⟦7⟧ Adını bildiğim tek Fransız yemeği o.⟦8⟧
 @@ 167
-⟦1⟧Bu dantel perdeler niye?⟦2⟧Bilmem.⟦3⟧ Ama buraya ev havası veriyor,⟦4⟧ değil mi?⟦5⟧Hmm...⟦6⟧ Dantel perdeler...
+⟦1⟧Bu dantel perdeler neden?⟦2⟧Bilmem.⟦3⟧ Ama buraya ev havası veriyor,⟦4⟧ değil mi?⟦5⟧Hmm...⟦6⟧ Dantel perdeler...
 ⟦7⟧Biliyor musun,⟦8⟧ tencere olsam bunların altındaki rafta seve seve otururdum.⟦9⟧⟦10⟧(Buna ne cevap verilir ki!?)⟦11⟧
 @@ 168
 ⟦1⟧Bir Fransız restoranında olduğum şimdi belli oldu.⟦2⟧ Bu baharatların çoğunu hiç duymadım.⟦3⟧Hey,⟦4⟧ Nick!⟦5⟧
@@ -374,7 +374,7 @@ Yoksa ben de kayardım.⟦20⟧⟦21⟧⟦22⟧
 ⟦1⟧Hey,⟦2⟧ bak.⟦3⟧ Güvercinler!⟦4⟧Evet.⟦5⟧ Hem de ne çok.⟦6⟧⟦7⟧Güvercin barış simgesidir, biliyor muydun?⟦8⟧O beyaz güvercin.⟦9⟧
 Bunlar değil.⟦10⟧...⟦11⟧Zavallıcıklar.⟦12⟧Yani sırf gri diye barış simgesi olamıyorlar mı? Öyle mi?⟦13⟧Biraz fazla kafaya takıyorsun,⟦14⟧ Maya.⟦15⟧
 @@ 172
-⟦1⟧Kum havuzuna bayılırdım, bilemezsin!⟦2⟧Sahi mi?⟦3⟧ Sen mi?⟦4⟧Tabii.⟦5⟧ Mıknatısla kumda demir tozu aramak en sevdiğim şeydi.⟦6⟧Demir tozu mu?⟦7⟧
+⟦1⟧Kum havuzuna bayılırdım, bilemezsin!⟦2⟧Gerçekten mi?⟦3⟧ Sen mi?⟦4⟧Tabii.⟦5⟧ Mıknatısla kumda demir tozu aramak en sevdiğim şeydi.⟦6⟧Demir tozu mu?⟦7⟧
 Vay...⟦8⟧ Heyecandan dilim
 tutuldu.⟦9⟧Havuzdaki bütün demiri son zerresine kadar toplayacaktım.⟦10⟧Ne çocukmuşum!
 ⟦11⟧Eee,⟦12⟧ bütün demiri toplayabildin

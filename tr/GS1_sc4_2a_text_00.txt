@@ -100,7 +100,7 @@ görmüş olmalı!⟦10⟧Gözleri de yargılanmıyor.⟦11⟧
 "Avukatlar Kralı" kalkanı
 için çok sevinirdiniz, ha?⟦2⟧Biz savunma avukatları
 dağınık, tanınmayan bir
-güruhuz.⟦3⟧Yine de...⟦4⟧ Kupa kalkanı niye kırılmış acaba?⟦5⟧Çok garip, değil mi?⟦6⟧(Bunun bu davayla bir
+güruhuz.⟦3⟧Yine de...⟦4⟧ Kupa kalkanı neden kırılmış acaba?⟦5⟧Çok garip, değil mi?⟦6⟧(Bunun bu davayla bir
 ilgisi olduğunu sanmıyorum
 ama...)⟦7⟧
 @@ 13
@@ -117,7 +117,7 @@ yerinde olduğunu
 kanıtlıyor!)⟦7⟧(Bu suça bir şekilde bağlı...
 ama nasıl?)⟦8⟧
 @@ 15
-⟦1⟧Bu niye arabanın egzoz borusunda olsun ki?⟦2⟧Eski bir davanın kanıtı,
+⟦1⟧Bu neden arabanın egzoz borusunda olsun ki?⟦2⟧Eski bir davanın kanıtı,
 değil mi?⟦3⟧Evet... SL-9 Olayı.⟦4⟧
 Zaten çözülmüş, anlaşılan.⟦5⟧(Bu bıçak kanıtların
 devredildiği gün çalınmış...)⟦6⟧(Belki şu "⟦7⟧SL-9 Olayı⟦8⟧ " denen davayı araştırmalıyım...)⟦9⟧
@@ -159,7 +159,7 @@ lazım, o da...⟦31⟧
 bilirsiniz.⟦39⟧ Azıcık suyla
 öylece yıkanıp gitmez.⟦40⟧Göremeseniz bile hala oradadır...⟦41⟧Ama polis bu testleri
 çoktan yapmamış mıdır?⟦42⟧Kendi gözünüzden başkasına
-güvenmeyin, Bay Wright!⟦43⟧Bir deneyin hadi!⟦44⟧B-Ben mi?⟦45⟧ Niye ben yapıyorum!?⟦46⟧Ben reşit değilim!⟦47⟧ Daha
+güvenmeyin, Bay Wright!⟦43⟧Bir deneyin hadi!⟦44⟧B-Ben mi?⟦45⟧ Neden ben yapıyorum!?⟦46⟧Ben reşit değilim!⟦47⟧ Daha
 içki bile içemem!⟦48⟧(Bununla kan lekesi deniyoruz,
 içmiyoruz ki...)⟦49⟧Şöyle yapalım, şu gözlükleri
 size ödünç vereyim.⟦50⟧Ha?⟦51⟧ Yedek bir çiftin mi
@@ -300,7 +300,7 @@ dedin?⟦15⟧Gördün mü?⟦16⟧ Gayet iyi duyuyorsun.
 ⟦17⟧Telefon bozuk!⟦18⟧
 @@ 34
 ⟦1⟧Bir spor araba bundan
-daha kırmızı olamaz.⟦2⟧Evet, sahiden çok kırmızı.⟦3⟧(Ceset Edgeworth'un arabasının
+daha kırmızı olamaz.⟦2⟧Evet, gerçekten çok kırmızı.⟦3⟧(Ceset Edgeworth'un arabasının
 bagajında bulundu...)⟦4⟧(Bagajın kilidi de
 kırılmıştı...)⟦5⟧(Peki soru şu, Bayan Skye niye onun arabasını seçti?)⟦6⟧Peki, bu hangi model araba?⟦7⟧...⟦8⟧Galiba "Sedan" ya da "Coupe"
 denen bir şeydi.
@@ -422,7 +422,7 @@ aynı kimlik.⟦8⟧...⟦9⟧
 saplı bir ceset Edgeworth'un
 arabasında bulundu.⟦2⟧Bana şükran borcu olduğunu
 düşünüyorum.⟦3⟧Şükran mı?⟦4⟧Ben suçu görmeseydim...⟦5⟧Bay Edgeworth şüpheli
-olurdu!⟦6⟧(Hmm... merak ediyorum.)⟦7⟧Yine de garip.⟦8⟧Başsavcımız niye kendi cinayet silahını hazır bulundurmadı?⟦9⟧
+olurdu!⟦6⟧(Hmm... merak ediyorum.)⟦7⟧Yine de garip.⟦8⟧Başsavcımız neden kendi cinayet silahını hazır bulundurmadı?⟦9⟧
 @@ 46
 ⟦1⟧Şey...⟦2⟧
 ⟦3⟧Bu konuda ne düşünüyorsunuz?⟦4⟧"⟦5⟧SL-9 Olayı⟦6⟧"...⟦7⟧⟦8⟧
@@ -515,7 +515,7 @@ girdiğini bulmak için iyi.⟦7⟧Çoğu ailenin bunu fazladan
 yardım olmadan da
 çözebileceğini sanıyorum.⟦8⟧
 @@ 56
-⟦1⟧Bay Wright! Devriye arabaları niye siyah beyaz boyanır, biliyor musunuz?⟦2⟧Hiç fikrim yok.⟦3⟧ Niye?⟦4⟧Bence pandadan esinlenerek
+⟦1⟧Bay Wright! Devriye arabaları niye siyah beyaz boyanır, biliyor musunuz?⟦2⟧Hiç fikrim yok.⟦3⟧ Neden?⟦4⟧Bence pandadan esinlenerek
 tasarlanmış!⟦5⟧Panda mı...?⟦6⟧Bilimsel kanıtım yok
 tabii.⟦7⟧ Sadece bir teori.⟦8⟧Şey... bu teoriyi nasıl
 bulduğunu sorsam
@@ -553,7 +553,7 @@ adamım⟦13⟧!⟦14⟧Asıl ihtiyacım olan,
 öğle yemeği.⟦16⟧Ha... şunlardan birini mi
 kastediyorsun ⟦17⟧?⟦18⟧
 ⟦19⟧Aslında satılık değil...⟦20⟧...⟦21⟧
-⟦22⟧...⟦23⟧(Az önce kalbinin kırılma sesini duydum galiba.)⟦24⟧Şimdi umutsuzluk zamanı değil!⟦25⟧Suçlumuzu yakaladık!
+⟦22⟧...⟦23⟧(Az önce kalbinin kırılma sesini duydum sanırım.)⟦24⟧Şimdi umutsuzluk zamanı değil!⟦25⟧Suçlumuzu yakaladık!
 ⟦26⟧Şimdi sadece kanıt lazım!⟦27⟧Suçlu... Yani yakaladın⟦28⟧ mı...?⟦29⟧Haberin vardır, ⟦30⟧Emniyet'in
 kanıt odasındaki bıçaklamadan⟦31⟧, değil mi dostum?⟦32⟧Savcılık otoparkında bir
 dedektifin öldürüldüğü

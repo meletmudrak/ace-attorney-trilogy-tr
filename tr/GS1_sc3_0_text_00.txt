@@ -166,7 +166,7 @@ Nick?⟦27⟧Niye hep sinirlenmesi gereken ben oluyorum!?⟦28⟧
 ⟦1⟧Cinayet Gourd Gölü'nde
 işlendi, doğru mu?⟦2⟧Evet...⟦3⟧ dün gece geç saatte.⟦4⟧Göl, bürondan ve
 mahkemeden çok uzakta...⟦5⟧Orada ne işin vardı?⟦6⟧...⟦7⟧Sana söylememe gerek
-görmüyorum.⟦8⟧B-Bay Edgeworth!⟦9⟧⟦10⟧Sen...⟦11⟧ sen sahiden...?⟦12⟧...⟦13⟧Gourdy.⟦14⟧Ha?⟦15⟧Gourdy'yi görmeye gittim.⟦16⟧"Gourdy" mi?⟦17⟧O da ne!?⟦18⟧Sana...⟦19⟧ sonra anlatırım.⟦20⟧(Edgeworth niye bizimle konuşmuyor?)⟦21⟧
+görmüyorum.⟦8⟧B-Bay Edgeworth!⟦9⟧⟦10⟧Sen...⟦11⟧ sen cidden...?⟦12⟧...⟦13⟧Gourdy.⟦14⟧Ha?⟦15⟧Gourdy'yi görmeye gittim.⟦16⟧"Gourdy" mi?⟦17⟧O da ne!?⟦18⟧Sana...⟦19⟧ sonra anlatırım.⟦20⟧(Edgeworth niye bizimle konuşmuyor?)⟦21⟧
 @@ 22
 ⟦1⟧Edgeworth...⟦2⟧ bunu sormak bana çok zor geliyor...⟦3⟧Ama...⟦4⟧ sen yapmadın, değil mi?⟦5⟧ Değil mi?⟦6⟧...⟦7⟧Ne istersen düşün.⟦8⟧Tek bir ricam var.⟦9⟧Ha?⟦10⟧Bu davadan uzak dur.⟦11⟧N⟦12⟧eden!?⟦13⟧A-Ama Nick sana yardım etmeye çalışıyor!⟦14⟧⟦15⟧Biliyorum...!⟦16⟧
 ⟦17⟧Bunu biliyorum!⟦18⟧Ama yardımınızı
@@ -221,7 +221,7 @@ Sana bir şey yaptığımı
 hatırlamıyorum.⟦6⟧Boş ver...⟦7⟧ Bilmene gerek yok.⟦8⟧Ha...⟦9⟧Talep mektubum.⟦10⟧
 Lütfen Dedektif
 Gumshoe'ya ver.⟦11⟧Edgeworth'un Talebi
-cebe konuldu.⟦12⟧Peki, şimdi galiba...⟦13⟧.⟦14⟧.⟦15⟧.?⟦16⟧N-Ne o!?⟦17⟧⟦18⟧D-Deprem!⟦19⟧ Nick!⟦20⟧⟦21⟧Büyük bir deprem!⟦22⟧Vaaaaay!⟦23⟧A-⟦24⟧azalıyor...⟦25⟧.⟦26⟧.⟦27⟧.⟦28⟧Off...⟦29⟧ ne korkutucuydu!⟦30⟧...?⟦31⟧Ha?⟦32⟧ Edgeworth nerede?⟦33⟧...⟦34⟧Orada.⟦35⟧Yerde top gibi kıvrılmış,
+cebe konuldu.⟦12⟧Peki, şimdi sanırım...⟦13⟧.⟦14⟧.⟦15⟧.?⟦16⟧N-Ne o!?⟦17⟧⟦18⟧D-Deprem!⟦19⟧ Nick!⟦20⟧⟦21⟧Büyük bir deprem!⟦22⟧Vaaaaay!⟦23⟧A-⟦24⟧azalıyor...⟦25⟧.⟦26⟧.⟦27⟧.⟦28⟧Off...⟦29⟧ ne korkutucuydu!⟦30⟧...?⟦31⟧Ha?⟦32⟧ Edgeworth nerede?⟦33⟧...⟦34⟧Orada.⟦35⟧Yerde top gibi kıvrılmış,
 titriyor.⟦36⟧Anlaşılan depremle arası
 pek iyi değil.⟦37⟧(Kaçanı duymuştum ama⟦38⟧
 top gibi kıvrılanı?)⟦39⟧Pekala, işimiz bitti.⟦40⟧Bay Edgeworth yakın zamanda ayağa kalkacağa benzemiyor.⟦41⟧Hadi gidelim, Nick.⟦42⟧Ii...⟦43⟧ tamam.⟦44⟧Dedektif Gumshoe'ya ⟦45⟧Edgeworth'un
@@ -234,7 +234,7 @@ için yapmıyorum.⟦7⟧Seni bu davanın
 yakınında bile istemiyorum.⟦8⟧
 Anladın mı?⟦9⟧
 @@ 31
-⟦1⟧Niye Gourd Gölü'ne gittin?⟦2⟧Sana anlatmaya
+⟦1⟧Neden Gourd Gölü'ne gittin?⟦2⟧Sana anlatmaya
 niyetim yok.⟦3⟧Anlaşılan Dedektif
 Gumshoe'ya da
 anlatmadın.⟦4⟧!⟦5⟧Dedektif Gumshoe senin
@@ -281,7 +281,7 @@ bir şey bulamıyorum.⟦4⟧
 sadece birkaç saat geçti.⟦5⟧Yine de araştırmanda
 inanılmaz ilerleme⟦6⟧
 kaydetmişsin.⟦7⟧Kabul etmeliyim, etkilendim,
-Wright. A-ama azıcık~⟦8⟧İşinde hep tek hedefe
+Wright. A-ama azıcık~ A-ama azıcık~⟦8⟧İşinde hep tek hedefe
 odaklanırdın ama.⟦9⟧Bir işe başlayınca
 hep sonuna kadar götürürsün,⟦10⟧
 öyle değil mi?⟦11⟧"DL-6 Olayı"na gelince...⟦12⟧Evet...⟦13⟧ DL-6.⟦14⟧Öğrenmeni istemedim.⟦15⟧Savunmamı üstlenme
@@ -383,7 +383,7 @@ Nick?⟦20⟧Noel Baba'yla konuş.⟦21⟧
 ⟦1⟧Bay Edgeworth'un bir...⟦2⟧ katil olduğunu düşünmüyorsun,
 değil mi!?⟦3⟧Asla!⟦4⟧⟦5⟧
 İmkansız!⟦6⟧Tanık olması da umurumda değil!⟦7⟧ Bir kelimesine bile
-inanmıyorum!⟦8⟧D-Doğru!⟦9⟧ Tanık ne derse desin!⟦10⟧⟦11⟧(Ben umursuyorum!)⟦12⟧...⟦13⟧Ona sahiden inanıyorsun, değil mi, Dedektif?⟦14⟧Elbette!⟦15⟧Ama...⟦16⟧ polis onun katil olduğundan
+inanmıyorum!⟦8⟧D-Doğru!⟦9⟧ Tanık ne derse desin!⟦10⟧⟦11⟧(Ben umursuyorum!)⟦12⟧...⟦13⟧Ona cidden inanıyorsun, değil mi, Dedektif?⟦14⟧Elbette!⟦15⟧Ama...⟦16⟧ polis onun katil olduğundan
 epey emin.⟦17⟧Kimse bu soruşturmayı
 çok ciddiye almıyor bile.⟦18⟧Hay aksi!⟦19⟧Bay Edgeworth'un bize
 bunca yardımından sonra...⟦20⟧Kimsenin onun tarafını
@@ -409,7 +409,7 @@ yani, epey sağlam.⟦10⟧(Bir tanıkları varsa tabii⟦11⟧
 sağlam olur.)⟦12⟧Hey!⟦13⟧ Dostum!⟦14⟧Sakın sen de ona sırtını
 dönmeyeceksin!?⟦15⟧Çelik Samuray davasını
 hatırlıyor musun!?⟦16⟧Bay Edgeworth müvekkilini
-aklatmana yardım etti!⟦17⟧Ben...⟦18⟧ biliyorum.⟦19⟧Edgeworth'a gittim.⟦20⟧ Denedim.⟦21⟧Onu savunmamızı sahiden istemiyor.⟦22⟧Özellikle bizi istemiyormuş.⟦23⟧N⟦24⟧e⟦25⟧!?⟦26⟧Ş-Şey,⟦27⟧ bu hiç mantıklı değil,⟦28⟧ dostum!⟦29⟧O duruşmadan sonra senden
+aklatmana yardım etti!⟦17⟧Ben...⟦18⟧ biliyorum.⟦19⟧Edgeworth'a gittim.⟦20⟧ Denedim.⟦21⟧Onu savunmamızı gerçekten istemiyor.⟦22⟧Özellikle bizi istemiyormuş.⟦23⟧N⟦24⟧e⟦25⟧!?⟦26⟧Ş-Şey,⟦27⟧ bu hiç mantıklı değil,⟦28⟧ dostum!⟦29⟧O duruşmadan sonra senden
 nasıl bahsettiğini bir
 duysaydın!⟦30⟧Sürekli "Wright, Wright,
 Wright" diyordu, ⟦31⟧durmadan.⟦32⟧...⟦33⟧Nick?⟦34⟧Bunun iyi bir işaret
@@ -499,7 +499,7 @@ yaşıyoruz!⟦23⟧"Büyük haber" mi...?⟦24⟧Evet!⟦25⟧ Gourdy!⟦26⟧G
 ⟦9⟧Dev, gizemli bir canavar!⟦10⟧
 Gourdy!⟦11⟧Bir...⟦12⟧ canavar mı?⟦13⟧Evet.⟦14⟧Bak şuna.⟦15⟧ Dünkü gazeteden
 bir makale.⟦16⟧ Fotoğrafı da var!⟦17⟧Vay!⟦18⟧
-S-Sahiden gerçekmiş!⟦19⟧⟦20⟧Nick!⟦21⟧
+C-Cidden gerçekmiş!⟦19⟧⟦20⟧Nick!⟦21⟧
 ⟦22⟧Bir canavar!⟦23⟧ Gerçek bir canavar!⟦24⟧Şe⟦25⟧ey...⟦26⟧ evet.
 ⟦27⟧(Muhtemelen bir kütüktür
 falan...⟦28⟧ değil mi?)⟦29⟧Hey...⟦30⟧ burada fotoğrafı çeken
@@ -574,7 +574,7 @@ Tekne Kiralama Dükkânı⟦2⟧Nick...⟦3⟧ burası neresi?⟦4⟧Bir tekne k
 Anlaşılan Noel için kapalı.⟦6⟧Teknelerden birinde cinayet
 işlenmesi de işlere iyi
 gelmez herhalde.⟦7⟧Tekneler...⟦8⟧
-Hiç tekneye binmedim.⟦9⟧Sahi mi? Peki,⟦10⟧ dava bitince birine binmeye ne dersin?⟦11⟧Hey, iyi fikir!⟦12⟧
+Hiç tekneye binmedim.⟦9⟧Gerçekten mi? Peki,⟦10⟧ dava bitince birine binmeye ne dersin?⟦11⟧Hey, iyi fikir!⟦12⟧
 Tabii ki!⟦13⟧
 @@ 67
 ⟦1⟧
@@ -607,7 +607,7 @@ babamın şivesini dinlerim!⟦44⟧(Hay Allah...)⟦45⟧(Filmin parasını öd
 @@ 69
 ⟦1⟧Hey, Nick.⟦2⟧Şu kameraya bak!⟦3⟧Evet...⟦4⟧ şu büyük mikrofon ve
 üstündeki kutu da ne
-acaba?⟦5⟧Ses duyunca kendi kendine çeken bir sistem galiba.⟦6⟧Vay!⟦7⟧ Hey, hadi
+acaba?⟦5⟧Ses duyunca kendi kendine çeken bir sistem sanırım.⟦6⟧Vay!⟦7⟧ Hey, hadi
 ⟦8⟧çalışıyor mu bakalım!⟦9⟧*öhö*⟦10⟧"Merhaba, ben Nick!"⟦11⟧...⟦12⟧Belki yeterince yüksek
 söylemiyorum.⟦13⟧"HEY!⟦14⟧ BEN NICK!!!"⟦15⟧...⟦16⟧Ha.⟦17⟧NIIII⟦18⟧IIIIII...⟦19⟧...⟦20⟧IIIIII⟦21⟧IIIICK!⟦22⟧Şunu ⟦23⟧bırakır mısın?⟦24⟧Bozuk galiba, Nick.⟦25⟧T-⟦26⟧tekmeleme!⟦27⟧(Seslere tepki verecek şekilde ayarlı değil herhalde.)⟦28⟧
 @@ 70
@@ -675,7 +675,7 @@ Harika!⟦16⟧
 Lotta?⟦2⟧Ha?⟦3⟧ Ben mi?⟦4⟧Hah hah.⟦5⟧ Bilmek istemezsiniz, inanın!⟦6⟧Aslında Taşra Üniversitesi'nde
 araştırma öğrencisiyim⟦7⟧, hem de
 ülkenin tam kalbinde.⟦8⟧Vay!⟦9⟧ Harika!⟦10⟧Nick!⟦11⟧ Bir üniversitede
-araştırma öğrencisiymiş!⟦12⟧ Taşra Üniversitesi!⟦13⟧Şey...⟦14⟧ öyle duydum.⟦15⟧Peki buraya ne zaman geldiniz?⟦16⟧Hmm,⟦17⟧ dur bakayım...⟦18⟧ Üç gün kadar önceydi galiba.⟦19⟧Neyi fotoğraflıyorsunuz?⟦20⟧S-Size söylememiş miydim zaten?⟦21⟧⟦22⟧Meteorları!⟦23⟧ Evet, meteor yağmurlarını!⟦24⟧(Yıldız kayması mı...?)⟦25⟧
+araştırma öğrencisiymiş!⟦12⟧ Taşra Üniversitesi!⟦13⟧Şey...⟦14⟧ öyle duydum.⟦15⟧Peki buraya ne zaman geldiniz?⟦16⟧Hmm,⟦17⟧ dur bakayım...⟦18⟧ Üç gün kadar önceydi herhalde.⟦19⟧Neyi fotoğraflıyorsunuz?⟦20⟧S-Size söylememiş miydim zaten?⟦21⟧⟦22⟧Meteorları!⟦23⟧ Evet, meteor yağmurlarını!⟦24⟧(Yıldız kayması mı...?)⟦25⟧
 @@ 77
 ⟦1⟧Ben, şey, bu benim rozetim.⟦2⟧Ha?⟦3⟧ Rozetler parlak ve
 etkileyici olmaz mı?⟦4⟧

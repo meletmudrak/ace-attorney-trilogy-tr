@@ -56,7 +56,7 @@ O ben değildim!⟦163⟧
 @@ 6
 ⟦1⟧Bir de şey... Bayan Byrde'ün bir nevi... şeyi, sebebi olabilir gibi.⟦2⟧
 @@ 7
-⟦1⟧Sence bu ifadede sahiden bir çelişki var mı?⟦2⟧Açıkçası,⟦3⟧ bilmiyorum.
+⟦1⟧Sence bu ifadede cidden bir çelişki var mı?⟦2⟧Açıkçası,⟦3⟧ bilmiyorum.
 ⟦4⟧Ama Gumshoe bekleme odasında ne dedi?⟦5⟧ "Birlik olacağız" demedi mi?⟦6⟧⟦7⟧Bize bir ip atmazsa davayı nasıl kazanacağız?⟦8⟧(Şu an pek seçeneğim yok...)⟦9⟧(Elimden gelen tek şey⟦10⟧ gerçekleri⟦11⟧ bir araya toplamak.)⟦12⟧⟦13⟧
 @@ 8
 ⟦1⟧Bir dakika durabilir misiniz?⟦2⟧Ha?⟦3⟧ Ne oldu?⟦4⟧
@@ -158,11 +158,11 @@ Kaydı'na eklendi.
 Önlüğün her yanındaki kan rengi leke!⟦85⟧Saçmalık!⟦86⟧
 Kimse bana kan lekesinden
 bahsetmedi!⟦87⟧(Söylemeleri mi lazım!⟦88⟧⟦89⟧
-Baksan yeter!)⟦90⟧Eee,⟦91⟧ Dedektif!?⟦92⟧Bu leke sahiden...⟦93⟧⟦94⟧
+Baksan yeter!)⟦90⟧Eee,⟦91⟧ Dedektif!?⟦92⟧Bu leke gerçekten...⟦93⟧⟦94⟧
 KAN mı!?⟦95⟧A⟦96⟧-Asla,⟦97⟧ efendim!⟦98⟧O...⟦99⟧ O sadece⟦100⟧ ketçap⟦101⟧.⟦102⟧
 Efendim.⟦103⟧Ketçap mı!?⟦104⟧O gün birine kahvaltı götürürken önlüğüne bulaşmıştır.⟦105⟧...⟦106⟧Bunu biraz daha erken
 söyleyebilirdiniz,⟦107⟧ Dedektif
-Gumshoe!⟦108⟧Bir daha böyle bir şey yaparsan sana 17 fincan ketçap içiririm,⟦109⟧⟦110⟧ tanık!⟦111⟧⟦112⟧Ihhh...⟦113⟧ Ne olduğunu herkes biliyor sanıyordum.⟦114⟧⟦115⟧⟦116⟧Hmm...⟦117⟧ Önceki kararımdan şüphe etmemi gerektirecek bir şey henüz görmedim.⟦118⟧...!⟦119⟧⟦120⟧Sebep⟦121⟧,⟦122⟧⟦123⟧ fırsat⟦124⟧,⟦125⟧⟦126⟧ bir de bunları destekleyen⟦127⟧ kanıtlar⟦128⟧...⟦129⟧Hepsi açıkça ortada.⟦130⟧Eh,⟦131⟧ Trite...⟦132⟧Sen sahiden sahteymişsin galiba.⟦133⟧(Of!⟦134⟧
+Gumshoe!⟦108⟧Bir daha böyle bir şey yaparsan sana 17 fincan ketçap içiririm,⟦109⟧⟦110⟧ tanık!⟦111⟧⟦112⟧Ihhh...⟦113⟧ Ne olduğunu herkes biliyor sanıyordum.⟦114⟧⟦115⟧⟦116⟧Hmm...⟦117⟧ Önceki kararımdan şüphe etmemi gerektirecek bir şey henüz görmedim.⟦118⟧...!⟦119⟧⟦120⟧Sebep⟦121⟧,⟦122⟧⟦123⟧ fırsat⟦124⟧,⟦125⟧⟦126⟧ bir de bunları destekleyen⟦127⟧ kanıtlar⟦128⟧...⟦129⟧Hepsi açıkça ortada.⟦130⟧Eh,⟦131⟧ Trite...⟦132⟧Sen gerçekten sahteymişsin sanırım.⟦133⟧(Of!⟦134⟧
 İnsanı çileden çıkarmayı iyi biliyor!)⟦135⟧Tanık,⟦136⟧ ifadenize devam
 edin lütfen.⟦137⟧Olay yerini ve orada neler bulduğunuzu anlatın.⟦138⟧
 
@@ -201,7 +201,7 @@ eminim...)⟦8⟧Maggey'yi öyle uyurken görmek isterdim,⟦9⟧ güzel güzel,
 @@ 31
 ⟦1⟧Hiç mi kimliği yoktu?⟦2⟧
 Çalınmış mı yani?⟦3⟧⟦4⟧Hayır,⟦5⟧ sanmıyorum.⟦6⟧Üstünde ne ehliyet vardı ne kredi kartı,⟦7⟧ dostum.⟦8⟧Cüzdanında 58 sent vardı, o kadar.⟦9⟧Elli sekiz sent mi...?⟦10⟧Evet.⟦11⟧ Cüzdanında benden az para olan birini buldum, inanamıyorum,⟦12⟧ dostum!⟦13⟧Kurban epey sefil bir gençmiş sanırım.⟦14⟧⟦15⟧Ya da bir kanun kaçağı...⟦16⟧⟦17⟧
-Biraz havalı olsun çocuk.⟦18⟧(Galiba burada bir şey
+Biraz havalı olsun çocuk.⟦18⟧(Sanırım burada bir şey
 yakaladım...)⟦19⟧
 @@ 32
 ⟦1⟧Bir saniye!⟦2⟧Ha?⟦3⟧ Y-Yine salakça bir şey mi söyledim!?⟦4⟧⟦5⟧Az önceki ifadenizi bir de ben söyleyeyim.⟦6⟧"Kurbanın⟦7⟧ üstünde kimlik yoktu⟦8⟧."⟦9⟧ Aşağı yukarı böyle dediniz,⟦10⟧ değil mi?⟦11⟧Evet,⟦12⟧ aşağı yukarı.⟦13⟧O zaman kurbanın kim olduğunu nasıl bu kadar çabuk buldunuz?⟦14⟧⟦15⟧...⟦16⟧
@@ -214,16 +214,16 @@ Burayı bıraksam mı, devamını mı sorsam?)⟦34⟧
 
 ⟦35⟧
 @@ 33
-⟦1⟧(Kurbanın kim olduğunu nasıl buldukları pek önemli değil galiba.)⟦2⟧(Bakmam gereken daha önemli şeyler var.)⟦3⟧
+⟦1⟧(Kurbanın kim olduğunu nasıl buldukları pek önemli değil herhalde.)⟦2⟧(Bakmam gereken daha önemli şeyler var.)⟦3⟧
 @@ 34
 ⟦1⟧Peki poşette nasıl bir ilaç vardı?⟦2⟧Şey...⟦3⟧Aslında bulduğumuz poşet boştu.⟦4⟧⟦5⟧Ha?⟦6⟧Evet.⟦7⟧ Bomboş.⟦8⟧(Bomboş muydu...?)⟦9⟧Kurbanın İlaç Poşeti Mahkeme
 Kaydı'na eklendi.⟦10⟧Ha...!⟦11⟧Boş bir kağıt poşeti mi kanıt diye sunuyorsun?⟦12⟧
 O kadar mı çaresizsin,⟦13⟧ Trite?⟦14⟧⟦15⟧...!⟦16⟧Peki,⟦17⟧ soruşturma sonra nasıl ilerledi,⟦18⟧ Dedektif?⟦19⟧
 @@ 35
 ⟦1⟧Yani kurbanın üstünde kimlik yoktu,⟦2⟧ öyle mi?⟦3⟧⟦4⟧Evet.⟦5⟧Ama restorana gelmeden önce doktora gitmiş.⟦6⟧⟦7⟧⟦8⟧Yani...⟦9⟧O zaman sağlık sigortası kartı yanında olmalıydı!⟦10⟧Aa!⟦11⟧ Bu çok doğru!⟦12⟧Bulunamadığına göre tek bir sonuç çıkıyor.⟦13⟧Kurbanın sağlık kartı çalınmış!⟦14⟧⟦15⟧⟦16⟧Ha...!⟦17⟧Doğru,⟦18⟧ kurbanın sağlık
-sigortası kartı yoktu.⟦19⟧Peki niye?⟦20⟧ Çünkü Bay Glen Elg'in sigortası yoktu da ondan!⟦21⟧Ha?⟦22⟧Hmm...⟦23⟧⟦24⟧
+sigortası kartı yoktu.⟦19⟧Peki neden?⟦20⟧ Çünkü Bay Glen Elg'in sigortası yoktu da ondan!⟦21⟧Ha?⟦22⟧Hmm...⟦23⟧⟦24⟧
 Tahmin ettiğim gibi,⟦25⟧ epey sefil bir gençmiş.⟦26⟧Ya da bir kanun kaçağı...⟦27⟧⟦28⟧
-Biraz havadan kimseye zarar gelmez.⟦29⟧Yine konudan saptık galiba,⟦30⟧ Nick.⟦31⟧Tanık.⟦32⟧ İfadenize devam
+Biraz havadan kimseye zarar gelmez.⟦29⟧Yine konudan saptık sanırım,⟦30⟧ Nick.⟦31⟧Tanık.⟦32⟧ İfadenize devam
 edin lütfen.⟦33⟧İlk soruşturmadan sonra neler olduğunu anlatın.⟦34⟧
 @@ 36
 ⟦1⟧Ama sanık bir süre baygındı,⟦2⟧ değil mi?⟦3⟧O halde...⟦4⟧Kanıtları Maggey'nin cebine başka biri koymuş olamaz mı!?⟦5⟧⟦6⟧⟦7⟧Hey!⟦8⟧ E-Evet!⟦9⟧ Tam üstüne bastın,⟦10⟧⟦11⟧ dostum!⟦12⟧⟦13⟧Hmm...⟦14⟧Benim başıma hep gelir!
@@ -235,7 +235,7 @@ tanık.⟦37⟧
 ⟦1⟧Yarım milyonluk piyango biletiyle zehir şişesi tamam yani.⟦2⟧Evet.⟦3⟧İlginç...⟦4⟧
 O ikisi tamam, doğru...⟦5⟧...ama o gün bir bilet daha çalınmamış mıydı?⟦6⟧Aa,⟦7⟧ evet.⟦8⟧ Restoran sahibinin
 aldığı.⟦9⟧O biletle koca bir dolar kazanmış.⟦10⟧
-Ne şanslı adam,⟦11⟧ ha?⟦12⟧(Bunu yanına mı bırakacaklar yani...?)⟦13⟧Alt tarafı bir dolar,⟦14⟧ Dedektif.⟦15⟧(Bu kadarcık şeyi kimse umursamıyor galiba...⟦16⟧
+Ne şanslı adam,⟦11⟧ ha?⟦12⟧(Bunu yanına mı bırakacaklar yani...?)⟦13⟧Alt tarafı bir dolar,⟦14⟧ Dedektif.⟦15⟧(Bu kadarcık şeyi kimse umursamıyor herhalde...⟦16⟧
 Gumshoe hariç.)⟦17⟧
 @@ 38
 ⟦1⟧Dedektif Gumshoe.⟦2⟧
@@ -259,7 +259,7 @@ Ne yapsam...?)⟦123⟧
 ⟦13⟧Iımm⟦14⟧...!⟦15⟧Nick!⟦16⟧ Bırakma yapsın!⟦17⟧
 Diren biraz!⟦18⟧Şimdi o halde...⟦19⟧Durun,⟦20⟧ Sayın Yargıç!⟦21⟧Aslında bu ilaç...⟦22⟧ dava için hayati önemde!⟦23⟧⟦24⟧⟦25⟧⟦26⟧⟦27⟧Bay Wright!⟦28⟧Daha demin tam tersini söylemediniz mi!?⟦29⟧⟦30⟧⟦31⟧⟦32⟧(Savaşı kazanmak için birkaç muharebe kaybedeceksin,⟦33⟧ ne yapalım.)⟦34⟧
 @@ 40
-⟦1⟧Az önce Bay Godot şöyle dedi.⟦2⟧⟦3⟧"Bay Elg, Tres⟦4⟧ Bien'deyken⟦5⟧ ilacını olması gerektiği gibi sürmüş."⟦6⟧O zaman ilaç niye olay yerinde bulunmadı!?⟦7⟧⟦8⟧⟦9⟧...!⟦10⟧Ama o ilaç kulağın içine sürülen bir ilaçtı!⟦11⟧⟦12⟧⟦13⟧Bu, olay yerinde
+⟦1⟧Az önce Bay Godot şöyle dedi.⟦2⟧⟦3⟧"Bay Elg, Tres⟦4⟧ Bien'deyken⟦5⟧ ilacını olması gerektiği gibi sürmüş."⟦6⟧O zaman ilaç neden olay yerinde bulunmadı!?⟦7⟧⟦8⟧⟦9⟧...!⟦10⟧Ama o ilaç kulağın içine sürülen bir ilaçtı!⟦11⟧⟦12⟧⟦13⟧Bu, olay yerinde
 bulunamadığı gerçeğini
 değiştirmez!⟦14⟧Ne kadar önemsiz görünürse
 görünsün,⟦15⟧ gerçeğin peşine
@@ -312,9 +312,9 @@ O güzel günler elimizden kayıp gitmesin!⟦103⟧Şey...⟦104⟧ Çapraz sor
 @@ 48
 ⟦1⟧O hizmetçi kız da şu, sanık sandalyesindeki. İyi hatırlıyorum!⟦2⟧
 @@ 50
-⟦1⟧Yemci Dede sence Maggey'yi sahiden gördü mü?⟦2⟧Eh,⟦3⟧ gözü hep garsondaydı herhalde.⟦4⟧ Oraya onun için gidiyor.⟦5⟧Ama o şirin üniformalar için gidiyordu,⟦6⟧ değil mi?⟦7⟧
-Garson için değil...⟦8⟧Ö-Öyle galiba...⟦9⟧⟦10⟧⟦11⟧
-(Hmm,⟦12⟧ doğru söylüyor aslında...)⟦13⟧Hey!⟦14⟧ Az önce zekice bir şey mi söyledim?⟦15⟧Bay Kudo'nun gördüğü garson⟦16⟧⟦17⟧ sahiden Maggey miydi⟦18⟧ acaba...⟦19⟧Onu bulmamız lazım işte,⟦20⟧ Nick!⟦21⟧
+⟦1⟧Yemci Dede sence Maggey'yi cidden gördü mü?⟦2⟧Eh,⟦3⟧ gözü hep garsondaydı herhalde.⟦4⟧ Oraya onun için gidiyor.⟦5⟧Ama o şirin üniformalar için gidiyordu,⟦6⟧ değil mi?⟦7⟧
+Garson için değil...⟦8⟧Ö-Öyle herhalde...⟦9⟧⟦10⟧⟦11⟧
+(Hmm,⟦12⟧ doğru söylüyor aslında...)⟦13⟧Hey!⟦14⟧ Az önce zekice bir şey mi söyledim?⟦15⟧Bay Kudo'nun gördüğü garson⟦16⟧⟦17⟧ gerçekten Maggey miydi⟦18⟧ acaba...⟦19⟧Onu bulmamız lazım işte,⟦20⟧ Nick!⟦21⟧
 @@ 52
 ⟦1⟧Hiç şüphe yok! Göz göre göre içine beyaz bir toz attı!⟦2⟧
 @@ 55

@@ -7,7 +7,7 @@ Bölge Mahkemesi
 Sen çok iyisin!⟦14⟧
 Bana çok yardım ettin!⟦15⟧Sağ olun!⟦16⟧ Az kaldı!⟦17⟧⟦18⟧
 Suçu onun işlediğini bir kanıtlasam...⟦19⟧...Evet ama önümüzde büyük bir engel daha var.⟦20⟧⟦21⟧En⟦22⟧-Engel mi...?⟦23⟧Evet.⟦24⟧ Sebep.⟦25⟧⟦26⟧
-Melissa Foster o kadın polisi niye öldürsün ki?⟦27⟧(⟦28⟧Güdü⟦29⟧,⟦30⟧ ha...)⟦31⟧Neyse...⟦32⟧ Daha çok bilgiye ihtiyacımız var.⟦33⟧Bilgi...⟦34⟧ Doğru...⟦35⟧Hele şu Melissa Foster'la ilgili.⟦36⟧⟦37⟧Tek bildiğimiz, edebiyat
+Melissa Foster o kadın polisi neden öldürsün ki?⟦27⟧(⟦28⟧Güdü⟦29⟧,⟦30⟧ ha...)⟦31⟧Neyse...⟦32⟧ Daha çok bilgiye ihtiyacımız var.⟦33⟧Bilgi...⟦34⟧ Doğru...⟦35⟧Hele şu Melissa Foster'la ilgili.⟦36⟧⟦37⟧Tek bildiğimiz, edebiyat
 okuyan bir öğrenci
 olduğu.⟦38⟧Bir şey daha var.⟦39⟧...Nedir o?⟦40⟧⟦41⟧⟦42⟧5 yıl önceki olay⟦43⟧ tabii.⟦44⟧⟦45⟧⟦46⟧Zebra Çocuk'a idam cezası verdiren kaçırma ve cinayet davası...⟦47⟧Ben bişiy yapmadım!⟦48⟧ Kimseyi öldürmedim!⟦49⟧⟦50⟧
 Ben hiç yalan söylemem!⟦51⟧⟦52⟧⟦53⟧Bay Fawles!⟦54⟧ O zaman...⟦55⟧
@@ -46,12 +46,12 @@ Uyandım, her yer polis.⟦202⟧...Sonra da idam cezası verdiler, öyle mi?⟦
 ⟦205⟧O kadın.⟦206⟧ Bana ihanet etti.⟦207⟧O adam...⟦208⟧ Terry Fawles...⟦209⟧⟦210⟧
 Onu o öldürdü!⟦211⟧
 Köprüden aşağı attı!⟦212⟧Canım kardeşimi 12 metre aşağıya, o gürül gürül nehre attı!⟦213⟧...Bu 5 yıl...⟦214⟧
-Hep düşündüm...⟦215⟧ Niye!⟦216⟧
+Hep düşündüm...⟦215⟧ Neden!⟦216⟧
 ...Niye!⟦217⟧ ...Niye!⟦218⟧ ...Niye!⟦219⟧Niye yalan söyledi!?⟦220⟧⟦221⟧
 Tek bunu öğrenmek istiyorum!⟦222⟧Demek onu bu yüzden aradınız.⟦223⟧
 Gerçeği Valerie'nin kendisinden duymak istediniz.⟦224⟧Evet...⟦225⟧ ama nasıldı, unuttum.⟦226⟧ O yüzden atkı tak dedim.⟦227⟧Canını yakmayacaktım!⟦228⟧⟦229⟧
-...Sadece niye diye soracaktım!⟦230⟧Niye!⟦231⟧ Niye yalan söyledin...?⟦232⟧⟦233⟧
-Niye bana ihanet ettin...?⟦234⟧Cevabı onun ağzından duyacaktım.⟦235⟧
+...Sadece neden diye soracaktım!⟦230⟧Neden!⟦231⟧ Neden yalan söyledin...?⟦232⟧⟦233⟧
+Neden bana ihanet ettin...?⟦234⟧Cevabı onun ağzından duyacaktım.⟦235⟧
 O kadar!⟦236⟧(Demek bu yüzden...⟦237⟧⟦238⟧
 Bu yüzden öyle delice kaçtı...)⟦239⟧Tek bir şey daha,⟦240⟧ Zebra Çocuk...⟦241⟧İçime bir kurt düştü.⟦242⟧
 Söyle bana,⟦243⟧ Bay Fawles...⟦244⟧
@@ -99,7 +99,7 @@ Bir şey söyleyebilir miyim,⟦62⟧ Bay Yargıç?⟦63⟧Tabii ki!⟦64⟧⟦6
 Bay Yargıç sizi her zaman dinler!⟦66⟧Ben...⟦67⟧ Bir şey söylemek istiyorum.⟦68⟧Buradaki bazı insanlar benden şüpheleniyor,⟦69⟧ değil mi?⟦70⟧⟦71⟧
 İ-İşte o yüzden...⟦72⟧⟦73⟧Hiç değilse siz,⟦74⟧ Bay Yargıç...⟦75⟧
 Hiç değilse siz bunun doğru olmadığını bilin...⟦76⟧⟦77⟧Hmmmmm!⟦78⟧⟦79⟧
-Anlıyorum!⟦80⟧ Ne kadar dürüst, ne kadar namuslu bir genç hanımsınız.⟦81⟧Bu tanık işini iyi biliyor galiba.⟦82⟧N-Ne demek istiyorsunuz!?⟦83⟧⟦84⟧Şu 100 vatlık gülümsemeye bak.⟦85⟧...Tam her şey karanlığa gömülmüşken... ÇIT.⟦86⟧ Hemen ışıl ışıl oluveriyor!⟦87⟧⟦88⟧Pekala o zaman!⟦89⟧ Tanığı dinleyelim bakalım!⟦90⟧
+Anlıyorum!⟦80⟧ Ne kadar dürüst, ne kadar namuslu bir genç hanımsınız.⟦81⟧Bu tanık işini iyi biliyor herhalde.⟦82⟧N-Ne demek istiyorsunuz!?⟦83⟧⟦84⟧Şu 100 vatlık gülümsemeye bak.⟦85⟧...Tam her şey karanlığa gömülmüşken... ÇIT.⟦86⟧ Hemen ışıl ışıl oluveriyor!⟦87⟧⟦88⟧Pekala o zaman!⟦89⟧ Tanığı dinleyelim bakalım!⟦90⟧
 
 ⟦91⟧-- Melissa Foster'ın Geçmişi --⟦92⟧Ben...⟦93⟧ Geçen yıldan önceki
 yıla kadar yurt dışındaydım.⟦94⟧Üniversiteye başlayana kadar Eagle Dağı'na hiç gitmemiştim...⟦95⟧⟦96⟧Hem bir polise zarar vermek için hiçbir sebebim yok.⟦97⟧5 yıl önce ona karşı ifade verdi diye kin tutup bir polisi öldürmek...⟦98⟧Ya da zavallı bir kızı kaçırmak...⟦99⟧⟦100⟧
@@ -140,7 +140,7 @@ Hangi ülkedeydiniz?⟦6⟧Sayın Yargıç,⟦7⟧ bunlar çocukça sorular.⟦8
 ⟦1⟧(Kimliğimi kaybettim diyor, buna yapabileceğim bir şey yok.)⟦2⟧(Gerçek kimliğiyle ilgili başka bir kanıt çıkmasını bekleyeceğim artık.)⟦3⟧Pekala,⟦4⟧ Bayan Foster.⟦5⟧
 Devam edin lütfen.⟦6⟧
 @@ 21
-⟦1⟧Peki Eagle Dağı'na niye gittiniz?⟦2⟧Açık havayı çok severim...⟦3⟧
+⟦1⟧Peki Eagle Dağı'na neden gittiniz?⟦2⟧Açık havayı çok severim...⟦3⟧
 Piknik,⟦4⟧ yürüyüş...⟦5⟧ Öyle şeyler işte.⟦6⟧⟦7⟧(...Yürüyüşçüye hiç benzemiyorsun.⟦8⟧ Ama birinin kuyusunu kazacak tiptesin.)⟦9⟧Ama Eagle Dağı buradan arabayla iki saat, oraya tren de yok.⟦10⟧Daha yakın, gitmesi daha kolay bir sürü dağ var.⟦11⟧Şey,⟦12⟧ bir keresinde üniversitenin Yürüyüş Kulübü'yle gitmiştim.⟦13⟧O sert,⟦14⟧ ıssız güzelliğine,⟦15⟧ o soğuk ama romantik kasvetine aşık oldum...⟦16⟧(Bu kadar gotik olduğunu
 bilmiyordum...)⟦17⟧Bu arada,⟦18⟧ hangi üniversitedesiniz...?⟦19⟧İddia makamı tanığın özel hayatıyla ilgili bütün sorulara itiraz ediyor.⟦20⟧...!⟦21⟧Önemli olan tek şey, bir suçun esas tanığı olması.⟦22⟧Tanık böyle kötü niyetli sorulara cevap vermek zorunda değil.⟦23⟧Teşekkür ederim!⟦24⟧⟦25⟧
 Bu kadarı da çok fazla...!⟦26⟧Hmmmmm!⟦27⟧
@@ -176,7 +176,7 @@ yıla kadar yurt dışında
 değil miydiniz?⟦3⟧Şey,⟦4⟧ haberlerde o firari mahkumu gördüm.⟦5⟧Bütün geçmişini uzun uzun anlattılar.⟦6⟧Yani 5 yıl önce hâlâ yurt dışında yaşıyordunuz?⟦7⟧⟦8⟧Evet...⟦9⟧
 @@ 28
 ⟦1⟧İkisini de tanımıyordunuz,⟦2⟧⟦3⟧ öyle mi? Emin misiniz?⟦4⟧Evet.⟦5⟧ İnsanların yanında biraz utangacımdır da.⟦6⟧Hmm...⟦7⟧⟦8⟧
-Ne yapalım,⟦9⟧ olur öyle.⟦10⟧(Kızın ağzından ne çıksa niye hemen kabul ediyor ki...?)⟦11⟧İkisini de ilk defa köprünün üstünde gördünüz,⟦12⟧ doğru mu?⟦13⟧Evet...⟦14⟧ Tamamen tesadüftü.⟦15⟧
+Ne yapalım,⟦9⟧ olur öyle.⟦10⟧(Kızın ağzından ne çıksa neden hemen kabul ediyor ki...?)⟦11⟧İkisini de ilk defa köprünün üstünde gördünüz,⟦12⟧ doğru mu?⟦13⟧Evet...⟦14⟧ Tamamen tesadüftü.⟦15⟧
 @@ 29
 ⟦1⟧Nasıl şanslı yani?
 ⟦2⟧Şey...⟦3⟧ Şubattayız.⟦4⟧
@@ -220,7 +220,7 @@ Mantıklı.
 Bu kadar kolay sıyrılmasına izin verme!)⟦51⟧
 @@ 35
 ⟦1⟧...Tanık!⟦2⟧⟦3⟧
-Kusura bakmayın ama bu açıklama burada sökmez.⟦4⟧⟦5⟧A-Ama niye!?⟦6⟧ B-Bu doğru!⟦7⟧⟦8⟧
+Kusura bakmayın ama bu açıklama burada sökmez.⟦4⟧⟦5⟧A-Ama neden!?⟦6⟧ B-Bu doğru!⟦7⟧⟦8⟧
 Gördüğüm buydu!⟦9⟧⟦10⟧⟦11⟧İmkansız.⟦12⟧ Kurbanın beyaz atkıyla işaret verdiğini görmüş olamazsınız!⟦13⟧
 @@ 36
 ⟦1⟧Bunu gösteren kesin kanıt da bu!⟦2⟧⟦3⟧⟦4⟧⟦5⟧...⟦6⟧......⟦7⟧Bu mu...?⟦8⟧
@@ -254,7 +254,7 @@ Kedicik?⟦5⟧Aynen!⟦6⟧Notta ne yazdığını bilen üçüncü kişi...!⟦
 ⟦1⟧...Dur bakalım,⟦2⟧ Kedicik.⟦3⟧
 ⟦4⟧Ne oldu,⟦5⟧ Bay Armando?⟦6⟧Al.⟦7⟧ Sana özel bir sütlü kahve yaptım...⟦8⟧
 Şekerini bol koydum.⟦9⟧Soğumadan iç.⟦10⟧ Çekinme.⟦11⟧Şey...⟦12⟧
-Niye yapıyorsunuz bunu?⟦13⟧Beynini biraz uyandırmak lazım.⟦14⟧
+Neden yapıyorsunuz bunu?⟦13⟧Beynini biraz uyandırmak lazım.⟦14⟧
 İç biraz, sonra bir daha düşün.⟦15⟧Dinle.⟦16⟧ Böyle batırmaya devam edersen Yargıç'ı kızdırırsın.⟦17⟧Bayan Fey!⟦18⟧Orada keyif kahvesi içip durmayın!⟦19⟧(Eyvah...⟦20⟧⟦21⟧
 Çok geç galiba...)⟦22⟧A-Ama Sayın Yargıç...!⟦23⟧ B-Bir kişi daha var!⟦24⟧⟦25⟧⟦26⟧⟦27⟧Notta ne yazdığını Bay Fawles'la kurbandan başka biri daha biliyordu.⟦28⟧
 @@ 41
@@ -267,9 +267,9 @@ Dahlia Hawthorne...⟦21⟧⟦22⟧*iç çeker*...⟦23⟧Bayan Fey epey çaresi
 öldürüldü.⟦29⟧Bir suçta mı...?⟦30⟧⟦31⟧
 Y-Yoksa...!?⟦32⟧⟦33⟧Evet.⟦34⟧ Kaçırıldı...⟦35⟧⟦36⟧
 Sonra da öldürüldü.⟦37⟧ Terry Fawles tarafından!⟦38⟧"Öldürüldü" diyorsunuz...⟦39⟧⟦40⟧
-Ama sahiden öldürüldü mü?⟦41⟧Neyi ima ediyorsunuz...?⟦42⟧İnsanlar tabii ki 5 yıl önce öldüğünü düşündü...⟦43⟧⟦44⟧...Dusky Köprüsü'nden düşüp Eagle Nehri'nde kaybolunca.⟦45⟧Ama!⟦46⟧
+Ama gerçekten öldürüldü mü?⟦41⟧Neyi ima ediyorsunuz...?⟦42⟧İnsanlar tabii ki 5 yıl önce öldüğünü düşündü...⟦43⟧⟦44⟧...Dusky Köprüsü'nden düşüp Eagle Nehri'nde kaybolunca.⟦45⟧Ama!⟦46⟧
 Cesedi hiç bulunamadı!⟦47⟧5 yıl önce yasal olarak
-ölü ilan edildi!⟦48⟧Kanuna göre Dahlia Hawthorne ölüdür.⟦49⟧⟦50⟧Ama cesedi hiç bulunamadı, bu da bir gerçek!⟦51⟧Dahlia Hawthorne 5 yıl önce 14 yaşındaydı.⟦52⟧⟦53⟧Hâlâ yaşıyor olsa şimdi 19 yaşında olurdu.⟦54⟧⟦55⟧⟦56⟧...Melissa Foster.⟦57⟧Siz de tam o yaştasınız galiba!⟦58⟧⟦59⟧Ah...!⟦60⟧Siz bile bu kadarını...!⟦61⟧
+ölü ilan edildi!⟦48⟧Kanuna göre Dahlia Hawthorne ölüdür.⟦49⟧⟦50⟧Ama cesedi hiç bulunamadı, bu da bir gerçek!⟦51⟧Dahlia Hawthorne 5 yıl önce 14 yaşındaydı.⟦52⟧⟦53⟧Hâlâ yaşıyor olsa şimdi 19 yaşında olurdu.⟦54⟧⟦55⟧⟦56⟧...Melissa Foster.⟦57⟧Siz de tam o yaştasınız sanırım!⟦58⟧⟦59⟧Ah...!⟦60⟧Siz bile bu kadarını...!⟦61⟧
 ⟦62⟧Bayan Fey...!⟦63⟧
 ⟦64⟧Yoksa siz...!⟦65⟧Evet.⟦66⟧⟦67⟧
 Aynen onu diyorum.⟦68⟧Karşımızdaki bu "tanık",
@@ -289,19 +289,19 @@ Açıklayın!⟦113⟧⟦114⟧Sayın Yargıç.⟦115⟧
 ⟦120⟧Yoksa siz...!⟦121⟧...Evet.⟦122⟧ Savcılıkta herkes aptal değil.⟦123⟧⟦124⟧Bütün tanıklarımızın geçmişini baştan sona araştırırız tabii.⟦125⟧⟦126⟧N⟦127⟧-Ne dedi o...?⟦128⟧Ha...!⟦129⟧⟦130⟧
 Velet biliyormuş demek.
 ⟦131⟧Kızın gerçek kimliğini en baştan beri biliyormuş.⟦132⟧Olamaz...!⟦133⟧⟦134⟧
-O zaman niye...!⟦135⟧Sırrını sen ortaya çıkarmasan hiçbir şey demeyecekti.⟦136⟧⟦137⟧Tek istediği kızın ifadesiydi,⟦138⟧ o yüzden küçük bir takas yaptı.⟦139⟧Sizi tanıştırayım...⟦140⟧...kurbanın küçük kardeşi,⟦141⟧ Bayan Dahlia Hawthorne.⟦142⟧Ama...⟦143⟧ Ama...⟦144⟧⟦145⟧
+O zaman neden...!⟦135⟧Sırrını sen ortaya çıkarmasan hiçbir şey demeyecekti.⟦136⟧⟦137⟧Tek istediği kızın ifadesiydi,⟦138⟧ o yüzden küçük bir takas yaptı.⟦139⟧Sizi tanıştırayım...⟦140⟧...kurbanın küçük kardeşi,⟦141⟧ Bayan Dahlia Hawthorne.⟦142⟧Ama...⟦143⟧ Ama...⟦144⟧⟦145⟧
 Ben onu 5 yıl önce öldü sanıyordum...?⟦146⟧Biz de öyle sanıyorduk...⟦147⟧
-⟦148⟧Ama...⟦149⟧ Şey,⟦150⟧ gördüğünüz gibi...⟦151⟧Niye!?⟦152⟧ Niye 5 yıl boyunca kimliğini sakladı!?⟦153⟧Bunun bu davayla ilgisi yok.⟦154⟧O sadece bir suça tesadüfen şahit oldu...⟦155⟧Tesadüfen mi...?⟦156⟧⟦157⟧
+⟦148⟧Ama...⟦149⟧ Şey,⟦150⟧ gördüğünüz gibi...⟦151⟧Neden!?⟦152⟧ Neden 5 yıl boyunca kimliğini sakladı!?⟦153⟧Bunun bu davayla ilgisi yok.⟦154⟧O sadece bir suça tesadüfen şahit oldu...⟦155⟧Tesadüfen mi...?⟦156⟧⟦157⟧
 Buna hayatta inanmam!⟦158⟧⟦159⟧5 yıldır mağdur rolü oynuyordu!⟦160⟧⟦161⟧Şimdi de başka bir cinayet yerinde karşımıza çıkıyor!⟦162⟧⟦163⟧Yapmayın,⟦164⟧ Bayan Fey!⟦165⟧
 Ne yaptığınız o kadar belli ki, acınacak halde.⟦166⟧Kazanmak için müvekkilinizin suçunu masum bir tanığa yıkmaya çalışıyorsunuz...⟦167⟧...Ne pahasına olursa olsun.
 ⟦168⟧B⟦169⟧-Bu ne cüret!⟦170⟧Lütfen,⟦171⟧ bir düşünün.⟦172⟧Bu kız beş yıl önce kaçırıldı,⟦173⟧ az kalsın ölüyordu.⟦174⟧Hmm...⟦175⟧Daha kötüsü...⟦176⟧
 5 yıl sonra...⟦177⟧...Dahlia Hawthorne çok daha değerli bir şeyi kaybetti.⟦178⟧ Ablasını.⟦179⟧Ablasını o öldürdü demek için insanın aklını kaçırmış olması lazım,⟦180⟧ Bayan Fey.⟦181⟧Neee⟦182⟧eee!?⟦183⟧...Savcının söyledikleri bana mantıklı geldi.⟦184⟧Bayan Fey!⟦185⟧⟦186⟧
-İddianızı destekleyen bir kanıtınız var mı!?⟦187⟧Bu tanık canı gibi sevdiği ablasını neden öldürsün!?⟦188⟧Ş⟦189⟧-Şey, bakın...⟦190⟧(Kazanıyorum sanıyordum ama bir şekilde⟦191⟧⟦192⟧⟦193⟧⟦194⟧ durumu aleyhime çevirdi⟦195⟧⟦196⟧!)⟦197⟧Ha...!⟦198⟧Seni biraz doğru yöne itmek lazım galiba,⟦199⟧ Kedicik...⟦200⟧Savunma,⟦201⟧ iddiamızı destekleyen kanıtı sunmaya hazır!⟦202⟧Ah!⟦203⟧ Ben demedim!⟦204⟧⟦205⟧
+İddianızı destekleyen bir kanıtınız var mı!?⟦187⟧Bu tanık canı gibi sevdiği ablasını neden öldürsün!?⟦188⟧Ş⟦189⟧-Şey, bakın...⟦190⟧(Kazanıyorum sanıyordum ama bir şekilde⟦191⟧⟦192⟧⟦193⟧⟦194⟧ durumu aleyhime çevirdi⟦195⟧⟦196⟧!)⟦197⟧Ha...!⟦198⟧Seni biraz doğru yöne itmek lazım sanırım,⟦199⟧ Kedicik...⟦200⟧Savunma,⟦201⟧ iddiamızı destekleyen kanıtı sunmaya hazır!⟦202⟧Ah!⟦203⟧ Ben demedim!⟦204⟧⟦205⟧
 Bu adam dedi...⟦206⟧
 Şu çatlak kahve bağımlısı...⟦207⟧Boş tehditlerini yeterince dinledik bence,⟦208⟧⟦209⟧ ihtiyar.⟦210⟧Ha...!⟦211⟧
 ⟦212⟧Boş olduklarını nereden
 çıkardın,⟦213⟧ evlat?⟦214⟧Çünkü çırağın kan ter içinde!⟦215⟧Ah...!⟦216⟧⟦217⟧
-(Sahiden kan ter içindeyim!)⟦218⟧...Köşeye sıkıştın sanıyorsun,⟦219⟧ ha?⟦220⟧Tabii ki!⟦221⟧ Sıkışmadım mı?⟦222⟧...Hayır.⟦223⟧ Gerçek anına geldin sadece.⟦224⟧⟦225⟧Kazanmak da kaybetmek de...⟦226⟧⟦227⟧
+(Gerçekten kan ter içindeyim!)⟦218⟧...Köşeye sıkıştın sanıyorsun,⟦219⟧ ha?⟦220⟧Tabii ki!⟦221⟧ Sıkışmadım mı?⟦222⟧...Hayır.⟦223⟧ Gerçek anına geldin sadece.⟦224⟧⟦225⟧Kazanmak da kaybetmek de...⟦226⟧⟦227⟧
 senin elinde.⟦228⟧(Bana mı bağlı...?)⟦229⟧*iç çeker*...⟦230⟧⟦231⟧
 Gençliğin aceleciliği.⟦232⟧⟦233⟧
 Ne şirin.⟦234⟧(Bunu diyen de benden küçük!)⟦235⟧
@@ -360,7 +360,7 @@ Bay Fawles'a?⟦8⟧H-Hayır,⟦9⟧ tabii ki hayır!⟦10⟧ Saçmalamayın!⟦
 Epey zeki bir adammış şu Bay Fawles.⟦22⟧⟦23⟧(Yanlış mı duydum!?⟦24⟧
 Bay Fawles'a zeki mi dedi?)⟦25⟧
 @@ 53
-⟦1⟧Elmasın değeri 2 milyon dolar civarındaymış diye duydum.⟦2⟧⟦3⟧2 milyon dolar mı!?⟦4⟧Daha işlenmemişti,⟦5⟧ bir kutu süt büyüklüğündeydi.⟦6⟧HMM⟦7⟧MMM!!!⟦8⟧2 milyon dolarlık bir kutu süt...⟦9⟧ Ne diyeceğimi bilemedim!⟦10⟧Sanık takası ablası Valerie yapsın istedi.⟦11⟧⟦12⟧⟦13⟧Dedektif olarak değil tabii,⟦14⟧⟦15⟧ ablası olarak.⟦16⟧⟦17⟧Bu arada,⟦18⟧ size bir şey sorayım,⟦19⟧ Bay Edgeworth.⟦20⟧Takası niye dağın tepesinde yapmak istedi sizce?⟦21⟧Etrafı sarılsa kaçması zor olurdu...⟦22⟧⟦23⟧Bir kaçıranın istemediği tek şey polisin karışmasıdır.⟦24⟧⟦25⟧Öyle bir yerde peşine takılan var mı,⟦26⟧ kolayca görürdü.⟦27⟧Dağa tek bir yoldan çıkıldığı için kendini sağlama almış oluyordu.⟦28⟧⟦29⟧Şu Bay Fawles ne kadar hain, ne kadar zeki bir adammış...⟦30⟧(Tabii,⟦31⟧ tabii.⟦32⟧
+⟦1⟧Elmasın değeri 2 milyon dolar civarındaymış diye duydum.⟦2⟧⟦3⟧2 milyon dolar mı!?⟦4⟧Daha işlenmemişti,⟦5⟧ bir kutu süt büyüklüğündeydi.⟦6⟧HMM⟦7⟧MMM!!!⟦8⟧2 milyon dolarlık bir kutu süt...⟦9⟧ Ne diyeceğimi bilemedim!⟦10⟧Sanık takası ablası Valerie yapsın istedi.⟦11⟧⟦12⟧⟦13⟧Dedektif olarak değil tabii,⟦14⟧⟦15⟧ ablası olarak.⟦16⟧⟦17⟧Bu arada,⟦18⟧ size bir şey sorayım,⟦19⟧ Bay Edgeworth.⟦20⟧Takası neden dağın tepesinde yapmak istedi sizce?⟦21⟧Etrafı sarılsa kaçması zor olurdu...⟦22⟧⟦23⟧Bir kaçıranın istemediği tek şey polisin karışmasıdır.⟦24⟧⟦25⟧Öyle bir yerde peşine takılan var mı,⟦26⟧ kolayca görürdü.⟦27⟧Dağa tek bir yoldan çıkıldığı için kendini sağlama almış oluyordu.⟦28⟧⟦29⟧Şu Bay Fawles ne kadar hain, ne kadar zeki bir adammış...⟦30⟧(Tabii,⟦31⟧ tabii.⟦32⟧
 Hepsi SENİN planındı...)⟦33⟧Neyse,⟦34⟧ Valerie elması dağa
 getirdi ve...⟦35⟧
 @@ 54

@@ -96,7 +96,7 @@ ama...⟦5⟧Ama işte tam da bu.⟦6⟧Bu numarayı kendi telefonunuzdan arar m
 hâlâ oturumda!⟦10⟧Sorun yok.⟦11⟧ Göreceksiniz.⟦12⟧Tamam,⟦13⟧ siz diyorsanız.⟦14⟧Savunma bir şey mi hazırlıyor⟦15⟧ Bay Wright?⟦16⟧Şimdi benim telefonumu arayacağız.⟦17⟧Mahkeme de gerçeği görecek!⟦18⟧N-⟦19⟧Ne aptalca,⟦20⟧ ne saçma bir şey...⟦21⟧...............⟦22⟧Aaagh!⟦23⟧N-⟦24⟧Ne!?⟦25⟧
 Neden telefonum...?⟦26⟧Bu aptal zil sesi de ne!?⟦27⟧...⟦28⟧*bip*...⟦29⟧Bay Wellington.⟦30⟧...!⟦31⟧Hmm...⟦32⟧ Çok tuhaf...⟦33⟧Galiba⟦34⟧⟦35⟧ elinizdeki telefon⟦36⟧ BENİM⟦37⟧!⟦38⟧S⟦39⟧-Sizin...⟦40⟧AAA⟦41⟧AAA⟦42⟧AAA⟦43⟧AAH!⟦44⟧
 ⟦45⟧Hayır,⟦46⟧ hayır,⟦47⟧ hayır,⟦48⟧ hayır,⟦49⟧ hayır!
-Olamaz...!!⟦50⟧Bu arada⟦51⟧ unutmadan,⟦52⟧ bu sabah kafamda çıkardığınız şişlik için çok teşekkürler.⟦53⟧Nnnnngh...⟦54⟧Daha fazla açıklamama gerek yok galiba,⟦55⟧ şunu da söyleyeyim yeter:⟦56⟧Telefonunuzu almaya geldiğinizde⟦57⟧ yanlış telefonu almışsınız!⟦58⟧...Mmgh...⟦59⟧Aaaaaaaaaaaa⟦60⟧aaaaaaaaaaaaaaaaa
+Olamaz...!!⟦50⟧Bu arada⟦51⟧ unutmadan,⟦52⟧ bu sabah kafamda çıkardığınız şişlik için çok teşekkürler.⟦53⟧Nnnnngh...⟦54⟧Daha fazla açıklamama gerek yok sanırım,⟦55⟧ şunu da söyleyeyim yeter:⟦56⟧Telefonunuzu almaya geldiğinizde⟦57⟧ yanlış telefonu almışsınız!⟦58⟧...Mmgh...⟦59⟧Aaaaaaaaaaaa⟦60⟧aaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaa⟦61⟧aaaaaaaaaaaaaaaa
 aaaaaaaaaaaaa⟦62⟧aaaaaaaaaaaaaaaa⟦63⟧aaaaaaaaaaaaa⟦64⟧aaaaaaaaaaaaaaaa
 aaaaaa⟦65⟧aaaaaaaaaaaaaa⟦66⟧aaaaaaaaa
@@ -130,7 +130,7 @@ Hiç hatırlamıyorum...⟦147⟧Beni tanıyor gibi⟦148⟧ ama⟦149⟧belki b
 başkasıyla karıştırıyor...?⟦150⟧(Ve bu kız...)⟦151⟧
 ⟦152⟧...⟦153⟧Maya⟦154⟧...?⟦155⟧Sen...⟦156⟧ Sonunda hatırladın!⟦157⟧(Bu Maya Fey,⟦158⟧ asistanım.)⟦159⟧(Doğru...⟦160⟧ Onunla ne unutulmaz anılarımız var.)⟦161⟧(Örneğin⟦162⟧...)⟦163⟧Dünyadan Nick'e!⟦164⟧
 Ne oldu?⟦165⟧Bana bakıp duruyorsun!⟦166⟧
-Yoksa beni özledin mi?⟦167⟧Şey,⟦168⟧ yani⟦169⟧ evet, galiba özledim.⟦170⟧Seni yıllardır görmemişim gibi geliyor.⟦171⟧Öyle mi?⟦172⟧Neyse,⟦173⟧ artık döndüm.⟦174⟧ Yani⟦175⟧ yeni anılar biriktirme zamanı!⟦176⟧Peki.⟦177⟧⟦178⟧ Bana uyar.⟦179⟧(Telefonumdaki bütün numaraları Bay Wellington silmiş.)⟦180⟧(Sıfırdan başlamam gerekecek...)⟦181⟧Hadi,⟦182⟧ Nick!⟦183⟧
+Yoksa beni özledin mi?⟦167⟧Şey,⟦168⟧ yani⟦169⟧ evet, herhalde özledim.⟦170⟧Seni yıllardır görmemişim gibi geliyor.⟦171⟧Öyle mi?⟦172⟧Neyse,⟦173⟧ artık döndüm.⟦174⟧ Yani⟦175⟧ yeni anılar biriktirme zamanı!⟦176⟧Peki.⟦177⟧⟦178⟧ Bana uyar.⟦179⟧(Telefonumdaki bütün numaraları Bay Wellington silmiş.)⟦180⟧(Sıfırdan başlamam gerekecek...)⟦181⟧Hadi,⟦182⟧ Nick!⟦183⟧
 Her zamanki hamburgerciye
 gidelim!⟦184⟧Tamam,⟦185⟧ tamam.⟦186⟧(Aslında⟦187⟧ hayatıma döneli o kadar da olmadı.)⟦188⟧(Ve⟦189⟧ şu hikaye...)⟦190⟧(O hikaye iki ay önce⟦191⟧ yağmurlu bir öğleden sonra başlamıştı...)⟦192⟧
                  Bölüm 1: Kayıp Dava

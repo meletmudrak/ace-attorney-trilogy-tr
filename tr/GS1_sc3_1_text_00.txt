@@ -20,7 +20,7 @@ ilan ettirmeye mi çalışıyor!?
 ⟦30⟧Ne sinsi herif!⟦31⟧Ah, dur...⟦32⟧Belki size yardım etmek için
 bilerek kaybetmeyi
 planlıyordur!⟦33⟧İmkânı yok...⟦34⟧40 yıldır bir kez bile kaybetmedi.⟦35⟧ 40 yıl!⟦36⟧Benim kadar acımasız ama yirmi katı!⟦37⟧Bu epey acımasız...⟦38⟧Dediğim gibi.⟦39⟧ O,
-savcıların tanrısı.⟦40⟧(Mia'nın bana olduğu gibi bir şey galiba.)⟦41⟧(Mia demişken...)⟦42⟧Şey, Maya?⟦43⟧Hı hı?⟦44⟧Mia'nın yardımı şu an çok işimize yarardı... değil mi?⟦45⟧Ah...⟦46⟧?⟦47⟧Yapamıyorum.⟦48⟧Üzgünüm.⟦49⟧ Denedim, sahiden denedim ama ulaşamadım.⟦50⟧"Ulaşamadın" mı?⟦51⟧Eğitim yapmadığım için galiba.⟦52⟧Güçlerim yine zayıfladı...⟦53⟧Ah be,⟦54⟧ ne kötü zamanlama!⟦55⟧Çok özür dilerim.⟦56⟧Elimden geleni yapacağım!⟦57⟧Umarım!⟦58⟧Ne fısıldaşıyorsunuz?⟦59⟧B-Bir şey değil.⟦60⟧⟦61⟧Eh, vakit geldi.⟦62⟧
+savcıların tanrısı.⟦40⟧(Mia'nın bana olduğu gibi bir şey galiba.)⟦41⟧(Mia demişken...)⟦42⟧Şey, Maya?⟦43⟧Hı hı?⟦44⟧Mia'nın yardımı şu an çok işimize yarardı... değil mi?⟦45⟧Ah...⟦46⟧?⟦47⟧Yapamıyorum.⟦48⟧Üzgünüm.⟦49⟧ Denedim, cidden denedim ama ulaşamadım.⟦50⟧"Ulaşamadın" mı?⟦51⟧Eğitim yapmadığım için herhalde.⟦52⟧Güçlerim yine zayıfladı...⟦53⟧Ah be,⟦54⟧ ne kötü zamanlama!⟦55⟧Çok özür dilerim.⟦56⟧Elimden geleni yapacağım!⟦57⟧Umarım!⟦58⟧Ne fısıldaşıyorsunuz?⟦59⟧B-Bir şey değil.⟦60⟧⟦61⟧Eh, vakit geldi.⟦62⟧
 İçeri girelim...⟦63⟧
 26 Aralık 10:00
 Bölge Mahkemesi
@@ -263,7 +263,7 @@ garip geldi.⟦3⟧Hep yuvarlak konuştu!⟦4⟧Bahse girerim von Karma
 ona repliklerini öğretti.⟦5⟧Ama...⟦6⟧Ama onu sorgulamazsan
 yargıç...⟦7⟧O "ucuz tokmağını" vurup
 Edgeworth'u suçlu
-ilan edecek.⟦8⟧Blöf yapmaktan başka çaremiz yok galiba.⟦9⟧Ama batırırsak...⟦10⟧
+ilan edecek.⟦8⟧Blöf yapmaktan başka çaremiz yok herhalde.⟦9⟧Ama batırırsak...⟦10⟧
 mahkemeye saygısızlık.⟦11⟧Hey, ⟦12⟧kaybedersek halkın
 küçümsemesine uğrarız!⟦13⟧Şey... doğru.⟦14⟧
 @@ 22
@@ -304,7 +304,7 @@ biliyorum ama yapmayın!⟦9⟧Mmmph.⟦10⟧Umarım bir sonraki
 daha ilgili olur.⟦11⟧Tanık, ifadenize
 devam edin.⟦12⟧
 @@ 31
-⟦1⟧Peki orada niye kamp yapıyordunuz?⟦2⟧Üniversitede araştırma
+⟦1⟧Peki orada neden kamp yapıyordunuz?⟦2⟧Üniversitede araştırma
 öğrencisiyim.⟦3⟧Araştırmam için
 fotoğraf çekiyordum.⟦4⟧(Ne araştırması?⟦5⟧ Hepsi
 şüpheli geliyor...)⟦6⟧
@@ -318,7 +318,7 @@ itiraz ediyorum!⟦5⟧İtiraz kabul edildi!⟦6⟧B-B-Bir dakika,⟦7⟧ bunu s
 artık!⟦12⟧İtiraz kabul edildi.⟦13⟧(Sağ olun, hiç yardımınız
 dokunmadı Sayın Yargıç...)⟦14⟧
 @@ 33
-⟦1⟧(Bunu şimdilik geçeceğim galiba.)⟦2⟧
+⟦1⟧(Bunu şimdilik geçeceğim sanırım.)⟦2⟧
 @@ 34
 ⟦1⟧Yani o sırada göle
 bakmıyordunuz?⟦2⟧Yok.⟦3⟧O sesi duyunca baktım.⟦4⟧Bunu zaten söyledi!⟦5⟧Sizden "çelişki" bulmanızı
@@ -337,7 +337,7 @@ fotoğraf var!⟦12⟧Değerli çelişkilerinizi
 başka yerde aramanız iyi olur!⟦13⟧(Hemen araya girdi...
 Bir şey saklıyor!)⟦14⟧
 @@ 37
-⟦1⟧(Bunu geçmem en iyisi galiba...)⟦2⟧
+⟦1⟧(Bunu geçmem en iyisi herhalde...)⟦2⟧
 @@ 38
 ⟦1⟧Silah sesinin çıktığı
 anı tam olarak
@@ -369,7 +369,7 @@ ne yapabilirim?⟦21⟧Karar vermek için kanıtları
 yeterince ele aldığımıza
 inanıyorum.⟦22⟧O halde kararınızı verin!⟦23⟧Pekâlâ.⟦24⟧Bay Miles Edgeworth,⟦25⟧
 lütfen kürsüye çıkın.⟦26⟧K-Kimdi o!?⟦27⟧⟦28⟧Bu... ⟦29⟧bendim⟦30⟧.⟦31⟧(Ma⟦32⟧ya!)⟦33⟧B-Bir sorun mu var?⟦34⟧ T-Tuvaletiniz mi geldi?⟦35⟧⟦36⟧⟦37⟧Hayır, gerekmiyor!⟦38⟧Lotta Hart!⟦39⟧İfadeniz kokuyor!⟦40⟧Göle bakıp bakmadığınız bile belli değil!⟦41⟧Bay Edgeworth'u gördüğünüz çok şüpheli!⟦42⟧Bize ⟦43⟧gerçeği söyleyin!⟦44⟧Bu bir ölüm kalım
-meselesi!⟦45⟧...!⟦46⟧Lotta!⟦47⟧O gece Bay Edgeworth'u sahiden net gördünüz mü!?⟦48⟧O tabancayı ateşlediğini
+meselesi!⟦45⟧...!⟦46⟧Lotta!⟦47⟧O gece Bay Edgeworth'u cidden net gördünüz mü!?⟦48⟧O tabancayı ateşlediğini
 gördünüz mü!?⟦49⟧Geri çekilin!⟦50⟧Mahkeme savunmanın
 çıkışını kabul etmiyor!⟦51⟧Cevap verin Lotta!⟦52⟧Bu ne ⟦53⟧şimdi,
 bana ⟦54⟧suçluymuşum
@@ -493,7 +493,7 @@ hiçbir ilgisi yok!⟦8⟧İtiraz kabul edildi.⟦9⟧(Argh!⟦10⟧ Hiçbir sor
 ⟦1⟧"⟦2⟧Dürbün⟦3⟧" mü?⟦4⟧Evet, dürbün.⟦5⟧Dün kayan yıldızları
 aramaya çıktığınızı
 söylemiştiniz, ⟦6⟧doğru ⟦7⟧mu?⟦8⟧Şey... evet.⟦9⟧Bunun için dürbün değil
-teleskop gerekmez mi?⟦10⟧...!⟦11⟧Kameranız da şüpheli!⟦12⟧Sahiden meteor yağmurunu çekmek için miydi?⟦13⟧Kamera bu davayla ilgisiz!⟦14⟧Bunu kesin olarak
+teleskop gerekmez mi?⟦10⟧...!⟦11⟧Kameranız da şüpheli!⟦12⟧Gerçekten meteor yağmurunu çekmek için miydi?⟦13⟧Kamera bu davayla ilgisiz!⟦14⟧Bunu kesin olarak
 söyleyemezsiniz!⟦15⟧Hmm... Bay Wright.⟦16⟧Kamera gerçekten bu davayla ilgili mi?⟦17⟧Öyle olduğuna inanıyorsanız,⟦18⟧
 bu sorgu çizgisine
 devam edebilirsiniz.⟦19⟧Ama şunu bilin!⟦20⟧Bununla bir şey bulamazsanız
@@ -523,7 +523,7 @@ yer yok!⟦9⟧(Hmm. Bana gayet şüpheli
 geldi!)⟦10⟧(Ama... önce net bir
 çelişki bulmalıyım.)⟦11⟧
 @@ 62
-⟦1⟧Bayan Hart.⟦2⟧Meteorları fotoğraflamak için niye o gölü seçtiniz?⟦3⟧O gölde sisin koyulaştığını
+⟦1⟧Bayan Hart.⟦2⟧Meteorları fotoğraflamak için neden o gölü seçtiniz?⟦3⟧O gölde sisin koyulaştığını
 biliyorsunuz.⟦4⟧ Yıldız
 gözlemi için pek uygun değil.⟦5⟧Şey, yani...⟦6⟧
 ⟦7⟧Bakın, ben...⟦8⟧Herhalde pek düzgün
@@ -748,7 +748,7 @@ duyunca...⟦7⟧Fotoğraf çekiyor.⟦8⟧Evet.⟦9⟧Peki şimdiye kadar
 kaç fotoğraf çekti?⟦10⟧Kamera sadece o gece
 tetiklendi.⟦11⟧(Hmm...)⟦12⟧
 @@ 93
-⟦1⟧Gölde asıl ne yaptığınızı niye sakladınız, artık söyleyin.⟦2⟧Ya, ne yaptığım duyulsa
+⟦1⟧Gölde asıl ne yaptığınızı neden sakladınız, artık söyleyin.⟦2⟧Ya, ne yaptığım duyulsa
 göl rakiplerle dolup taşardı!⟦3⟧Rakipler mi...?⟦4⟧Evet!⟦5⟧ İkinci sınıf ⟦6⟧fotoğraf
 delileri ⟦7⟧haberimi çalmaya
 çalışıyor!⟦8⟧Ah...⟦9⟧Gerçeği saklamanızın

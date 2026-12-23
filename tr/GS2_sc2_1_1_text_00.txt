@@ -92,7 +92,7 @@ O kadar komikti ki bir ceza kazandın!⟦27⟧
 @@ 23
 ⟦1⟧Pekala Moe.⟦2⟧ Artık ifadene dönelim mi?⟦3⟧⟦4⟧Bu en kısa çapraz sorgularınızdan biriydi,⟦5⟧ Bay Wright.⟦6⟧(Ne yapayım!⟦7⟧ Bu soytarıyı durdurmazsam ceza vereceğim dediniz!)⟦8⟧
 @@ 24
-⟦1⟧O gece pencereden niye baktınız?⟦2⟧Niye mi!?⟦3⟧ Niye mi!?⟦4⟧Palyaço pencereden bakacaksa sebep mi lazım!?⟦5⟧⟦6⟧Onu demek istemedim.⟦7⟧Yani... Şey ...⟦8⟧ Dün konuştuğumuzda...⟦9⟧⟦10⟧⟦11⟧Tam yatağa girmiştim ki müthiş bir ses duydum.⟦12⟧ Çok gürültülüydü.⟦13⟧⟦14⟧Kocaman bir "GÜM"!⟦15⟧
+⟦1⟧O gece pencereden neden baktınız?⟦2⟧Neden mi!?⟦3⟧ Neden mi!?⟦4⟧Palyaço pencereden bakacaksa sebep mi lazım!?⟦5⟧⟦6⟧Onu demek istemedim.⟦7⟧Yani... Şey ...⟦8⟧ Dün konuştuğumuzda...⟦9⟧⟦10⟧⟦11⟧Tam yatağa girmiştim ki müthiş bir ses duydum.⟦12⟧ Çok gürültülüydü.⟦13⟧⟦14⟧Kocaman bir "GÜM"!⟦15⟧
 sesi!⟦16⟧...⟦17⟧Ha evet!⟦18⟧ Unutmuşum onu!!⟦19⟧⟦20⟧Siz ...⟦21⟧⟦22⟧ unuttunuz⟦23⟧ mu!?⟦24⟧Sayın Yargıç,⟦25⟧ tanık pencereye⟦26⟧ yüksek bir ses⟦27⟧ duyduğu için gitti.⟦28⟧Yani öylesine bakmadı.⟦29⟧Ha evet!⟦30⟧ Doğru ya!⟦31⟧⟦32⟧
 O "GÜM"ü söylemeyi unuttum,⟦33⟧ değil mi?⟦34⟧Ayy⟦35⟧ Ayy⟦36⟧ Ay...⟦37⟧Bu unutulacak şey mi!⟦38⟧Şey...⟦39⟧ Evet...⟦40⟧
 Onun dediği gibi...⟦41⟧Moe ifadesini düzeltse iyi olur galiba.⟦42⟧Hmm...⟦43⟧Pekala.⟦44⟧
@@ -117,13 +117,13 @@ Heh heh heh!⟦25⟧⟦26⟧⟦27⟧Moe!⟦28⟧O cinayeti gördünüz mü, gör
 @@ 28
 ⟦1⟧Şey... Yani...⟦2⟧ Şu an bir dayanağım yok...⟦3⟧O zaman tanığımı boş yere sıkıştırıyorsun!⟦4⟧Bu yüzden bir ceza kazandın...⟦5⟧ BENDEN!!⟦6⟧⟦7⟧Durun bakalım,⟦8⟧ Bayan von Karma!⟦9⟧Bay Wright'a bu sefer o kadar sert davranmaya gerek görmüyorum.⟦10⟧⟦11⟧Aynen öyle!⟦12⟧ Onun dediği gibi!⟦13⟧⟦14⟧
 (Yargıç bana arka çıktı!⟦15⟧
-Ne büyük şeref!)⟦16⟧Bay Wright'a illa ceza verilecekse sözlü bir uyarı yeter.⟦17⟧⟦18⟧Ha?⟦19⟧Kuralı biliyorsunuz. Bu salonda kimse boş yere sıkıştırılmaz.⟦20⟧(Pek de arka çıkmadı galiba...)⟦21⟧
+Ne büyük şeref!)⟦16⟧Bay Wright'a illa ceza verilecekse sözlü bir uyarı yeter.⟦17⟧⟦18⟧Ha?⟦19⟧Kuralı biliyorsunuz. Bu salonda kimse boş yere sıkıştırılmaz.⟦20⟧(Pek de arka çıkmadı herhalde...)⟦21⟧
 @@ 30
 ⟦1⟧Elbette bir dayanağım var!⟦2⟧O halde duyalım!⟦3⟧Ama şu an söyleyemem.⟦4⟧N-Ne dediniz siz!?⟦5⟧ Bay Wright!!⟦6⟧⟦7⟧(Bu ifadede bir yanlışlık var, biliyorum...)⟦8⟧(Ama Yargıç'a niye öyle düşündüğümü anlatamıyorum...)⟦9⟧Biraz daha bilgi toplasak iyi olur belki...⟦10⟧Daha sağlam bir şey bulunca bir daha deneriz!⟦11⟧⟦12⟧Evet,⟦13⟧ haklısın...⟦14⟧Bay Wright,⟦15⟧ devam etmeden önce size ceza vermem gerekiyor,⟦16⟧ biliyorsunuz.⟦17⟧(Eyvah. Bu çok ağır...)⟦18⟧
 @@ 31
 ⟦1⟧(Moe'nun damarına basıp ezilmek istemem.)⟦2⟧Moe'nun söyledikleri biraz şüpheli,⟦3⟧ değil mi?⟦4⟧Keşke onu fazla zorlamadan önce bir kanıt bulabilsek...⟦5⟧Biliyorum.⟦6⟧
 @@ 32
-⟦1⟧Ses nasıldı?⟦2⟧Şey...⟦3⟧ Şöyle bir sesti galiba...⟦4⟧ Hmm...⟦5⟧
+⟦1⟧Ses nasıldı?⟦2⟧Şey...⟦3⟧ Şöyle bir sesti herhalde...⟦4⟧ Hmm...⟦5⟧
 Nasıl desem...⟦6⟧Bay Curls.⟦7⟧
 Hatırlatırım, espriye gerek yok.⟦8⟧Hay aksi!⟦9⟧ Espri yapacağımı nereden bildiniz!⟦10⟧
 Haha!⟦11⟧⟦12⟧
@@ -161,8 +161,8 @@ başka birini⟦10⟧ gördüğünü
 kanıtlamalıyım!⟦11⟧Bizi ancak bu kurtarır!⟦12⟧
 Bunu başarmalıyım!⟦13⟧
 @@ 40
-⟦1⟧Bu kadar kesin konuşmanız biraz fazla değil mi?⟦2⟧"O gölge Max'ti" demek çok iddialı bir laf,⟦3⟧ değil mi?⟦4⟧⟦5⟧Ne demeye çalışıyorsun...?⟦6⟧Bir sahne arkadaşınızın hayatı söz konusu diyorum.⟦7⟧Max olduğundan sahiden yüzde yüz emin misiniz?⟦8⟧⟦9⟧...⟦10⟧Böyle ciddi bir konuda yalan söylemem ben!⟦11⟧Gördüğüm siluet Max'ti.⟦12⟧
-Eminim.⟦13⟧(Bu sefer kafadan atmıyor galiba...)⟦14⟧O zaman baştan alalım.⟦15⟧
+⟦1⟧Bu kadar kesin konuşmanız biraz fazla değil mi?⟦2⟧"O gölge Max'ti" demek çok iddialı bir laf,⟦3⟧ değil mi?⟦4⟧⟦5⟧Ne demeye çalışıyorsun...?⟦6⟧Bir sahne arkadaşınızın hayatı söz konusu diyorum.⟦7⟧Max olduğundan gerçekten yüzde yüz emin misiniz?⟦8⟧⟦9⟧...⟦10⟧Böyle ciddi bir konuda yalan söylemem ben!⟦11⟧Gördüğüm siluet Max'ti.⟦12⟧
+Eminim.⟦13⟧(Bu sefer kafadan atmıyor sanırım...)⟦14⟧O zaman baştan alalım.⟦15⟧
 Max olduğundan nasıl bu kadar eminsiniz?⟦16⟧
 @@ 41
 ⟦1⟧Trilo da aynısını söyledi.⟦2⟧Ama mesele sadece simgelerse onları ben de takabilirdim.⟦3⟧⟦4⟧Ya biri Max'in simgelerini alıp taktıysa?⟦5⟧Onu ben de düşündüm.⟦6⟧Ama yüz hatları Max'inkiydi.⟦7⟧⟦8⟧Hmm...⟦9⟧
@@ -242,7 +242,7 @@ Yargıç!!⟦123⟧İfadesi delik deşik olmuş,⟦124⟧ Bayan von Karma'nın i
 ⟦1⟧Katilin böyle gitmediğini gösteren bir kanıtınız var mı?⟦2⟧
 @@ 54
 ⟦1⟧Buna ne dersiniz!?⟦2⟧Bu sizin espri anlayışınız değildir herhalde,⟦3⟧ Bay Wright?⟦4⟧Hiç komik değil,⟦5⟧
-Bay Phoenix Wright.⟦6⟧Bunun için para alamazsın.⟦7⟧İşe yaramadı galiba...⟦8⟧(Ne oluyor bana?⟦9⟧ Moe'ya mı dönüştüm...)⟦10⟧Kusura bakmayın ama ne demek istediğinizi anlamadım.⟦11⟧⟦12⟧
+Bay Phoenix Wright.⟦6⟧Bunun için para alamazsın.⟦7⟧İşe yaramadı herhalde...⟦8⟧(Ne oluyor bana?⟦9⟧ Moe'ya mı dönüştüm...)⟦10⟧Kusura bakmayın ama ne demek istediğinizi anlamadım.⟦11⟧⟦12⟧
 @@ 55
 ⟦1⟧Şu resme bakın.⟦2⟧Sorun kardaki ayak izleri...⟦3⟧Ayak izleri mi?⟦4⟧Bu fotoğrafta⟦5⟧⟦6⟧ kurbanın ayak izleri⟦7⟧ açıkça görünüyor!⟦8⟧Peki katilin ayak izleri nerede?⟦9⟧ Hiç yok!!⟦10⟧⟦11⟧⟦12⟧⟦13⟧⟦14⟧Ay-yay-yay⟦15⟧-yay-yay!!⟦16⟧Peki Moe,⟦17⟧ katil olay yerinden nasıl kaçtı?⟦18⟧Iıı...⟦19⟧
 O...⟦20⟧
@@ -256,7 +256,7 @@ Tanığın ne diyeceğini dinleyeceğim.⟦62⟧Şimdi gördüğünüz şeyi old
 
 ⟦68⟧―― Gerçek ――⟦69⟧Sıradaki bölümümüz:⟦70⟧ "Moe Bilir..."!!⟦71⟧Şimdiye kadar ne dediysem doğruydu!⟦72⟧Pencereden baktığımda Sirk Müdürü yerdeydi,⟦73⟧ Max de başında duruyordu!⟦74⟧Beyaz gülleri yoktu ama silindir şapkası başındaydı!⟦75⟧⟦76⟧İşte o sırada gördüm ...⟦77⟧ O ...⟦78⟧⟦79⟧⟦80⟧⟦81⟧Sıkı durun,⟦82⟧ gerçek geliyor!⟦83⟧Uçtu!⟦84⟧⟦85⟧
 Zıpladı ve havalandı!!⟦86⟧Uçup karanlığın içinde kayboldu!⟦87⟧⟦88⟧Ayak izi bu yüzden yoktu!⟦89⟧ Uçan adam ayak izi bırakmaz ki!⟦90⟧⟦91⟧⟦92⟧Komik değil demiştim.⟦93⟧ Şimdi inandınız mı?⟦94⟧...⟦95⟧...⟦96⟧.....................⟦97⟧Şey...⟦98⟧ Bu...⟦99⟧ Ee...⟦100⟧
-Nasıl desem bilmem ki...⟦101⟧Maximillion Galactica dünyaca ünlü bir sihirbaz.⟦102⟧Ama olay yerinden uçarak kaçmak...⟦103⟧ Böyle bir şey olmuş olamaz.⟦104⟧Sen...⟦105⟧ Haklısın.⟦106⟧Niye ona inanıyorsunuz!?⟦107⟧ Öbür tanıklara inandınız!⟦108⟧Bana niye inanmıyorsunuz!?⟦109⟧
+Nasıl desem bilmem ki...⟦101⟧Maximillion Galactica dünyaca ünlü bir sihirbaz.⟦102⟧Ama olay yerinden uçarak kaçmak...⟦103⟧ Böyle bir şey olmuş olamaz.⟦104⟧Sen...⟦105⟧ Haklısın.⟦106⟧Niye ona inanıyorsunuz!?⟦107⟧ Öbür tanıklara inandınız!⟦108⟧Bana neden inanmıyorsunuz!?⟦109⟧
 Hem de hikayenin en güzel yeri bu!!⟦110⟧Hmm...⟦111⟧ Doğrusu uçan bir katili ilk defa duyuyorum.⟦112⟧⟦113⟧Bu ifade hakkında ne düşünüyorsunuz,⟦114⟧ Bay Wright?⟦115⟧
 
 ⟦116⟧
