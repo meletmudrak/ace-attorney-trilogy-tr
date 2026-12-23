@@ -9,7 +9,7 @@ son günü!⟦17⟧⟦18⟧ Bol şans, Nick!⟦19⟧Evet...⟦20⟧ sağ ol, May
 gibi suratsız.)⟦23⟧(Umarım von Karma onu
 fazla zorlamaz.)⟦24⟧...⟦25⟧Va⟦26⟧aa⟦27⟧aa⟦28⟧aa⟦29⟧aa⟦30⟧ay!⟦31⟧N-N-Ne yapıyorsun!?⟦32⟧⟦33⟧⟦34⟧Pardon!⟦35⟧ Özür dilerim!⟦36⟧Ben sadece m-moralini düzeltmek için sırtına pat pat vurayım dedim...⟦37⟧⟦38⟧Maya...⟦39⟧Belki dışarı çıkıp
 elektriğini atsan?⟦40⟧Haklısın.⟦41⟧ İyi fikir.⟦42⟧(Çıkarken kimseyi çarpmamaya⟦43⟧
-bak...)⟦44⟧Vo⟦45⟧oo⟦46⟧oo⟦47⟧oo⟦48⟧oo⟦49⟧ya⟦50⟧aa⟦51⟧h,⟦52⟧dostum!⟦53⟧Bu kıza⟦54⟧ne olmuş böyle?⟦55⟧Dedektif Gumshoe!⟦56⟧Gü⟦57⟧na⟦58⟧y⟦59⟧dın!⟦60⟧
+bak...)⟦44⟧Vo⟦45⟧oo⟦46⟧oo⟦47⟧oo⟦48⟧oo⟦49⟧ya⟦50⟧aa⟦51⟧h,⟦52⟧ dostum!⟦53⟧Bu kıza⟦54⟧ne olmuş böyle?⟦55⟧Dedektif Gumshoe!⟦56⟧Gü⟦57⟧na⟦58⟧y⟦59⟧dın!⟦60⟧
 Bay Edgeworth?⟦61⟧Ii...⟦62⟧ günaydın.⟦63⟧Nasıl gitti, Dedektif?⟦64⟧Korkmayın!⟦65⟧ Söz verdiğim gibi
 kaçak bekçimizi
 yakaladım!⟦66⟧Onu az önce getirdim.⟦67⟧
@@ -182,7 +182,7 @@ olmuşsun, von Karma.)⟦111⟧(...)⟦112⟧(Bir dakika...)⟦113⟧("Onun ⟦1
 ⟦125⟧teklifini kabul etmek istiyor!⟦126⟧Bay von Karma'nın
 teklifini mi?⟦127⟧Benim...⟦128⟧ teklifimi mi?⟦129⟧Aynen öyle, Sayın Yargıç!⟦130⟧Ben⟦131⟧tanığın
 ⟦132⟧evcil papağanını⟦133⟧çapraz sorguya
-çekmek istiyorum!⟦134⟧S-Sessizlik!⟦135⟧ Sessizlik!⟦136⟧⟦137⟧Şey...⟦138⟧ şey,siz ne düşünüyorsunuz,⟦139⟧ Bay von Karma?⟦140⟧Bunu sormanıza bile
+çekmek istiyorum!⟦134⟧S-Sessizlik!⟦135⟧ Sessizlik!⟦136⟧⟦137⟧Şey...⟦138⟧ şey, siz ne düşünüyorsunuz,⟦139⟧ Bay von Karma?⟦140⟧Bunu sormanıza bile
 gerek var mı!?⟦141⟧
 Bu bir saçmalık!⟦142⟧
 ⟦143⟧İtiraz ediyorum!⟦144⟧Bir dakika!⟦145⟧Papağanı çapraz sorgulamamı
@@ -364,7 +364,7 @@ hiçbir şey görmüyorum!⟦6⟧Bunun da Bay Wright'ın
 bir başka blöfü olduğuna
 inanıyorum.⟦7⟧Hıh.⟦8⟧ Pekala tanık, ifadenize devam edin.⟦9⟧
 @@ 44
-⟦1⟧"Dava Özeti" sayfasında!⟦2⟧Dava...⟦3⟧ Özeti mi?⟦4⟧Özellikle,⟦5⟧tarihi⟦6⟧, yani DL-6 Olayı'nın gerçekleştiği gün!⟦7⟧Olayın tarihi mi?⟦8⟧
+⟦1⟧"Dava Özeti" sayfasında!⟦2⟧Dava...⟦3⟧ Özeti mi?⟦4⟧Özellikle,⟦5⟧ tarihi⟦6⟧, yani DL-6 Olayı'nın gerçekleştiği gün!⟦7⟧Olayın tarihi mi?⟦8⟧
 ⟦9⟧28 Aralık⟦10⟧...?⟦11⟧Ama bu ⟦12⟧bugünün tarihi⟦13⟧.⟦14⟧
 On beş yıl önceden kalma!⟦15⟧Ve o kasanın şifresi⟦16⟧1228⟦17⟧!⟦18⟧Ah!⟦19⟧Kasasının şifresi olarak ⟦20⟧DL-6 Olayı'nın tarihini⟦21⟧ kullanmış, Sayın Yargıç!⟦22⟧O tarih onun için o kadar
 önemliydi!⟦23⟧Anlıyorum...⟦24⟧ İlginç bir tesadüf gerçekten.⟦25⟧İnsanlar gizli şifrelerini
@@ -614,8 +614,8 @@ bunu hep yapıyorsunuz.⟦7⟧Derin bir nefes alıp bir kez daha düşünün.⟦
 burada.⟦2⟧Anlıyorum...⟦3⟧ kapıda bir ⟦4⟧kurşun
 deliği⟦5⟧ var...⟦6⟧Sayın Yargıç!⟦7⟧Miles Edgeworth'un ifadesine
 göre yalnızca ⟦8⟧bir
-silah sesi⟦9⟧ duyuldu!⟦10⟧Ancak,⟦11⟧bu fotoğrafa göre,⟦12⟧ bir değil
-⟦13⟧iki el silah⟦14⟧ateşlenmiş!⟦15⟧Bir kurşun kurbana, diğeri
+silah sesi⟦9⟧ duyuldu!⟦10⟧Ancak,⟦11⟧ bu fotoğrafa göre,⟦12⟧ bir değil
+⟦13⟧iki el silah⟦14⟧ ateşlenmiş!⟦15⟧Bir kurşun kurbana, diğeri
 asansör kapısına isabet etmiş.⟦16⟧Öyleyse soruyorum!⟦17⟧Miles Edgeworth neden yalnızca ⟦18⟧⟦19⟧bir silah sesi⟦20⟧ duydu?⟦21⟧Bu fotoğraf ikinci bir atışı gösteriyor gibi.⟦22⟧Ancak asansördeki delik
 ne zaman açıldı?⟦23⟧Olaydan önce de orada
 olabilir!⟦24⟧Daha önce oradaysa,⟦25⟧ bu olayla
